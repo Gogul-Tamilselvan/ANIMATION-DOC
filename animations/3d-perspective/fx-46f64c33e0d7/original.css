@@ -1,0 +1,7 @@
+/* Original source: GIRL-main/story.css:162. Retain source context and custom properties. */
+
+.sfp__slab{
+  position:absolute; inset:0;
+  transform:translateZ(calc(-3 * var(--su)));
+  background:#070708;
+}

@@ -1,0 +1,16 @@
+/* Original source: GIRL-main/behind.css:45. Retain source context and custom properties. */
+
+
+/* ---------------------------------------------------------------------------
+   ROOM — the same near-black tonal separation as every other section
+   --------------------------------------------------------------------------*/
+.behind__wall{
+  position:absolute;
+  left:-10%; top:-10%; width:120%; height:120%;
+  background:
+    radial-gradient(46% 48% at 52% 44%, #0b0a0b 0%, #060506 46%, #000 78%),
+    radial-gradient(30% 34% at 58% 46%, rgba(120,6,14,.10) 0%, rgba(0,0,0,0) 72%);
+  z-index:0;
+  opacity:0;
+  transition:opacity .6s ease;
+}

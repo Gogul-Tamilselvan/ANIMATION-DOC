@@ -1,0 +1,4 @@
+/* Original source: Mahira-main/css/styles.css:1706. Retain source context and custom properties. */
+
+.c-orna { position: relative; display: block; width: min(100%, 1500px); height: 1px; margin: 0 auto;
+  background: linear-gradient(90deg, transparent, rgba(201, 163, 95, 0.5) 18%, rgba(201, 163, 95, 0.5) 82%, transparent); }

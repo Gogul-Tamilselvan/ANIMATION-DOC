@@ -1,0 +1,5 @@
+/* Original source: Priya-main/app/globals.css:125. Retain source context and custom properties. */
+
+@keyframes title-reveal{from{transform:translateY(112%)}
+to{transform:translateY(0)}
+}

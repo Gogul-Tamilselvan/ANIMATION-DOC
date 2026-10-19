@@ -1,0 +1,10 @@
+/* Original source: geetha-main/css/offer.css:113. Retain source context and custom properties. */
+.gjo__orn::before, .gjo__orn::after {
+  content: "";
+  width: clamp(40px, 5vw, 80px);
+  height: 1px;
+  background: rgba(169, 133, 60, 0.55);
+  transform: scaleX(1);
+  transform-origin: left center;
+  transition: transform 0.9s cubic-bezier(0.4, 0, 0.2, 1) var(--d, 1.6s);
+}

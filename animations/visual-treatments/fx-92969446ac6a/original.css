@@ -1,0 +1,16 @@
+/* Original source: GIRL-main/behind.css:287. Retain source context and custom properties. */
+
+
+/* ---------------------------------------------------------------------------
+   FOOT — continuous 01-04 progress + the drag hint from the reference
+   --------------------------------------------------------------------------*/
+.behind__foot{
+  position:absolute;
+  left:0; right:0; bottom:calc(40 * var(--bu));
+  z-index:6;
+  font-family:"Archivo",Arial,sans-serif;
+  color:#fff;
+  opacity:0;
+  transition:opacity .55s ease .2s;
+  pointer-events:none;
+}

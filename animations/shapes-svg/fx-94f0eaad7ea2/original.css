@@ -1,0 +1,10 @@
+/* Original source: one-piece--main/css/style.css:139. Retain source context and custom properties. */
+
+
+/* ---------- Shared film layers ---------- */
+.film {
+  position: absolute; inset: 0;
+  overflow: hidden;
+  background: var(--blood);
+  will-change: clip-path;
+}

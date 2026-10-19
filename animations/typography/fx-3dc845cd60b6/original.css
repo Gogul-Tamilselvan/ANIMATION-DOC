@@ -1,0 +1,10 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/styles/style.scss:193. Retain source context and custom properties. */
+
+			font-weight: 300;
+			line-height: 1.7;
+			@include adaptiveValue('font-size', 32, 14);
+			text-transform: uppercase;
+			text-align: center;
+			@media (min-width: toEm(520)) {
+				text-align: right;
+			}

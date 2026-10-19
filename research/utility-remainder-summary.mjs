@@ -1,0 +1,1 @@
+import fs from 'node:fs';const x=JSON.parse(fs.readFileSync('animation-library/research/utility-uncovered-supplement.json'));for(const[k,v]of Object.entries(x))if(!k.includes('/gallery/assets/')&&!k.includes('components/ui/'))console.log(k,JSON.stringify(v.map(c=>({line:c.line,match:c.match,context:c.context}))))

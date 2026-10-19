@@ -1,0 +1,9 @@
+/* Original source: Mahira-main/css/styles.css:1094. Retain source context and custom properties. */
+
+.sh-sub.sh-caps {
+  font-family: var(--sans);
+  font-size: clamp(10px, 0.72vw, 13px);
+  letter-spacing: 0.34em; text-indent: 0.34em;
+  text-transform: uppercase;
+  color: #8d867a;
+}

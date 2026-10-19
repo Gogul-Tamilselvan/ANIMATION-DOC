@@ -1,0 +1,10 @@
+/* Original source: GIRL-main/folio.css:151. Retain source context and custom properties. */
+
+/* depth veil — what makes a far screen sink into the room rather than fade  */
+.fp__veil{
+  position:absolute; inset:0;
+  background:#000;
+  opacity:var(--v,.4);
+  pointer-events:none;
+  transition:opacity .45s cubic-bezier(.22,.61,.36,1);
+}

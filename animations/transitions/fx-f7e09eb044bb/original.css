@@ -1,0 +1,2 @@
+/* Original source: Telangana-tech-main/dist/styles.css:3. Retain source context and custom properties. */
+header { height:92px;position:sticky;top:0;background:#ffffffef;backdrop-filter:blur(16px);z-index:20;display:flex;align-items:center;padding:0 48px;gap:28px;border-bottom:1px solid transparent;transition:height .3s,border .3s }

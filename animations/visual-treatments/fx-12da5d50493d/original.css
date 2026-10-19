@@ -1,0 +1,11 @@
+/* Original source: geetha-main/css/necklace.css:388. Retain source context and custom properties. */
+.gjn__cue-line::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 45%;
+  background: rgba(107, 89, 54, 0.85);
+  animation: gjn-drip 2s ease-in-out infinite;
+}

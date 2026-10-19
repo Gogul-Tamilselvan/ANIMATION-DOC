@@ -1,0 +1,6 @@
+/* Original source: Mahira-main/css/styles.css:2075. Retain source context and custom properties. */
+
+#kalakaari .k-stage::after {
+  bottom: 0; height: clamp(70px, 9vh, 130px);
+  background: linear-gradient(180deg, rgba(15, 26, 16, 0) 0%, rgba(15, 26, 16, 0.5) 68%, rgba(15, 26, 16, 0.9) 100%);
+}

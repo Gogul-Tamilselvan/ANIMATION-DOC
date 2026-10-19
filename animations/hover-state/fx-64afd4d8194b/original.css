@@ -1,0 +1,7 @@
+/* Original source: geetha-main/css/necklace.css:269. Retain source context and custom properties. */
+.gjn__cta:hover,
+.gjn__cta:focus-visible {
+  background: var(--gjn-gold);
+  border-color: var(--gjn-gold);
+  color: #fffcf4;
+}

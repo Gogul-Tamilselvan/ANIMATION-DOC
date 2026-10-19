@@ -1,0 +1,9 @@
+/* Original source: Mahira-main/css/styles.css:1323. Retain source context and custom properties. */
+
+.w-caption h3 {
+  font-family: var(--serif); font-weight: 500;
+  font-size: clamp(24px, 2.1vw, 38px);
+  letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--cream-hi);
+  margin-bottom: 0.8vh;
+}

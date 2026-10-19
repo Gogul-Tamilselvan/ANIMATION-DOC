@@ -1,0 +1,7 @@
+/* Original source: siaara-main/css/section2.css:227. Retain source context and custom properties. */
+.na-frame { position: relative;
+  height: 68.4vh;
+  overflow: hidden;
+  background: #D9C6AE;
+  box-shadow: 0 22px 44px -16px rgba(64, 12, 8, 0);
+  transition: box-shadow 0.65s cubic-bezier(0.22, 1, 0.36, 1); }

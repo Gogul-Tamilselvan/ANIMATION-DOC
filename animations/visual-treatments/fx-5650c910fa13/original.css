@@ -1,0 +1,13 @@
+/* Original source: GIRL-main/looks.css:348. Retain source context and custom properties. */
+
+
+/* the dark echo panel deeper in the room — the "behind" layer */
+.looks__echo{
+  position:absolute; left:0; top:0;
+  width:calc(390 * var(--ku)); height:calc(390 * var(--ku));
+  margin-left:calc(-195 * var(--ku)); margin-top:calc(-195 * var(--ku));
+  border-radius:50%;
+  transform:translate3d(calc(-84 * var(--ku)), calc(-40 * var(--ku)), calc(-190 * var(--ku)));
+  background:radial-gradient(closest-side, #0d0b0c 0%, #070607 62%, rgba(0,0,0,0) 100%);
+  box-shadow:inset 0 0 0 1px rgba(206,1,15,.10);
+}

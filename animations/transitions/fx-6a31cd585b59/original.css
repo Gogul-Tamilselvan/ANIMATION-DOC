@@ -1,0 +1,10 @@
+/* Original source: Software-Developer-main/styles.css:331. Retain source context and custom properties. */
+.nav-link { position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 13px 6px;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.005em;
+  color: var(--text-low);
+  transition: color 0.35s var(--ease-soft); }

@@ -1,0 +1,10 @@
+/* Original source: velora-code-main/app/globals.css:445. Retain source context and custom properties. */
+@keyframes floatDown {
+  0%,
+  100% {
+    transform: translateY(-3px);
+  }
+  50% {
+    transform: translateY(4px);
+  }
+}

@@ -1,0 +1,3 @@
+/* Original source: siaara-main/css/hero.css:615. Retain source context and custom properties. */
+.na-card:active, .or-card:active, .sc-card:active, .bs-item:active { transform: scale(0.985);
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1); }

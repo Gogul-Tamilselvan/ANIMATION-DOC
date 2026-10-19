@@ -1,0 +1,10 @@
+/* Original source: GoT-main/src/styles/jon.css:93. Retain source context and custom properties. */
+
+
+.jon-moment {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  max-width: min(40ch, 82vw);
+  padding: 2.2em 2.4em;
+}

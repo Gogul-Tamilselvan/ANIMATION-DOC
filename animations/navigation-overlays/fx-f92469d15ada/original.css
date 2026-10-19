@@ -1,0 +1,16 @@
+/* Original source: geetha-main/css/stage.css:367. Retain source context and custom properties. */
+.gj-menu__close {
+  position: absolute;
+  right: clamp(20px, 4vw, 72px);
+  top: calc(var(--gj-header-h) * 0.4 - 15px);
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  opacity: 0;
+  transform: rotate(-90deg);
+  transition: opacity 0.35s ease 0.15s, transform 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0.15s, color 0.3s ease;
+  color: var(--gj-ink);
+}

@@ -1,0 +1,13 @@
+/* Original source: GoT-main/src/styles/hero.css:176. Retain source context and custom properties. */
+
+
+/* the ground the hero stands on */
+.hero-ground {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 24%;
+  background: linear-gradient(to top, rgba(3, 3, 5, 0.9), transparent);
+  pointer-events: none;
+}

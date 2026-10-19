@@ -1,0 +1,8 @@
+/* Original source: GIRL-main/story.css:295. Retain source context and custom properties. */
+
+.story__pimg img{
+  width:100%; height:100%;
+  object-fit:cover; object-position:50% 20%;
+  filter:grayscale(1) brightness(.75) contrast(1.15);
+  -webkit-user-drag:none;
+}

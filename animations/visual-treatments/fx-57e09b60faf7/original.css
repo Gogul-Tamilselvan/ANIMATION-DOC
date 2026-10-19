@@ -1,0 +1,9 @@
+/* Original source: Mahira-main/css/styles.css:909. Retain source context and custom properties. */
+
+.ind .bar {
+  display: block;
+  width: 0; height: 1px;
+  margin-left: 0;
+  background: var(--gold);
+  transition: width 0.9s var(--ease-io), margin 0.9s var(--ease-io);
+}

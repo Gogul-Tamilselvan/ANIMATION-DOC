@@ -1,0 +1,84 @@
+{
+  "routes": [
+    {
+      "project": "-Gireesh-Portfolio-master",
+      "filePrefix": "components/sections/Journey/Journey",
+      "url": "/p/-Gireesh-Portfolio-master/journey-original-preview.html",
+      "status": "built-not-browser-verified",
+      "evidence": [
+        "Exact original Journey.tsx and Journey.module.css rendered under original root Layout (language/smooth-scroll providers).",
+        "Journey.tsx itself creates pin:true ScrollTrigger; no added Scene/pin wrapper.",
+        "All 7 original chapter nodes, depth geometry, floor grid, rail and text content preserved."
+      ],
+      "blockers": []
+    },
+    {
+      "project": "durga-main",
+      "filePrefix": "components/SilkVeil.tsx",
+      "url": "/p/durga-main/silk-original-preview.html",
+      "status": "built-partial-missing-original-textures",
+      "evidence": [
+        "Exact original WebGL shader, 72x48 cloth mesh, normal/specular/shadow passes, scroll/pointer uniforms and original 3 SareeVeil markers rendered.",
+        "Original source has u_has fallback BASE colors when texture is unavailable; this route can expose that authored shader fallback without substituting another effect."
+      ],
+      "blockers": [
+        "Original gold/red/tissue saree textures and four source font files are absent. Original colored shader fallback is not a faithful textured silk reproduction; retain missing-asset status."
+      ]
+    },
+    {
+      "project": "durga-main",
+      "filePrefix": "components/SareeVeil.tsx",
+      "url": "/p/durga-main/silk-original-preview.html",
+      "status": "built-partial-missing-original-textures",
+      "evidence": [
+        "Exact original WebGL shader, 72x48 cloth mesh, normal/specular/shadow passes, scroll/pointer uniforms and original 3 SareeVeil markers rendered.",
+        "Original source has u_has fallback BASE colors when texture is unavailable; this route can expose that authored shader fallback without substituting another effect."
+      ],
+      "blockers": [
+        "Original gold/red/tissue saree textures and four source font files are absent. Original colored shader fallback is not a faithful textured silk reproduction; retain missing-asset status."
+      ]
+    },
+    {
+      "project": "durga-main",
+      "filePrefix": "components/OpeningRite.tsx",
+      "url": "/p/durga-main/opening-original-preview.html",
+      "status": "built-partial-missing-original-portrait",
+      "evidence": [
+        "Exact original SVG ring/trail, 24 flames, Diya JSX, opening timeline, click/key skip and aperture use original CSS/layout.",
+        "No placeholder portrait or replacement reveal is supplied."
+      ],
+      "blockers": [
+        "Four original font files and /assets/generated/durga-face.webp are missing; absent portrait prevents the original Durga portrait materialization from being reproduced. Pure ring/diya/aperture parts still have their original implementation."
+      ]
+    },
+    {
+      "project": "durga-main",
+      "filePrefix": "components/Motion.tsx",
+      "url": "/p/durga-main/",
+      "status": "original-context-available-assets-blocked",
+      "evidence": [
+        "Default Motion controller exports no visual JSX; it targets original .intro-*, data-rise-*, emotion/collection/gallery/footer nodes in Experience.tsx.",
+        "Original main page already mounts exact Motion controller and all target markup. A second wrapper cannot recreate missing figures without replacing original scene content."
+      ],
+      "blockers": [
+        "Original photo/generated-figure asset tree is absent. Controller source and target DOM are complete but image-dependent visual result is incomplete."
+      ]
+    },
+    {
+      "project": "AVENGERS-DOOMSDAY--main",
+      "filePrefix": "lib/textParticles.ts",
+      "status": "nonrendering-utility-no-original-animation-caller",
+      "evidence": [
+        "sampleText is a stateless Canvas glyph rasterization/sampling helper returning xyz and jitter arrays.",
+        "No active source renderer consumes those points, and no original assembly/shatter timeline is supplied by this utility."
+      ],
+      "blockers": [
+        "A live particle-animation preview would require inventing a renderer/camera/timing caller; utility is preserved as code and is not itself an animation."
+      ]
+    }
+  ],
+  "notes": [
+    "Built exact original components with only browser Next adapter and original providers/styles.",
+    "Partial missing-asset routes deliberately remain incomplete; no alternate art or simplified shader replaces missing source resources."
+  ]
+}

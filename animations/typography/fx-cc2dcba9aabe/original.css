@@ -1,0 +1,11 @@
+/* Original source: GIRL-main/hero.css:147. Retain source context and custom properties. */
+
+.hdr__side{
+  display:flex;
+  align-items:baseline;
+  gap:calc(48.5 * var(--u));          /* solved: left group ink spans 290u  */
+  font-weight:235;
+  font-size:calc(17.75 * var(--u));
+  letter-spacing:.030em;
+  text-transform:uppercase;
+}

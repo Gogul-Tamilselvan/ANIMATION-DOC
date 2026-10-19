@@ -1,0 +1,10 @@
+/* Original source: GoT-main/src/styles/dany.css:120. Retain source context and custom properties. */
+
+
+.dany-moment::before {
+  content: '';
+  position: absolute;
+  inset: -12%;
+  background: radial-gradient(58% 58% at 50% 50%, rgba(8, 4, 2, 0.48), transparent 74%);
+  z-index: -1;
+}

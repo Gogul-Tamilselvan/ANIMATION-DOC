@@ -1,0 +1,2 @@
+/* Original source: durga-main/app/live.css:136. Retain source context and custom properties. */
+.cursor-ring span{font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:var(--ivory);opacity:0;transition:opacity .3s;text-align:center;line-height:1.35;padding:0 12px}

@@ -1,0 +1,3 @@
+/* Original source: hidden-main/story.css:152. Retain source context and custom properties. */
+
+.dusk-media::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent 40%,#14070799 100%),linear-gradient(0deg,#140707aa 0%,transparent 40%)}

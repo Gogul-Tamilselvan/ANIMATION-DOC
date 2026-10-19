@@ -1,0 +1,3 @@
+/* Original source: Priya-main/app/globals.css:77. Retain source context and custom properties. */
+
+.gallery-track{display:flex;gap:var(--gallery-gap);transition:transform 1.1s cubic-bezier(.22,.68,.15,1)}

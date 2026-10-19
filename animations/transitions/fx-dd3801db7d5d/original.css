@@ -1,0 +1,4 @@
+/* Original source: velora-code-main/app/refresh.css:151. Retain source context and custom properties. */
+.intro-curtain { transition:
+    transform 1.4s cubic-bezier(0.76, 0, 0.24, 1),
+    visibility 0s 1.45s; }

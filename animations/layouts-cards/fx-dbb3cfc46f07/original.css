@@ -1,0 +1,13 @@
+/* Original source: GoT-main/src/styles/nav.css:71. Retain source context and custom properties. */
+
+.nav-audio {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  margin-left: clamp(14px, 2vw, 28px);
+  border: 1px solid rgba(201, 163, 95, 0.3);
+  border-radius: 50%;
+  color: var(--parchment-dim);
+  transition: color var(--dur-fast) ease, border-color var(--dur-fast) ease;
+}

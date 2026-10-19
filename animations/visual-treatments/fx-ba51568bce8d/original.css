@@ -1,0 +1,7 @@
+/* Original source: GoT-main/src/styles/hero.css:162. Retain source context and custom properties. */
+
+  .hero-cta:hover {
+    color: var(--ink-0);
+    border-color: var(--gold-bright);
+    box-shadow: 0 0 42px rgba(201, 163, 95, 0.28);
+  }

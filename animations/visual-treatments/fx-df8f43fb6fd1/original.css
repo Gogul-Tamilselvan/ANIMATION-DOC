@@ -1,0 +1,17 @@
+/* Original source: -Gireesh-Portfolio-master/app/work/[slug]/case.module.css:102. Retain source context and custom properties. */
+.cover {
+  margin-top: 44px;
+  height: clamp(260px, 42vw, 460px);
+  border-radius: 24px;
+  background: var(--ph);
+  border: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink-3);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  animation: rise 0.9s var(--ease-out-expo) 0.12s both;
+  overflow: hidden;
+}

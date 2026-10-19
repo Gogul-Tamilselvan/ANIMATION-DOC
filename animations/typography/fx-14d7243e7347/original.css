@@ -1,0 +1,12 @@
+/* Original source: GoT-main/src/styles/dany.css:159. Retain source context and custom properties. */
+
+
+.dany-moment-text {
+  margin-top: 1em;
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: clamp(1rem, 1.5vw, 1.28rem);
+  line-height: 1.6;
+  color: #d9c9a8;
+  text-shadow: 0 1px 18px rgba(8, 4, 2, 0.9);
+}

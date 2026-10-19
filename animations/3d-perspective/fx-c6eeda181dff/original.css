@@ -1,0 +1,4 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Stack/DesignStack.module.css:190. Retain source context and custom properties. */
+.card:hover .name {
+  color: var(--ink);
+}

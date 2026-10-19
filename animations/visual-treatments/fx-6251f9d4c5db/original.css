@@ -1,0 +1,15 @@
+/* Original source: geetha-main/css/bangles.css:660. Retain source context and custom properties. */
+.gjbn__arrow {
+  position: absolute;
+  bottom: 8svh;
+  width: clamp(30px, 2.6vw, 42px);
+  height: clamp(30px, 2.6vw, 42px);
+  border-radius: 50%;
+  border: 1px solid rgba(169, 133, 60, 0.55);
+  background: rgba(255, 252, 244, 0.55);
+  color: var(--gjbn-gold);
+  cursor: pointer;
+  z-index: 4;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+.gjbn__arrow:hover { background: var(--gjbn-gold); color: #fffcf4; }

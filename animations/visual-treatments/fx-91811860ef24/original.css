@@ -1,0 +1,5 @@
+/* Original source: -paradise-main/src/components/LoadingState.module.css:117. Retain source context and custom properties. */
+@keyframes rise {
+  from { opacity: 0; filter: blur(8px); }
+  to { opacity: 0.7; filter: blur(0); }
+}

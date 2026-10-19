@@ -1,0 +1,21 @@
+/* Original source: GIRL-main/folio.css:95. Retain source context and custom properties. */
+
+
+/* ---------------------------------------------------------------------------
+   PANEL — a thin physical screen. JS writes --tx --ty --tz --yaw --tilt.
+   --------------------------------------------------------------------------*/
+.fp{
+  position:absolute;
+  left:0; top:0;
+  width:calc(var(--w) * var(--fu));
+  height:calc(var(--h) * var(--fu));
+  margin-left:calc(var(--w) * var(--fu) / -2);
+  margin-top:calc(var(--h) * var(--fu) / -2);
+  transform-style:preserve-3d;
+  transform:
+    translate3d(var(--tx,0px), var(--ty,0px), var(--tz,0px))
+    rotateY(var(--yaw,0deg))
+    rotateX(var(--tilt,0deg));
+  opacity:var(--o,1);
+  will-change:transform;
+}

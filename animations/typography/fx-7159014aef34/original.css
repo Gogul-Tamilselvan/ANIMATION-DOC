@@ -1,0 +1,12 @@
+/* Original source: Mahira-main/css/styles.css:865. Retain source context and custom properties. */
+
+
+/* ------- hero furniture ------- */
+.hero-rail {
+  position: absolute;
+  right: 3.6vw; top: 21.5vh;
+  z-index: 5;
+  text-align: center;
+  opacity: 0; transform: translateY(18px);
+  transition: opacity 1s var(--ease) 0.2s, transform 1s var(--ease) 0.2s;
+}

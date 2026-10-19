@@ -1,0 +1,5 @@
+/* Original source: cinematic-portofilo-main/src/styles/projects.css:93. Retain source context and custom properties. */
+.gallery__deck.is-hot .g-card:not(:hover):not(:focus-visible) .g-card__in {
+  transform: translateZ(-12px) scale(0.992);
+  filter: brightness(0.9);
+}

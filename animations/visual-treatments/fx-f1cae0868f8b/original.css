@@ -1,0 +1,2 @@
+/* Original source: gireesh-main/styles.css:56. Retain source context and custom properties. */
+@keyframes entrance{from{opacity:0;transform:translateY(19px);filter:blur(3px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}

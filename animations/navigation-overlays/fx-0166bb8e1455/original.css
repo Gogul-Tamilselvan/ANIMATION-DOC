@@ -1,0 +1,4 @@
+/* Original source: gireesh-main/styles.css:4. Retain source context and custom properties. */
+.desktop-nav a:hover{color:var(--accent)}
+.desktop-nav a{color:#cccac1;transition:color .2s}
+.desktop-nav a{position:relative;padding:12px 0;min-height:44px;display:flex;align-items:center}

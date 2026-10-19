@@ -1,0 +1,14 @@
+/* Original source: cinematic-portofilo-main/src/styles/chrono.css:234. Retain source context and custom properties. */
+.yr__img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 6px;
+  /* the far years read as older: cooler, flatter, further back in memory */
+  filter:
+    saturate(calc(.55 + .55 * var(--near, 0)))
+    brightness(calc(.62 + .48 * var(--near, 0)))
+    contrast(1.05);
+  transition: filter .5s ease;
+}

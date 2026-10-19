@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/motion.css:7. Retain source context and custom properties. */
+.motion-ready:not(.reduce-motion) .scene-photo img { transform:translate3d(0,var(--image-y,0px),0) scale(var(--image-zoom,1.12));transition:opacity .6s;will-change:transform }

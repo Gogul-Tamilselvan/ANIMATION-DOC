@@ -1,0 +1,9 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Work/Work.module.css:243. Retain source context and custom properties. */
+.open {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink);
+  opacity: 0;
+  transform: translateX(-6px);
+  transition: opacity 0.3s ease, transform 0.35s var(--ease-out-expo);
+}

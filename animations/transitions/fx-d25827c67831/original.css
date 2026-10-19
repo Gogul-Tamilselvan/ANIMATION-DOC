@@ -1,0 +1,5 @@
+/* Original source: radhimaa-main/assets/css/memory.css:246. Retain source context and custom properties. */
+@keyframes petalSway {
+  from { transform: translate3d(-2.2vw, 0, 0) rotate(-24deg); }
+  to   { transform: translate3d( 2.2vw, 0, 0) rotate( 38deg); }
+}

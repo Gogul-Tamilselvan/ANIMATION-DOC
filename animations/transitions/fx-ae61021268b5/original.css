@@ -1,0 +1,6 @@
+/* Original source: Software-Developer-main/styles.css:3260. Retain source context and custom properties. */
+.ft-mail-arrow { width: 18px;
+  height: 12px;
+  align-self: center;
+  color: #d3382b;
+  transition: transform 0.4s var(--ease-cine); }

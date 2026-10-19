@@ -1,0 +1,9 @@
+/* Original source: Mahira-main/css/styles.css:2114. Retain source context and custom properties. */
+
+  .b-card {
+    position: static; top: auto; left: auto; height: auto;
+    margin: 0;
+    flex: 0 0 78vw;
+    aspect-ratio: 78 / 78;
+    scroll-snap-align: start;
+  }

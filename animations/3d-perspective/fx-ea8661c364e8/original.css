@@ -1,0 +1,12 @@
+/* Original source: GIRL-main/looks.css:301. Retain source context and custom properties. */
+
+/* the four moods stacked inside the clipped face */
+.look{
+  position:absolute; inset:0;
+  opacity:0;
+  transform:perspective(1000px) translateX(-58%) rotateY(16deg) scale(.86);
+  filter:brightness(.55);
+  transition:transform .75s cubic-bezier(.22,.61,.36,1),
+             opacity   .75s cubic-bezier(.22,.61,.36,1),
+             filter    .75s cubic-bezier(.22,.61,.36,1);
+}

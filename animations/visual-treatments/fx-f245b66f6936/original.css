@@ -1,0 +1,5 @@
+/* Original source: cinematic-portofilo-main/src/styles/app.css:517. Retain source context and custom properties. */
+.hdr__burger span {
+    display: block; width: 26px; height: 1.5px; background: var(--paper);
+    transition: transform .4s var(--ease-out);
+  }

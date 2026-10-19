@@ -1,0 +1,12 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Journey/LightJourney.module.css:109. Retain source context and custom properties. */
+.chYear,
+.chTitle,
+.chPlace,
+.chStory,
+.chBridge {
+  opacity: 0;
+  transform: translateY(14px);
+  transition:
+    opacity 0.6s ease,
+    transform 0.8s var(--ease-out-expo);
+}

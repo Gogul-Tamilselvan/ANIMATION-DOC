@@ -1,0 +1,4 @@
+/* Original source: -paradise-main/src/components/site/CubeHero.module.css:151. Retain source context and custom properties. */
+.inMeta {
+  animation: rise-12 var(--h-meta-dur, 0.8s) var(--ease) var(--h-meta-delay, 1.2s) both;
+}

@@ -1,0 +1,10 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/components/layout/header/header.scss:166. Retain source context and custom properties. */
+
+
+	// .s-media__link
+
+	&__link {
+		text-transform: uppercase;
+		font-size: 14px;
+		color: $secondaryColor;
+	}

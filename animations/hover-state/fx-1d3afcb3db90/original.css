@@ -1,0 +1,4 @@
+/* Original source: velora-code-main/app/refresh.css:712. Retain source context and custom properties. */
+.modal-moods button.is-active { box-shadow:
+    0 0 0 2px var(--cream),
+    0 0 0 3px var(--ink); }

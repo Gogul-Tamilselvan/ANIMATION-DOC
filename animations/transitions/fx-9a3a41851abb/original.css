@@ -1,0 +1,2 @@
+/* Original source: vara-studio-main/dist/styles.css:64. Retain source context and custom properties. */
+.img-reveal { clip-path:inset(100% 0 0 0);transition:clip-path 1.6s var(--curtain) var(--d,0s) }

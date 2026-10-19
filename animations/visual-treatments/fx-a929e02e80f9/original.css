@@ -1,0 +1,17 @@
+/* Original source: -Gireesh-Portfolio-master/components/layout/Nav.module.css:3. Retain source context and custom properties. */
+.wrap {
+  position: fixed;
+  top: 16px;
+  left: 0;
+  right: 0;
+  z-index: 90;
+  display: flex;
+  justify-content: center;
+  padding: 0 20px;
+  pointer-events: none;
+  transition: opacity 0.5s ease, transform 0.7s var(--ease-out-expo);
+}
+.wrap {
+    top: 12px;
+    padding: 0 14px;
+  }

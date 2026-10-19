@@ -1,0 +1,7 @@
+/* Original source: radhimaa-main/assets/css/hero.css:1041. Retain source context and custom properties. */
+.rail--r a { display: grid;
+  place-items: center;
+  width: clamp(26px, 2vw, 32px);
+  height: clamp(26px, 2vw, 32px);
+  color: var(--ui-3);
+  transition: color 420ms ease, transform 500ms cubic-bezier(.16, .8, .26, 1); }

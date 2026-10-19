@@ -1,0 +1,5 @@
+/* Original source: AVENGERS-DOOMSDAY--main/components/overlays/cinematic.module.css:101. Retain source context and custom properties. */
+@keyframes chromaA {
+  0%, 100% { transform: translate(-3px, 0); }
+  50% { transform: translate(-6px, 1px); }
+}

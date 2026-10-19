@@ -1,0 +1,14 @@
+/* Original source: Bahubali-main/src/app/globals.css:815. Retain source context and custom properties. */
+.lightning-flash {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  mix-blend-mode: screen;
+  background: radial-gradient(
+    70% 60% at 50% 35%,
+    rgba(220, 235, 255, 0.95),
+    rgba(120, 175, 255, 0.5) 45%,
+    rgba(40, 90, 190, 0.15) 75%,
+    transparent 100%
+  );
+}

@@ -1,0 +1,7 @@
+/* Original source: Software-Developer-main/styles.css:2449. Retain source context and custom properties. */
+.rb-canvas { display: block;
+                                                                      
+  width: 100%;
+  height: 100%;
+  opacity: 0;                                                             
+  transition: opacity 1.6s var(--ease-soft); }

@@ -1,0 +1,11 @@
+/* Original source: radhimaa-main/assets/css/hero.css:713. Retain source context and custom properties. */
+.ending__links a::after { content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  transition: transform 520ms cubic-bezier(.2, .7, .2, 1); }

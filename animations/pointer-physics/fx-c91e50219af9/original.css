@@ -1,0 +1,7 @@
+/* Original source: Mahira-main/css/shop.css:321. Retain source context and custom properties. */
+
+.p-th {
+  aspect-ratio: 3 / 4; overflow: hidden; cursor: pointer;
+  border: 1px solid var(--s-line-s); background: var(--s-ivory-lo);
+  transition: border-color 0.3s var(--ease);
+}

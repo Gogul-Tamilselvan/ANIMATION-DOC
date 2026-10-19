@@ -1,0 +1,5 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Work/Work.module.css:255. Retain source context and custom properties. */
+.inner:hover .open {
+  opacity: 1;
+  transform: translateX(0);
+}

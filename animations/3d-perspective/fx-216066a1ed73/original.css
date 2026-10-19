@@ -1,0 +1,21 @@
+/* Original source: GIRL-main/looks.css:359. Retain source context and custom properties. */
+
+
+/* ---------------------------------------------------------------------------
+   INFO PANEL — black surface, thin red border, portrait attached at right.
+   Built once per designer; .is-in floats it into place.
+   --------------------------------------------------------------------------*/
+.lkp{
+  position:absolute; left:0; top:0;
+  width:calc(469 * var(--ku));
+  height:calc(446 * var(--ku));
+  margin-left:calc(-234.5 * var(--ku));
+  margin-top:calc(-223 * var(--ku));
+  transform-style:preserve-3d;
+  transform:translate3d(calc(622 * var(--ku)), calc(37 * var(--ku)), calc(-90 * var(--ku)))
+            rotateY(-12deg);
+  opacity:0;
+  transition:transform .5s cubic-bezier(.22,.61,.36,1),
+             opacity .5s cubic-bezier(.22,.61,.36,1);
+  pointer-events:none;
+}

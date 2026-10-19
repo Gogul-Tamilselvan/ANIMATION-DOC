@@ -1,0 +1,7 @@
+/* Original source: Aivinci-main/src/components/ui/Button.module.css:85. Retain source context and custom properties. */
+.text:hover .icon {
+  transform: translateY(3px);
+}
+.text .icon {
+  transition: transform 0.35s var(--ease-out);
+}

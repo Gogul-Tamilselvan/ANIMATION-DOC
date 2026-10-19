@@ -1,0 +1,11 @@
+/* Original source: Aivinci-main/src/components/layout/Header.module.css:22. Retain source context and custom properties. */
+.header::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: var(--hdr-line);
+  transition: background-color 0.5s ease, opacity 0.5s ease;
+}

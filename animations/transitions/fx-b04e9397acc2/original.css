@@ -1,0 +1,5 @@
+/* Original source: Software-Developer-main/styles.css:660. Retain source context and custom properties. */
+@keyframes veil-out {
+  from { opacity: 0.92; }
+  to   { opacity: 0; }
+}

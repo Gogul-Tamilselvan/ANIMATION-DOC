@@ -1,0 +1,2 @@
+/* Original source: hidden-main/reference-layout.css:2. Retain source context and custom properties. */
+.moment-card figure:before{content:'';position:absolute;inset:0;border:12px solid currentColor;opacity:.8;pointer-events:none;clip-path:polygon(0 0,16% 0,0 16%,0 0,100% 0,84% 0,100% 16%,100% 0,100% 100%,84% 100%,100% 84%,100% 100%,0 100%,16% 100%,0 84%,0 100%)}

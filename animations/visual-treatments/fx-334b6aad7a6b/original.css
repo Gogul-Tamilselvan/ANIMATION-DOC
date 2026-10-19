@@ -1,0 +1,17 @@
+/* Original source: -Gireesh-Portfolio-master/components/layout/Nav.module.css:206. Retain source context and custom properties. */
+.sheet a {
+  /* a generous touch target — 52px, comfortably over the 44px minimum */
+  display: flex;
+  align-items: center;
+  min-height: 52px;
+  padding: 0 18px;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink-2);
+  transition: background 0.25s ease, color 0.25s ease;
+}
+.sheet a:active {
+  background: var(--ink);
+  color: #fff;
+}

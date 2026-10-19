@@ -1,0 +1,5 @@
+/* Original source: Mahira-main/css/styles.css:1589. Retain source context and custom properties. */
+
+/* light wash so the ivory typography reads, exactly as the reference does */
+.b-veil { position: absolute; inset: 0;
+  background: linear-gradient(104deg, rgba(238,232,214,.9) 0%, rgba(238,232,214,.62) 22%, rgba(238,232,214,0) 52%); }

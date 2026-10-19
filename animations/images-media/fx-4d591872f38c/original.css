@@ -1,0 +1,8 @@
+/* Original source: Aivinci-main/src/components/ui/MediaSlot.module.css:116. Retain source context and custom properties. */
+.slot:hover .tag,
+.slot:focus-within .tag,
+.previewing .tag,
+.slot[data-video='placeholder'][data-tag='always'] .tag {
+  opacity: 1;
+  transform: translateY(0);
+}

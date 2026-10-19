@@ -1,0 +1,4 @@
+/* Original source: Mahira-main/css/styles.css:1899. Retain source context and custom properties. */
+
+.f-orna::after { content: ""; position: absolute; left: 50%; top: -5px; width: 10px; height: 10px; transform: translateX(-50%) rotate(45deg);
+  background: var(--g-footer); border: 1px solid var(--gold); }

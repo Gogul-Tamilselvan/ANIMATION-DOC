@@ -1,0 +1,6 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/components/forms/datepicker/datepicker.scss:190. Retain source context and custom properties. */
+
+
+.qs-datepicker .qs-controls.qs-blur {
+	filter: blur(5px);
+}

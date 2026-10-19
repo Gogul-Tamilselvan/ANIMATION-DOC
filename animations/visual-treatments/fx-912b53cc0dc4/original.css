@@ -1,0 +1,10 @@
+/* Original source: GoT-main/src/styles/epilogue.css:31. Retain source context and custom properties. */
+
+
+.epilogue-vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(118% 96% at 50% 50%,
+    transparent 52%, rgba(2, 2, 4, 0.8) 100%);
+  pointer-events: none;
+}

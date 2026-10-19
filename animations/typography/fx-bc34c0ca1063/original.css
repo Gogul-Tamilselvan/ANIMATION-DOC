@@ -1,0 +1,2 @@
+/* Original source: hidden-main/styles.css:6. Retain source context and custom properties. */
+.hero-heading{position:absolute;top:calc(112px + 5.5vh);left:10%;width:80%;text-align:center;z-index:2;opacity:var(--hero-text);transform:translateY(calc(var(--hero-progress)*-110px));pointer-events:none}

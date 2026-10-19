@@ -1,0 +1,11 @@
+/* Original source: GoT-main/src/styles/stage.css:156. Retain source context and custom properties. */
+
+.scroll-cue-label {
+  font-family: var(--font-display);
+  font-size: 0.66rem;
+  letter-spacing: 0.5em;
+  text-transform: uppercase;
+  text-indent: 0.5em; /* visually recenter tracked text */
+  color: var(--parchment-dim);
+  animation: cue-breathe 3.4s ease-in-out infinite;
+}

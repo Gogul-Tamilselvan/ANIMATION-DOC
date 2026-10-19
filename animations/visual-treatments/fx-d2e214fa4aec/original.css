@@ -1,0 +1,15 @@
+/* Original source: -Gireesh-Portfolio-master/components/layout/Nav.module.css:228. Retain source context and custom properties. */
+.scrim {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  background: rgba(20, 20, 20, 0.28);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+  cursor: default;
+}
+.scrim {
+    display: block;
+  }

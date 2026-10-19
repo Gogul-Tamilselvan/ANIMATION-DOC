@@ -1,0 +1,6 @@
+/* Original source: GoT-main/src/styles/jon.css:230. Retain source context and custom properties. */
+
+  .jon-moment .jon-moment-rule {
+    margin-inline: auto;
+    background: linear-gradient(to right, transparent, rgba(174, 190, 212, 0.85), transparent);
+  }

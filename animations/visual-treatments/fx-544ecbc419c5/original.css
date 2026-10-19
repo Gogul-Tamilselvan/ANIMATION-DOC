@@ -1,0 +1,15 @@
+/* Original source: geetha-main/css/necklace.css:117. Retain source context and custom properties. */
+.gjn__sweep {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  -webkit-mask-image: url("../images/gjn-necklace.webp");
+  mask-image: url("../images/gjn-necklace.webp");
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}

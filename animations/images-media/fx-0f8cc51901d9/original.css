@@ -1,0 +1,11 @@
+/* Original source: one-piece--main/css/style.css:368. Retain source context and custom properties. */
+
+.poster__paper::after {
+  content: "";
+  position: absolute; inset: 0;
+  pointer-events: none;
+  background-image: var(--noise);
+  background-size: 120px;
+  opacity: .26;
+  mix-blend-mode: multiply;
+}

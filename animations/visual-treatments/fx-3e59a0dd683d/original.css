@@ -1,0 +1,3 @@
+/* Original source: GoT-main/src/styles/epilogue.css:152. Retain source context and custom properties. */
+
+  .epilogue-social:hover, .epilogue-contact:hover { color: var(--gold-bright); }

@@ -1,0 +1,10 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/components/layout/footer/footer.scss:37. Retain source context and custom properties. */
+
+		font-weight: 300;
+		text-transform: uppercase;
+		letter-spacing: 0.08em;
+		@include adaptiveValue('font-size', 28, 16);
+		opacity: 0.95;
+		&:not(:last-child) {
+			@include adaptiveValue('margin-bottom', 15, 10);
+		}

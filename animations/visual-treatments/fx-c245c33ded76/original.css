@@ -1,0 +1,5 @@
+/* Original source: hidden-main/experience.css:32. Retain source context and custom properties. */
+
+
+/* Home-tour chapter pieces */
+.tour-label .swap{animation:swapIn .8s var(--ease-out)}

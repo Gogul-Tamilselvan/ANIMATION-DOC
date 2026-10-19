@@ -1,0 +1,3 @@
+/* Original source: cinematic-portofilo-main/src/styles/app.css:76. Retain source context and custom properties. */
+html.is-booting .furniture,
+html.is-booting .hdr { opacity: 0; }

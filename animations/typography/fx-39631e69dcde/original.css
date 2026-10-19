@@ -1,0 +1,6 @@
+/* Original source: Mahira-main/css/auth.css:277. Retain source context and custom properties. */
+
+.au-field input:-webkit-autofill {
+  -webkit-text-fill-color: var(--au-walnut);
+  -webkit-box-shadow: 0 0 0 40px #FFFDF8 inset;
+}

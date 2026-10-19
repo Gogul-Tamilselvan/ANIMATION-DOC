@@ -1,0 +1,7 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Connect/Connect.module.css:95. Retain source context and custom properties. */
+.panel:hover .panelInner {
+  transform: translateZ(46px) scale(1.04);
+  filter: saturate(1) brightness(1.02);
+  border-color: rgba(255, 46, 15, 0.28);
+  box-shadow: 0 44px 96px -24px rgba(20, 20, 20, 0.3), 0 0 0 5px rgba(255, 46, 15, 0.06);
+}

@@ -1,0 +1,19 @@
+/* Original source: Bahubali-main/src/app/globals.css:727. Retain source context and custom properties. */
+.batmo-rays {
+  position: absolute;
+  inset: -20% -20% auto -20%;
+  height: 130%;
+  background: repeating-conic-gradient(
+    from 0deg at 50% -6%,
+    rgba(120, 180, 255, 0) 0deg 2.4deg,
+    rgba(120, 180, 255, 0.04) 2.4deg 3deg,
+    rgba(120, 180, 255, 0) 3deg 5.4deg
+  );
+  filter: blur(18px);
+  mix-blend-mode: screen;
+  transform-origin: 50% 0%;
+  opacity: 0.5;
+  -webkit-mask-image: radial-gradient(120% 90% at 50% 0%, #000 0%, rgba(0, 0, 0, 0.4) 45%, transparent 75%);
+  mask-image: radial-gradient(120% 90% at 50% 0%, #000 0%, rgba(0, 0, 0, 0.4) 45%, transparent 75%);
+  animation: rayDrift 34s ease-in-out infinite;
+}

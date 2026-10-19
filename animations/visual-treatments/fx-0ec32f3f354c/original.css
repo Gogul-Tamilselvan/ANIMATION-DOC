@@ -1,0 +1,4 @@
+/* Original source: Mahira-main/css/shop.css:444. Retain source context and custom properties. */
+
+.ad-orna { display: block; position: relative; width: 100%; height: 1px; margin-bottom: 18px;
+  background: linear-gradient(90deg, transparent, var(--s-line) 22%, var(--s-line) 78%, transparent); }

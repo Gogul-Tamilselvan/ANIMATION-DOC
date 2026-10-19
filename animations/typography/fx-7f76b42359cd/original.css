@@ -1,0 +1,13 @@
+/* Original source: GIRL-main/story.css:324. Retain source context and custom properties. */
+
+.story__pcity{
+  margin-top:calc(22 * var(--su));
+  font-stretch:81%;
+  font-weight:680;
+  font-size:calc(84 * var(--su));
+  line-height:.95;
+  letter-spacing:.01em;
+  text-transform:uppercase;
+  color:var(--red);
+  text-shadow:0 0 calc(40 * var(--su)) rgba(206,1,15,.35);
+}

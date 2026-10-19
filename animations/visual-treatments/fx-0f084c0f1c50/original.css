@@ -1,0 +1,12 @@
+/* Original source: Bahubali-main/src/app/globals.css:191. Retain source context and custom properties. */
+@keyframes rayDrift {
+  0%,
+  100% {
+    transform: rotate(-2.4deg) scale(1.02);
+    opacity: 0.4;
+  }
+  50% {
+    transform: rotate(2.4deg) scale(1.06);
+    opacity: 0.7;
+  }
+}

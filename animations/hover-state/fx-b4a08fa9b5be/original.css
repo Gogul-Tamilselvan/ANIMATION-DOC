@@ -1,0 +1,4 @@
+/* Original source: Aivinci-main/src/sections/Intro.module.css:104. Retain source context and custom properties. */
+.lockupWrap[data-placed='true'] {
+  opacity: 1;
+}

@@ -1,0 +1,5 @@
+/* Original source: Aivinci-main/src/components/layout/Header.module.css:270. Retain source context and custom properties. */
+.menu[data-open='true'] .menuLink {
+  opacity: 1;
+  transform: translateX(0);
+}

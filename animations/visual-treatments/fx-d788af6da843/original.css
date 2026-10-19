@@ -1,0 +1,3 @@
+/* Original source: Priya-main/app/globals.css:328. Retain source context and custom properties. */
+
+.ingredient-toggle::before,.ingredient-toggle::after{content:"";position:absolute;left:0;top:5px;width:11px;height:1px;background:currentColor;transition:transform .35s}

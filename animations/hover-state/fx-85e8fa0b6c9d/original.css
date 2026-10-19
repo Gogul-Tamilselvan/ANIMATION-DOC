@@ -1,0 +1,5 @@
+/* Original source: Software-Developer-main/styles.css:405. Retain source context and custom properties. */
+.cta:hover { border-color: rgba(255, 140, 80, 0.75);
+  background-color: rgba(255, 92, 31, 0.07);
+  box-shadow: 0 4px 26px -6px rgba(255, 92, 31, 0.45);
+  transform: translateY(-1px); }

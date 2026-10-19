@@ -1,0 +1,10 @@
+/* Original source: cinematic-portofilo-main/src/styles/chrono.css:276. Retain source context and custom properties. */
+.yr__lines i {
+  font-style: normal;
+  font-family: var(--ui);
+  font-size: clamp(7px, .56vw, 8.6px);
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: #8d8078;
+  transition: color .5s ease;
+}

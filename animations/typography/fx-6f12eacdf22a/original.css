@@ -1,0 +1,15 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/components/pages/index/index.scss:546. Retain source context and custom properties. */
+
+
+	&__meta-item {
+		// TYPOGRAPHY
+		font-weight: 300;
+		line-height: 1.3;
+		text-transform: uppercase;
+
+		// SIZE
+		@include adaptiveValue('font-size', 18, 14);
+
+		// EFFECTS
+		transition: color 0.2s ease, transform 0.2s ease;
+	}

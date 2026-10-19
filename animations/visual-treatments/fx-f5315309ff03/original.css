@@ -1,0 +1,11 @@
+/* Original source: Mahira-main/css/styles.css:1572. Retain source context and custom properties. */
+
+
+/* ---------- the four cards ---------- */
+.b-card {
+  position: absolute; z-index: 3;
+  overflow: hidden;
+  border: 1px solid rgba(198, 162, 96, 0.45);
+  box-shadow: 0 1.2cqw 3cqw rgba(6, 14, 8, 0.42);
+  transition: border-color .5s var(--ease), box-shadow .5s var(--ease);
+}

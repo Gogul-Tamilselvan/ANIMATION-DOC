@@ -1,0 +1,19 @@
+/* Original source: Ghost-Rider--main/styles/main.css:1668. Retain source context and custom properties. */
+#skip {
+  position: fixed;
+  right: clamp(1.4rem, 3.5vw, 3.4rem);
+  bottom: clamp(1.4rem, 4vh, 2.8rem);
+  z-index: 80;
+  background: none;
+  border: none;
+  cursor: none;
+  font-family: var(--font-ui);
+  font-size: 0.6rem;
+  font-weight: 300;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: #6b5f55;
+  opacity: 0;
+  transition: color 0.4s;
+}
+#skip:hover { color: var(--bone); }

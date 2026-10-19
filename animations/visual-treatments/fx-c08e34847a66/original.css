@@ -1,0 +1,7 @@
+/* Original source: Project1-main/src/app/globals.css:731. Retain source context and custom properties. */
+
+    .connect-cta,
+    .connect-cta__arrow,
+    .connect-cta__rule {
+      transition: none;
+    }

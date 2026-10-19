@@ -1,0 +1,6 @@
+/* Original source: Software-Developer-main/styles.css:1975. Retain source context and custom properties. */
+.wk [data-enter] { opacity: 0;
+  transform: translate3d(0, 20px, 0);
+  transition:
+    opacity 0.6s var(--ease-soft) var(--d, 0s),
+    transform 0.7s var(--ease-cine) var(--d, 0s); }

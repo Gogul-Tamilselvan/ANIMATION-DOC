@@ -1,0 +1,14 @@
+/* Original source: siaara-main/css/hero.css:744. Retain source context and custom properties. */
+.mm-close { position: absolute;
+  top: calc(env(safe-area-inset-top, 0px) + 18px);
+  right: 20px;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(90, 23, 18, 0.35);
+  border-radius: 50%;
+  background: none;
+  color: var(--s2-maroon);
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: background 0.4s cubic-bezier(0.22, 1, 0.36, 1); }

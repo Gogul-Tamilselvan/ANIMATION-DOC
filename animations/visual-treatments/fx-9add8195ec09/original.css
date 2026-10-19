@@ -1,0 +1,7 @@
+/* Original source: GoT-main/src/styles/dany.css:41. Retain source context and custom properties. */
+
+@keyframes dany-breathe {
+  0%, 100% { opacity: 0.8; }
+  40% { opacity: 1; }
+  65% { opacity: 0.85; }
+}

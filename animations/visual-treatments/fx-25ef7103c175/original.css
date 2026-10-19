@@ -1,0 +1,3 @@
+/* Original source: GoT-main/src/styles/ending.css:120. Retain source context and custom properties. */
+
+.ending-return:focus-visible { color: var(--gold-bright); }

@@ -1,0 +1,6 @@
+/* Original source: Aivinci-main/src/sections/Work.module.css:263. Retain source context and custom properties. */
+.tile:hover .tileMeta,
+.tile[aria-current='true'] .tileMeta {
+  opacity: 1;
+  transform: translateY(0);
+}

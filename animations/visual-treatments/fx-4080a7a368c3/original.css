@@ -1,0 +1,3 @@
+/* Original source: hidden-main/platform.css:161. Retain source context and custom properties. */
+
+.pf-gmap-pin.hover,.pf-gmap-pin.active{background:var(--ruby);transform:scale(1.1)}

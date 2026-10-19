@@ -1,0 +1,8 @@
+/* Original source: siaara-main/css/contact.css:255. Retain source context and custom properties. */
+.ci-ig { width: clamp(30px, 4.4vh, 40px);
+  height: clamp(30px, 4.4vh, 40px);
+  border-radius: 50%;
+  border: 1px solid rgba(90, 23, 18, 0.45);
+  display: grid;
+  place-items: center;
+  transition: background 0.45s cubic-bezier(0.22, 1, 0.36, 1); }

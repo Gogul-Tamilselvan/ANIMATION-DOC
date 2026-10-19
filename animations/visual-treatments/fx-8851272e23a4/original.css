@@ -1,0 +1,21 @@
+/* Original source: Bahubali-main/src/app/globals.css:1342. Retain source context and custom properties. */
+.finale-flare {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 44%;
+  height: 3px;
+  z-index: 10;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(190, 220, 255, 0.9) 48%,
+    rgba(235, 245, 255, 1) 50%,
+    rgba(190, 220, 255, 0.9) 52%,
+    transparent
+  );
+  box-shadow: 0 0 40px 8px rgba(130, 185, 255, 0.5);
+  mix-blend-mode: screen;
+  opacity: 0;
+  pointer-events: none;
+}

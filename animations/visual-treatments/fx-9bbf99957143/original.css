@@ -1,0 +1,6 @@
+/* Original source: Aivinci-main/src/components/ui/MediaSlot.module.css:22. Retain source context and custom properties. */
+.poster {
+  transition: transform 3.2s var(--ease-out), opacity 0.6s ease;
+  transform-origin: 50% 55%;
+  will-change: transform;
+}

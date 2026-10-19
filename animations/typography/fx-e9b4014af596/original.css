@@ -1,0 +1,9 @@
+/* Original source: GIRL-main/hero.css:213. Retain source context and custom properties. */
+
+.bts__label{
+  display:block;
+  font-weight:400;
+  font-size:calc(19.2 * var(--u));
+  letter-spacing:.0335em;
+  text-transform:uppercase;
+}

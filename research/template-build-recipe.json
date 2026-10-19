@@ -1,0 +1,252 @@
+{
+  "projects": [
+    "Minimalistic-main",
+    "jagadeeswar-reddy-kannam-main"
+  ],
+  "helper": "scripts/template-build.mjs",
+  "api": "buildTemplateProject({sourceRoot,snapshotRoot,target,url,component?})",
+  "command": "node scripts/template-build.mjs PROJECT [@components/relative/component.html]",
+  "sourceEntry": "src/index.html",
+  "pipeline": [
+    {
+      "step": "template inheritance",
+      "source": "template_modules/posthtml/extend.js",
+      "details": "Process <template src> with JSON locals and replace/prepend/append named <block> content."
+    },
+    {
+      "step": "expressions and includes",
+      "source": "template_modules/posthtml/include.js; template_modules/posthtml/prerender.js",
+      "details": "Use [[ ]] expression delimiters with posthtml-expressions, preserving include-local scope and inherited globals. Recursively expand <include>, and inject reset.css when head.html is included, because styles.tailwindcss=false."
+    },
+    {
+      "step": "local JSON loops",
+      "source": "template_modules/posthtml/fetch.js",
+      "details": "Resolve local <fetch url> JSON into response locals before expression each loops. Remote fetch intentionally fails with an explicit error rather than changing content."
+    },
+    {
+      "step": "dynamic component entry injection",
+      "source": "template_modules/scripts.js:106",
+      "details": "Recursively enumerate src/components/**/*.js except underscore files, plugins and WordPress. Match basename X against data-anim-X in assembled HTML. Also inject matching module plugin JS when data-anim-X-PLUGIN is present. Main pages inject scrollto, footer, header, menu and index; index.js owns real GSAP/SplitText/Three.js sequences."
+    },
+    {
+      "step": "SCSS environment",
+      "source": "vite.config.js css.preprocessorOptions.scss",
+      "details": "For every SCSS entry prepend @use \"sass:math\"; @use \"@styles/includes/index.scss\" as *;. Resolve @components/@styles aliases through a Sass file importer. Compile source Sass without rewriting effect rules. The forwarded index includes settings, mixins, extends and spritemap."
+    },
+    {
+      "step": "JS/assets",
+      "source": "vite.config.js resolve.alias and define",
+      "details": "Bundle original JS unchanged with aliases, .glb?url file loader, image/font/video loaders, animLogging=false, animLang={}, and aliases configuration. Main page dependencies gsap and three resolve centrally. Expose the same GSAP instance as window.__atlasGSAP for library controls."
+    },
+    {
+      "step": "browser route",
+      "details": "Write assembled original HTML under public/projects/PROJECT/routes/index.html and template.js/template.css/assets under public/projects/PROJECT. Asset publicPath is /p/PROJECT/_build/; HTML image/font paths resolve against /p/PROJECT/ mapped to source snapshot src. Inject preview-runtime.js only as library playback adapter."
+    }
+  ],
+  "aliases": {
+    "@components": "src/components",
+    "@js": "src/js",
+    "@styles": "src/styles",
+    "@fonts": "src/assets/fonts",
+    "@img": "src/assets/img",
+    "@video": "src/assets/video",
+    "@files": "src/files",
+    "@pug": "src/pug"
+  },
+  "mainEntries": [
+    "src/components/templates/main/main.js",
+    "src/js/app.js",
+    "src/styles/libs/reset.css",
+    "src/styles/fonts/fonts.css",
+    "src/styles/fonts/iconfont.css",
+    "src/styles/style.scss",
+    "src/components/templates/main/main.scss",
+    "src/components/effects/scrollto/scrollto.js",
+    "src/components/layout/footer/footer.js",
+    "src/components/layout/header/header.js",
+    "src/components/layout/menu/menu.js",
+    "src/components/pages/index/index.js"
+  ],
+  "excludedBuildOnlyFeatures": [
+    "Editor settings/snippets generation",
+    "component-page generation",
+    "FTP, ZIP, Git publishing",
+    "coffee reminders and QR code",
+    "image optimization (disabled in original config)",
+    "critical CSS (disabled)",
+    "Pug/Vue/React processing (disabled for primary route)",
+    "PHP/WordPress processing (disabled for primary route)",
+    "production-only formatting and px-to-rem conversion: preview retains the original development CSS values"
+  ],
+  "verification": [
+    {
+      "project": "Minimalistic-main",
+      "initial": {
+        "title": "Gireesh — Operations and Marketing Analyst",
+        "hero": "GIREESH",
+        "canvases": 2,
+        "canvasSizes": [
+          [
+            "menu-scene",
+            719,
+            900
+          ],
+          [
+            "scene",
+            1440,
+            900
+          ]
+        ],
+        "sections": 9,
+        "unresolved": false,
+        "bg": "rgb(229, 229, 224)",
+        "gsap": true
+      },
+      "menu": {
+        "open": true,
+        "navVisible": 720,
+        "menuScene": [
+          719,
+          900
+        ]
+      },
+      "errors": [],
+      "requests": []
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "initial": {
+        "title": "Jagadeeswar Reddy — Supply Chain Analyst",
+        "hero": "JAGADEESWAR",
+        "canvases": 2,
+        "canvasSizes": [
+          [
+            "menu-scene",
+            719,
+            900
+          ],
+          [
+            "scene",
+            1440,
+            900
+          ]
+        ],
+        "sections": 9,
+        "unresolved": false,
+        "bg": "rgb(229, 229, 224)",
+        "gsap": true
+      },
+      "menu": {
+        "open": true,
+        "navVisible": 720,
+        "menuScene": [
+          719,
+          900
+        ]
+      },
+      "errors": [],
+      "requests": []
+    }
+  ],
+  "optionalPreviewResults": {
+    "ripple": {
+      "route": "/p/Minimalistic-main/component-ripple.html",
+      "verified": "Click inserted span, CSS animation button-circle ran with source duration 1.5s, span removed after completion."
+    },
+    "beforeafter": {
+      "route": "/p/Minimalistic-main/component-beforeafter.html",
+      "built": true,
+      "blocker": "Source component HTML contains two empty panels without images or dimensions. Handle height is 0, so meaningful drag appearance cannot be verified without the consumer supplying original component content and size."
+    }
+  },
+  "missingOptionalImports": [
+    {
+      "project": "Minimalistic-main",
+      "missingOptionalImports": {
+        "html2canvas": [
+          "src/components/effects/screenshot/screenshot.js"
+        ],
+        "split-type": [
+          "src/components/effects/splittype/splittype.js"
+        ],
+        "tippy.js": [
+          "src/components/effects/tippy/tippy.js"
+        ],
+        "js-datepicker": [
+          "src/components/forms/datepicker/datepicker.js"
+        ],
+        "inputmask/dist/inputmask.min.js": [
+          "src/components/forms/input/plugins/mask.js"
+        ],
+        "nouislider": [
+          "src/components/forms/range/range.js"
+        ],
+        "chart.js/auto": [
+          "src/components/layout/chart/chart.js"
+        ],
+        "lightgallery": [
+          "src/components/layout/gallery/gallery.js"
+        ],
+        "@googlemaps/js-api-loader": [
+          "src/components/layout/map/map.js"
+        ],
+        "isotope-layout/js/isotope.js": [
+          "src/components/layout/masonry/masonry.js"
+        ],
+        "swiper": [
+          "src/components/layout/slider/slider.js"
+        ],
+        "swiper/modules": [
+          "src/components/layout/slider/slider.js"
+        ]
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "missingOptionalImports": {
+        "html2canvas": [
+          "src/components/effects/screenshot/screenshot.js"
+        ],
+        "split-type": [
+          "src/components/effects/splittype/splittype.js"
+        ],
+        "tippy.js": [
+          "src/components/effects/tippy/tippy.js"
+        ],
+        "js-datepicker": [
+          "src/components/forms/datepicker/datepicker.js"
+        ],
+        "inputmask/dist/inputmask.min.js": [
+          "src/components/forms/input/plugins/mask.js"
+        ],
+        "nouislider": [
+          "src/components/forms/range/range.js"
+        ],
+        "chart.js/auto": [
+          "src/components/layout/chart/chart.js"
+        ],
+        "lightgallery": [
+          "src/components/layout/gallery/gallery.js"
+        ],
+        "@googlemaps/js-api-loader": [
+          "src/components/layout/map/map.js"
+        ],
+        "isotope-layout/js/isotope.js": [
+          "src/components/layout/masonry/masonry.js"
+        ],
+        "swiper": [
+          "src/components/layout/slider/slider.js"
+        ],
+        "swiper/modules": [
+          "src/components/layout/slider/slider.js"
+        ]
+      }
+    }
+  ],
+  "limitations": [
+    "Primary pages compiled and browser-tested; optional components requiring absent dependencies remain separate from successful primary builds.",
+    "No original source was modified.",
+    "Remote external Google font import remains original; network was successful in tested desktop session.",
+    "Some helper fragment routes require consumer content/locals to have meaningful dimensions. No substitute assets or invented motion were added."
+  ]
+}

@@ -1,0 +1,9 @@
+/* Original source: geetha-main/css/app.css:606. Retain source context and custom properties. */
+.gj-cta-wa-icon {
+  display: inline-block;
+  width: 1.45em;
+  height: 1.45em;
+  vertical-align: middle;
+  flex-shrink: 0;
+  transition: transform 0.35s cubic-bezier(0.2, 1, 0.3, 1);
+}

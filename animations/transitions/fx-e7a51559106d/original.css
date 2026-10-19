@@ -1,0 +1,15 @@
+/* Original source: siaara-main/css/hero.css:688. Retain source context and custom properties. */
+#mobileMenu { position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: linear-gradient(168deg, #F2E8D8 0%, #EBDCC7 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+              visibility 0s linear 0.4s;
+  padding: calc(env(safe-area-inset-top, 0px) + 4vh) 8% calc(env(safe-area-inset-bottom, 0px) + 5vh); }

@@ -1,0 +1,24 @@
+# dependencies / build output
+node_modules
+.next
+out
+.vercel
+
+# local env
+.env*
+
+# editor / tooling
+.claude/
+.DS_Store
+*.tmp
+
+# Source footage & reference files (large). The site ships only the
+# processed renditions in public/media; the scripts in /scripts rebuild
+# them from these originals.
+/*.mp4
+/*.MP4
+/*.mov
+/*.MOV
+/*.docx
+/*.jpg
+/*.png

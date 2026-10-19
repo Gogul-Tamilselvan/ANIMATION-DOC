@@ -1,0 +1,3 @@
+/* Original source: GIRL-main/looks.css:504. Retain source context and custom properties. */
+
+  .looks *, .looks *::after, .looks *::before{ transition:none !important; }

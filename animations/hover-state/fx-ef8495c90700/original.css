@@ -1,0 +1,8 @@
+/* Original source: Aivinci-main/src/components/ui/Button.module.css:49. Retain source context and custom properties. */
+.inverse:hover {
+  background: #f0f0f0;
+}
+.inverse {
+  --btn-bg: var(--white);
+  --btn-fg: var(--ink);
+}

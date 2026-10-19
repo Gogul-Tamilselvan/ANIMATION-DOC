@@ -1,0 +1,14 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Work/Work.module.css:93. Retain source context and custom properties. */
+.inner {
+  display: block;
+  background: #fff;
+  border-radius: 20px;
+  border: 1px solid rgba(20, 20, 20, 0.05);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  transition: translate 0.35s var(--ease-out-expo), box-shadow 0.35s ease;
+}
+.inner:hover {
+  translate: 0 -10px;
+  box-shadow: 0 60px 130px -24px rgba(20, 20, 20, 0.24), 0 10px 32px rgba(20, 20, 20, 0.08);
+}

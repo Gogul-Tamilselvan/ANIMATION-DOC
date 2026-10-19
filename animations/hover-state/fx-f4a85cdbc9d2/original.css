@@ -1,0 +1,2 @@
+/* Original source: thenga-main/app/globals.css:75. Retain source context and custom properties. */
+.ritual:hover { transform:translateY(-8px);border-color:var(--green);box-shadow:0 25px 50px #174b321c }

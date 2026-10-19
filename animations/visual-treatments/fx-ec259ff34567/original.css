@@ -1,0 +1,8 @@
+/* Original source: Mahira-main/css/styles.css:841. Retain source context and custom properties. */
+
+.btn .arrow {
+  width: clamp(22px, 1.7vw, 30px);
+  margin-left: 1.1em;
+  display: inline-flex;
+  transition: color 0.5s var(--ease), transform 0.45s var(--ease);
+}

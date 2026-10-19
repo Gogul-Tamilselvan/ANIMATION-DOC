@@ -1,0 +1,6 @@
+/* Original source: Aivinci-main/src/sections/ProductSystem.module.css:344. Retain source context and custom properties. */
+.section[data-selected='violet'] .object,
+.section[data-selected='white'] .object,
+.section[data-selected='lime'] .object {
+  transform: rotate(1.4deg) translateX(2%);
+}

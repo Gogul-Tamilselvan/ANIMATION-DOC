@@ -1,0 +1,8 @@
+/* Original source: geetha-main/css/scheme.css:130. Retain source context and custom properties. */
+@keyframes gjrsCardDance {
+  0%   { transform: perspective(1000px) rotateX(9deg) rotateY(var(--ry, 0deg)) rotateZ(calc(var(--rot, 0deg) - 7deg)) translateY(calc(var(--ty, 0px) - 20px)) scale(1.05); }
+  25%  { transform: perspective(1000px) rotateX(4deg) rotateY(calc(var(--ry, 0deg) * -1.4)) rotateZ(calc(var(--rot, 0deg) + 9deg)) translateY(calc(var(--ty, 0px) - 28px)) scale(1.07); }
+  50%  { transform: perspective(1000px) rotateX(13deg) rotateY(calc(var(--ry, 0deg) * 1.2)) rotateZ(calc(var(--rot, 0deg) - 9deg)) translateY(calc(var(--ty, 0px) - 18px)) scale(1.06); }
+  75%  { transform: perspective(1000px) rotateX(5deg) rotateY(calc(var(--ry, 0deg) * -1.2)) rotateZ(calc(var(--rot, 0deg) + 7deg)) translateY(calc(var(--ty, 0px) - 26px)) scale(1.07); }
+  100% { transform: perspective(1000px) rotateX(9deg) rotateY(var(--ry, 0deg)) rotateZ(calc(var(--rot, 0deg) - 7deg)) translateY(calc(var(--ty, 0px) - 20px)) scale(1.05); }
+}

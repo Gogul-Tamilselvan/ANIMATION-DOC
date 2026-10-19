@@ -1,0 +1,5 @@
+/* Original source: radhimaa-main/assets/css/hero.css:488. Retain source context and custom properties. */
+.hero__media { opacity: 1;
+    transform: none;
+    filter: none;
+    transition: opacity 400ms linear; }

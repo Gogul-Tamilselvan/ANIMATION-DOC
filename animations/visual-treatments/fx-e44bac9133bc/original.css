@@ -1,0 +1,2 @@
+/* Original source: durga-main/app/live.css:96. Retain source context and custom properties. */
+.footer-v2:before{content:'';position:absolute;inset:0;background-image:var(--grain);background-size:240px;opacity:.3;mix-blend-mode:overlay;pointer-events:none;z-index:-1}

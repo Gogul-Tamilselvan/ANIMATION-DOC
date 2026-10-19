@@ -1,0 +1,6 @@
+/* Original source: Mahira-main/css/styles.css:1081. Retain source context and custom properties. */
+
+.sh-orna::before, .sh-orna::after {
+  content: ""; position: absolute; top: 4px; width: calc(50% - 16px); height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(201, 163, 95, 0.85));
+}

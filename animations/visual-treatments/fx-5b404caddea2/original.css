@@ -1,0 +1,13 @@
+/* Original source: GIRL-main/fin.css:99. Retain source context and custom properties. */
+
+
+/* ---------------------------------------------------------------------------
+   FOREGROUND
+   --------------------------------------------------------------------------*/
+.fin__fg{
+  position:absolute; inset:0;
+  z-index:3;
+  font-family:"Archivo","Helvetica Neue",Arial,sans-serif;
+  color:#fff;
+  transform:translate3d(calc(var(--pxf,0) * 1px), calc(var(--pyf,0) * 1px), 0);
+}

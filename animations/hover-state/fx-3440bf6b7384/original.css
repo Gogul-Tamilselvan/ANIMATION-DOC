@@ -1,0 +1,4 @@
+/* Original source: siaara-main/css/section2.css:358. Retain source context and custom properties. */
+.na-card.is-hot .na-desc,
+.na-card.is-active .na-desc { color: rgba(87, 19, 16, 1);
+  transform: translateY(-2px); }

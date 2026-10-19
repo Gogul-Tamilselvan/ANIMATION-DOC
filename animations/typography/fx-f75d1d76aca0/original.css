@@ -1,0 +1,6 @@
+/* Original source: gireesh-main/styles.css:133. Retain source context and custom properties. */
+.text-link:hover{border-color:var(--accent)}
+.text-link{display:inline-flex;gap:17px;align-items:center;border-bottom:1px solid #55554b;padding:10px 0;font-size:.875rem;margin-top:28px}
+.text-link:hover{color:var(--accent)}
+.text-link{margin-top:18px;font-size:.875rem}
+.text-link{position:relative;border-color:#55554b;transition:border-color .3s,color .3s}

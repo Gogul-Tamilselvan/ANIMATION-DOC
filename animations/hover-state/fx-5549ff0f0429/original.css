@@ -1,0 +1,6 @@
+/* Original source: geetha-main/css/men-chains.css:185. Retain source context and custom properties. */
+.gjmc-cta:hover, .gjmc-cta:focus-visible {
+  background: var(--gj-gold);
+  border-color: var(--gj-gold);
+  color: #1b1309;
+}

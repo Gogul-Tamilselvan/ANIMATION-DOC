@@ -1,0 +1,8 @@
+/* Original source: Mahira-main/css/auth.css:456. Retain source context and custom properties. */
+
+.au-rail span {
+  font-size: clamp(8px, 0.56vw, 10px);
+  letter-spacing: 0.26em; text-transform: uppercase;
+  color: rgba(59, 48, 37, 0.82);
+  white-space: nowrap;
+}

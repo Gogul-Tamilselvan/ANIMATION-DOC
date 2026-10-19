@@ -1,0 +1,3 @@
+/* Original source: hidden-main/story.css:116. Retain source context and custom properties. */
+
+button.city-point:hover i,button.city-point:focus-visible i{background:var(--ruby);scale:1.8}

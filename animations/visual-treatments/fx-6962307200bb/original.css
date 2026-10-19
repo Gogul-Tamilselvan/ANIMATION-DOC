@@ -1,0 +1,11 @@
+/* Original source: cinematic-portofilo-main/src/styles/finale.css:78. Retain source context and custom properties. */
+.fin__frame2::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url('../../public/tex/grain.png') repeat;
+  background-size: 340px;
+  opacity: 0.06;
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}

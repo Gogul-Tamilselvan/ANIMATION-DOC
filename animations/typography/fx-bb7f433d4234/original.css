@@ -1,0 +1,7 @@
+/* Original source: Mahira-main/css/styles.css:1824. Retain source context and custom properties. */
+
+.f-col h4, .f-news h4 {
+  font-size: clamp(10.5px, 0.78vw, 14px); letter-spacing: 0.3em; text-transform: uppercase;
+  font-weight: 500; color: var(--cream-hi);
+  margin-bottom: 1.2vh;
+}

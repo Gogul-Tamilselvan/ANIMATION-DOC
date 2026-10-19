@@ -1,0 +1,3 @@
+/* Original source: GIRL-main/hero.css:174. Retain source context and custom properties. */
+
+.link:hover::after,.link:focus-visible::after{ transform:scaleX(1); }

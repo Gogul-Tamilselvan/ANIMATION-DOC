@@ -1,0 +1,9 @@
+/* Original source: Project1-main/src/app/globals.css:185. Retain source context and custom properties. */
+
+
+
+  .paper-edge-shade {
+    background:
+      radial-gradient(115% 88% at 50% 45%, transparent 52%, rgba(70, 62, 48, 0.10) 100%);
+    mix-blend-mode: multiply;
+  }

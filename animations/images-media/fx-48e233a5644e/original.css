@@ -1,0 +1,4 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Connect/Connect.module.css:115. Retain source context and custom properties. */
+.panel:hover .hasPhoto {
+  filter: brightness(1.03);
+}

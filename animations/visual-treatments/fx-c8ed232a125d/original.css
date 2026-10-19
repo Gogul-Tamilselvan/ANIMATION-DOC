@@ -1,0 +1,12 @@
+/* Original source: Bahubali-main/src/app/globals.css:222. Retain source context and custom properties. */
+@keyframes glowPulse {
+  0%,
+  100% {
+    opacity: 0.72;
+    transform: translateX(-50%) scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: translateX(-50%) scale(1.06);
+  }
+}

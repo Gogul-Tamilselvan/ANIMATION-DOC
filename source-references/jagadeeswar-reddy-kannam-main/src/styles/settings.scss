@@ -1,0 +1,43 @@
+// ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+// Default style settings
+// ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+$fontFamily: 'Inter'; // Default font family
+$fontSize: 18; // Default font size (where 16 is the default font size from the design)
+
+// Main colors
+$mainColor: #000; // Default font color
+
+$secondaryColor: #e5e5e0;
+$opWhiteColor: rgb(255, 255, 255, 0.3);
+$goldColor: #c9a227;
+// ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+// Responsive grid settings
+// ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+// Minimum page width
+$minWidth: 320;
+// Canvas (layout) width
+$maxWidth: 1920;
+// Max width of the container (0 = no limit)
+$maxWidthContainer: 0;
+// Total horizontal padding inside the container
+// (30 = 15px left + 15px right, 0 = no padding)
+$containerPadding: 30;
+
+// The width at which the first breakpoint triggers
+$containerWidth: $maxWidthContainer + $containerPadding;
+
+// Breakpoints
+$pc: $containerWidth; // PC, laptops, some tablets in landscape
+$tablet: 991.98; // Tablets, some phones in landscape
+$mobile: 767.98; // Phones L
+$mobileSmall: 479.98; // Phones S
+
+// Responsive mode type:
+// 1 = fluid (container has no breakpoints),
+// 2 = breakpoint-based (container changes its width at breakpoints)
+$responsiveType: 1;
+
+// ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+

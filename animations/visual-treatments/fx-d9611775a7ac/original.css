@@ -1,0 +1,6 @@
+/* Original source: Mahira-main/css/styles.css:429. Retain source context and custom properties. */
+
+.mg-promo span {
+  position: absolute; inset: 0; z-index: 1;
+  background: linear-gradient(180deg, rgba(8, 14, 9, 0.1) 40%, rgba(8, 14, 9, 0.86) 100%);
+}

@@ -1,0 +1,3 @@
+/* Original source: Software-Developer-main/styles.css:627. Retain source context and custom properties. */
+.is-ready .fx-header::before,
+.is-ready .fx-header::after { opacity: 0; animation: fade-in var(--d-surface) var(--ease-soft) var(--t-surface) both; }

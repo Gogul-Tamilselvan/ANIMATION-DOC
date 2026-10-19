@@ -1,0 +1,5 @@
+/* Original source: radhimaa-main/assets/css/memory.css:337. Retain source context and custom properties. */
+@keyframes heartDrift {
+  from { transform: translate3d(0, 0, 0) scale(.9); }
+  to   { transform: translate3d(2.4vw, -9vh, 0) scale(1.08); }
+}

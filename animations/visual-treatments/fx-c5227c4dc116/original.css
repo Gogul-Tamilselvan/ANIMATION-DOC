@@ -1,0 +1,6 @@
+/* Original source: geetha-main/css/men-chains.css:299. Retain source context and custom properties. */
+.gjmc-display__sweep--glints {
+  -webkit-mask-mode: luminance, alpha;
+  mask-mode: luminance, alpha;
+  mix-blend-mode: plus-lighter;
+}

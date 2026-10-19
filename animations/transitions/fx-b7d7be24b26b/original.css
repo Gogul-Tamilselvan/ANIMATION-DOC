@@ -1,0 +1,8 @@
+/* Original source: Software-Developer-main/styles.css:1820. Retain source context and custom properties. */
+.flash { position: fixed;
+  inset: 0;
+  z-index: 90;
+  background: #040202;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.24s ease; }

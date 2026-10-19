@@ -1,0 +1,4 @@
+/* Original source: Aivinci-main/src/sections/Products.module.css:182. Retain source context and custom properties. */
+.section[data-revealed] .shot {
+  transition: transform 0.6s var(--ease-cine), opacity 0.4s ease, filter 0.5s ease;
+}

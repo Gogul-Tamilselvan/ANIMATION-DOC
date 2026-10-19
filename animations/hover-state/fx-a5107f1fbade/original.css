@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/live.css:485. Retain source context and custom properties. */
+.flow-node.is-focus { border-color: var(--yellow); box-shadow: 0 0 0 4px rgb(248 180 3 / .22); scale: 1.04 }

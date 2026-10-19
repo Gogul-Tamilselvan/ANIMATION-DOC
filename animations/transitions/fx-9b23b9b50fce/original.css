@@ -1,0 +1,8 @@
+/* Original source: Software-Developer-main/styles.css:2407. Retain source context and custom properties. */
+.rb-glow { inset: -6% -12%;
+  background:
+    radial-gradient(32% 40% at 50% 54%,
+      rgba(120, 20, 9, 0.24) 0%, rgba(46, 8, 4, 0.12) 48%, transparent 74%),
+    radial-gradient(60% 34% at 50% 102%, rgba(140, 26, 12, 0.18), transparent 72%);
+  opacity: calc(0.35 + 0.65 * var(--rbIn));
+  transition: opacity 1.2s var(--ease-soft); }

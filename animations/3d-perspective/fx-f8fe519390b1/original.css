@@ -1,0 +1,6 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Experience/Experience.module.css:247. Retain source context and custom properties. */
+.card:hover .logoWrap,
+.board:hover .logoWrap {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 24px 46px -14px rgba(20, 20, 20, 0.42);
+}

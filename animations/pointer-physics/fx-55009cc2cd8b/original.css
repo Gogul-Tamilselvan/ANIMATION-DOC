@@ -1,0 +1,18 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/components/effects/cursor/cursor.scss:18. Retain source context and custom properties. */
+
+			content: "";
+			position: absolute;
+			width: 100%;
+			height: 100%;
+			top: 0;
+			left: 0;
+			border: 3px solid #000;
+			animation: rotate 5s infinite linear;
+			@keyframes rotate {
+				0% {
+					transform: rotate(0deg);
+				}
+				100% {
+					transform: rotate(-360deg);
+				}
+			}

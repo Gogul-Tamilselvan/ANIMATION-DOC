@@ -1,0 +1,9 @@
+/* Original source: GIRL-main/behind.css:211. Retain source context and custom properties. */
+
+
+/* the red editorial frame arrives with the active print */
+.bsp.is-active .bsp__frame{
+  border-color:rgba(206,1,15,.9);
+  box-shadow:0 0 0 1px rgba(206,1,15,.25),
+             0 calc(30 * var(--bu)) calc(80 * var(--bu)) rgba(0,0,0,.6);
+}

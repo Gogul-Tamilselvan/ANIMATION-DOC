@@ -1,0 +1,3 @@
+/* Original source: radhimaa-main/assets/css/hero.css:734. Retain source context and custom properties. */
+.ending__links a:hover::after,
+.ending__links a:focus-visible::after { transform: scaleX(1); }

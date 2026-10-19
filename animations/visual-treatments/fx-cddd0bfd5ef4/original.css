@@ -1,0 +1,10 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/components/layout/fullpage/fullpage.scss:72. Retain source context and custom properties. */
+
+
+	@media (max-width: $mobileSmall) {
+		top: auto;
+		bottom: toRem(20);
+		transform: translate(50%, 0);
+		flex-direction: row;
+		right: 50%;
+	}

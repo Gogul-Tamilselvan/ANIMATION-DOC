@@ -1,0 +1,8 @@
+/* Original source: geetha-main/css/weight-scheme.css:114. Retain source context and custom properties. */
+.gjws__card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 22px 26px rgba(90, 65, 20, 0.24)) drop-shadow(0 48px 46px rgba(60, 40, 10, 0.18));
+  transition: filter 0.4s ease;
+}

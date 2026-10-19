@@ -1,0 +1,7 @@
+/* Original source: Mahira-main/css/styles.css:937. Retain source context and custom properties. */
+
+
+/* ============================================================
+   SCROLL REVEALS
+   ============================================================ */
+.reveal { opacity: 0; transform: translateY(30px); transition: opacity 1s var(--ease), transform 1s var(--ease); }

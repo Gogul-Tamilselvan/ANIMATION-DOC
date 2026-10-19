@@ -1,0 +1,3 @@
+/* Original source: Mahira-main/css/styles.css:1313. Retain source context and custom properties. */
+
+.w-card > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.1s var(--ease); will-change: transform; }

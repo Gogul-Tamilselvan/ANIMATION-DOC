@@ -1,0 +1,4 @@
+/* Original source: Mahira-main/css/shop.css:226. Retain source context and custom properties. */
+
+
+.sh-filters { align-self: start; position: sticky; top: calc(var(--s-hdr) + 18px); }

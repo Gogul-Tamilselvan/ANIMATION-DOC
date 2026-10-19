@@ -1,0 +1,17 @@
+/* Original source: Ghost-Rider--main/styles/main.css:129. Retain source context and custom properties. */
+#sound-toggle:hover { color: var(--bone); }
+#sound-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  background: none;
+  border: none;
+  cursor: none;
+  font-family: var(--font-ui);
+  font-size: 0.6rem;
+  font-weight: 300;
+  letter-spacing: 0.38em;
+  text-transform: uppercase;
+  color: var(--ash);
+  transition: color 0.4s;
+}

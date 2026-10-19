@@ -1,0 +1,2 @@
+/* Original source: hidden-main/styles.css:6. Retain source context and custom properties. */
+.hero-curtain{position:absolute;inset:0;background:var(--cream);transform:translateY(calc((1 - var(--hero-exit))*100%));pointer-events:none}

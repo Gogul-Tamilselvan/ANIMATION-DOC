@@ -1,0 +1,13 @@
+/* Original source: Project1-main/src/app/globals.css:558. Retain source context and custom properties. */
+
+
+  /* Attention without disassembly: the others step back a little, they do not
+     leave.
+
+     Deliberately on the outer slot rather than on `.polaroid-place`: Framer
+     animates that element's opacity on entry and leaves `opacity: 1` inline
+     afterwards, and an inline style beats any stylesheet rule. The slot is a
+     plain node nothing animates, so the rule actually lands. */
+  .polaroid-slot {
+    transition: opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+  }

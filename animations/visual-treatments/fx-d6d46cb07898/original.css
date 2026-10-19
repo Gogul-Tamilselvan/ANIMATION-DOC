@@ -1,0 +1,15 @@
+/* Original source: mamitha-baiju-main/src/index.css:76. Retain source context and custom properties. */
+
+
+/* ----------------------------------------------------------------------------
+   Surfaces
+   ------------------------------------------------------------------------- */
+.card-surface {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow:
+    0 1px 2px rgba(31, 33, 38, 0.04),
+    0 12px 30px -12px rgba(31, 33, 38, 0.18),
+    0 2px 6px rgba(31, 33, 38, 0.03);
+}

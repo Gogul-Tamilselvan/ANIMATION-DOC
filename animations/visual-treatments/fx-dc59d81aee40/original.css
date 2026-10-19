@@ -1,0 +1,9 @@
+/* Original source: Aivinci-main/src/components/product/ZynnectScreen.module.css:104. Retain source context and custom properties. */
+.module {
+  margin-top: 8cqw;
+  padding: 4.6cqw;
+  border-radius: 4cqw;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(6px);
+}

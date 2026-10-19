@@ -1,0 +1,12 @@
+/* Original source: siaara-main/css/hero.css:153. Retain source context and custom properties. */
+.nav-link { position: relative;
+  font-family: 'Jost', sans-serif;
+  font-weight: 400;
+  font-size: clamp(10px, 1.43vh, 13px);
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  line-height: 1;
+  color: var(--text-cream);
+  text-decoration: none;
+  opacity: 0.82;
+  transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1); }

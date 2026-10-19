@@ -1,0 +1,2 @@
+/* Original source: vara-studio-main/dist/styles.css:2. Retain source context and custom properties. */
+.header { position:fixed;top:0;left:0;width:100%;z-index:30;display:flex;align-items:center;justify-content:space-between;padding:25px var(--pad);gap:30px;height:var(--header);background:rgba(255,255,255,0);transition:background .4s,color .4s }

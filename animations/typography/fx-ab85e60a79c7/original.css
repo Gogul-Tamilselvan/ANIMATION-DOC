@@ -1,0 +1,14 @@
+/* Original source: GoT-main/src/styles/jon.css:177. Retain source context and custom properties. */
+
+
+.jon-finale-subtitle {
+  position: relative;
+  height: 1.9em;
+  width: 100%;
+  font-family: var(--font-display);
+  font-size: clamp(0.86rem, 1.6vw, 1.28rem);
+  letter-spacing: 0.5em;
+  text-indent: 0.5em;
+  text-transform: uppercase;
+  color: var(--gold);
+}

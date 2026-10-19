@@ -1,0 +1,9 @@
+/* Original source: one-piece--main/css/style.css:399. Retain source context and custom properties. */
+
+.berry::before {
+  content: "";
+  position: absolute; left: 50%; top: -.14em; bottom: -.14em;
+  width: .08em;
+  background: currentColor;
+  transform: translateX(-60%);
+}

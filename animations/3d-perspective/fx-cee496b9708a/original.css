@@ -1,0 +1,9 @@
+/* Original source: geetha-main/css/offer.css:135. Retain source context and custom properties. */
+.gjo__cards {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.gjo__cards { transition: none !important; }

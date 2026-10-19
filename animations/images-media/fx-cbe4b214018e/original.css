@@ -1,0 +1,2 @@
+/* Original source: durga-main/app/globals.css:13. Retain source context and custom properties. */
+.collection-photo>img{aspect-ratio:3/4;width:100%;height:auto;transition:transform 1.15s var(--ease),filter .7s;object-position:50% 24%}

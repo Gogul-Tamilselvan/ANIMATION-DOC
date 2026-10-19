@@ -1,0 +1,5 @@
+/* Original source: Mahira-main/css/styles.css:2128. Retain source context and custom properties. */
+
+
+  /* ---------- touch feedback (no hover on these devices) ---------- */
+  .w-card:active, .k-panel:active, .b-card:active, .x-card:active { transform: scale(0.985); }

@@ -1,0 +1,8 @@
+/* Original source: Aivinci-main/src/sections/ProductSystem.module.css:191. Retain source context and custom properties. */
+.sheen {
+  position: absolute;
+  inset: -40%;
+  background: radial-gradient(40% 40% at var(--lx) var(--ly), rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0) 70%);
+  mix-blend-mode: soft-light;
+  pointer-events: none;
+}

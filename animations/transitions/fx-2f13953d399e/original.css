@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/styles.css:7. Retain source context and custom properties. */
+.stage-tabs button { padding:18px 0;display:flex;align-items:center;gap:15px;text-align:left;font-size:12px;border-bottom:2px solid transparent;margin-bottom:-1px;color:var(--muted);transition:color .3s,border-color .3s }

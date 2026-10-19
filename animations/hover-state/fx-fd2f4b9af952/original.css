@@ -1,0 +1,12 @@
+/* Original source: -Gireesh-Portfolio-master/app/work/[slug]/case.module.css:309. Retain source context and custom properties. */
+.nextLink:hover span {
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 5px;
+}
+.nextLink span {
+  font-size: clamp(18px, 2.2vw, 24px);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}

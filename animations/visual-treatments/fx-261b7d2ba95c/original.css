@@ -1,0 +1,3 @@
+/* Original source: Priya-main/app/globals.css:276. Retain source context and custom properties. */
+
+.intro-disc{position:absolute;left:50%;top:50%;width:min(80vh,94vw);height:min(80vh,94vw);fill:var(--red);overflow:visible;transform:translate(-50%,-50%) scale(0)}

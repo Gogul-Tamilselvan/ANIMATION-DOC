@@ -1,0 +1,3 @@
+/* Original source: Mahira-main/css/styles.css:1843. Retain source context and custom properties. */
+
+.f-col a:hover::after { transform: scaleX(1); }

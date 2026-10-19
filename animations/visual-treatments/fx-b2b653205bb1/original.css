@@ -1,0 +1,23 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Certifications/Certifications.module.css:283. Retain source context and custom properties. */
+.detail {
+  margin-top: auto;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: clamp(20px, 3vw, 48px);
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.36s ease, transform 0.5s var(--ease-out-expo);
+  pointer-events: none;
+  min-height: 0;
+  overflow: hidden;
+}
+.detail {
+    opacity: 1;
+    transform: none;
+    pointer-events: auto;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    margin-top: 20px;
+  }

@@ -1,0 +1,4 @@
+/* Original source: gireesh-main/styles.css:6. Retain source context and custom properties. */
+.round-link:hover{background:var(--text);color:var(--bg)}
+.round-link{position:absolute;bottom:32px;right:27px;width:46px;height:46px;border:1px solid #ffffff88;border-radius:50%;display:grid;place-items:center;transition:background .2s,color .2s}
+.round-link{bottom:23px;right:21px}

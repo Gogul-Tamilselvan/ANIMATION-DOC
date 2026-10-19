@@ -1,0 +1,6 @@
+/* Original source: Software-Developer-main/styles.css:1468. Retain source context and custom properties. */
+.ab-arrow { position: absolute;
+  right: 1.8svh;
+  bottom: 1.7svh;
+  opacity: 0.55;
+  transition: transform 0.45s var(--ease-cine), opacity 0.35s var(--ease-soft); }

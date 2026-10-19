@@ -1,0 +1,11 @@
+/* Original source: Mahira-main/css/styles.css:1395. Retain source context and custom properties. */
+
+.k-head h2 {
+  margin-top: 1.05cqw;
+  font-family: var(--serif); font-weight: 500;
+  font-size: clamp(20px, 2.92cqw, 52px);
+  letter-spacing: 0.028em;
+  line-height: 1;
+  text-transform: uppercase;
+  color: #f2ecdc;
+}

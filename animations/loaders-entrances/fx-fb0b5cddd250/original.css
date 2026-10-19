@@ -1,0 +1,10 @@
+/* Original source: -paradise-main/src/components/LoadingState.module.css:1. Retain source context and custom properties. */
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  background: var(--black);
+  transition: opacity 1.6s var(--ease-cine) 0.9s, visibility 0s linear 2.5s;
+}

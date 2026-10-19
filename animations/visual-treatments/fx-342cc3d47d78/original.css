@@ -1,0 +1,6 @@
+/* Original source: Mahira-main/css/shop.css:395. Retain source context and custom properties. */
+
+.p-acc-h i::before, .p-acc-h i::after {
+  content: ""; position: absolute; left: 0; top: 6px; width: 13px; height: 1px; background: var(--s-gold);
+  transition: transform 0.36s var(--ease-io);
+}

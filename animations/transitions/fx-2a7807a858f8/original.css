@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/live.css:149. Retain source context and custom properties. */
+.mega-thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--ease) }

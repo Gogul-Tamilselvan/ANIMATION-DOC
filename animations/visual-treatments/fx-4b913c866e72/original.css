@@ -1,0 +1,14 @@
+/* Original source: GoT-main/src/styles/base.css:60. Retain source context and custom properties. */
+
+
+/* Boot veil — pure black until the first frame is composed, then a slow lift */
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-veil);
+  background: var(--ink-0);
+  opacity: 1;
+  pointer-events: none;
+  transition: opacity 1.4s ease 0.15s, visibility 0s linear 1.6s;
+}

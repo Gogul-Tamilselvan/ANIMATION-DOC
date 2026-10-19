@@ -1,0 +1,2 @@
+/* Original source: hidden-main/styles.css:10. Retain source context and custom properties. */
+.circle-link{margin:50px auto 90px;border:1px solid currentColor;border-radius:50%;width:135px;height:135px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:17px;transition:color .4s,background .4s,transform .4s}

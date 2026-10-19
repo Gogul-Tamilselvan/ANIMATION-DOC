@@ -1,0 +1,2 @@
+/* Original source: Telangana-tech-main/dist/styles.css:3. Retain source context and custom properties. */
+.hero-feature { width:230px;border-radius:19px;background:#f6f6f1;padding:8px;color:var(--ink);transition:transform .4s;animation:riseIn 1s .4s both;flex-shrink:0 }

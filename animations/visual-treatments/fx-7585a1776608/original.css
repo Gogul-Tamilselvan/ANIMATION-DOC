@@ -1,0 +1,3 @@
+/* Original source: hidden-main/experience.css:94. Retain source context and custom properties. */
+
+.book-bar{position:fixed;left:50%;bottom:20px;z-index:60;display:flex;align-items:center;gap:24px;padding:10px 10px 10px 28px;background:#fffaf1f0;color:var(--red);border:1px solid #4b0b1b22;border-radius:60px;box-shadow:0 20px 50px -18px #2a0710b0;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);translate:-50% 150%;opacity:0;transition:translate .75s var(--ease-out),opacity .5s}

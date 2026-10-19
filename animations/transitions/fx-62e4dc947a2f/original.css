@@ -1,0 +1,5 @@
+/* Original source: siaara-main/css/contact.css:489. Retain source context and custom properties. */
+@keyframes cl-pin-breathe {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}

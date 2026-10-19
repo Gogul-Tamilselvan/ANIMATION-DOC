@@ -1,0 +1,3 @@
+/* Original source: Mahira-main/css/shop.css:242. Retain source context and custom properties. */
+
+.f-box svg { width: 10px; height: 8px; fill: none; stroke: var(--s-ivory-hi); stroke-width: 2.1; stroke-linecap: round; stroke-linejoin: round; opacity: 0; transform: scale(0.6); transition: opacity 0.22s, transform 0.22s; }

@@ -1,0 +1,6 @@
+/* Original source: geetha-main/css/about.css:491. Retain source context and custom properties. */
+.gj-about__cta a:hover span { transform: translateX(5px); }
+.gj-about__cta a span {
+  font-size: 1.25em;
+  transition: transform 0.35s ease;
+}

@@ -1,0 +1,4 @@
+/* Original source: Software-Developer-main/styles.css:612. Retain source context and custom properties. */
+.notif-close:hover { background-color: rgba(120, 110, 105, 0.65);
+  opacity: 1;
+  transform: scale(1.05); }

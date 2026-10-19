@@ -1,0 +1,2 @@
+/* Original source: hidden-main/reference-layout.css:2. Retain source context and custom properties. */
+.hero-heading{top:230px;left:15%;width:70%;transform:translateY(calc(var(--hero-progress)*-80px))}

@@ -1,0 +1,4 @@
+/* Original source: Enigma-main/src/app/globals.css:327. Retain source context and custom properties. */
+.sheet-in {
+    animation: sheet-in 1.25s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }

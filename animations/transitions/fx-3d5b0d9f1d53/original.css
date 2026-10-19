@@ -1,0 +1,4 @@
+/* Original source: Software-Developer-main/styles.css:730. Retain source context and custom properties. */
+@keyframes notif-out {
+  to { opacity: 0; transform: translate(-50%, 10px) scale(0.965); filter: blur(4px); }
+}

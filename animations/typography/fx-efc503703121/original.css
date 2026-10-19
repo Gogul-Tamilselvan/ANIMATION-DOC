@@ -1,0 +1,16 @@
+/* Original source: GoT-main/src/styles/jon.css:123. Retain source context and custom properties. */
+
+
+.jon-moment-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(1.45rem, 3vw, 2.5rem);
+  line-height: 1.16;
+  letter-spacing: 0.05em;
+  text-wrap: balance;
+  background: linear-gradient(180deg, #f0f4f8 18%, var(--frost) 55%, #7e94b4 95%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 26px rgba(4, 8, 14, 0.85));
+}

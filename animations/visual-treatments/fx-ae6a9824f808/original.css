@@ -1,0 +1,12 @@
+/* Original source: one-piece--main/css/style.css:76. Retain source context and custom properties. */
+
+
+/* ---------- Header ---------- */
+.hud {
+  position: fixed; inset: 0 0 auto; z-index: 40;
+  padding: clamp(14px, 2.4vh, 28px) var(--gutter) 0;
+  color: var(--ink);
+  pointer-events: none;
+  opacity: 0;
+  transition: color .6s ease;
+}

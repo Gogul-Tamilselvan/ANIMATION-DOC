@@ -1,0 +1,20 @@
+/* Original source: Aivinci-main/src/components/ui/Button.module.css:136. Retain source context and custom properties. */
+.iconBtn:hover {
+  transform: scale(1.06);
+}
+.iconBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid transparent;
+  transition:
+    transform 0.35s var(--ease-out),
+    background-color 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease;
+  flex: none;
+}
+.iconBtn:active {
+  transform: scale(0.96);
+}

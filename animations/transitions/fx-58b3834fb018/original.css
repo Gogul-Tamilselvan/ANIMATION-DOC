@@ -1,0 +1,2 @@
+/* Original source: vara-studio-main/dist/styles.css:79. Retain source context and custom properties. */
+.roll-a>span,.roll-b>span { display:inline-block;transition:transform .55s var(--ease) calc(var(--i)*16ms) }

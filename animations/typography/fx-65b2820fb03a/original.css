@@ -1,0 +1,11 @@
+/* Original source: GIRL-main/behind.css:86. Retain source context and custom properties. */
+
+.behind__title{
+  margin-top:calc(36 * var(--bu));
+  font-stretch:81%;
+  font-weight:620;
+  font-size:calc(46 * var(--bu));  /* clears the active print's left edge */
+  line-height:1.3;
+  letter-spacing:.004em;
+  text-transform:uppercase;
+}

@@ -1,0 +1,3 @@
+/* Original source: hidden-main/experience.css:49. Retain source context and custom properties. */
+
+.fx::before{content:'';position:absolute;left:var(--mx,50%);top:var(--my,50%);width:var(--fx-d,260%);aspect-ratio:1;border-radius:50%;background:var(--ruby);translate:-50% -50%;scale:0;transition:scale .65s var(--ease-out);z-index:-1;pointer-events:none}

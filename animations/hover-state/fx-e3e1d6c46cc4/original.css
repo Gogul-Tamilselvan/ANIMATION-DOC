@@ -1,0 +1,6 @@
+/* Original source: geetha-main/css/men-rings.css:538. Retain source context and custom properties. */
+.gjmr[data-active-metal="silver"] .gjmr__tile {
+  background: linear-gradient(to bottom, #f2f4f5, #e2e6e9);
+  border-color: rgba(139, 145, 152, 0.5);
+  box-shadow: 0 6px 14px rgba(91, 97, 103, 0.14);
+}

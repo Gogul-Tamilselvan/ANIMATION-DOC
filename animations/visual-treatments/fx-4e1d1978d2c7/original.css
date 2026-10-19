@@ -1,0 +1,20 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/components/forms/datepicker/datepicker.scss:172. Retain source context and custom properties. */
+
+
+// QS Datepicker: top controls (month/year + arrows)
+.qs-datepicker .qs-controls {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+
+	width: 100%;
+	flex-grow: 1;
+	flex-shrink: 0;
+
+	color: #fff;
+
+	background: #000;
+
+	filter: blur(0);
+	transition: filter 0.3s;
+}

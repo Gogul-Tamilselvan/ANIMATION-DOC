@@ -1,0 +1,2 @@
+/* Original source: cinematic-portofilo-main/src/styles/app.css:202. Retain source context and custom properties. */
+.hdr__nav a:hover, .hdr__nav a:focus-visible { color: var(--paper); }

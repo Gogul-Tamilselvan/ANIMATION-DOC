@@ -1,0 +1,10 @@
+/* Original source: Enigma-main/src/app/globals.css:649. Retain source context and custom properties. */
+.polaroid-place:hover .polaroid-card {
+      transform: rotate(var(--rot, 0deg));
+    }
+.polaroid-place:hover .polaroid-card {
+    transform: rotate(calc(var(--rot, 0deg) * 0.4)) translateY(-6px);
+    box-shadow:
+      0 1px 1px rgba(38, 32, 22, 0.18),
+      0 20px 30px -14px rgba(38, 32, 22, 0.42);
+  }

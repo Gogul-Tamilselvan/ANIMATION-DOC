@@ -1,0 +1,3 @@
+/* Original source: GIRL-main/fin.css:278. Retain source context and custom properties. */
+
+.fin__top:hover i{ transform:translateY(calc(-4 * var(--fu2))); }

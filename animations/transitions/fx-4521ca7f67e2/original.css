@@ -1,0 +1,7 @@
+/* Original source: Software-Developer-main/styles.css:665. Retain source context and custom properties. */
+@keyframes sweep-pass {
+  0%   { transform: translateX(-58%); opacity: 0; }
+  18%  { opacity: 0.9; }
+  80%  { opacity: 0.9; }
+  100% { transform: translateX(58%); opacity: 0; }
+}

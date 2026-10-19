@@ -1,0 +1,12 @@
+/* Original source: GIRL-main/story.css:105. Retain source context and custom properties. */
+
+.story__go{
+  margin-top:calc(56 * var(--su));
+  width:calc(52 * var(--su)); height:calc(52 * var(--su));
+  border:1px solid rgba(206,1,15,.9);
+  border-radius:50%;
+  display:grid; place-items:center;
+  color:#fff;
+  font-size:calc(20 * var(--su));
+  transition:background .35s ease, transform .35s ease;
+}

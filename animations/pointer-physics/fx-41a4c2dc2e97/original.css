@@ -1,0 +1,5 @@
+/* Original source: hidden-main/platform.css:19. Retain source context and custom properties. */
+
+
+/* Buttons and form parts */
+.pf-button{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 26px;border:1px solid var(--ink);border-radius:40px;background:var(--ink);color:var(--cream);font-size:14px;font-weight:500;letter-spacing:.04em;cursor:pointer;text-decoration:none;transition:background .3s,color .3s,border-color .3s}

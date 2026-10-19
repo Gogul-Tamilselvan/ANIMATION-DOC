@@ -1,0 +1,6 @@
+/* Original source: Mahira-main/css/styles.css:144. Retain source context and custom properties. */
+
+.c-left .edge-shade {
+  right: 0;
+  background: linear-gradient(270deg, rgba(5, 0, 1, 0.72) 0%, transparent 100%);
+}

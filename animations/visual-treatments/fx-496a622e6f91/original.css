@@ -1,0 +1,10 @@
+/* Original source: geetha-main/css/stage.css:66. Retain source context and custom properties. */
+.gj-stage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  background: #2a1e0c;
+  opacity: calc(var(--cover, 0) * 0.16);
+}

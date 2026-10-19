@@ -1,0 +1,10 @@
+/* Original source: Mahira-main/css/styles.css:284. Retain source context and custom properties. */
+
+.util {
+  position: relative;
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 44px; height: 44px;         /* comfortable touch target */
+  color: rgba(240, 232, 210, 0.96);
+  opacity: 0; transform: translateY(-10px);
+  transition: color 0.3s var(--ease), opacity 0.7s var(--ease), transform 0.7s var(--ease);
+}

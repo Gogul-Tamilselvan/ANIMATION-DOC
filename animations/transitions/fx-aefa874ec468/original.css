@@ -1,0 +1,2 @@
+/* Original source: varasaree-main/dist/styles.css:2. Retain source context and custom properties. */
+.split-heading span { display:inline-block;transform:translateY(110%);transition:transform 1.3s var(--ease) }

@@ -1,0 +1,16 @@
+/* Original source: GIRL-main/looks.css:44. Retain source context and custom properties. */
+
+
+/* ---------------------------------------------------------------------------
+   ROOM — the same near-black tonal separation as the other sections
+   --------------------------------------------------------------------------*/
+.looks__wall{
+  position:absolute;
+  left:-10%; top:-10%; width:120%; height:120%;
+  background:
+    radial-gradient(44% 46% at 45% 44%, #0c0a0b 0%, #060506 46%, #000 78%),
+    radial-gradient(26% 30% at 40% 58%, rgba(120,6,14,.13) 0%, rgba(0,0,0,0) 70%);
+  z-index:0;
+  opacity:0;
+  transition:opacity .6s ease;
+}

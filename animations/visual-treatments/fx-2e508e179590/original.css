@@ -1,0 +1,8 @@
+/* Original source: -paradise-main/src/components/CinematicText.module.css:403. Retain source context and custom properties. */
+.watch i {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  border: 0 solid var(--gold-hi);
+  transition: transform 0.8s var(--ease-cine);
+}

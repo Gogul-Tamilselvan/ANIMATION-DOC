@@ -1,0 +1,15 @@
+/* Original source: one-piece--main/css/style.css:770. Retain source context and custom properties. */
+
+.epilogue__mark {
+  position: absolute; inset: 0; z-index: 4;
+  height: fit-content;
+  margin: auto 0;
+  text-align: center;
+  color: var(--white);
+  font-weight: 600;
+  font-size: min(8.6vw, 15vh);
+  line-height: 1;
+  letter-spacing: .3em; padding-left: .3em;
+  opacity: 0;
+  text-shadow: 0 8px 60px rgba(18, 0, 4, .6);
+}

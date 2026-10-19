@@ -1,0 +1,9 @@
+/* Original source: Mahira-main/css/styles.css:80. Retain source context and custom properties. */
+
+.flare-vert {
+  width: 2px; height: 26vh;
+  transform: translate(-50%, -50%) scaleY(0.1);
+  background: linear-gradient(180deg, transparent 0%, rgba(244, 217, 141, 0.75) 50%, transparent 100%);
+  box-shadow: 0 0 18px 2px rgba(233, 190, 106, 0.28);
+  filter: blur(0.4px);
+}

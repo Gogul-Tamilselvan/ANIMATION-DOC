@@ -1,0 +1,13 @@
+/* Original source: GIRL-main/looks.css:430. Retain source context and custom properties. */
+
+.lkp__go{
+  margin-top:auto;
+  display:inline-flex; align-items:center; gap:calc(12 * var(--ku));
+  font-stretch:81%;
+  font-weight:440;
+  font-size:calc(13.5 * var(--ku));
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:#fff;
+  text-decoration:none;
+}

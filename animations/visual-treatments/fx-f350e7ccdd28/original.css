@@ -1,0 +1,9 @@
+/* Original source: Ghost-Rider--main/styles/main.css:1652. Retain source context and custom properties. */
+.c-ring {
+  position: absolute;
+  width: 30px; height: 30px;
+  transform: translate(-50%, -50%) scale(1);
+  border-radius: 50%;
+  border: 1px solid rgba(217, 207, 196, 0.28);
+  transition: transform 0.45s var(--ease-cine), border-color 0.45s;
+}

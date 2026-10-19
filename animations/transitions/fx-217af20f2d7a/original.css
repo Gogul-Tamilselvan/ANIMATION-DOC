@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/live.css:10. Retain source context and custom properties. */
+@keyframes msgIn { from { opacity: 0; transform: translateY(12px) scale(.96) } to { opacity: 1; transform: none } }

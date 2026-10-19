@@ -1,0 +1,11 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Journey/LightJourney.module.css:221. Retain source context and custom properties. */
+.tick {
+  width: 22px;
+  height: 2px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.2);
+  transition: background 0.45s ease, transform 0.45s ease;
+}
+.tick {
+    width: 14px;
+  }

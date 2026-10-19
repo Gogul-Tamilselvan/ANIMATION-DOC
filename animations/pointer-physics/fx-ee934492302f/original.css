@@ -1,0 +1,12 @@
+/* Original source: GIRL-main/behind.css:34. Retain source context and custom properties. */
+
+.behind__pin{
+  position:sticky;
+  top:0;
+  height:100vh;
+  height:100dvh;
+  min-height:520px;
+  overflow:hidden;
+  isolation:isolate;
+  cursor:grab;
+}

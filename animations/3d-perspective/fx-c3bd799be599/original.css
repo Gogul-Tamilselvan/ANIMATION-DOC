@@ -1,0 +1,3 @@
+/* Original source: GIRL-main/looks.css:288. Retain source context and custom properties. */
+
+.med__rim--2{ transform:translateZ(calc(-10 * var(--ku))); background:#0c0b0c; }

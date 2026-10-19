@@ -1,0 +1,9 @@
+/* Original source: Aivinci-main/src/components/product/PhoneInHand.module.css:10. Retain source context and custom properties. */
+.box {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform: scale(var(--s));
+  transform-origin: 0 0;
+  transform-style: preserve-3d;
+}

@@ -1,0 +1,9 @@
+/* Original source: Mahira-main/css/styles.css:342. Retain source context and custom properties. */
+
+.pop-cta {
+  position: relative; display: flex; align-items: center; justify-content: center;
+  height: 42px; margin-top: 4px;
+  border: 1px solid rgba(201, 163, 95, 0.8);
+  font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--gold-light); overflow: hidden;
+}

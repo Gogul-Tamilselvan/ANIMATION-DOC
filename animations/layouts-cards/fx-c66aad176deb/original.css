@@ -1,0 +1,10 @@
+/* Original source: Minimalistic-main/src/components/pages/index/index.scss:404. Retain source context and custom properties. */
+
+
+			.work-card__arrow {
+				// VISUAL
+				color: $secondaryColor;
+
+				// EFFECTS
+				transform: translateX(-10px);
+			}

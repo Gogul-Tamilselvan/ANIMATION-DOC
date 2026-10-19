@@ -1,0 +1,8 @@
+/* Original source: Mahira-main/css/styles.css:334. Retain source context and custom properties. */
+
+.pop a[role="menuitem"], .mini-pop a:not(.pop-cta) {
+  display: block; padding: 8px 0;
+  font-size: 13px; letter-spacing: 0.04em;
+  color: rgba(238, 230, 208, 0.96);
+  transition: color 0.28s var(--ease), transform 0.28s var(--ease);
+}

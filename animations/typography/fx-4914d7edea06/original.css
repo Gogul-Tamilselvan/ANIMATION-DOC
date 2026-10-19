@@ -1,0 +1,11 @@
+/* Original source: Mahira-main/css/styles.css:497. Retain source context and custom properties. */
+
+/* which collection a suggestion belongs to — "Sarees" lives under both Women
+   and Kalakaari, and the two lead to different sections */
+.sp-list a .sp-ctx {
+  margin-left: 9px; padding-left: 9px;
+  border-left: 1px solid rgba(201, 163, 95, 0.32);
+  font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase;
+  color: rgba(201, 163, 95, 0.94);
+  transition: color 0.3s var(--ease), border-color 0.3s var(--ease);
+}

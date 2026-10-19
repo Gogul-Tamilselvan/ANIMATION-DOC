@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/styles.css:5. Retain source context and custom properties. */
+.channel-tabs button { display:flex;align-items:center;gap:9px;padding:11px 18px;border:1px solid transparent;font-size:11px;border-radius:30px;transition:background .3s,border-color .3s }

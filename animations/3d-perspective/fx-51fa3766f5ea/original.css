@@ -1,0 +1,14 @@
+/* Original source: GIRL-main/looks.css:143. Retain source context and custom properties. */
+
+
+/* ---------------------------------------------------------------------------
+   SCENE — perspective camera aimed at the medallion
+   --------------------------------------------------------------------------*/
+.looks__scene{
+  position:absolute; inset:0;
+  perspective:calc(1400 * var(--ku));
+  perspective-origin:calc(44.7% + var(--px,0%)) calc(44.2% + var(--py,0%));
+  z-index:2;
+  opacity:0;
+  transition:opacity .65s ease;
+}

@@ -1,0 +1,9 @@
+/* Original source: Minimalistic-main/src/components/layout/header/header.scss:149. Retain source context and custom properties. */
+
+		text-transform: uppercase;
+		opacity: 0.5;
+		font-size: 16px;
+		color: $secondaryColor;
+		&:not(:last-child) {
+			margin-bottom: 10px;
+		}

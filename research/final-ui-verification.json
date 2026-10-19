@@ -1,0 +1,92 @@
+{
+  "created": "2026-10-16T05:09:25.298Z",
+  "checks": {
+    "liveShelfVisible": true,
+    "createCollection": true,
+    "collectionMembership": true,
+    "deleteCollection": true,
+    "projectFilter": true,
+    "blockerFilter": true,
+    "mobileNoOverflow": true,
+    "originalVariantPlayground": true,
+    "originalSizePlayground": true,
+    "cssPauseHolds": true,
+    "cssResumeAdvances": true,
+    "cssSpeedApplied": true,
+    "allDynamicCaseRoutesRendered": true
+  },
+  "errors": [],
+  "dynamicRoutes": [
+    {
+      "url": "/p/-Gireesh-Portfolio-master/work/heeding-marketplace/",
+      "status": "original case rendered",
+      "errors": []
+    },
+    {
+      "url": "/p/-Gireesh-Portfolio-master/work/lockai/",
+      "status": "original case rendered",
+      "errors": []
+    },
+    {
+      "url": "/p/-Gireesh-Portfolio-master/work/price-intelligence/",
+      "status": "original case rendered",
+      "errors": []
+    },
+    {
+      "url": "/p/-Gireesh-Portfolio-master/work/oigetit-hitl/",
+      "status": "original case rendered",
+      "errors": []
+    },
+    {
+      "url": "/p/-Gireesh-Portfolio-master/work/seo-growth/",
+      "status": "original case rendered",
+      "errors": []
+    },
+    {
+      "url": "/p/-Gireesh-Portfolio-master/work/avengers-doomsday/",
+      "status": "original case rendered",
+      "errors": []
+    },
+    {
+      "url": "/p/-Gireesh-Portfolio-master/work/got-cinematic/",
+      "status": "original case rendered",
+      "errors": []
+    },
+    {
+      "url": "/p/-Gireesh-Portfolio-master/work/baahubali/",
+      "status": "original case rendered",
+      "errors": []
+    },
+    {
+      "url": "/p/-Gireesh-Portfolio-master/work/ghost-rider/",
+      "status": "original case rendered",
+      "errors": []
+    },
+    {
+      "url": "/p/-Gireesh-Portfolio-master/work/habu/",
+      "status": "original case rendered",
+      "errors": []
+    },
+    {
+      "url": "/p/-Gireesh-Portfolio-master/work/vistarail/",
+      "status": "original case rendered",
+      "errors": []
+    },
+    {
+      "url": "/p/-Gireesh-Portfolio-master/work/reverie/",
+      "status": "original case rendered",
+      "errors": []
+    },
+    {
+      "url": "/p/-Gireesh-Portfolio-master/work/workflow-automation/",
+      "status": "original case rendered",
+      "errors": []
+    },
+    {
+      "url": "/p/-Gireesh-Portfolio-master/work/spider-man/",
+      "status": "original case rendered",
+      "errors": []
+    }
+  ],
+  "passed": true
+}

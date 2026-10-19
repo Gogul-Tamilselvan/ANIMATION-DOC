@@ -1,0 +1,9 @@
+/* Original source: GIRL-main/looks.css:202. Retain source context and custom properties. */
+
+/* the active seat: a fixed station at the top of the orbit */
+.orb__tick{
+  position:absolute;
+  left:-0.5px; top:calc(-268 * var(--ku));
+  width:1px; height:calc(58 * var(--ku));
+  background:linear-gradient(to bottom, rgba(206,1,15,0), rgba(206,1,15,.75));
+}

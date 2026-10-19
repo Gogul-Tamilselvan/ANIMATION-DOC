@@ -1,0 +1,9 @@
+/* Original source: GIRL-main/hero.css:72. Retain source context and custom properties. */
+
+
+/* full-bleed image layers ---------------------------------------------------*/
+/* --px-x / --px-y are written by the pointer-parallax loop after the intro.  */
+.layer{
+  position:absolute; inset:0;
+  transform:translate3d(var(--px-x,0px),var(--px-y,0px),0);
+}

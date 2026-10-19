@@ -1,0 +1,4 @@
+/* Original source: Software-Developer-main/styles.css:2126. Retain source context and custom properties. */
+.wk-view:hover { background-color: rgba(232, 40, 30, 0.16);
+  box-shadow: 0 8px 30px -10px var(--wa);
+  transform: translateY(-1px); }

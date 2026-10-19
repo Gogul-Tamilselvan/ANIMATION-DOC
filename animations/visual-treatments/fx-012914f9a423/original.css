@@ -1,0 +1,8 @@
+/* Original source: geetha-main/css/rings.css:75. Retain source context and custom properties. */
+.gjr__piece {
+  position: absolute;
+  transform: translate3d(0, calc(var(--drop) * (1 - var(--pn, 0)) * 100cqh), 0);
+  transition: transform 0.18s cubic-bezier(0.25, 0.6, 0.3, 1);
+  will-change: transform;
+}
+.gjr__piece { transform: none !important; transition: none; }

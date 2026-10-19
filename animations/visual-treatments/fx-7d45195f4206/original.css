@@ -1,0 +1,7 @@
+/* Original source: Bahubali-main/src/app/globals.css:125. Retain source context and custom properties. */
+.hero-breathe {
+  position: absolute;
+  inset: 0;
+  animation: breathe 22s ease-in-out infinite;
+  will-change: transform;
+}

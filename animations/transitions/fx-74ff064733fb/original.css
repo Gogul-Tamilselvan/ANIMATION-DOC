@@ -1,0 +1,13 @@
+/* Original source: siaara-main/css/section4.css:153. Retain source context and custom properties. */
+.sc-cta-circle { width: clamp(44px, 6.4vh, 60px);
+  height: clamp(44px, 6.4vh, 60px);
+  border-radius: 50%;
+  background: #5E120E;
+  color: #F2E4CA;
+  display: grid;
+  place-items: center;
+  flex: none;
+  box-shadow: 0 10px 24px rgba(64, 12, 8, 0.28);
+  transition: background 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.5s cubic-bezier(0.22, 1, 0.36, 1); }

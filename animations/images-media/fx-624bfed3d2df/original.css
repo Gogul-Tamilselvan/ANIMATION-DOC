@@ -1,0 +1,7 @@
+/* Original source: geetha-main/css/store.css:195. Retain source context and custom properties. */
+.gjv__card--photo picture {
+  display: block;
+  perspective: 1300px;
+  transition: opacity 1.3s ease 0.25s, transform 1.6s cubic-bezier(0.22, 1, 0.36, 1) 0.25s;
+  transform-origin: 50% 82%;
+}

@@ -1,0 +1,11 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Journey/Journey.module.css:151. Retain source context and custom properties. */
+.railItem {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #c5c5c9;
+  transition: color 0.3s ease;
+  white-space: nowrap;
+}

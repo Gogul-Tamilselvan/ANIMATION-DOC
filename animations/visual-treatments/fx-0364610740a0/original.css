@@ -1,0 +1,9 @@
+/* Original source: GIRL-main/story.css:288. Retain source context and custom properties. */
+
+/* the destination image slot (drop story/paris.jpg in) — red-graded */
+.story__pimg{
+  position:absolute;
+  right:calc(-40 * var(--su)); top:12%; bottom:0;
+  width:calc(300 * var(--su));
+  transform:translate3d(calc(var(--tx,0) * 1px), 0, 0);
+}

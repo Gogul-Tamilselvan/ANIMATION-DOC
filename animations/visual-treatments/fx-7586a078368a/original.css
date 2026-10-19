@@ -1,0 +1,18 @@
+/* Original source: Bahubali-main/src/app/globals.css:512. Retain source context and custom properties. */
+.loader__glow {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: min(60vw, 620px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(
+    50% 50% at 50% 50%,
+    rgba(59, 130, 246, 0.5) 0%,
+    rgba(30, 58, 138, 0.18) 40%,
+    transparent 70%
+  );
+  filter: blur(22px);
+  mix-blend-mode: screen;
+  will-change: transform, opacity;
+}

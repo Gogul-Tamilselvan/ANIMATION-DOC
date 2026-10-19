@@ -1,0 +1,6 @@
+/* Original source: Aivinci-main/src/sections/Work.module.css:363. Retain source context and custom properties. */
+.panel[aria-hidden='false'] {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.45s ease, visibility 0s;
+}

@@ -1,0 +1,11 @@
+/* Original source: radhimaa-main/assets/css/hero.css:700. Retain source context and custom properties. */
+.ending__links a { position: relative;
+  font-size: 11px;
+  font-weight: 300;
+  letter-spacing: .28em;
+  text-indent: .28em;
+  text-transform: uppercase;
+  color: rgba(236, 241, 250, .58);
+  text-decoration: none;
+  padding-bottom: 6px;
+  transition: color 520ms ease, transform 520ms ease; }

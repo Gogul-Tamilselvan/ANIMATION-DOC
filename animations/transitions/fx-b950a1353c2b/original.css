@@ -1,0 +1,4 @@
+/* Original source: siaara-main/css/hero.css:375. Retain source context and custom properties. */
+.cta svg { width: 1.85em;
+  flex: none;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1); }

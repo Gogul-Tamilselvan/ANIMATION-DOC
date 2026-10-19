@@ -1,0 +1,9 @@
+/* Original source: Portfolio2-main/src/index.css:23. Retain source context and custom properties. */
+
+
+.hero-heading {
+  background: linear-gradient(180deg, #646973 0%, #bbccd7 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}

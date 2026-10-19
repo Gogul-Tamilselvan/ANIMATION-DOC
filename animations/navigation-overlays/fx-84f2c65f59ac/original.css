@@ -1,0 +1,12 @@
+/* Original source: cinematic-portofilo-main/src/styles/app.css:191. Retain source context and custom properties. */
+.hdr__nav a::after {                       /* the red dot under the active item */
+  content: '';
+  position: absolute;
+  left: 50%; bottom: -3px;
+  width: 4px; height: 4px;
+  margin-left: -2px;
+  border-radius: 50%;
+  background: var(--ink);
+  transform: scale(0);
+  transition: transform .42s var(--ease-out);
+}

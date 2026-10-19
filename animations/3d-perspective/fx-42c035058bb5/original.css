@@ -1,0 +1,6 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Work/Work.module.css:184. Retain source context and custom properties. */
+.card:hover .siteChip,
+.siteChip:focus-visible {
+  opacity: 1;
+  transform: translateY(0);
+}

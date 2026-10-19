@@ -1,0 +1,7 @@
+/* Original source: Ghost-Rider--main/styles/main.css:1308. Retain source context and custom properties. */
+.ff-media.is-placeholder::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(70% 46% at 50% 52%, rgba(255, 122, 26, 0.11) 0%, rgba(5, 3, 2, 0) 74%);
+}

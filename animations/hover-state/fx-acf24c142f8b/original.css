@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/mens.css:397. Retain source context and custom properties. */
+.js .gjm [data-reveal="drop"] {
+  opacity: 0;
+  transform: translateY(-30px);
+}

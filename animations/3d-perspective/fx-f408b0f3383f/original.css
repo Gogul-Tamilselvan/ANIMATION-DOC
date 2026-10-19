@@ -1,0 +1,6 @@
+/* Original source: geetha-main/css/bangles.css:601. Retain source context and custom properties. */
+.gjbn__cards li:hover figure,
+.gjbn__cards li:focus-visible figure {
+  box-shadow: 0 16px 32px rgba(140, 100, 45, 0.22);
+  translate: 0 -4px;
+}

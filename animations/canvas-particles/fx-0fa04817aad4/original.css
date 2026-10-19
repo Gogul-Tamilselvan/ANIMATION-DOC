@@ -1,0 +1,3 @@
+/* Original source: hidden-main/experience.css:31. Retain source context and custom properties. */
+
+.film-grain::before{content:'';position:absolute;inset:-60%;background-image:var(--grain);opacity:.14;mix-blend-mode:overlay;animation:grain .9s steps(5) infinite}

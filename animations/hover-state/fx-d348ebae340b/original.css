@@ -1,0 +1,3 @@
+/* Original source: geetha-main/css/earrings.css:108. Retain source context and custom properties. */
+.gje__panel:hover .gje__hang,
+.gje__panel:focus-visible .gje__hang { transform: translateY(-8px); }

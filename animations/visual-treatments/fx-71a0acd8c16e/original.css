@@ -1,0 +1,11 @@
+/* Original source: GIRL-main/looks.css:474. Retain source context and custom properties. */
+
+.looks__dots b{
+  display:flex; flex-direction:column; align-items:center; gap:calc(9 * var(--ku));
+  font-stretch:100%;
+  font-weight:400;
+  font-size:calc(13.5 * var(--ku));
+  letter-spacing:.12em;
+  color:rgba(255,255,255,.38);
+  transition:color .4s ease;
+}

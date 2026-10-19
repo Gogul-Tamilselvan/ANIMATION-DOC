@@ -1,0 +1,11 @@
+/* Original source: Project1-main/src/app/globals.css:320. Retain source context and custom properties. */
+
+
+  /* ===========================================================================
+     SHEET REVEAL
+     The stock colour is already on <body>, so this fades in the ruling and the
+     creases — the sheet is there from frame one, the print arrives a beat later.
+     =========================================================================== */
+  .sheet-in {
+    animation: sheet-in 1.25s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }

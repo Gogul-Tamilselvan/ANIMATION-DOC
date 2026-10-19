@@ -1,0 +1,5 @@
+/* Original source: Mahira-main/css/styles.css:1795. Retain source context and custom properties. */
+
+.f-arch { position: absolute; right: 0; top: 0; width: min(28vw, 330px); opacity: 0.55; pointer-events: none;
+  -webkit-mask-image: radial-gradient(110% 110% at 100% 0%, #000 42%, transparent 80%);
+  mask-image: radial-gradient(110% 110% at 100% 0%, #000 42%, transparent 80%); }

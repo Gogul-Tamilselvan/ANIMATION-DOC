@@ -1,0 +1,2 @@
+/* Original source: durga-main/app/intro.css:3. Retain source context and custom properties. */
+@keyframes intro-flame{0%,100%{transform:rotate(-8deg) scaleY(1)}40%{transform:rotate(6deg) scaleY(.93)}70%{transform:rotate(-4deg) scaleY(1.06)}}

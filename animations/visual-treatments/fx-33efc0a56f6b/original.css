@@ -1,0 +1,18 @@
+/* Original source: GIRL-main/story.css:60. Retain source context and custom properties. */
+
+
+/* ---------------------------------------------------------------------------
+   LEFT RAIL — 06 · BEHIND THE SCENES · copy · the red step button
+   --------------------------------------------------------------------------*/
+.story__rail{
+  position:absolute;
+  left:calc(37 * var(--su));
+  top:calc(228 * var(--su));
+  z-index:6;
+  font-family:"Archivo","Helvetica Neue",Arial,sans-serif;
+  color:#fff;
+  opacity:0;
+  transform:translateY(calc(10 * var(--su)));
+  transition:opacity .55s cubic-bezier(.22,.61,.36,1),
+             transform .55s cubic-bezier(.22,.61,.36,1);
+}

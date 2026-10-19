@@ -1,0 +1,12 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Hero/Hero.module.css:348. Retain source context and custom properties. */
+@keyframes cue {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  55% {
+    transform: translateY(6px);
+    opacity: 0.35;
+  }
+}

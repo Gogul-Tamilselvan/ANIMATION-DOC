@@ -1,0 +1,2 @@
+/* Original source: durga-main/app/devotion.css:66. Retain source context and custom properties. */
+@keyframes diya-flicker{0%,100%{transform:scale(1,1) rotate(-1deg)}25%{transform:scale(.95,1.07) rotate(2deg)}50%{transform:scale(1.04,.94) rotate(-2deg)}75%{transform:scale(.97,1.05) rotate(1deg)}}

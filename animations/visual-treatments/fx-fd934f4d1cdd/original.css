@@ -1,0 +1,13 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/components/forms/select/select.scss:35. Retain source context and custom properties. */
+
+			content: "";
+			align-self: stretch;
+			flex: 0 0 10px;
+			transition: all 0.3s ease 0s;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+
+			.--select-open & {
+				transform: rotate(-180deg);
+			}

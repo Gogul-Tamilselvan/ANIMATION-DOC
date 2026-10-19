@@ -1,0 +1,8 @@
+/* Original source: GIRL-main/story.css:144. Retain source context and custom properties. */
+
+.story__rig{
+  position:absolute; left:0; top:0;
+  width:0; height:0;
+  transform-style:preserve-3d;
+  transform:rotateY(var(--ox,0deg)) rotateX(var(--oy,0deg));
+}

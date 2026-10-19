@@ -1,0 +1,6 @@
+/* Original source: radhimaa-main/assets/css/hero.css:509. Retain source context and custom properties. */
+.is-lit .hero__title { animation: none;
+    opacity: 1;
+    transform: none;
+    filter: none;
+    transition: opacity 500ms linear; }

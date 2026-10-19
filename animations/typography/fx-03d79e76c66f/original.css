@@ -1,0 +1,7 @@
+/* Original source: Mahira-main/css/shop.css:291. Retain source context and custom properties. */
+
+.pc-off {
+  position: absolute; left: 0; top: 14px; z-index: 2;
+  padding: 5px 10px; background: var(--s-forest); color: var(--s-ivory-hi);
+  font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase;
+}

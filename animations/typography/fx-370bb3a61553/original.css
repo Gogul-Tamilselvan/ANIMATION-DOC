@@ -1,0 +1,12 @@
+/* Original source: cinematic-portofilo-main/src/styles/chrono.css:57. Retain source context and custom properties. */
+.chrono__title,
+.chrono__rail,
+.chrono__hint,
+.chrono__note {
+  position: absolute;
+  margin: 0;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 1.1s var(--ease-out), transform 1.2s var(--ease-out);
+}

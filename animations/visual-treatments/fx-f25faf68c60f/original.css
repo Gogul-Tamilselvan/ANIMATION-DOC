@@ -1,0 +1,3 @@
+/* Original source: GIRL-main/folio.css:258. Retain source context and custom properties. */
+
+.folio.is-hovering .fp.is-live:not(:hover){ opacity:calc(var(--o) * .72); }

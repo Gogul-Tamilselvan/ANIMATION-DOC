@@ -1,0 +1,13 @@
+/* Original source: GIRL-main/story.css:403. Retain source context and custom properties. */
+
+.story__play{
+  position:absolute;
+  right:calc(48 * var(--su));
+  bottom:calc(272 * var(--su));
+  width:calc(62 * var(--su)); height:calc(62 * var(--su));
+  border:1px solid rgba(255,255,255,.8);
+  border-radius:50%;
+  display:grid; place-items:center;
+  color:#fff;
+  transition:background .35s ease;
+}

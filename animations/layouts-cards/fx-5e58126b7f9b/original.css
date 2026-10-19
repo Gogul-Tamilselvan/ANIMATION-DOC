@@ -1,0 +1,25 @@
+/* Original source: Minimalistic-main/src/components/pages/index/index.scss:355. Retain source context and custom properties. */
+
+		// LAYOUT
+		position: relative;
+
+		&::before {
+			// LAYOUT
+			content: '';
+			position: absolute;
+			left: 0;
+			right: 0;
+			bottom: 0;
+			z-index: 0;
+
+			// SIZE
+			height: 0;
+			width: 1000%;
+
+			// VISUAL
+			background-color: $mainColor;
+
+			// EFFECTS
+			transform: translateX(-50%);
+			transition: height 0.2s ease;
+		}

@@ -1,0 +1,13 @@
+/* Original source: HABU--main/app/globals.css:183. Retain source context and custom properties. */
+
+  .nav-link::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    bottom: 0;
+    height: 1px;
+    background: linear-gradient(90deg, #4fc3ff, rgba(79, 195, 255, 0));
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 300ms ease;
+  }

@@ -1,0 +1,13 @@
+/* Original source: geetha-main/css/earrings.css:351. Retain source context and custom properties. */
+.gje__index a {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  text-decoration: none;
+  color: #a6926c;
+  font-size: clamp(9px, 0.78vw, 12.5px);
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}

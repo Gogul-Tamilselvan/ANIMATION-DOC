@@ -1,0 +1,10 @@
+/* Original source: Ghost-Rider--main/styles/main.css:456. Retain source context and custom properties. */
+.bk-stage.is-awaiting::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(70% 55% at 50% 108%, rgba(122, 30, 12, 0.34) 0%, rgba(5, 3, 2, 0) 68%),
+    radial-gradient(50% 40% at 50% 45%, rgba(255, 122, 26, 0.07) 0%, rgba(5, 3, 2, 0) 72%);
+  animation: bec-breathe 7s ease-in-out infinite;
+}

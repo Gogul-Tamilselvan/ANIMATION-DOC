@@ -1,0 +1,6 @@
+/* Original source: GIRL-main/hero.css:469. Retain source context and custom properties. */
+
+
+/* the rail rules and nav track draw in, so park them collapsed */
+[data-state="preload"] .rail__rule,
+[data-state="preload"] .secnav__track{ transform:scaleY(0); }

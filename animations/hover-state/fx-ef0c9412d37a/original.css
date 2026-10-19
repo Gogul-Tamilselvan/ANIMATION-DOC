@@ -1,0 +1,2 @@
+/* Original source: cinematic-portofilo-main/src/styles/app.css:522. Retain source context and custom properties. */
+.hdr__burger[aria-expanded="true"] span:last-child  { transform: translateY(-3.25px) rotate(-45deg); }

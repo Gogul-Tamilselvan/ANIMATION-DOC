@@ -1,0 +1,6 @@
+/* Original source: geetha-main/css/offer.css:54. Retain source context and custom properties. */
+.js .gjo [data-rv] {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.8s ease var(--d, 0s), transform 0.95s cubic-bezier(0.22, 1, 0.36, 1) var(--d, 0s);
+}

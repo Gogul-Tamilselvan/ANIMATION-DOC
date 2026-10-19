@@ -1,0 +1,2 @@
+/* Original source: VISITE-main/app/globals.css:4. Retain source context and custom properties. */
+.chapter-nav a:hover .chapter-label,.chapter-nav a:focus-visible .chapter-label { opacity:1;transform:none }

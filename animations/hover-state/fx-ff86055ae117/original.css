@@ -1,0 +1,15 @@
+/* Original source: geetha-main/css/men-rings.css:340. Retain source context and custom properties. */
+.gjmr__tabs button {
+  border: 0;
+  background: none;
+  cursor: pointer;
+  font: inherit;
+  padding: clamp(6px, 0.6vw, 9px) clamp(14px, 1.3vw, 20px);
+  border-radius: 999px;
+  font-size: clamp(10px, 0.78vw, 12.5px);
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gjmr-body);
+  transition: background 0.3s ease, color 0.3s ease;
+}

@@ -1,0 +1,21 @@
+/* Original source: GoT-main/src/styles/dany.css:187. Retain source context and custom properties. */
+
+
+.dany-finale-name {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(2.5rem, 8.4vw, 6.4rem);
+  letter-spacing: 0.1em;
+  text-indent: 0.1em;
+  text-transform: uppercase;
+  line-height: 1.08;
+  text-wrap: balance;
+  background: linear-gradient(110deg,
+    #7e5f2c 0%, #cfa95e 24%, #f4dfa5 40%, #fff2cf 50%, #f4dfa5 60%, #cfa95e 76%, #7e5f2c 100%);
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 44px rgba(232, 164, 77, 0.3));
+  animation: gold-shine 9s ease-in-out infinite;
+}

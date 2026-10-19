@@ -1,0 +1,7 @@
+/* Original source: GoT-main/src/styles/dany.css:57. Retain source context and custom properties. */
+
+
+.dany-vignette {
+  background: radial-gradient(118% 96% at 50% 50%,
+    transparent 50%, rgba(4, 2, 2, 0.92) 100%);
+}

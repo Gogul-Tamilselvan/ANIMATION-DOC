@@ -1,0 +1,5 @@
+/* Original source: Priya-main/app/globals.css:242. Retain source context and custom properties. */
+
+
+/* ---------- Buttons ---------- */
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:44px;padding:0 22px;border-radius:999px;font-size:11px;letter-spacing:.09em;text-transform:uppercase;white-space:nowrap;transition:background .25s,color .25s,border-color .25s,transform .3s cubic-bezier(.3,1.4,.5,1),box-shadow .3s}

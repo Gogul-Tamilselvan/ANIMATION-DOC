@@ -1,0 +1,17 @@
+/* Original source: siaara-main/css/commerce.css:1114. Retain source context and custom properties. */
+.go-back { display: inline-flex;
+  align-items: center;
+  gap: 0.7em;
+  margin: 0 0 2.8vh;
+  padding: 10px 2px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: 'Jost', sans-serif;
+  font-weight: 400;
+  font-size: clamp(10px, 1.45vh, 12px);
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: #581115;
+  transition: opacity 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.35s cubic-bezier(0.22, 1, 0.36, 1); }

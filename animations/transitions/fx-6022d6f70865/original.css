@@ -1,0 +1,5 @@
+/* Original source: radhimaa-main/assets/css/memory.css:292. Retain source context and custom properties. */
+@keyframes bloomDrift {
+  from { transform: translate3d(-.7vw, .5vh, 0) rotate(-7deg)  scale(.95); }
+  to   { transform: translate3d( .7vw, -.9vh, 0) rotate(  9deg) scale(1.04); }
+}

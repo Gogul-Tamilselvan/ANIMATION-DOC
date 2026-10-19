@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/motion.css:5. Retain source context and custom properties. */
+.js .reveal { transition:opacity .95s var(--ease),transform 1.1s var(--ease);transition-delay:var(--reveal-delay,0ms) }

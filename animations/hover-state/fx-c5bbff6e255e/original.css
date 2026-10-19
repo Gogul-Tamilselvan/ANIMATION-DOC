@@ -1,0 +1,3 @@
+/* Original source: velora-code-main/app/refresh.css:429. Retain source context and custom properties. */
+.mood-picker button:hover,
+.mood-picker button.is-active { opacity: 1; }

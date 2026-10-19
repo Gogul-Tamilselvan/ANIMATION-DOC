@@ -1,0 +1,14 @@
+/* Original source: Project1-main/src/app/globals.css:210. Retain source context and custom properties. */
+
+
+  /* The reference eyebrow measures 22.15 x its own cap height; Archivo at
+     default width gives 18.8. Widening the axis rather than tracking it out
+     keeps the letterforms intact and lands on 22.2. */
+  .eyebrow {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-stretch: 125%;
+    letter-spacing: 0;
+    text-transform: uppercase;
+    line-height: 1;
+  }

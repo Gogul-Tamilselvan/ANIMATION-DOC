@@ -1,0 +1,5 @@
+/* Original source: Minimalistic-main/src/styles/style.scss:338. Retain source context and custom properties. */
+
+	[data-anim-bounce].--bouncing {
+		animation: none;
+	}

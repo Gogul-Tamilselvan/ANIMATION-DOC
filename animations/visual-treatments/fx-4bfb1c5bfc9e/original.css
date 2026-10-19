@@ -1,0 +1,13 @@
+/* Original source: -Gireesh-Portfolio-master/components/ui/Button.module.css:28. Retain source context and custom properties. */
+.fill {
+  position: absolute;
+  left: 50%;
+  top: 100%;
+  width: 220%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--btn-fill);
+  transform: translate(-50%, 0) scale(0);
+  transition: transform 0.55s var(--ease-out-expo);
+  z-index: 0;
+}

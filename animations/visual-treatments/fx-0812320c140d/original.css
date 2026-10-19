@@ -1,0 +1,16 @@
+/* Original source: mamitha-baiju-main/src/index.css:237. Retain source context and custom properties. */
+
+
+@keyframes scroll-dot {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(7px);
+    opacity: 0;
+  }
+}

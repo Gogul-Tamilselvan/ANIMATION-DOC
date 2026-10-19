@@ -1,0 +1,5 @@
+/* Original source: cinematic-portofilo-main/src/styles/chrono.css:68. Retain source context and custom properties. */
+.chrono.is-live .chrono__title,
+.chrono.is-live .chrono__rail,
+.chrono.is-live .chrono__hint,
+.chrono.is-live .chrono__note { opacity: 1; transform: none; }

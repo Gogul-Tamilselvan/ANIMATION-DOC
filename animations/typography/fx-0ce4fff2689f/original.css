@@ -1,0 +1,14 @@
+/* Original source: GIRL-main/hero.css:301. Retain source context and custom properties. */
+
+.rail__label{
+  writing-mode:vertical-rl;
+  transform:rotate(180deg);
+  position:relative;
+  left:calc(1.2 * var(--u));   /* vertical text sits off-axis inside its box */
+  height:calc(201 * var(--u));
+  font-weight:250;
+  font-size:calc(14.84 * var(--u));
+  letter-spacing:.120em;
+  text-transform:uppercase;
+  white-space:nowrap;
+}

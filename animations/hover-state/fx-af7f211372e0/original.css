@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/styles.css:2. Retain source context and custom properties. */
+.header-inner nav>a:hover:after,.header-inner nav>button:hover:after { transform:scaleX(1);transform-origin:left }

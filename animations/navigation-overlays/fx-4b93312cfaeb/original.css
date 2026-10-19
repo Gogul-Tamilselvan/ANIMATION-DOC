@@ -1,0 +1,6 @@
+/* Original source: Minimalistic-main/src/components/layout/header/header.scss:225. Retain source context and custom properties. */
+
+
+		&:last-child {
+			transform: translateY(5px);
+		}

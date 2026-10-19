@@ -1,0 +1,4 @@
+/* Original source: siaara-main/css/contact.css:349. Retain source context and custom properties. */
+.cf-row.is-error input,
+.cf-row.is-error select,
+.cf-row.is-error textarea { border-color: #9C3B2A; }

@@ -1,0 +1,11 @@
+/* Original source: Mahira-main/css/auth.css:56. Retain source context and custom properties. */
+
+.auth-nav a {
+  position: relative;
+  font-size: clamp(11px, 0.82vw, 13px);
+  letter-spacing: 0.09em;
+  color: var(--au-walnut);
+  white-space: nowrap;
+  padding: 6px 0;
+  transition: color 0.3s var(--ease);
+}

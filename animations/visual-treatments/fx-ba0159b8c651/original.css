@@ -1,0 +1,6 @@
+/* Original source: Mahira-main/css/styles.css:62. Retain source context and custom properties. */
+
+.cin-ambient {
+  position: absolute; inset: 0;
+  background: radial-gradient(120% 90% at 50% 56%, var(--void-1) 0%, #081109 48%, var(--void-0) 100%);
+}

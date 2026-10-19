@@ -1,0 +1,7 @@
+/* Original source: siaara-main/css/section4.css:276. Retain source context and custom properties. */
+.sc-text h3 { margin: 0;
+  font-family: 'Cormorant', Georgia, serif;
+  font-weight: 500;
+  font-size: clamp(16px, 2.75vh, 26px);
+  line-height: 1.1;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1); }

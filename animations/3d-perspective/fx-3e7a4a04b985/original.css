@@ -1,0 +1,8 @@
+/* Original source: one-piece--main/css/style.css:642. Retain source context and custom properties. */
+
+.voyage__space {
+  position: absolute; inset: 0; z-index: 1;
+  perspective: 1000px;
+  transform-style: preserve-3d;
+  pointer-events: none;
+}

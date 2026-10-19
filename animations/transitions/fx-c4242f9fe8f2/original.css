@@ -1,0 +1,10 @@
+/* Original source: Software-Developer-main/styles.css:3232. Retain source context and custom properties. */
+.ft-mail { display: inline-flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  margin-top: clamp(26px, 5svh, 54px);
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  color: #f6f1ee;
+  transition: border-color 0.4s var(--ease-soft), color 0.4s var(--ease-soft); }

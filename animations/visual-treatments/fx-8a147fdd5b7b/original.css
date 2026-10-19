@@ -1,0 +1,6 @@
+/* Original source: GoT-main/src/styles/hero.css:55. Retain source context and custom properties. */
+
+@keyframes shaft-breathe-2 {
+  0%, 100% { opacity: 0.4; transform: skewX(7deg) translateX(0); }
+  50% { opacity: 0.85; transform: skewX(6deg) translateX(-1.8vw); }
+}

@@ -1,0 +1,8 @@
+/* Original source: -paradise-main/src/components/site/Billboard.module.css:211. Retain source context and custom properties. */
+.shade {
+  position: absolute;
+  inset: 0;
+  background: #000;
+  transition: opacity var(--rot) var(--ease);
+  pointer-events: none;
+}

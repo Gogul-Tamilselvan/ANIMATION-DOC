@@ -1,0 +1,16 @@
+/* Original source: GoT-main/src/styles/hero.css:59. Retain source context and custom properties. */
+
+
+/* cursor-following warmth */
+.hero-cursor-glow {
+  position: absolute;
+  left: 50%;
+  top: 58%;
+  width: min(58vw, 820px);
+  aspect-ratio: 1;
+  margin: calc(min(58vw, 820px) / -2);
+  background: radial-gradient(closest-side, rgba(232, 164, 77, 0.14), transparent 72%);
+  mix-blend-mode: screen;
+  pointer-events: none;
+  will-change: transform;
+}

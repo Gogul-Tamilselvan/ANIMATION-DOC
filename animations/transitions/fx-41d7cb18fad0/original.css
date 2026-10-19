@@ -1,0 +1,5 @@
+/* Original source: Software-Developer-main/styles.css:681. Retain source context and custom properties. */
+@keyframes eye-beam {
+  from { transform: translateX(175%); }
+  to   { transform: translateX(-175%); }
+}

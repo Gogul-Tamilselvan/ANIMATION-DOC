@@ -1,0 +1,13 @@
+/* Original source: AVENGERS-DOOMSDAY--main/components/overlays/timeline.module.css:51. Retain source context and custom properties. */
+.glow {
+  position: absolute;
+  right: -12vw;
+  bottom: -16vh;
+  width: 70vw;
+  height: 60vh;
+  z-index: 2;
+  pointer-events: none;
+  background: radial-gradient(circle at 68% 70%, rgba(0, 255, 156, 0.26), transparent 60%);
+  filter: blur(32px);
+  mix-blend-mode: screen;
+}

@@ -1,0 +1,26 @@
+{
+  "created": "2026-10-16T05:08:50.440Z",
+  "routes": [
+    {
+      "url": "/p/-Gireesh-Portfolio-master/journey-original-preview.html",
+      "errors": [],
+      "renderedElements": 86,
+      "canvases": 0,
+      "scope": "Rendered original component context with pointer/scroll smoke check only. Missing Durga assets still block original fidelity."
+    },
+    {
+      "url": "/p/durga-main/silk-original-preview.html",
+      "errors": [],
+      "renderedElements": 30,
+      "canvases": 1,
+      "scope": "Rendered original component context with pointer/scroll smoke check only. Missing Durga assets still block original fidelity."
+    },
+    {
+      "url": "/p/durga-main/opening-original-preview.html",
+      "errors": [],
+      "renderedElements": 82,
+      "canvases": 0,
+      "scope": "Rendered original component context with pointer/scroll smoke check only. Missing Durga assets still block original fidelity."
+    }
+  ]
+}

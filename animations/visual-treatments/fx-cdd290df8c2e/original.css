@@ -1,0 +1,9 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Journey/LightJourney.module.css:243. Retain source context and custom properties. */
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

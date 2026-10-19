@@ -1,0 +1,7 @@
+/* Original source: gireesh-main/styles.css:64. Retain source context and custom properties. */
+.project-visual{border-radius:8px;outline:1px solid #ffffff10;transition:transform .65s var(--ease-out),outline-color .45s;transform:perspective(1100px) rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg))}
+.project-visual{height:430px;position:relative;overflow:hidden;border-radius:9px;isolation:isolate;background:var(--surface)}
+.project-visual{height:380px}
+.project-visual{height:390px}
+.project-visual{height:410px}
+.project-visual{height:385px}

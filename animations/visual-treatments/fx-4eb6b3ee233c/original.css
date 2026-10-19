@@ -1,0 +1,16 @@
+/* Original source: one-piece--main/css/style.css:192. Retain source context and custom properties. */
+
+
+/* film burn: a hot flare that washes across the frame on big reveals */
+.burn {
+  position: absolute; inset: -25%;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0;
+  mix-blend-mode: screen;
+  background:
+    radial-gradient(30% 36% at 28% 56%, rgba(255, 64, 18, .95), rgba(255, 64, 18, 0) 72%),
+    radial-gradient(26% 32% at 50% 44%, rgba(255, 168, 64, .9), rgba(255, 168, 64, 0) 72%),
+    radial-gradient(18% 22% at 64% 58%, rgba(255, 246, 224, .95), rgba(255, 246, 224, 0) 72%),
+    radial-gradient(40% 50% at 80% 40%, rgba(177, 0, 31, .8), rgba(177, 0, 31, 0) 70%);
+}

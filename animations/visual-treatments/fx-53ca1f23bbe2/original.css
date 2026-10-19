@@ -1,0 +1,10 @@
+/* Original source: -paradise-main/src/components/site/Finale.module.css:55. Retain source context and custom properties. */
+.flash {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  background: rgb(255, 205, 150);
+  mix-blend-mode: screen;
+  opacity: var(--flash);
+  pointer-events: none;
+}

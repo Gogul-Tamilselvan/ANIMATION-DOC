@@ -1,0 +1,21 @@
+/* Original source: geetha-main/css/stage.css:479. Retain source context and custom properties. */
+.gj-display__sweep {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  /* the pass is confined to the jewellery: the display's own alpha, intersected with a soft
+     ellipse over the jewel box (so there is never a hard edge); the clip is a coarse fallback */
+  clip-path: inset(calc((var(--jy) - 0.06) * 100%) calc((1 - var(--jx) - var(--jw) - 0.06) * 100%) calc((1 - var(--jy) - var(--jh) - 0.06) * 100%) calc((var(--jx) - 0.06) * 100%));
+  -webkit-mask-image: var(--mask), radial-gradient(ellipse calc(var(--jw) * 66%) calc(var(--jh) * 66%) at calc((var(--jx) + var(--jw) / 2) * 100%) calc((var(--jy) + var(--jh) / 2) * 100%), #000 58%, rgba(0, 0, 0, 0) 100%);
+  mask-image: var(--mask), radial-gradient(ellipse calc(var(--jw) * 66%) calc(var(--jh) * 66%) at calc((var(--jx) + var(--jw) / 2) * 100%) calc((var(--jy) + var(--jh) / 2) * 100%), #000 58%, rgba(0, 0, 0, 0) 100%);
+  -webkit-mask-size: 100% 100%, 100% 100%;
+  mask-size: 100% 100%, 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+}
+.gj-display__sweep { display: none; }

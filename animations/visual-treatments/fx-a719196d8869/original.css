@@ -1,0 +1,8 @@
+/* Original source: GIRL-main/looks.css:454. Retain source context and custom properties. */
+
+.lkp__img::after{
+  content:"";
+  position:absolute; inset:0;
+  background:linear-gradient(200deg, rgba(190,8,18,.75) 0%, rgba(90,3,9,.4) 45%, rgba(10,0,1,.6) 100%);
+  mix-blend-mode:screen;
+}

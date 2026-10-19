@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/live.css:578. Retain source context and custom properties. */
+@keyframes letterHop { 30% { translate: 0 -.24em; rotate: -8deg } 62% { translate: 0 .03em; rotate: 3deg } 100% { translate: 0 0; rotate: 0deg } }

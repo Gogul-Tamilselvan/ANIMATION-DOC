@@ -1,0 +1,3 @@
+/* Original source: hidden-main/platform.css:36. Retain source context and custom properties. */
+
+.pf-field input:focus,.pf-input input:focus,.pf-input textarea:focus,.pf-review-form textarea:focus,.pf-composer textarea:focus{outline:none;border-color:var(--ruby)}

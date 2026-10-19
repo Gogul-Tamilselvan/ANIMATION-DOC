@@ -1,0 +1,5 @@
+/* Original source: -Gireesh-Portfolio-master/components/layout/Nav.module.css:115. Retain source context and custom properties. */
+.links a:hover .roll span,
+.links a:focus-visible .roll span {
+  transform: translateY(-100%);
+}

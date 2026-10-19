@@ -1,0 +1,12 @@
+/* Original source: geetha-main/css/reviews.css:195. Retain source context and custom properties. */
+.gjrv__card--featured:hover { transform: translateY(-8px); }
+.gjrv__card--featured {
+  width: clamp(320px, 27vw, 430px);
+  height: 100%;
+  padding: clamp(32px, 3vw, 48px) clamp(30px, 2.6vw, 42px) clamp(26px, 2.2vw, 34px);
+  justify-content: center;
+  background: linear-gradient(165deg, rgba(255, 253, 248, 0.97), rgba(250, 242, 226, 0.92));
+  border-color: rgba(212, 175, 55, 0.4);
+  box-shadow: 0 30px 60px rgba(90, 65, 20, 0.14), 0 4px 14px rgba(90, 65, 20, 0.08);
+}
+.gjrv__card--featured { width: 84vw; max-width: 380px; }

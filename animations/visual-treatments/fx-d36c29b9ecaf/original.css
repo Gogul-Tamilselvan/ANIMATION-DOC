@@ -1,0 +1,12 @@
+/* Original source: Aivinci-main/src/components/layout/Header.module.css:313. Retain source context and custom properties. */
+.searchPanel {
+  position: relative;
+  width: min(680px, 100%);
+  background: var(--white);
+  color: var(--ink);
+  border-radius: 18px;
+  box-shadow: 0 40px 80px -30px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+  transform: translateY(-8px);
+  transition: transform 0.4s var(--ease-out);
+}

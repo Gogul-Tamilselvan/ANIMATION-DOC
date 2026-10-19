@@ -1,0 +1,4 @@
+/* Original source: GIRL-main/looks.css:328. Retain source context and custom properties. */
+
+/* the four grades of the one look */
+.look.g-noir      img{ filter:grayscale(1) contrast(1.1) brightness(1.14); }

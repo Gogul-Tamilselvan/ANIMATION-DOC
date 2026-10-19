@@ -1,0 +1,5 @@
+/* Original source: cinematic-portofilo-main/src/styles/chrono.css:229. Retain source context and custom properties. */
+.yr.is-active .yr__frame {
+  border-color: rgba(255, 92, 44, .95);
+  background: linear-gradient(160deg, rgba(48, 26, 18, .95), rgba(18, 10, 8, .97));
+}

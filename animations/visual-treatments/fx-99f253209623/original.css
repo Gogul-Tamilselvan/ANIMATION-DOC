@@ -1,0 +1,10 @@
+/* Original source: GIRL-main/behind.css:316. Retain source context and custom properties. */
+
+/* the red dash slides continuously with scroll progress */
+.behind__prog i{
+  position:absolute;
+  left:0; bottom:calc(-9 * var(--bu));
+  width:calc(24 * var(--bu)); height:1px;
+  background:var(--red);
+  transform:translateX(calc(var(--p,0) * 64.5 * var(--bu)));
+}

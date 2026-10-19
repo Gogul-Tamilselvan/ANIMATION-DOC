@@ -1,0 +1,3 @@
+/* Original source: Priya-main/app/globals.css:69. Retain source context and custom properties. */
+
+.detail-scroll{position:absolute;left:50%;top:64vh;transform:translateX(-50%);opacity:.55;animation:arrow-in 1s .7s both}

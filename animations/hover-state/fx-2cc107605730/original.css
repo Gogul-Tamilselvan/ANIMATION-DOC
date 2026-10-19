@@ -1,0 +1,5 @@
+/* Original source: -paradise-main/src/styles/site.css:32. Retain source context and custom properties. */
+.js [data-reveal="copy"]:not([data-in]) {
+  opacity: 0;
+  transform: translate3d(0, var(--dist-copy), 0);
+}

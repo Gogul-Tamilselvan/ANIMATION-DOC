@@ -1,0 +1,2 @@
+/* Original source: durga-main/app/devotion.css:68. Retain source context and custom properties. */
+@keyframes ring-flicker{from{transform:scale(.85,.8) rotate(-4deg)}to{transform:scale(1.05,1.15) rotate(4deg)}}

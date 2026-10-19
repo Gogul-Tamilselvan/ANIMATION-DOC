@@ -1,0 +1,6 @@
+/* Original source: HABU--main/app/globals.css:199. Retain source context and custom properties. */
+
+  .nav-link:hover::after,
+  .nav-link:focus-visible::after {
+    transform: scaleX(1);
+  }

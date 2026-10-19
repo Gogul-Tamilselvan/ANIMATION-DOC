@@ -1,0 +1,4 @@
+/* Original source: geetha-main/css/weight-scheme.css:122. Retain source context and custom properties. */
+.gjws__card:hover img, .gjws__card:focus-within img {
+  filter: drop-shadow(0 30px 34px rgba(90, 65, 20, 0.3)) drop-shadow(0 58px 54px rgba(60, 40, 10, 0.22));
+}

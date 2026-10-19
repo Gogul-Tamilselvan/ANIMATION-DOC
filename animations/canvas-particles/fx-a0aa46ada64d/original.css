@@ -1,0 +1,11 @@
+/* Original source: -paradise-main/src/components/Hero.module.css:173. Retain source context and custom properties. */
+@keyframes grain {
+  0% { transform: translate3d(0, 0, 0); }
+  12% { transform: translate3d(-7%, 4%, 0); }
+  25% { transform: translate3d(5%, -9%, 0); }
+  37% { transform: translate3d(-11%, 2%, 0); }
+  50% { transform: translate3d(9%, 7%, 0); }
+  62% { transform: translate3d(-4%, -6%, 0); }
+  75% { transform: translate3d(12%, -3%, 0); }
+  87% { transform: translate3d(-2%, 10%, 0); }
+}

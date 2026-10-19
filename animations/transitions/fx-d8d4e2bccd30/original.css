@@ -1,0 +1,10 @@
+/* Original source: radhimaa-main/assets/css/hero.css:875. Retain source context and custom properties. */
+.hdr__nav a { font-size: clamp(10px, .5vw + 6px, 13px);
+  font-weight: 300;
+  letter-spacing: .24em;
+  text-indent: .24em;
+  text-transform: uppercase;
+  color: var(--ui);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 450ms ease; }

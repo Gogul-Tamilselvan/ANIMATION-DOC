@@ -1,0 +1,8 @@
+/* Original source: Mahira-main/css/shop.css:357. Retain source context and custom properties. */
+
+.p-size {
+  min-width: 50px; min-height: 42px; padding: 0 13px; cursor: pointer;
+  background: rgba(255, 253, 248, 0.7); border: 1px solid var(--s-line); border-radius: 2px;
+  font-size: 12.5px; letter-spacing: 0.06em; color: var(--s-walnut);
+  transition: border-color 0.3s var(--ease), background 0.3s var(--ease), color 0.3s var(--ease);
+}

@@ -1,0 +1,2 @@
+/* Original source: hidden-main/styles.css:10. Retain source context and custom properties. */
+.destination-photo img{height:115%;object-position:center 55%;transform:translateY(calc(var(--parallax,0)*-8%))}

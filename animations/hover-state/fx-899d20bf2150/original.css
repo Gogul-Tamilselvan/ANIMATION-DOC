@@ -1,0 +1,3 @@
+/* Original source: siaara-main/css/section3.css:292. Retain source context and custom properties. */
+.or-card.is-hot .or-explore .or-circle svg,
+.or-card.is-active .or-explore .or-circle svg { transform: translateX(2px); }

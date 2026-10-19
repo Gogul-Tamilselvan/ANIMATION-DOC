@@ -1,0 +1,9 @@
+/* Original source: geetha-main/css/bangles.css:183. Retain source context and custom properties. */
+.gjbn__bangle > div {
+  transition: transform 0.15s linear, opacity 0.15s linear;
+  will-change: transform, opacity;
+}
+.gjbn__bangle > div {
+  opacity: min(1, calc(var(--w) * 1.8));
+}
+.gjbn__bangle > div { scale: 1; transition: scale 0.6s cubic-bezier(0.22, 1, 0.36, 1); }

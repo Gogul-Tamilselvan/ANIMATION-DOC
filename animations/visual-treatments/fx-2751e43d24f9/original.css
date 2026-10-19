@@ -1,0 +1,23 @@
+/* Original source: -paradise-main/src/components/site/CubeHero.module.css:68. Retain source context and custom properties. */
+.word {
+  display: block;
+  font-size: clamp(72px, 8.6vw, 168px);
+  letter-spacing: 0.005em;
+  transform: scaleY(1.16);
+  transform-origin: 50% 0;
+  margin-bottom: 0.15em;
+  background: linear-gradient(180deg, #f3eee6 0%, #e9e2d6 58%, #c9302b 82%, #9c1614 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-mask-image: url("/media/logo-wear.png");
+  mask-image: url("/media/logo-wear.png");
+  -webkit-mask-size: 3.6em;
+  mask-size: 3.6em;
+}
+.word {
+    font-size: clamp(60px, 10vw, 118px);
+  }
+.word {
+    font-size: clamp(64px, 22vw, 108px);
+  }

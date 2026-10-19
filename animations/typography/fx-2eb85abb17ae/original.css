@@ -1,0 +1,3 @@
+/* Original source: hidden-main/story.css:154. Retain source context and custom properties. */
+
+.dusk-list{position:absolute;right:clamp(24px,8vw,140px);top:16vh;margin:0;padding:0 0 0 22px;list-style:none;border-left:1px solid #f7f2e8aa;color:var(--cream);font-family:var(--display);font-stretch:62.5%;font-weight:300;text-transform:uppercase;font-size:clamp(30px,3vw,50px);line-height:1.08;z-index:1}

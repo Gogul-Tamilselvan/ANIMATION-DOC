@@ -1,0 +1,3 @@
+/* Original source: hidden-main/platform.css:365. Retain source context and custom properties. */
+
+  .pf-filters{position:fixed;inset:0 0 0 auto;width:min(360px,92vw);top:0;max-height:none;border-radius:0;z-index:90;transform:translateX(105%);transition:transform .45s var(--ease-out);box-shadow:var(--shadow)}

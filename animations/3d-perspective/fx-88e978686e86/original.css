@@ -1,0 +1,4 @@
+/* Original source: Aivinci-main/src/sections/ProductSystem.module.css:297. Retain source context and custom properties. */
+.card.selected .contact {
+  transform: translateZ(-1px) translateY(10px) scale(1.04);
+}

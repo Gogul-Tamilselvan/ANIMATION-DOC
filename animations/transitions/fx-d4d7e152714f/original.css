@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/live.css:25. Retain source context and custom properties. */
+@keyframes megaIn { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }

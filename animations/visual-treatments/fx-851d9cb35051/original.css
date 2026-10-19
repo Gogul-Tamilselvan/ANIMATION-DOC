@@ -1,0 +1,13 @@
+/* Original source: Aivinci-main/src/sections/Contact.module.css:213. Retain source context and custom properties. */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15cqw;
+  padding: 0.35cqw 0 0.25cqw;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.28);
+  transition: border-color 0.3s ease;
+}
+.field {
+    padding: 10px 0 8px;
+    gap: 4px;
+  }

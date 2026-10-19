@@ -1,0 +1,5 @@
+/* Original source: GIRL-main/story.css:217. Retain source context and custom properties. */
+
+.sfp.is-live:hover .sfp__frame{
+  transform:translateZ(calc(12 * var(--su))) scale(1.015);
+}

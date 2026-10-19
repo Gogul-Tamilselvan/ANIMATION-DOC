@@ -1,0 +1,15 @@
+/* Original source: geetha-main/css/about.css:469. Retain source context and custom properties. */
+.gj-about__cta a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7vw;
+  color: #9a7b34;
+  text-decoration: none;
+  font-size: clamp(10px, 0.82vw, 13.5px);
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-indent: 0.1em;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+.gj-about__cta a { font-size: 11px; gap: 8px; }

@@ -1,0 +1,4 @@
+/* Original source: Mahira-main/css/shop.css:69. Retain source context and custom properties. */
+
+.sh-nav > *:hover .sh-dd,
+.sh-nav > *:focus-within .sh-dd { opacity: 1; visibility: visible; pointer-events: auto; transform: translate(-50%, 0); }

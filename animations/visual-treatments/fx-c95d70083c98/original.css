@@ -1,0 +1,14 @@
+/* Original source: Aivinci-main/src/sections/Footer.module.css:95. Retain source context and custom properties. */
+.socialLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 2px 0;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: clamp(15px, 1.1cqw, 17px);
+  font-weight: 500;
+  transition: color 0.25s ease;
+}
+.socialLink:hover {
+  color: var(--white);
+}

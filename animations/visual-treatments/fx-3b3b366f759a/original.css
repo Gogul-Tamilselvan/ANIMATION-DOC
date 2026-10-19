@@ -1,0 +1,6 @@
+/* Original source: geetha-main/css/rings.css:716. Retain source context and custom properties. */
+.gjr__view--silver.is-past .gjs__ring.is-past .gjs__turn {
+  animation: gjs-turn 7s ease-in-out infinite alternate;
+  transform-origin: 50% 86%;
+}
+.gjr__view--silver.is-past .gjs__ring.is-past .gjs__turn { animation: none; }

@@ -1,0 +1,15 @@
+# Local dependencies and machine-specific state
+node_modules/
+.git/
+.env
+.env.*
+!.env.example
+!.env.sample
+.npmrc
+*.pem
+*.p12
+id_rsa
+id_ed25519
+.DS_Store
+Thumbs.db
+*.log

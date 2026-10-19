@@ -1,0 +1,12 @@
+/* Original source: Mahira-main/css/styles.css:890. Retain source context and custom properties. */
+
+
+.hero-indicators {
+  position: absolute;
+  left: 3.6vw; bottom: 5.8vh;
+  z-index: 5;
+  display: flex; align-items: center;
+  gap: clamp(16px, 1.6vw, 30px);
+  opacity: 0;
+  transition: opacity 1s var(--ease) 0.35s;
+}

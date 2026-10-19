@@ -1,0 +1,14 @@
+/* Original source: GIRL-main/story.css:48. Retain source context and custom properties. */
+
+
+/* ---------------------------------------------------------------------------
+   ROOM
+   --------------------------------------------------------------------------*/
+.story__wall{
+  position:absolute;
+  left:-8%; top:-8%; width:116%; height:116%;
+  background:radial-gradient(50% 52% at 44% 46%, #0a090a 0%, #050405 48%, #000 80%);
+  z-index:0;
+  opacity:0;
+  transition:opacity .6s ease;
+}

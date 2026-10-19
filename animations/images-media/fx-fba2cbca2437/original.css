@@ -1,0 +1,4 @@
+/* Original source: Ghost-Rider--main/styles/main.css:1315. Retain source context and custom properties. */
+.vc-col.is-live .ff-media.is-placeholder::after {
+  animation: bec-breathe 4.5s ease-in-out infinite;
+}

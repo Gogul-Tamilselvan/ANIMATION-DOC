@@ -1,0 +1,16 @@
+/* Original source: GIRL-main/story.css:378. Retain source context and custom properties. */
+
+.story__ptix{
+  display:inline-flex; align-items:center; gap:calc(12 * var(--su));
+  margin-top:calc(26 * var(--su));
+  padding-bottom:calc(8 * var(--su));
+  border-bottom:1px solid rgba(255,255,255,.6);
+  font-stretch:100%;
+  font-weight:440;
+  font-size:calc(15.5 * var(--su));
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:#fff;
+  text-decoration:none;
+  transition:border-color .35s ease;
+}

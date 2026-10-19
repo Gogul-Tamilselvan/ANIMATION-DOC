@@ -1,0 +1,5 @@
+/* Original source: hidden-main/experience.css:102. Retain source context and custom properties. */
+
+
+/* Following ring for mouse users */
+.cursor-ring{position:fixed;left:0;top:0;z-index:250;width:0;height:0;pointer-events:none;opacity:0;transition:opacity .3s}

@@ -1,0 +1,20 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Intro/TunnelIntro.module.css:45. Retain source context and custom properties. */
+.hint {
+  position: absolute;
+  left: 50%;
+  bottom: 86px;
+  transform: translateX(-50%);
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  animation: hintPulse 2.6s ease-in-out infinite;
+  pointer-events: none;
+}
+.hint {
+    bottom: 76px;
+  }
+.hint {
+    animation: none;
+  }

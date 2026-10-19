@@ -1,0 +1,18 @@
+/* Original source: siaara-main/css/section2.css:154. Retain source context and custom properties. */
+.na-cta { display: inline-flex;
+  align-items: center;
+  gap: 1.2em;
+  margin-top: 3.8vh;
+  padding: 1.75vh 1.7em;
+  border-radius: 3px;
+  background: #581115;
+  color: #F2E4CA;
+  text-decoration: none;
+  font-family: 'Jost', sans-serif;
+  font-weight: 300;
+  font-size: clamp(9px, 1.4vh, 13px);
+  letter-spacing: 0.27em;
+  text-transform: uppercase;
+  transition: background 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.5s cubic-bezier(0.22, 1, 0.36, 1); }

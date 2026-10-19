@@ -1,0 +1,6 @@
+/* Original source: Mahira-main/css/styles.css:1639. Retain source context and custom properties. */
+
+.b-badge span {
+  font-size: clamp(7px, 0.62cqw, 11px); letter-spacing: 0.2em; text-indent: 0.2em;
+  text-transform: uppercase; text-align: center; line-height: 1.5; color: #3a3428;
+}

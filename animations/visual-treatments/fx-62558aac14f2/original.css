@@ -1,0 +1,3 @@
+/* Original source: Mahira-main/css/auth.css:375. Retain source context and custom properties. */
+
+.au-cta:focus-visible { outline: 2px solid var(--au-gold); outline-offset: 3px; }

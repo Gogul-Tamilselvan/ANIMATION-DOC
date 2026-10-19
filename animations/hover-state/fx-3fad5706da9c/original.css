@@ -1,0 +1,5 @@
+/* Original source: cinematic-portofilo-main/src/styles/universe.css:44. Retain source context and custom properties. */
+.universe.is-on #uniFilm {
+  opacity: 1;
+  transform: scale(1);
+}

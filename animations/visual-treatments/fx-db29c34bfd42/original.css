@@ -1,0 +1,2 @@
+/* Original source: geetha-main/css/intro.css:155. Retain source context and custom properties. */
+.gji.play .gji__sweep::before { animation: gji-sweep 0.55s cubic-bezier(0.4, 0, 0.4, 1) 0.72s both; }

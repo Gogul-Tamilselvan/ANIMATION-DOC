@@ -1,0 +1,2 @@
+/* Original source: thenga-main/app/globals.css:7. Retain source context and custom properties. */
+.product-card { background:var(--cream);color:var(--ink);flex:0 0 calc((100vw - 8vw - 36px)/3);min-width:285px;border:0;text-align:left;padding:17px 18px 21px;scroll-snap-align:center;transition:background .5s;border-radius:5px;overflow:hidden }

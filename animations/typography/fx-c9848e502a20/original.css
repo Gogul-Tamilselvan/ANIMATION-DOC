@@ -1,0 +1,14 @@
+/* Original source: Mahira-main/css/styles.css:820. Retain source context and custom properties. */
+
+.btn {
+  position: relative;
+  display: inline-flex; align-items: center; justify-content: center;
+  height: clamp(44px, 3vw, 56px);
+  padding: 0 clamp(20px, 1.9vw, 38px);
+  font-size: clamp(10px, 0.75vw, 13.5px);
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  overflow: hidden;
+  white-space: nowrap;
+}

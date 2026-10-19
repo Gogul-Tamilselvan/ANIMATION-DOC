@@ -1,0 +1,15 @@
+/* Original source: GIRL-main/folio.css:76. Retain source context and custom properties. */
+
+
+/* ---------------------------------------------------------------------------
+   SCENE + STAGE
+   --------------------------------------------------------------------------*/
+.folio__scene{
+  position:absolute; inset:0;
+  perspective:var(--persp);
+  /* the ellipse axis projects at 37.2% of the frame, not the middle — this is
+     the reference's off-centre camera                                       */
+  perspective-origin:var(--cam-x,37.2%) var(--cam-y,50%);
+  z-index:2;
+  opacity:var(--enter,0);
+}

@@ -1,0 +1,5 @@
+/* Original source: AVENGERS-DOOMSDAY--main/components/overlays/cinematic.module.css:71. Retain source context and custom properties. */
+@keyframes sheen {
+  0% { background-position: 120% 0; }
+  100% { background-position: -120% 0; }
+}

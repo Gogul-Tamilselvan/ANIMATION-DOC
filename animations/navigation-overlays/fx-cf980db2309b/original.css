@@ -1,0 +1,2 @@
+/* Original source: cinematic-portofilo-main/src/styles/app.css:427. Retain source context and custom properties. */
+.menu a.is-active, .menu a:hover { filter: saturate(1.5) contrast(1.2) brightness(1.4); }

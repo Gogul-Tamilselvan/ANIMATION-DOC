@@ -1,0 +1,4 @@
+/* Original source: Mahira-main/css/auth.css:332. Retain source context and custom properties. */
+
+.au-box svg { width: 11px; height: 9px; fill: none; stroke: var(--au-ivory-hi); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+  opacity: 0; transform: scale(0.6); transition: opacity 0.25s var(--ease), transform 0.25s var(--ease); }

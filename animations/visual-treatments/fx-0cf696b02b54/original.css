@@ -1,0 +1,5 @@
+/* Original source: Ghost-Rider--main/styles/main.css:333. Retain source context and custom properties. */
+@keyframes cue-drop {
+  0%   { top: -40%; }
+  70%, 100% { top: 110%; }
+}

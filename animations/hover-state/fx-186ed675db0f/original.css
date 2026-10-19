@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/men-rings.css:104. Retain source context and custom properties. */
+.gjmr__group.is-out {
+  opacity: 0;
+  pointer-events: none;
+}

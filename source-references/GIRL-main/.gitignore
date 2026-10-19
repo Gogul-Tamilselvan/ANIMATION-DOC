@@ -1,0 +1,6 @@
+# OS / editor noise only. Everything else in this project is intentional
+# and is committed - see ENIGMA.md for what each folder is.
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp

@@ -1,0 +1,10 @@
+/* Original source: one-piece--main/css/style.css:308. Retain source context and custom properties. */
+
+.marquee__row--a {
+  font-family: var(--cond);
+  font-weight: 900;
+  font-size: 13vw;
+  line-height: .9;
+  text-transform: uppercase;
+  color: var(--red);
+}

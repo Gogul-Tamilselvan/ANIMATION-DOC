@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/bangles.css:872. Retain source context and custom properties. */
+@keyframes gjbn-pop {
+  0% { transform: translateY(26px) scale(0.88); }
+  100% { transform: none; }
+}

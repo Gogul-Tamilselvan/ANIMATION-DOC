@@ -1,0 +1,11 @@
+/* Original source: geetha-main/css/stage.css:114. Retain source context and custom properties. */
+.gj-light--bloom::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 30% 34% at 50% 44%, rgba(255, 244, 214, 0.55), rgba(255, 244, 214, 0) 70%),
+    radial-gradient(ellipse 42% 12% at 50% 78%, rgba(255, 236, 196, 0.5), rgba(255, 236, 196, 0) 70%);
+  animation: gj-breathe 9s ease-in-out infinite;
+}
+.gj-light--bloom::before { animation: none; }

@@ -1,0 +1,3 @@
+/* Original source: hidden-main/experience.css:16. Retain source context and custom properties. */
+
+.intro-copy{position:absolute;left:0;right:0;bottom:calc(50% + 8 * var(--arch-unit, 1vh) + 3.5vh);padding:0 24px;text-align:center;transition:opacity .45s,translate .7s var(--ease-out)}

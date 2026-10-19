@@ -1,0 +1,10 @@
+/* Original source: -paradise-main/src/components/LoadingState.module.css:40. Retain source context and custom properties. */
+.word span {
+  display: inline-block;
+  transition: opacity 0.9s var(--ease-cine), filter 0.9s var(--ease-cine), transform 1.6s var(--ease-cine);
+}
+.word span {
+  opacity: 0;
+  filter: blur(10px);
+  transform: scale(1.18);
+}

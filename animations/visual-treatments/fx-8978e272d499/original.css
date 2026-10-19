@@ -1,0 +1,17 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Connect/Connect.module.css:166. Retain source context and custom properties. */
+.social::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 100%;
+  width: 240%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--ink);
+  transform: translate(-50%, 0) scale(0);
+  transition: transform 0.5s cubic-bezier(0.33, 1, 0.68, 1);
+  z-index: -1;
+}
+.social:hover::before {
+  transform: translate(-50%, -50%) scale(1);
+}

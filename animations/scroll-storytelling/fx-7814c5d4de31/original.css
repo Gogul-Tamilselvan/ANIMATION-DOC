@@ -1,0 +1,5 @@
+/* Original source: Mahira-main/css/shop.css:735. Retain source context and custom properties. */
+
+  .p-acts { position: sticky; bottom: 0; z-index: 20;
+    margin: 22px calc(var(--s-pad) * -1) 0; padding: 12px var(--s-pad) calc(12px + env(safe-area-inset-bottom));
+    background: linear-gradient(180deg, rgba(243,235,221,0) 0%, var(--s-ivory) 26%); }

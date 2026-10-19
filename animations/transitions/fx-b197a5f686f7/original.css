@@ -1,0 +1,11 @@
+/* Original source: Software-Developer-main/styles.css:3300. Retain source context and custom properties. */
+.ft-col a::after { content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -3px;
+  height: 1px;
+  background: #d3382b;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  transition: transform 0.4s var(--ease-cine); }

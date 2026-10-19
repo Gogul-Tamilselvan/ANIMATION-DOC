@@ -1,0 +1,7 @@
+/* Original source: -paradise-main/src/styles/site.css:69. Retain source context and custom properties. */
+[data-reveal],
+  [data-reveal] img {
+    transition: opacity 0.3s linear !important;
+    transform: none !important;
+    clip-path: none !important;
+  }

@@ -1,0 +1,5 @@
+/* Original source: gireesh-main/styles.css:220. Retain source context and custom properties. */
+.reactive-control:hover .icon{transform:none}
+.reactive-control .icon{transition:transform .5s var(--ease-out)}
+.reactive-control:hover .icon{transform:translate(3px,-3px)}
+.reactive-control:active .icon{transform:translate(5px,-5px)}

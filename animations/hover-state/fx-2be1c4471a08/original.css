@@ -1,0 +1,3 @@
+/* Original source: geetha-main/css/store.css:341. Retain source context and custom properties. */
+.gjv__dirbtn:hover span { transform: translateX(5px); }
+.gjv__dirbtn span { font-size: 1.3em; transition: transform 0.35s ease; }

@@ -1,0 +1,18 @@
+/* Original source: geetha-main/css/bangles.css:709. Retain source context and custom properties. */
+.gjbn__copy {
+    left: 16px;
+    top: 5svh;
+    width: auto;
+    max-width: 230px;
+    padding: 10px 14px;
+    background: linear-gradient(155deg, rgba(255, 252, 244, 0.82), rgba(255, 252, 244, 0.32) 70%);
+    border-radius: 10px;
+    backdrop-filter: blur(2px);
+  }
+.gjbn__copy {
+  position: absolute;
+  left: clamp(20px, 6.5vw, 100px);
+  top: 9svh;
+  width: clamp(230px, 19vw, 330px);
+  z-index: 3;
+}

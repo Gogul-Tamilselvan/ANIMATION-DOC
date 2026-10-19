@@ -1,0 +1,4 @@
+/* Original source: Aivinci-main/src/sections/Work.module.css:183. Retain source context and custom properties. */
+.section[data-revealed] .tile:hover .tileBody {
+    transform: translate3d(0, -6px, 24px);
+  }

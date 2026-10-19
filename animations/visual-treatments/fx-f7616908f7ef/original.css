@@ -1,0 +1,4 @@
+/* Original source: Mahira-main/css/shop.css:570. Retain source context and custom properties. */
+
+.pay-r { width: 20px; height: 20px; flex: 0 0 auto; border-radius: 50%; border: 1px solid var(--s-line);
+  display: inline-flex; align-items: center; justify-content: center; transition: border-color 0.3s var(--ease); }

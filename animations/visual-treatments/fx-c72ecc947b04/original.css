@@ -1,0 +1,11 @@
+/* Original source: Aivinci-main/src/sections/Hero.module.css:75. Retain source context and custom properties. */
+.rim {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  mix-blend-mode: screen;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}

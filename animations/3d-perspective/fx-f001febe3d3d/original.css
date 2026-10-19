@@ -1,0 +1,7 @@
+/* Original source: GIRL-main/looks.css:316. Retain source context and custom properties. */
+
+.look.is-gone{
+  opacity:0;
+  transform:perspective(1000px) translateX(46%) rotateY(-14deg) scale(.9);
+  filter:brightness(.4);
+}

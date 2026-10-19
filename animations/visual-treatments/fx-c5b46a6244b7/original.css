@@ -1,0 +1,2 @@
+/* Original source: durga-main/app/live.css:47. Retain source context and custom properties. */
+.intro-dancer img{transform-origin:50% 100%;animation:dancer-sway 3.4s ease-in-out infinite alternate;filter:drop-shadow(0 18px 26px #3a1d0a45)}

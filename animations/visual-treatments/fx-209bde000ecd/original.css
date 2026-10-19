@@ -1,0 +1,11 @@
+/* Original source: GIRL-main/looks.css:224. Retain source context and custom properties. */
+
+.lkn__dot{
+  position:absolute;
+  left:calc(50% - 4.5 * var(--ku)); top:calc(50% - 4.5 * var(--ku));
+  width:calc(9 * var(--ku)); height:calc(9 * var(--ku));
+  border-radius:50%;
+  background:#e8e6e6;
+  transition:background .4s ease, box-shadow .4s ease, transform .4s ease,
+             opacity .3s ease;
+}

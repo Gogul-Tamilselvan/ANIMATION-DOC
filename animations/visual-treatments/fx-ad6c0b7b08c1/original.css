@@ -1,0 +1,9 @@
+/* Original source: Minimalistic-main/src/components/effects/preloader/preloader.scss:28. Retain source context and custom properties. */
+
+/* Progress bar line */
+.anim-preloader__line span {
+	display: inline-block;
+	transition: width 0.2s ease;
+	height: 0.8rem;
+	background-color: #7a956b;
+}

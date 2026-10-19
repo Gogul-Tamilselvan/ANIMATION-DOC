@@ -1,0 +1,5 @@
+/** .au cta visual treatment — fx-626f9c54e129
+ * Preserves original context. Isolated extraction is not certified. */
+import {mountOriginalScene} from '../../../components/original-scene.mjs';
+export const config={"id":"fx-626f9c54e129","project":"Mahira-main","url":"/p/Mahira-main/login.html","selector":".au-cta","trigger":"Mount, timeline, or component state"};
+export default function mount(container,options={}){return mountOriginalScene(container,{...config,...options});}

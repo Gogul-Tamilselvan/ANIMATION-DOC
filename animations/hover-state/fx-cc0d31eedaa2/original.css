@@ -1,0 +1,7 @@
+/* Original source: cinematic-portofilo-main/src/styles/finale.css:189. Retain source context and custom properties. */
+.fin__bar a:hover,
+.fin__bar a:focus-visible {
+  color: #f4ecdd;
+  text-shadow: 0 0 14px rgba(220, 60, 40, 0.55);
+  outline: none;
+}

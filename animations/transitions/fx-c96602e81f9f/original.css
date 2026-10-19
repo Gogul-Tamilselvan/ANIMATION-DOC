@@ -1,0 +1,16 @@
+/* Original source: siaara-main/css/section3.css:221. Retain source context and custom properties. */
+.or-explore { position: absolute;
+  left: 8%;
+  bottom: 2.6vh;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 1em;
+  text-decoration: none;
+  font-family: 'Jost', sans-serif;
+  font-weight: 300;
+  font-size: clamp(9px, 1.32vh, 12px);
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  opacity: 0.92;
+  transition: opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1); }

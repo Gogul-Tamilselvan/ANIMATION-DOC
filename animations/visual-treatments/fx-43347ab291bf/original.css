@@ -1,0 +1,9 @@
+/* Original source: geetha-main/css/mens.css:80. Retain source context and custom properties. */
+.gjm__hang {
+  position: relative;
+  display: block;
+  transform-origin: 50% 0;
+  animation: gjm-sway var(--swayd, 7.5s) ease-in-out var(--swayo, 0s) infinite alternate;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}

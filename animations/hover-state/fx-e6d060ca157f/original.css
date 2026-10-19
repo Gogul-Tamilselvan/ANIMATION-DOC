@@ -1,0 +1,5 @@
+/* Original source: Aivinci-main/src/components/layout/Header.module.css:375. Retain source context and custom properties. */
+.result:hover,
+.result:focus-visible {
+  background: var(--paper-2);
+}

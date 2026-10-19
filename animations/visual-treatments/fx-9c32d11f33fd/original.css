@@ -1,0 +1,19 @@
+/* Original source: geetha-main/css/reviews.css:137. Retain source context and custom properties. */
+.gjrv__canvas {
+  position: relative;
+  z-index: 1;
+  flex: 1 1 auto;
+  height: 72%;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 5%, #000 94%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0, #000 5%, #000 94%, transparent 100%);
+}
+.gjrv__canvas {
+    height: auto;
+    overflow-x: auto;
+    overflow-y: visible;
+    scroll-snap-type: x proximity;
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 3%, #000 97%, transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0, #000 3%, #000 97%, transparent 100%);
+    scrollbar-width: none;
+  }

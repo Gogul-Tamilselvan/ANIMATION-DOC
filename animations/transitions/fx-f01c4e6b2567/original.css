@@ -1,0 +1,2 @@
+/* Original source: thenga-main/app/globals.css:7. Retain source context and custom properties. */
+.carousel-controls button { background:none;border:1px solid #839d72;border-radius:50%;width:43px;height:43px;display:grid;place-items:center;transition:background .25s }

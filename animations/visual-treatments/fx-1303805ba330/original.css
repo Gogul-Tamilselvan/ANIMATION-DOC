@@ -1,0 +1,6 @@
+/* Original source: GoT-main/src/styles/stage.css:188. Retain source context and custom properties. */
+
+@keyframes cue-breathe {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 1; }
+}

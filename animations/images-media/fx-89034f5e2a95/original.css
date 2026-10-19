@@ -1,0 +1,14 @@
+/* Original source: geetha-main/css/store.css:211. Retain source context and custom properties. */
+.gjv__card--photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  filter: drop-shadow(0 20px 22px rgba(95, 66, 20, 0.26)) drop-shadow(0 56px 50px rgba(60, 40, 10, 0.22));
+  transform-style: preserve-3d;
+  transform-origin: 50% 60%;
+  animation: gjvStoreFloat 6.5s ease-in-out infinite;
+  transition: transform 0.6s ease;
+}
+.gjv__card--photo img { animation: none !important; }

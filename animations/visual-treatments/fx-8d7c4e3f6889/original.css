@@ -1,0 +1,9 @@
+/* Original source: GoT-main/src/styles/stage.css:98. Retain source context and custom properties. */
+
+
+/* 5 · vignette + film grain give every frame its finish */
+#vignette {
+  background: radial-gradient(118% 96% at 50% 50%,
+    transparent 50%, rgba(2, 2, 4, 0.92) 100%);
+  opacity: var(--vig);
+}

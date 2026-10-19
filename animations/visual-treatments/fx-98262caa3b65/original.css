@@ -1,0 +1,15 @@
+/* Original source: -paradise-main/src/components/WalkSection.module.css:30. Retain source context and custom properties. */
+.glow {
+  position: absolute;
+  left: 50%;
+  top: 44%;
+  width: min(160vw, 200vh);
+  height: min(160vw, 200vh);
+  translate: -50% -50%;
+  background:
+    radial-gradient(closest-side, rgba(170, 32, 16, 0.7), rgba(100, 16, 8, 0.32) 42%, transparent 72%),
+    radial-gradient(closest-side at 50% 62%, rgba(240, 130, 60, 0.2), transparent 55%);
+  opacity: var(--red);
+  transform: translate3d(calc(var(--mx) * 5vw), 0, 0) scale(calc(0.75 + var(--red) * 0.25));
+  pointer-events: none;
+}

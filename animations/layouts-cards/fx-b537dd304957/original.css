@@ -1,0 +1,10 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/components/pages/index/index.scss:412. Retain source context and custom properties. */
+
+
+			.work-card__arrow {
+				// VISUAL
+				color: $secondaryColor;
+
+				// EFFECTS
+				transform: translateX(-10px);
+			}

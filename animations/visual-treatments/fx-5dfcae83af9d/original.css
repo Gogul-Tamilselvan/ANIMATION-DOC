@@ -1,0 +1,6 @@
+/* Original source: Minimalistic-main/src/components/forms/datepicker/datepicker.scss:239. Retain source context and custom properties. */
+
+
+.qs-datepicker .qs-arrow:hover.qs-right::after {
+	border-left-color: #000;
+}

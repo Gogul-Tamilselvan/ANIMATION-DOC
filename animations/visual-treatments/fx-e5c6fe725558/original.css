@@ -1,0 +1,3 @@
+/* Original source: Priya-main/app/globals.css:40. Retain source context and custom properties. */
+
+.orbit-product:hover .product-tooltip,.orbit-product:focus-visible .product-tooltip{opacity:1;transform:translateY(0)}

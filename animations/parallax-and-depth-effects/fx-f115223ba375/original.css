@@ -1,0 +1,24 @@
+/* Original source: Mahira-main/css/styles.css:2186. Retain source context and custom properties. */
+
+
+
+/* ============================================================
+   MOBILE MENU — WARM IVORY VARIATION
+   Same structure, spacing, content and motion as before; only the
+   colour treatment and a few ornamental details change, following
+   the reference plate in menu.PNG.
+   ============================================================ */
+#mobileNav {
+  --mn-ivory:    #F3EBDD;   /* warm ivory  — the ground            */
+  --mn-ivory-hi: #FBF6EC;   /* lifted ivory — glow behind the mark */
+  --mn-ivory-lo: #EDE2CE;   /* settled ivory — lower edge          */
+  --mn-forest:   #17261B;   /* deep forest — depth and press state */
+  --mn-gold:     #B89A62;
+  --mn-gold-ink: #7C6132;   /* gold as TEXT — the decorative gold is too light to read small */
+  --mn-walnut:   #3B3025;   /* rich walnut — the typography        */
+
+  background:
+    radial-gradient(88% 42% at 50% -4%, var(--mn-ivory-hi) 0%, rgba(251, 246, 236, 0) 64%),
+    linear-gradient(172deg, #F7F1E6 0%, var(--mn-ivory) 46%, var(--mn-ivory-lo) 100%);
+  color: var(--mn-walnut);
+}

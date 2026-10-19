@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/styles.css:2. Retain source context and custom properties. */
+.button:hover { background:var(--blue);transform:translateY(-2px) }

@@ -1,0 +1,3 @@
+/* Original source: Mahira-main/css/styles.css:792. Retain source context and custom properties. */
+
+.slide-content .eb-line { transform: scaleX(0); transition: transform 1s var(--ease-io) 0.35s; }

@@ -1,0 +1,10 @@
+/* Original source: geetha-main/css/app.css:359. Retain source context and custom properties. */
+.gjf__social a {
+  display: grid;
+  place-items: center;
+  width: clamp(38px, 3vw, 46px);
+  height: clamp(38px, 3vw, 46px);
+  border-radius: 50%;
+  border: 1px solid rgba(169, 133, 60, 0.6);
+  transition: background 0.35s ease;
+}

@@ -1,0 +1,11 @@
+/* Original source: geetha-main/css/about.css:592. Retain source context and custom properties. */
+.js .gj-about [data-reveal] {
+    transform: none !important;
+    transition: opacity 0.6s ease;
+  }
+.js .gj-about [data-reveal] {
+  opacity: 0;
+  transition: opacity 0.85s ease, transform 1.05s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--d, 0s);
+  will-change: opacity, transform;
+}

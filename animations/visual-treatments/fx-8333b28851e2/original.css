@@ -1,0 +1,15 @@
+/* Original source: Mahira-main/css/styles.css:1779. Retain source context and custom properties. */
+
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+#footer {
+  position: relative;
+  background:
+    radial-gradient(46% 30% at 8% 0%, rgba(80, 110, 70, 0.25), transparent 60%),
+    radial-gradient(40% 26% at 94% 2%, rgba(150, 140, 90, 0.12), transparent 60%),
+    linear-gradient(178deg, #24391f 0%, var(--g-footer) 40%, #141f12 100%);
+  overflow: hidden;
+  color: var(--cream);
+}

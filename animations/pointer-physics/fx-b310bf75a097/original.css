@@ -1,0 +1,2 @@
+/* Original source: durga-main/app/live.css:32. Retain source context and custom properties. */
+.cursor-light{position:absolute;left:0;top:0;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;pointer-events:none;opacity:0;transition:opacity .7s;z-index:1}

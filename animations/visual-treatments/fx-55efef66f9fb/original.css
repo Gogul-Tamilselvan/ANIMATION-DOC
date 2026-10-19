@@ -1,0 +1,8 @@
+/* Original source: Project1-main/src/app/globals.css:124. Retain source context and custom properties. */
+
+
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 4px;
+    border-radius: 1px;
+  }

@@ -1,0 +1,9 @@
+/* Original source: siaara-main/css/section5.css:202. Retain source context and custom properties. */
+.bs-color { margin: 0;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 600;
+  font-size: clamp(12px, 1.95vh, 19px);
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #4A1208;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1); }

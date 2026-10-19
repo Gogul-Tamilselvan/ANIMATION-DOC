@@ -1,0 +1,13 @@
+/* Original source: cinematic-portofilo-main/src/styles/app.css:179. Retain source context and custom properties. */
+.hdr__nav a {
+  position: relative;
+  display: block;
+  padding: 6px 0;
+  font-size: clamp(9px, .72vw, 11.5px);
+  font-weight: 500;
+  letter-spacing: .26em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--dim);
+  transition: color .38s var(--ease-out);
+}

@@ -1,0 +1,14 @@
+# Text files: normalise to LF in the repo, check out native.
+*.html   text
+*.css    text
+*.js     text
+*.json   text
+*.md     text
+*.txt    text
+
+# Binaries: never touch.
+*.jpg    binary
+*.jpeg   binary
+*.png    binary
+*.webp   binary
+*.woff2  binary

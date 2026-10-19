@@ -1,0 +1,18 @@
+/* Original source: Software-Developer-main/styles.css:583. Retain source context and custom properties. */
+.notif-close { position: absolute;
+  top: -12px;
+  right: -6px;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgba(96, 88, 84, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  -webkit-backdrop-filter: blur(12px);
+          backdrop-filter: blur(12px);
+  color: rgba(255, 255, 255, 0.85);
+  opacity: 0.9;
+  box-shadow: 0 6px 18px -6px rgba(0, 0, 0, 0.5);
+  transition: background-color 0.3s var(--ease-soft), opacity 0.3s var(--ease-soft), transform 0.3s var(--ease-soft); }

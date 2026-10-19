@@ -1,0 +1,18 @@
+/* Original source: siaara-main/css/commerce.css:1069. Retain source context and custom properties. */
+.chip { display: inline-flex;
+  align-items: center;
+  gap: 0.55em;
+  padding: 9px 16px;
+  border: 1px solid rgba(90, 23, 18, 0.3);
+  border-radius: 999px;
+  background: none;
+  color: #581115;
+  cursor: pointer;
+  font-family: 'Jost', sans-serif;
+  font-weight: 400;
+  font-size: clamp(11px, 1.5vh, 13px);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transition: background 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+              color 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.4s cubic-bezier(0.22, 1, 0.36, 1); }

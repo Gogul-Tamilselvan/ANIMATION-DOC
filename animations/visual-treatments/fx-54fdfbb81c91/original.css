@@ -1,0 +1,7 @@
+/* Original source: Mahira-main/css/auth.css:65. Retain source context and custom properties. */
+
+.auth-nav a::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px;
+  background: var(--au-gold); transform: scaleX(0); transform-origin: left center;
+  transition: transform 0.34s var(--ease-io);
+}

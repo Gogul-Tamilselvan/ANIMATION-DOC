@@ -1,0 +1,18 @@
+/* Original source: GIRL-main/behind.css:59. Retain source context and custom properties. */
+
+
+/* ---------------------------------------------------------------------------
+   LEFT RAIL — 05 · title · text · the drag controls   (screen-anchored)
+   --------------------------------------------------------------------------*/
+.behind__rail{
+  position:absolute;
+  left:calc(55 * var(--bu));
+  top:calc(176 * var(--bu));
+  z-index:6;
+  font-family:"Archivo","Helvetica Neue",Arial,sans-serif;
+  color:#fff;
+  opacity:0;
+  transform:translateY(calc(10 * var(--bu)));
+  transition:opacity .55s cubic-bezier(.22,.61,.36,1),
+             transform .55s cubic-bezier(.22,.61,.36,1);
+}

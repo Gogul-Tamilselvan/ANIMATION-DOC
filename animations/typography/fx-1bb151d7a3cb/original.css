@@ -1,0 +1,13 @@
+/* Original source: -paradise-main/src/components/LoadingState.module.css:24. Retain source context and custom properties. */
+.word {
+  margin: 0;
+  font-family: var(--font-title), Impact, sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  letter-spacing: 0.6em;
+  margin-right: -0.6em;
+  text-transform: uppercase;
+  color: var(--ivory);
+  opacity: 0;
+  animation: rise 2.4s var(--ease-cine) 0.2s forwards;
+}

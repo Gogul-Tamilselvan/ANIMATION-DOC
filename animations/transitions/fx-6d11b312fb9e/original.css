@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/styles.css:5. Retain source context and custom properties. */
+.scene-photo img { width:100%;height:100%;object-fit:cover;object-position:60% 52%;transition:opacity .45s,transform 1.1s var(--ease);transform:scale(1.02) }

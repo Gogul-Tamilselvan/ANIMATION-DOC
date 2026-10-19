@@ -1,0 +1,5 @@
+/* Original source: Mahira-main/css/styles.css:2122. Retain source context and custom properties. */
+
+
+  /* the card nearest the start of the row reads as the active one */
+  .w-card, .k-panel, .b-card { transition: opacity .45s var(--ease), transform .45s var(--ease); }

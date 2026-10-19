@@ -1,0 +1,11 @@
+/* Original source: GIRL-main/space.css:147. Retain source context and custom properties. */
+
+.pan__frame img{
+  width:100%; height:100%;
+  object-fit:cover;
+  object-position:var(--op,50% 42%);
+  display:block;
+  /* the archive plates are dark by nature; lift them so the room glows */
+  filter:brightness(1.2) contrast(1.03);
+  -webkit-user-drag:none;
+}

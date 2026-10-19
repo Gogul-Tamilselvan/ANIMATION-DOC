@@ -1,0 +1,12 @@
+/* Original source: Software-Developer-main/styles.css:2284. Retain source context and custom properties. */
+.wk-detail-close { position: absolute;
+  top: 22px;
+  right: 22px;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #e8281e;
+  color: #fff;
+  transition: transform 0.4s var(--ease-cine); }

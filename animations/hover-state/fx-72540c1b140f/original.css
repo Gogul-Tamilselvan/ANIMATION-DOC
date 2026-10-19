@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/about.css:449. Retain source context and custom properties. */
+.gj-about__values li:hover .gj-about__chip {
+  background: var(--ab-gold);
+  color: #fffdf7;
+}

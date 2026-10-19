@@ -1,0 +1,3 @@
+/* Original source: hidden-main/reference-layout.css:15. Retain source context and custom properties. */
+
+#stay-finder .finder-field{background:#fffcf6;color:var(--red);border:2px solid transparent;border-radius:9px;padding:14px 15px 9px;min-width:0;cursor:pointer;transition:border-color .2s,background .2s,box-shadow .2s}

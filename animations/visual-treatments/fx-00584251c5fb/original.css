@@ -1,0 +1,5 @@
+/* Original source: Aivinci-main/src/sections/ProductSystem.module.css:380. Retain source context and custom properties. */
+.armLight {
+  background: radial-gradient(28% 28% at var(--lx) var(--ly), rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0) 70%);
+  mix-blend-mode: screen;
+}

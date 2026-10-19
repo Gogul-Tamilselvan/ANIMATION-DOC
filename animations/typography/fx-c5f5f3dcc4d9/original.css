@@ -1,0 +1,3 @@
+/* Original source: cinematic-portofilo-main/src/styles/universe.css:67. Retain source context and custom properties. */
+.universe.is-on .universe__title { opacity: 1; transform: translate(-50%, 0); }
+.universe.is-on .universe__title { transform: translate(-50%, 0); }

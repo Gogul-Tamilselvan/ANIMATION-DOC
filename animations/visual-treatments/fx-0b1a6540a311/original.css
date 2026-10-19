@@ -1,0 +1,2 @@
+/* Original source: hidden-main/styles.css:4. Retain source context and custom properties. */
+.site-header{position:absolute;top:0;width:100%;z-index:30;color:var(--cream);padding:0 var(--gutter);transition:transform .6s var(--ease),background .5s,color .5s}

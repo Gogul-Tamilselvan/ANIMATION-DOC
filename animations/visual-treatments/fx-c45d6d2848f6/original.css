@@ -1,0 +1,9 @@
+/* Original source: Bahubali-main/src/app/globals.css:1246. Retain source context and custom properties. */
+@keyframes cloudDrift {
+  0% {
+    transform: translate3d(-3%, 0, 0) scale(1.05);
+  }
+  100% {
+    transform: translate3d(3%, -2%, 0) scale(1.12);
+  }
+}

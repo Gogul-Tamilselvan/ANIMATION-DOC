@@ -1,0 +1,5 @@
+/* Original source: Aivinci-main/src/sections/Contact.module.css:298. Retain source context and custom properties. */
+.pillInput:checked ~ .pillBox {
+  background: var(--ink);
+  box-shadow: inset 0 0 0 0.16em var(--white);
+}

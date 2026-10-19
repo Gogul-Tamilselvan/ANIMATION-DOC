@@ -1,0 +1,10 @@
+/* Original source: one-piece--main/css/style.css:421. Retain source context and custom properties. */
+
+.plinth::before {
+  content: "";
+  position: absolute; left: 15%; right: 15%; bottom: calc(100% + 6px);
+  height: 14px;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(40, 20, 0, .28), transparent);
+  filter: blur(2px);
+}

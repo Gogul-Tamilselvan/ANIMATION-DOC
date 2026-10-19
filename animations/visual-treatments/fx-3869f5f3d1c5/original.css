@@ -1,0 +1,5 @@
+/* Original source: mamitha-baiju-main/src/index.css:171. Retain source context and custom properties. */
+
+.float-c {
+  animation: float-c var(--float-duration, 10s) ease-in-out var(--float-delay, 0s) infinite;
+}

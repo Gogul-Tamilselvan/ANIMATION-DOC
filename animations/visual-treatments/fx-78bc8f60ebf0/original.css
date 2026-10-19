@@ -1,0 +1,5 @@
+/* Original source: Minimalistic-main/src/components/forms/radio/radio.scss:23. Retain source context and custom properties. */
+
+		&:checked + .options__text:after {
+			transform: scale(1);
+		}

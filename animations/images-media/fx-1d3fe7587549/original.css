@@ -1,0 +1,5 @@
+/* Original source: Enigma-main/src/app/globals.css:652. Retain source context and custom properties. */
+.polaroid-place:hover .polaroid-photo > img,
+    .polaroid-place:hover .polaroid-photo > video {
+      transform: none;
+    }

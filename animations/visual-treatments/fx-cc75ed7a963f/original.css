@@ -1,0 +1,13 @@
+/* Original source: -paradise-main/src/components/LoadingState.module.css:61. Retain source context and custom properties. */
+.count {
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  font-size: 9px;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: rgba(235, 227, 211, 0.38);
+  font-variant-numeric: tabular-nums;
+  transition: opacity 0.6s var(--ease-cine);
+}

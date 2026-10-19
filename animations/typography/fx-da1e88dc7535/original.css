@@ -1,0 +1,13 @@
+/* Original source: cinematic-portofilo-main/src/styles/universe.css:55. Retain source context and custom properties. */
+.universe__title {
+  position: absolute;
+  top: clamp(26px, 6.5vh, 66px);
+  left: 50%;
+  transform: translate(-50%, 14px);
+  z-index: 2;
+  text-align: center;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 1.3s var(--ease-out) 0.75s,
+              transform 1.6s var(--ease-out) 0.75s;
+}

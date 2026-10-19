@@ -1,0 +1,16 @@
+/* Original source: Mahira-main/css/styles.css:530. Retain source context and custom properties. */
+
+
+/* ============================================================
+   MOBILE / TABLET NAVIGATION DRAWER
+   ============================================================ */
+#mobileNav {
+  position: fixed; inset: 0; z-index: 120;
+  display: flex; flex-direction: column;
+  background:
+    radial-gradient(120% 70% at 12% 0%, rgba(32, 58, 40, 0.96) 0%, transparent 62%),
+    linear-gradient(168deg, #12261a 0%, #0c1810 62%, #0a140d 100%);
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  opacity: 0; visibility: hidden;
+  transition: opacity 0.42s var(--ease), visibility 0.42s;
+}

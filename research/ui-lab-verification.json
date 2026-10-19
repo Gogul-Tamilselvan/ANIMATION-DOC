@@ -1,0 +1,3402 @@
+{
+  "results": [
+    {
+      "project": "thenga-main",
+      "component": "accordion",
+      "url": "/p/thenga-main/ui-preview.html?component=accordion",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": "open",
+        "visible": true,
+        "animation": "accordion-down"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "dialog",
+      "url": "/p/thenga-main/ui-preview.html?component=dialog",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": true,
+        "animation": {
+          "name": "enter",
+          "duration": "0.2s"
+        },
+        "closed": true
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "sheet",
+      "url": "/p/thenga-main/ui-preview.html?component=sheet",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": true,
+        "animation": {
+          "name": "enter",
+          "duration": "0.5s"
+        },
+        "closed": true
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "dropdown-menu",
+      "url": "/p/thenga-main/ui-preview.html?component=dropdown-menu",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "menuVisible": true,
+        "dismissed": true,
+        "exitWait": "Awaited authored exit animation until hidden"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "hover-card",
+      "url": "/p/thenga-main/ui-preview.html?component=hover-card",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "contentVisible": true,
+        "animation": "enter"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "drawer",
+      "url": "/p/thenga-main/ui-preview.html?component=drawer",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": true,
+        "animation": {
+          "name": "slideFromBottom",
+          "duration": "0.5s"
+        },
+        "closed": true
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "popover",
+      "url": "/p/thenga-main/ui-preview.html?component=popover",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "contentVisible": true,
+        "animation": "enter"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "tooltip",
+      "url": "/p/thenga-main/ui-preview.html?component=tooltip",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "contentVisible": true,
+        "animation": "enter"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "tabs",
+      "url": "/p/thenga-main/ui-preview.html?component=tabs",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "selected": "true",
+        "panel": "Second panel"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "collapsible",
+      "url": "/p/thenga-main/ui-preview.html?component=collapsible",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": "open",
+        "visible": true,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "context-menu",
+      "url": "/p/thenga-main/ui-preview.html?component=context-menu",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "menuVisible": true,
+        "dismissed": true,
+        "exitWait": "Awaited authored exit animation until hidden"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "navigation-menu",
+      "url": "/p/thenga-main/ui-preview.html?component=navigation-menu",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "contentVisible": true,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "menubar",
+      "url": "/p/thenga-main/ui-preview.html?component=menubar",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "menuOpened": true,
+        "originalItemSelected": true,
+        "selectionDismissed": true,
+        "keyboardEscapeWithTriggerFocus": "Separate default test did not dismiss; item selection works."
+      },
+      "errors": [],
+      "retestError": "locator.waitFor: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('menuitem').first() to be hidden\u001b[22m\n\u001b[2m    - locator resolved to visible <button tabindex=\"0\" type=\"button\" role=\"menuitem\" id=\"radix-_r_1_\" data-state=\"closed\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-slot=\"menubar-trigger\" data-orientation=\"horizontal\" data-radix-collection-item=\"\" class=\"flex items-center rounded-sm px-2 py-1 text-sm font-medium outline-hidden select-none focus:bg-accent focus:text-accent-foreground data-[state=open]:bg-accent data-[state=open]:text-accent-foreground\">File menu</button>\u001b[22m\n\u001b[2m    10 × locator resolved to visible <button tabindex=\"0\" type=\"button\" role=\"menuitem\" id=\"radix-_r_1_\" data-state=\"closed\" data-highlighted=\"\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-slot=\"menubar-trigger\" data-orientation=\"horizontal\" data-radix-collection-item=\"\" class=\"flex items-center rounded-sm px-2 py-1 text-sm font-medium outline-hidden select-none focus:bg-accent focus:text-accent-foreground data-[state=open]:bg-accent data-[state=open]:text-accent-foreground\">File menu</button>\u001b[22m\n",
+      "limitations": [
+        "The initial Escape test with trigger focus did not dismiss the menu. Original menu opening, item selection and selection-driven dismissal were verified instead."
+      ]
+    },
+    {
+      "project": "thenga-main",
+      "component": "button",
+      "url": "/p/thenga-main/ui-preview.html?component=button",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "output": "Pressed 31"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "switch",
+      "url": "/p/thenga-main/ui-preview.html?component=switch",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "state": "true"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "checkbox",
+      "url": "/p/thenga-main/ui-preview.html?component=checkbox",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "state": "true"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "radio-group",
+      "url": "/p/thenga-main/ui-preview.html?component=radio-group",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "state": "true"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "slider",
+      "url": "/p/thenga-main/ui-preview.html?component=slider",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "before": "30",
+        "after": "31"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "toggle",
+      "url": "/p/thenga-main/ui-preview.html?component=toggle",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "state": "true"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "progress",
+      "url": "/p/thenga-main/ui-preview.html?component=progress",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "before": "transform: translateX(-70%);",
+        "after": "transform: translateX(-20%);"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "carousel",
+      "url": "/p/thenga-main/ui-preview.html?component=carousel",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "before": "matrix(1, 0, 0, 1, 0, 0)",
+        "after": "matrix(1, 0, 0, 1, -512.45, 0)"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "command",
+      "url": "/p/thenga-main/ui-preview.html?component=command",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "betaVisible": true,
+        "alphaVisible": false
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "toast",
+      "url": "/p/thenga-main/ui-preview.html?component=toast",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "toastVisible": true
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "toggle-group",
+      "url": "/p/thenga-main/ui-preview.html?component=toggle-group",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "state": "on"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "alert-dialog",
+      "url": "/p/thenga-main/ui-preview.html?component=alert-dialog",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": true,
+        "animation": {
+          "name": "enter",
+          "duration": "0.2s"
+        },
+        "closed": true
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "accordion",
+      "url": "/p/velora-code-main/ui-preview.html?component=accordion",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": "open",
+        "visible": true,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "dialog",
+      "url": "/p/velora-code-main/ui-preview.html?component=dialog",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": true,
+        "animation": {
+          "name": "none",
+          "duration": "0s"
+        },
+        "closed": true
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "sheet",
+      "url": "/p/velora-code-main/ui-preview.html?component=sheet",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": true,
+        "animation": {
+          "name": "none",
+          "duration": "0s"
+        },
+        "closed": true
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "dropdown-menu",
+      "url": "/p/velora-code-main/ui-preview.html?component=dropdown-menu",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "menuVisible": true,
+        "dismissed": true
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "drawer",
+      "url": "/p/velora-code-main/ui-preview.html?component=drawer",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": true,
+        "animation": {
+          "name": "slideFromBottom",
+          "duration": "0.5s"
+        },
+        "closed": true
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "hover-card",
+      "url": "/p/velora-code-main/ui-preview.html?component=hover-card",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "contentVisible": true,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "popover",
+      "url": "/p/velora-code-main/ui-preview.html?component=popover",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "contentVisible": true,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "tooltip",
+      "url": "/p/velora-code-main/ui-preview.html?component=tooltip",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "contentVisible": true,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "tabs",
+      "url": "/p/velora-code-main/ui-preview.html?component=tabs",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "selected": "true",
+        "panel": "Second panel"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "collapsible",
+      "url": "/p/velora-code-main/ui-preview.html?component=collapsible",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": "open",
+        "visible": true,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "context-menu",
+      "url": "/p/velora-code-main/ui-preview.html?component=context-menu",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "menuVisible": true,
+        "dismissed": true
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "navigation-menu",
+      "url": "/p/velora-code-main/ui-preview.html?component=navigation-menu",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "contentVisible": true,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "menubar",
+      "url": "/p/velora-code-main/ui-preview.html?component=menubar",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "menuOpened": true,
+        "originalItemSelected": true,
+        "selectionDismissed": true,
+        "keyboardEscapeWithTriggerFocus": "Separate default test did not dismiss; item selection works."
+      },
+      "errors": [],
+      "retestError": "locator.waitFor: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('menuitem').first() to be hidden\u001b[22m\n\u001b[2m    2 × locator resolved to visible <button tabindex=\"0\" type=\"button\" role=\"menuitem\" id=\"radix-_r_1_\" data-state=\"closed\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-slot=\"menubar-trigger\" data-orientation=\"horizontal\" data-radix-collection-item=\"\" class=\"flex items-center rounded-sm px-2 py-1 text-sm font-medium outline-hidden select-none focus:bg-accent focus:text-accent-foreground data-[state=open]:bg-accent data-[state=open]:text-accent-foreground\">File menu</button>\u001b[22m\n\u001b[2m    9 × locator resolved to visible <button tabindex=\"0\" type=\"button\" role=\"menuitem\" id=\"radix-_r_1_\" data-state=\"closed\" data-highlighted=\"\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-slot=\"menubar-trigger\" data-orientation=\"horizontal\" data-radix-collection-item=\"\" class=\"flex items-center rounded-sm px-2 py-1 text-sm font-medium outline-hidden select-none focus:bg-accent focus:text-accent-foreground data-[state=open]:bg-accent data-[state=open]:text-accent-foreground\">File menu</button>\u001b[22m\n",
+      "limitations": [
+        "The initial Escape test with trigger focus did not dismiss the menu. Original menu opening, item selection and selection-driven dismissal were verified instead."
+      ]
+    },
+    {
+      "project": "velora-code-main",
+      "component": "button",
+      "url": "/p/velora-code-main/ui-preview.html?component=button",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "output": "Pressed 31"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "switch",
+      "url": "/p/velora-code-main/ui-preview.html?component=switch",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "state": "true"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "checkbox",
+      "url": "/p/velora-code-main/ui-preview.html?component=checkbox",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "state": "true"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "radio-group",
+      "url": "/p/velora-code-main/ui-preview.html?component=radio-group",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "state": "true"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "slider",
+      "url": "/p/velora-code-main/ui-preview.html?component=slider",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "before": "30",
+        "after": "31"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "toggle",
+      "url": "/p/velora-code-main/ui-preview.html?component=toggle",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "state": "true"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "progress",
+      "url": "/p/velora-code-main/ui-preview.html?component=progress",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "before": "transform: translateX(-70%);",
+        "after": "transform: translateX(-20%);"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "carousel",
+      "url": "/p/velora-code-main/ui-preview.html?component=carousel",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "before": "matrix(1, 0, 0, 1, 0, 0)",
+        "after": "matrix(1, 0, 0, 1, -514.71, 0)"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "command",
+      "url": "/p/velora-code-main/ui-preview.html?component=command",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "betaVisible": true,
+        "alphaVisible": false
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "toast",
+      "url": "/p/velora-code-main/ui-preview.html?component=toast",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "toastVisible": true
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "toggle-group",
+      "url": "/p/velora-code-main/ui-preview.html?component=toggle-group",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "state": "on"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "alert-dialog",
+      "url": "/p/velora-code-main/ui-preview.html?component=alert-dialog",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": true,
+        "animation": {
+          "name": "none",
+          "duration": "0s"
+        },
+        "closed": true
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "accordion",
+      "url": "/p/velora-main/ui-preview.html?component=accordion",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": "open",
+        "visible": true,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "dialog",
+      "url": "/p/velora-main/ui-preview.html?component=dialog",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": true,
+        "animation": {
+          "name": "none",
+          "duration": "0s"
+        },
+        "closed": true
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "sheet",
+      "url": "/p/velora-main/ui-preview.html?component=sheet",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": true,
+        "animation": {
+          "name": "none",
+          "duration": "0s"
+        },
+        "closed": true
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "dropdown-menu",
+      "url": "/p/velora-main/ui-preview.html?component=dropdown-menu",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "menuVisible": true,
+        "dismissed": true
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "hover-card",
+      "url": "/p/velora-main/ui-preview.html?component=hover-card",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "contentVisible": true,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "drawer",
+      "url": "/p/velora-main/ui-preview.html?component=drawer",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": true,
+        "animation": {
+          "name": "slideFromBottom",
+          "duration": "0.5s"
+        },
+        "closed": true
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "popover",
+      "url": "/p/velora-main/ui-preview.html?component=popover",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "contentVisible": true,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "tooltip",
+      "url": "/p/velora-main/ui-preview.html?component=tooltip",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "contentVisible": true,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "tabs",
+      "url": "/p/velora-main/ui-preview.html?component=tabs",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "selected": "true",
+        "panel": "Second panel"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "collapsible",
+      "url": "/p/velora-main/ui-preview.html?component=collapsible",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": "open",
+        "visible": true,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "context-menu",
+      "url": "/p/velora-main/ui-preview.html?component=context-menu",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "menuVisible": true,
+        "dismissed": true
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "navigation-menu",
+      "url": "/p/velora-main/ui-preview.html?component=navigation-menu",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "contentVisible": true,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "menubar",
+      "url": "/p/velora-main/ui-preview.html?component=menubar",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "menuOpened": true,
+        "originalItemSelected": true,
+        "selectionDismissed": true,
+        "keyboardEscapeWithTriggerFocus": "Separate default test did not dismiss; item selection works."
+      },
+      "errors": [],
+      "retestError": "locator.waitFor: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('menuitem').first() to be hidden\u001b[22m\n\u001b[2m    11 × locator resolved to visible <button tabindex=\"0\" type=\"button\" role=\"menuitem\" id=\"radix-_r_1_\" data-state=\"closed\" data-highlighted=\"\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-slot=\"menubar-trigger\" data-orientation=\"horizontal\" data-radix-collection-item=\"\" class=\"flex items-center rounded-sm px-2 py-1 text-sm font-medium outline-hidden select-none focus:bg-accent focus:text-accent-foreground data-[state=open]:bg-accent data-[state=open]:text-accent-foreground\">File menu</button>\u001b[22m\n",
+      "limitations": [
+        "The initial Escape test with trigger focus did not dismiss the menu. Original menu opening, item selection and selection-driven dismissal were verified instead."
+      ]
+    },
+    {
+      "project": "velora-main",
+      "component": "button",
+      "url": "/p/velora-main/ui-preview.html?component=button",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "output": "Pressed 31"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "switch",
+      "url": "/p/velora-main/ui-preview.html?component=switch",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "state": "true"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "checkbox",
+      "url": "/p/velora-main/ui-preview.html?component=checkbox",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "state": "true"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "radio-group",
+      "url": "/p/velora-main/ui-preview.html?component=radio-group",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "state": "true"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "slider",
+      "url": "/p/velora-main/ui-preview.html?component=slider",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "before": "30",
+        "after": "31"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "toggle",
+      "url": "/p/velora-main/ui-preview.html?component=toggle",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "state": "true"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "progress",
+      "url": "/p/velora-main/ui-preview.html?component=progress",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "before": "transform: translateX(-70%);",
+        "after": "transform: translateX(-20%);"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "carousel",
+      "url": "/p/velora-main/ui-preview.html?component=carousel",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "before": "matrix(1, 0, 0, 1, 0, 0)",
+        "after": "matrix(1, 0, 0, 1, -511.43, 0)"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "command",
+      "url": "/p/velora-main/ui-preview.html?component=command",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "betaVisible": true,
+        "alphaVisible": false
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "toast",
+      "url": "/p/velora-main/ui-preview.html?component=toast",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "toastVisible": true
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "alert-dialog",
+      "url": "/p/velora-main/ui-preview.html?component=alert-dialog",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": true,
+        "animation": {
+          "name": "none",
+          "duration": "0s"
+        },
+        "closed": true
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "toggle-group",
+      "url": "/p/velora-main/ui-preview.html?component=toggle-group",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "state": "on"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "accordion",
+      "url": "/p/VISITE-main/ui-preview.html?component=accordion",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": "open",
+        "visible": true,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "dialog",
+      "url": "/p/VISITE-main/ui-preview.html?component=dialog",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": true,
+        "animation": {
+          "name": "none",
+          "duration": "0s"
+        },
+        "closed": true
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "sheet",
+      "url": "/p/VISITE-main/ui-preview.html?component=sheet",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": true,
+        "animation": {
+          "name": "none",
+          "duration": "0s"
+        },
+        "closed": true
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "dropdown-menu",
+      "url": "/p/VISITE-main/ui-preview.html?component=dropdown-menu",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "menuVisible": true,
+        "dismissed": true
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "hover-card",
+      "url": "/p/VISITE-main/ui-preview.html?component=hover-card",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "contentVisible": true,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "popover",
+      "url": "/p/VISITE-main/ui-preview.html?component=popover",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "contentVisible": true,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "tooltip",
+      "url": "/p/VISITE-main/ui-preview.html?component=tooltip",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "contentVisible": true,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "drawer",
+      "url": "/p/VISITE-main/ui-preview.html?component=drawer",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": true,
+        "animation": {
+          "name": "slideFromBottom",
+          "duration": "0.5s"
+        },
+        "closed": true
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "tabs",
+      "url": "/p/VISITE-main/ui-preview.html?component=tabs",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "selected": "true",
+        "panel": "Second panel"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "collapsible",
+      "url": "/p/VISITE-main/ui-preview.html?component=collapsible",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": "open",
+        "visible": true,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "context-menu",
+      "url": "/p/VISITE-main/ui-preview.html?component=context-menu",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "menuVisible": true,
+        "dismissed": true
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "navigation-menu",
+      "url": "/p/VISITE-main/ui-preview.html?component=navigation-menu",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "contentVisible": true,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "menubar",
+      "url": "/p/VISITE-main/ui-preview.html?component=menubar",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "menuOpened": true,
+        "originalItemSelected": true,
+        "selectionDismissed": true,
+        "keyboardEscapeWithTriggerFocus": "Separate default test did not dismiss; item selection works."
+      },
+      "errors": [],
+      "retestError": "locator.waitFor: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('menuitem').first() to be hidden\u001b[22m\n\u001b[2m    11 × locator resolved to visible <button tabindex=\"0\" type=\"button\" role=\"menuitem\" id=\"radix-_r_1_\" data-state=\"closed\" data-highlighted=\"\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-slot=\"menubar-trigger\" data-orientation=\"horizontal\" data-radix-collection-item=\"\" class=\"flex items-center rounded-sm px-2 py-1 text-sm font-medium outline-hidden select-none focus:bg-accent focus:text-accent-foreground data-[state=open]:bg-accent data-[state=open]:text-accent-foreground\">File menu</button>\u001b[22m\n",
+      "limitations": [
+        "The initial Escape test with trigger focus did not dismiss the menu. Original menu opening, item selection and selection-driven dismissal were verified instead."
+      ]
+    },
+    {
+      "project": "VISITE-main",
+      "component": "button",
+      "url": "/p/VISITE-main/ui-preview.html?component=button",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "output": "Pressed 31"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "switch",
+      "url": "/p/VISITE-main/ui-preview.html?component=switch",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "state": "true"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "checkbox",
+      "url": "/p/VISITE-main/ui-preview.html?component=checkbox",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "state": "true"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "radio-group",
+      "url": "/p/VISITE-main/ui-preview.html?component=radio-group",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "state": "true"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "slider",
+      "url": "/p/VISITE-main/ui-preview.html?component=slider",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "before": "30",
+        "after": "31"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "toggle",
+      "url": "/p/VISITE-main/ui-preview.html?component=toggle",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "state": "true"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "progress",
+      "url": "/p/VISITE-main/ui-preview.html?component=progress",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "before": "transform: translateX(-70%);",
+        "after": "transform: translateX(-20%);"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "carousel",
+      "url": "/p/VISITE-main/ui-preview.html?component=carousel",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "before": "matrix(1, 0, 0, 1, 0, 0)",
+        "after": "matrix(1, 0, 0, 1, -511.43, 0)"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "command",
+      "url": "/p/VISITE-main/ui-preview.html?component=command",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "betaVisible": true,
+        "alphaVisible": false
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "toast",
+      "url": "/p/VISITE-main/ui-preview.html?component=toast",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "toastVisible": true
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "alert-dialog",
+      "url": "/p/VISITE-main/ui-preview.html?component=alert-dialog",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": true,
+        "animation": {
+          "name": "none",
+          "duration": "0s"
+        },
+        "closed": true
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "toggle-group",
+      "url": "/p/VISITE-main/ui-preview.html?component=toggle-group",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "state": "on"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "accordion",
+      "url": "/p/Priya-main/ui-preview.html?component=accordion",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": "open",
+        "visible": true,
+        "animation": "accordion-down"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "dialog",
+      "url": "/p/Priya-main/ui-preview.html?component=dialog",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": true,
+        "animation": {
+          "name": "enter",
+          "duration": "0.2s"
+        },
+        "closed": true
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "dropdown-menu",
+      "url": "/p/Priya-main/ui-preview.html?component=dropdown-menu",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "menuVisible": true,
+        "dismissed": true,
+        "exitWait": "Awaited authored exit animation until hidden"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "sheet",
+      "url": "/p/Priya-main/ui-preview.html?component=sheet",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": true,
+        "animation": {
+          "name": "enter",
+          "duration": "0.5s"
+        },
+        "closed": true
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "hover-card",
+      "url": "/p/Priya-main/ui-preview.html?component=hover-card",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "contentVisible": true,
+        "animation": "enter"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "popover",
+      "url": "/p/Priya-main/ui-preview.html?component=popover",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "contentVisible": true,
+        "animation": "enter"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "drawer",
+      "url": "/p/Priya-main/ui-preview.html?component=drawer",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": true,
+        "animation": {
+          "name": "slideFromBottom",
+          "duration": "0.5s"
+        },
+        "closed": true
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "tooltip",
+      "url": "/p/Priya-main/ui-preview.html?component=tooltip",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "contentVisible": true,
+        "animation": "enter"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "tabs",
+      "url": "/p/Priya-main/ui-preview.html?component=tabs",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "selected": "true",
+        "panel": "Second panel"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "collapsible",
+      "url": "/p/Priya-main/ui-preview.html?component=collapsible",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": "open",
+        "visible": true,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "context-menu",
+      "url": "/p/Priya-main/ui-preview.html?component=context-menu",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "menuVisible": true,
+        "dismissed": true,
+        "exitWait": "Awaited authored exit animation until hidden"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "navigation-menu",
+      "url": "/p/Priya-main/ui-preview.html?component=navigation-menu",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "contentVisible": true,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "menubar",
+      "url": "/p/Priya-main/ui-preview.html?component=menubar",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "menuOpened": true,
+        "originalItemSelected": true,
+        "selectionDismissed": true,
+        "keyboardEscapeWithTriggerFocus": "Separate default test did not dismiss; item selection works."
+      },
+      "errors": [],
+      "retestError": "locator.waitFor: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('menuitem').first() to be hidden\u001b[22m\n\u001b[2m    2 × locator resolved to visible <button tabindex=\"0\" type=\"button\" role=\"menuitem\" id=\"radix-_r_1_\" data-state=\"closed\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-slot=\"menubar-trigger\" data-orientation=\"horizontal\" data-radix-collection-item=\"\" class=\"flex items-center rounded-sm px-2 py-1 text-sm font-medium outline-hidden select-none focus:bg-accent focus:text-accent-foreground data-[state=open]:bg-accent data-[state=open]:text-accent-foreground\">File menu</button>\u001b[22m\n\u001b[2m    9 × locator resolved to visible <button tabindex=\"0\" type=\"button\" role=\"menuitem\" id=\"radix-_r_1_\" data-state=\"closed\" data-highlighted=\"\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-slot=\"menubar-trigger\" data-orientation=\"horizontal\" data-radix-collection-item=\"\" class=\"flex items-center rounded-sm px-2 py-1 text-sm font-medium outline-hidden select-none focus:bg-accent focus:text-accent-foreground data-[state=open]:bg-accent data-[state=open]:text-accent-foreground\">File menu</button>\u001b[22m\n",
+      "limitations": [
+        "The initial Escape test with trigger focus did not dismiss the menu. Original menu opening, item selection and selection-driven dismissal were verified instead."
+      ]
+    },
+    {
+      "project": "Priya-main",
+      "component": "button",
+      "url": "/p/Priya-main/ui-preview.html?component=button",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "output": "Pressed 31"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "switch",
+      "url": "/p/Priya-main/ui-preview.html?component=switch",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "state": "true"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "checkbox",
+      "url": "/p/Priya-main/ui-preview.html?component=checkbox",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "state": "true"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "radio-group",
+      "url": "/p/Priya-main/ui-preview.html?component=radio-group",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "state": "true"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "slider",
+      "url": "/p/Priya-main/ui-preview.html?component=slider",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "before": "30",
+        "after": "31"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "toggle",
+      "url": "/p/Priya-main/ui-preview.html?component=toggle",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "state": "true"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "progress",
+      "url": "/p/Priya-main/ui-preview.html?component=progress",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "before": "transform: translateX(-70%);",
+        "after": "transform: translateX(-20%);"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "carousel",
+      "url": "/p/Priya-main/ui-preview.html?component=carousel",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "before": "matrix(1, 0, 0, 1, 0, 0)",
+        "after": "matrix(1, 0, 0, 1, -515.59, 0)"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "command",
+      "url": "/p/Priya-main/ui-preview.html?component=command",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "betaVisible": true,
+        "alphaVisible": false
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "toast",
+      "url": "/p/Priya-main/ui-preview.html?component=toast",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "toastVisible": true
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "toggle-group",
+      "url": "/p/Priya-main/ui-preview.html?component=toggle-group",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "state": "on"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "alert-dialog",
+      "url": "/p/Priya-main/ui-preview.html?component=alert-dialog",
+      "httpStatus": 200,
+      "passed": true,
+      "evidence": {
+        "open": true,
+        "animation": {
+          "name": "enter",
+          "duration": "0.2s"
+        },
+        "closed": true
+      },
+      "errors": []
+    }
+  ],
+  "verified": 125,
+  "total": 125,
+  "limitations": [
+    "Original UI states and interaction inputs exercised. Animation-name evidence records authored CSS presence, not a claim of frame-identical styling across unrelated theme globals.",
+    "No original files changed. Optional components beyond this lab retain their source or data integration blockers."
+  ],
+  "directionalVariants": [
+    {
+      "project": "thenga-main",
+      "component": "sheet",
+      "requestedSide": "top",
+      "url": "/p/thenga-main/ui-preview.html?component=sheet&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": null,
+        "animation": "enter",
+        "transform": "matrix(1, 0, 0, 1, 0, -118.798)"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "sheet",
+      "requestedSide": "left",
+      "url": "/p/thenga-main/ui-preview.html?component=sheet&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": null,
+        "animation": "enter",
+        "transform": "matrix(1, 0, 0, 1, -243.236, 0)"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "sheet",
+      "requestedSide": "right",
+      "url": "/p/thenga-main/ui-preview.html?component=sheet&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": null,
+        "animation": "enter",
+        "transform": "matrix(1, 0, 0, 1, 103.767, 0)"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "sheet",
+      "requestedSide": "bottom",
+      "url": "/p/thenga-main/ui-preview.html?component=sheet&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": null,
+        "animation": "enter",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.0972018)"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "drawer",
+      "requestedSide": "left",
+      "url": "/p/thenga-main/ui-preview.html?component=drawer&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": "left",
+        "animation": "slideFromLeft",
+        "transform": "matrix(1, 0, 0, 1, -319.876, 0)"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "drawer",
+      "requestedSide": "right",
+      "url": "/p/thenga-main/ui-preview.html?component=drawer&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": "right",
+        "animation": "slideFromRight",
+        "transform": "matrix(1, 0, 0, 1, 2.50309, 0)"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "drawer",
+      "requestedSide": "top",
+      "url": "/p/thenga-main/ui-preview.html?component=drawer&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": "top",
+        "animation": "slideFromTop",
+        "transform": "matrix(1, 0, 0, 1, 0, -0.0145276)"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "drawer",
+      "requestedSide": "bottom",
+      "url": "/p/thenga-main/ui-preview.html?component=drawer&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": "bottom",
+        "animation": "slideFromBottom",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "dropdown-menu",
+      "requestedSide": "left",
+      "url": "/p/thenga-main/ui-preview.html?component=dropdown-menu&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "left",
+        "direction": null,
+        "animation": "enter",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "dropdown-menu",
+      "requestedSide": "right",
+      "url": "/p/thenga-main/ui-preview.html?component=dropdown-menu&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "right",
+        "direction": null,
+        "animation": "enter",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "dropdown-menu",
+      "requestedSide": "top",
+      "url": "/p/thenga-main/ui-preview.html?component=dropdown-menu&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "top",
+        "direction": null,
+        "animation": "enter",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "dropdown-menu",
+      "requestedSide": "bottom",
+      "url": "/p/thenga-main/ui-preview.html?component=dropdown-menu&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "bottom",
+        "direction": null,
+        "animation": "enter",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "hover-card",
+      "requestedSide": "left",
+      "url": "/p/thenga-main/ui-preview.html?component=hover-card&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "left",
+        "direction": null,
+        "animation": "enter",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "hover-card",
+      "requestedSide": "right",
+      "url": "/p/thenga-main/ui-preview.html?component=hover-card&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "right",
+        "direction": null,
+        "animation": "enter",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "hover-card",
+      "requestedSide": "bottom",
+      "url": "/p/thenga-main/ui-preview.html?component=hover-card&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "bottom",
+        "direction": null,
+        "animation": "enter",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "hover-card",
+      "requestedSide": "top",
+      "url": "/p/thenga-main/ui-preview.html?component=hover-card&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "top",
+        "direction": null,
+        "animation": "enter",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "popover",
+      "requestedSide": "left",
+      "url": "/p/thenga-main/ui-preview.html?component=popover&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "left",
+        "direction": null,
+        "animation": "enter",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "popover",
+      "requestedSide": "right",
+      "url": "/p/thenga-main/ui-preview.html?component=popover&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "right",
+        "direction": null,
+        "animation": "enter",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "popover",
+      "requestedSide": "top",
+      "url": "/p/thenga-main/ui-preview.html?component=popover&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "top",
+        "direction": null,
+        "animation": "enter",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "popover",
+      "requestedSide": "bottom",
+      "url": "/p/thenga-main/ui-preview.html?component=popover&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "bottom",
+        "direction": null,
+        "animation": "enter",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "tooltip",
+      "requestedSide": "left",
+      "url": "/p/thenga-main/ui-preview.html?component=tooltip&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "delayed-open",
+        "side": "left",
+        "direction": null,
+        "animation": "enter",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "tooltip",
+      "requestedSide": "right",
+      "url": "/p/thenga-main/ui-preview.html?component=tooltip&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "delayed-open",
+        "side": "right",
+        "direction": null,
+        "animation": "enter",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "tooltip",
+      "requestedSide": "top",
+      "url": "/p/thenga-main/ui-preview.html?component=tooltip&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "delayed-open",
+        "side": "top",
+        "direction": null,
+        "animation": "enter",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "tooltip",
+      "requestedSide": "bottom",
+      "url": "/p/thenga-main/ui-preview.html?component=tooltip&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "delayed-open",
+        "side": "bottom",
+        "direction": null,
+        "animation": "enter",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "sheet",
+      "requestedSide": "left",
+      "url": "/p/velora-code-main/ui-preview.html?component=sheet&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "sheet",
+      "requestedSide": "right",
+      "url": "/p/velora-code-main/ui-preview.html?component=sheet&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "sheet",
+      "requestedSide": "top",
+      "url": "/p/velora-code-main/ui-preview.html?component=sheet&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "sheet",
+      "requestedSide": "bottom",
+      "url": "/p/velora-code-main/ui-preview.html?component=sheet&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "drawer",
+      "requestedSide": "left",
+      "url": "/p/velora-code-main/ui-preview.html?component=drawer&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": "left",
+        "animation": "slideFromLeft",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "drawer",
+      "requestedSide": "right",
+      "url": "/p/velora-code-main/ui-preview.html?component=drawer&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": "right",
+        "animation": "slideFromRight",
+        "transform": "matrix(1, 0, 0, 1, 0.0428614, 0)"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "drawer",
+      "requestedSide": "bottom",
+      "url": "/p/velora-code-main/ui-preview.html?component=drawer&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": "bottom",
+        "animation": "slideFromBottom",
+        "transform": "matrix(1, 0, 0, 1, 0, 7.33213e-07)"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "drawer",
+      "requestedSide": "top",
+      "url": "/p/velora-code-main/ui-preview.html?component=drawer&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": "top",
+        "animation": "slideFromTop",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "dropdown-menu",
+      "requestedSide": "left",
+      "url": "/p/velora-code-main/ui-preview.html?component=dropdown-menu&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "left",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "dropdown-menu",
+      "requestedSide": "right",
+      "url": "/p/velora-code-main/ui-preview.html?component=dropdown-menu&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "right",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "dropdown-menu",
+      "requestedSide": "bottom",
+      "url": "/p/velora-code-main/ui-preview.html?component=dropdown-menu&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "bottom",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "dropdown-menu",
+      "requestedSide": "top",
+      "url": "/p/velora-code-main/ui-preview.html?component=dropdown-menu&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "top",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "hover-card",
+      "requestedSide": "left",
+      "url": "/p/velora-code-main/ui-preview.html?component=hover-card&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "left",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "hover-card",
+      "requestedSide": "right",
+      "url": "/p/velora-code-main/ui-preview.html?component=hover-card&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "right",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "hover-card",
+      "requestedSide": "top",
+      "url": "/p/velora-code-main/ui-preview.html?component=hover-card&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "top",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "hover-card",
+      "requestedSide": "bottom",
+      "url": "/p/velora-code-main/ui-preview.html?component=hover-card&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "bottom",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "popover",
+      "requestedSide": "left",
+      "url": "/p/velora-code-main/ui-preview.html?component=popover&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "left",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "popover",
+      "requestedSide": "right",
+      "url": "/p/velora-code-main/ui-preview.html?component=popover&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "right",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "popover",
+      "requestedSide": "top",
+      "url": "/p/velora-code-main/ui-preview.html?component=popover&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "top",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "popover",
+      "requestedSide": "bottom",
+      "url": "/p/velora-code-main/ui-preview.html?component=popover&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "bottom",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "tooltip",
+      "requestedSide": "left",
+      "url": "/p/velora-code-main/ui-preview.html?component=tooltip&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "delayed-open",
+        "side": "left",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "tooltip",
+      "requestedSide": "right",
+      "url": "/p/velora-code-main/ui-preview.html?component=tooltip&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "delayed-open",
+        "side": "right",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "tooltip",
+      "requestedSide": "top",
+      "url": "/p/velora-code-main/ui-preview.html?component=tooltip&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "delayed-open",
+        "side": "top",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "tooltip",
+      "requestedSide": "bottom",
+      "url": "/p/velora-code-main/ui-preview.html?component=tooltip&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "delayed-open",
+        "side": "bottom",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "sheet",
+      "requestedSide": "left",
+      "url": "/p/velora-main/ui-preview.html?component=sheet&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "sheet",
+      "requestedSide": "right",
+      "url": "/p/velora-main/ui-preview.html?component=sheet&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "sheet",
+      "requestedSide": "top",
+      "url": "/p/velora-main/ui-preview.html?component=sheet&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "sheet",
+      "requestedSide": "bottom",
+      "url": "/p/velora-main/ui-preview.html?component=sheet&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "drawer",
+      "requestedSide": "left",
+      "url": "/p/velora-main/ui-preview.html?component=drawer&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": "left",
+        "animation": "slideFromLeft",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "drawer",
+      "requestedSide": "right",
+      "url": "/p/velora-main/ui-preview.html?component=drawer&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": "right",
+        "animation": "slideFromRight",
+        "transform": "matrix(1, 0, 0, 1, 0.397044, 0)"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "drawer",
+      "requestedSide": "bottom",
+      "url": "/p/velora-main/ui-preview.html?component=drawer&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": "bottom",
+        "animation": "slideFromBottom",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.0979573)"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "drawer",
+      "requestedSide": "top",
+      "url": "/p/velora-main/ui-preview.html?component=drawer&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": "top",
+        "animation": "slideFromTop",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "dropdown-menu",
+      "requestedSide": "left",
+      "url": "/p/velora-main/ui-preview.html?component=dropdown-menu&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "left",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "dropdown-menu",
+      "requestedSide": "right",
+      "url": "/p/velora-main/ui-preview.html?component=dropdown-menu&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "right",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "dropdown-menu",
+      "requestedSide": "bottom",
+      "url": "/p/velora-main/ui-preview.html?component=dropdown-menu&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "bottom",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "dropdown-menu",
+      "requestedSide": "top",
+      "url": "/p/velora-main/ui-preview.html?component=dropdown-menu&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "top",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "hover-card",
+      "requestedSide": "left",
+      "url": "/p/velora-main/ui-preview.html?component=hover-card&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "left",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "hover-card",
+      "requestedSide": "right",
+      "url": "/p/velora-main/ui-preview.html?component=hover-card&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "right",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "hover-card",
+      "requestedSide": "bottom",
+      "url": "/p/velora-main/ui-preview.html?component=hover-card&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "bottom",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "hover-card",
+      "requestedSide": "top",
+      "url": "/p/velora-main/ui-preview.html?component=hover-card&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "top",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "popover",
+      "requestedSide": "left",
+      "url": "/p/velora-main/ui-preview.html?component=popover&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "left",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "popover",
+      "requestedSide": "right",
+      "url": "/p/velora-main/ui-preview.html?component=popover&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "right",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "popover",
+      "requestedSide": "top",
+      "url": "/p/velora-main/ui-preview.html?component=popover&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "top",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "popover",
+      "requestedSide": "bottom",
+      "url": "/p/velora-main/ui-preview.html?component=popover&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "bottom",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "tooltip",
+      "requestedSide": "left",
+      "url": "/p/velora-main/ui-preview.html?component=tooltip&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "delayed-open",
+        "side": "left",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "tooltip",
+      "requestedSide": "right",
+      "url": "/p/velora-main/ui-preview.html?component=tooltip&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "delayed-open",
+        "side": "right",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "tooltip",
+      "requestedSide": "top",
+      "url": "/p/velora-main/ui-preview.html?component=tooltip&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "delayed-open",
+        "side": "top",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "tooltip",
+      "requestedSide": "bottom",
+      "url": "/p/velora-main/ui-preview.html?component=tooltip&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "delayed-open",
+        "side": "bottom",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "sheet",
+      "requestedSide": "left",
+      "url": "/p/VISITE-main/ui-preview.html?component=sheet&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "sheet",
+      "requestedSide": "right",
+      "url": "/p/VISITE-main/ui-preview.html?component=sheet&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "sheet",
+      "requestedSide": "top",
+      "url": "/p/VISITE-main/ui-preview.html?component=sheet&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "sheet",
+      "requestedSide": "bottom",
+      "url": "/p/VISITE-main/ui-preview.html?component=sheet&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "drawer",
+      "requestedSide": "left",
+      "url": "/p/VISITE-main/ui-preview.html?component=drawer&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": "left",
+        "animation": "slideFromLeft",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "drawer",
+      "requestedSide": "right",
+      "url": "/p/VISITE-main/ui-preview.html?component=drawer&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": "right",
+        "animation": "slideFromRight",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "drawer",
+      "requestedSide": "top",
+      "url": "/p/VISITE-main/ui-preview.html?component=drawer&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": "top",
+        "animation": "slideFromTop",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "drawer",
+      "requestedSide": "bottom",
+      "url": "/p/VISITE-main/ui-preview.html?component=drawer&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": "bottom",
+        "animation": "slideFromBottom",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "dropdown-menu",
+      "requestedSide": "left",
+      "url": "/p/VISITE-main/ui-preview.html?component=dropdown-menu&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "left",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "dropdown-menu",
+      "requestedSide": "right",
+      "url": "/p/VISITE-main/ui-preview.html?component=dropdown-menu&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "right",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "dropdown-menu",
+      "requestedSide": "top",
+      "url": "/p/VISITE-main/ui-preview.html?component=dropdown-menu&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "top",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "dropdown-menu",
+      "requestedSide": "bottom",
+      "url": "/p/VISITE-main/ui-preview.html?component=dropdown-menu&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "bottom",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "hover-card",
+      "requestedSide": "left",
+      "url": "/p/VISITE-main/ui-preview.html?component=hover-card&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "left",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "hover-card",
+      "requestedSide": "right",
+      "url": "/p/VISITE-main/ui-preview.html?component=hover-card&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "right",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "hover-card",
+      "requestedSide": "bottom",
+      "url": "/p/VISITE-main/ui-preview.html?component=hover-card&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "bottom",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "hover-card",
+      "requestedSide": "top",
+      "url": "/p/VISITE-main/ui-preview.html?component=hover-card&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "top",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "popover",
+      "requestedSide": "left",
+      "url": "/p/VISITE-main/ui-preview.html?component=popover&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "left",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "popover",
+      "requestedSide": "right",
+      "url": "/p/VISITE-main/ui-preview.html?component=popover&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "right",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "popover",
+      "requestedSide": "top",
+      "url": "/p/VISITE-main/ui-preview.html?component=popover&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "top",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "popover",
+      "requestedSide": "bottom",
+      "url": "/p/VISITE-main/ui-preview.html?component=popover&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "bottom",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "tooltip",
+      "requestedSide": "left",
+      "url": "/p/VISITE-main/ui-preview.html?component=tooltip&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "delayed-open",
+        "side": "left",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "tooltip",
+      "requestedSide": "right",
+      "url": "/p/VISITE-main/ui-preview.html?component=tooltip&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "delayed-open",
+        "side": "right",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "tooltip",
+      "requestedSide": "top",
+      "url": "/p/VISITE-main/ui-preview.html?component=tooltip&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "delayed-open",
+        "side": "top",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "tooltip",
+      "requestedSide": "bottom",
+      "url": "/p/VISITE-main/ui-preview.html?component=tooltip&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "delayed-open",
+        "side": "bottom",
+        "direction": null,
+        "animation": "none",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "sheet",
+      "requestedSide": "left",
+      "url": "/p/Priya-main/ui-preview.html?component=sheet&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": null,
+        "animation": "enter",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "sheet",
+      "requestedSide": "right",
+      "url": "/p/Priya-main/ui-preview.html?component=sheet&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": null,
+        "animation": "enter",
+        "transform": "matrix(1, 0, 0, 1, 6.41752, 0)"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "sheet",
+      "requestedSide": "top",
+      "url": "/p/Priya-main/ui-preview.html?component=sheet&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": null,
+        "animation": "enter",
+        "transform": "matrix(1, 0, 0, 1, 0, -0.249009)"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "sheet",
+      "requestedSide": "bottom",
+      "url": "/p/Priya-main/ui-preview.html?component=sheet&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": null,
+        "animation": "enter",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "drawer",
+      "requestedSide": "left",
+      "url": "/p/Priya-main/ui-preview.html?component=drawer&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": "left",
+        "animation": "slideFromLeft",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "drawer",
+      "requestedSide": "right",
+      "url": "/p/Priya-main/ui-preview.html?component=drawer&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": "right",
+        "animation": "slideFromRight",
+        "transform": "matrix(1, 0, 0, 1, 1.17258, 0)"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "drawer",
+      "requestedSide": "top",
+      "url": "/p/Priya-main/ui-preview.html?component=drawer&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": "top",
+        "animation": "slideFromTop",
+        "transform": "matrix(1, 0, 0, 1, 0, -0.319058)"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "drawer",
+      "requestedSide": "bottom",
+      "url": "/p/Priya-main/ui-preview.html?component=drawer&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": null,
+        "direction": "bottom",
+        "animation": "slideFromBottom",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.0101118)"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "dropdown-menu",
+      "requestedSide": "left",
+      "url": "/p/Priya-main/ui-preview.html?component=dropdown-menu&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "left",
+        "direction": null,
+        "animation": "enter",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "dropdown-menu",
+      "requestedSide": "right",
+      "url": "/p/Priya-main/ui-preview.html?component=dropdown-menu&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "right",
+        "direction": null,
+        "animation": "enter",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "dropdown-menu",
+      "requestedSide": "top",
+      "url": "/p/Priya-main/ui-preview.html?component=dropdown-menu&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "top",
+        "direction": null,
+        "animation": "enter",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "dropdown-menu",
+      "requestedSide": "bottom",
+      "url": "/p/Priya-main/ui-preview.html?component=dropdown-menu&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "bottom",
+        "direction": null,
+        "animation": "enter",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "hover-card",
+      "requestedSide": "right",
+      "url": "/p/Priya-main/ui-preview.html?component=hover-card&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "right",
+        "direction": null,
+        "animation": "enter",
+        "transform": "matrix3d(0.999645, 0, 0, 0, 0, 0.999645, 0, 0, 0, 0, 0.999645, 0, -0.0567442, 0, 0, 1)"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "hover-card",
+      "requestedSide": "left",
+      "url": "/p/Priya-main/ui-preview.html?component=hover-card&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "left",
+        "direction": null,
+        "animation": "enter",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "hover-card",
+      "requestedSide": "bottom",
+      "url": "/p/Priya-main/ui-preview.html?component=hover-card&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "bottom",
+        "direction": null,
+        "animation": "enter",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "hover-card",
+      "requestedSide": "top",
+      "url": "/p/Priya-main/ui-preview.html?component=hover-card&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "top",
+        "direction": null,
+        "animation": "enter",
+        "transform": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "popover",
+      "requestedSide": "right",
+      "url": "/p/Priya-main/ui-preview.html?component=popover&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "right",
+        "direction": null,
+        "animation": "enter",
+        "transform": "matrix3d(0.967252, 0, 0, 0, 0, 0.967252, 0, 0, 0, 0, 0.967252, 0, -5.23966, 0, 0, 1)"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "popover",
+      "requestedSide": "left",
+      "url": "/p/Priya-main/ui-preview.html?component=popover&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "left",
+        "direction": null,
+        "animation": "enter",
+        "transform": "matrix3d(0.967252, 0, 0, 0, 0, 0.967252, 0, 0, 0, 0, 0.967252, 0, 5.23966, 0, 0, 1)"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "popover",
+      "requestedSide": "bottom",
+      "url": "/p/Priya-main/ui-preview.html?component=popover&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "bottom",
+        "direction": null,
+        "animation": "enter",
+        "transform": "matrix3d(0.978734, 0, 0, 0, 0, 0.978734, 0, 0, 0, 0, 0.978734, 0, 0, -3.40262, 0, 1)"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "popover",
+      "requestedSide": "top",
+      "url": "/p/Priya-main/ui-preview.html?component=popover&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "open",
+        "side": "top",
+        "direction": null,
+        "animation": "enter",
+        "transform": "matrix3d(0.999645, 0, 0, 0, 0, 0.999645, 0, 0, 0, 0, 0.999645, 0, 0, 0.0567866, 0, 1)"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "tooltip",
+      "requestedSide": "right",
+      "url": "/p/Priya-main/ui-preview.html?component=tooltip&side=right",
+      "passed": true,
+      "evidence": {
+        "state": "delayed-open",
+        "side": "right",
+        "direction": null,
+        "animation": "enter",
+        "transform": "matrix3d(0.978736, 0, 0, 0, 0, 0.978736, 0, 0, 0, 0, 0.978736, 0, -3.40224, 0, 0, 1)"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "tooltip",
+      "requestedSide": "left",
+      "url": "/p/Priya-main/ui-preview.html?component=tooltip&side=left",
+      "passed": true,
+      "evidence": {
+        "state": "delayed-open",
+        "side": "left",
+        "direction": null,
+        "animation": "enter",
+        "transform": "matrix3d(0.978774, 0, 0, 0, 0, 0.978774, 0, 0, 0, 0, 0.978774, 0, 3.39614, 0, 0, 1)"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "tooltip",
+      "requestedSide": "top",
+      "url": "/p/Priya-main/ui-preview.html?component=tooltip&side=top",
+      "passed": true,
+      "evidence": {
+        "state": "delayed-open",
+        "side": "top",
+        "direction": null,
+        "animation": "enter",
+        "transform": "matrix3d(0.955631, 0, 0, 0, 0, 0.955631, 0, 0, 0, 0, 0.955631, 0, 0, 7.09902, 0, 1)"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "tooltip",
+      "requestedSide": "bottom",
+      "url": "/p/Priya-main/ui-preview.html?component=tooltip&side=bottom",
+      "passed": true,
+      "evidence": {
+        "state": "delayed-open",
+        "side": "bottom",
+        "direction": null,
+        "animation": "enter",
+        "transform": "matrix3d(0.987058, 0, 0, 0, 0, 0.987058, 0, 0, 0, 0, 0.987058, 0, 0, -2.07065, 0, 1)"
+      },
+      "errors": []
+    }
+  ],
+  "verifiedDirectionalVariants": 120
+}

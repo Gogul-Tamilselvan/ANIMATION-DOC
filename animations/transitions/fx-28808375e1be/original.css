@@ -1,0 +1,7 @@
+/* Original source: velora-code-main/app/refresh.css:328. Retain source context and custom properties. */
+@keyframes halo {
+  50% {
+    transform: scale(1.12);
+    opacity: 0.7;
+  }
+}

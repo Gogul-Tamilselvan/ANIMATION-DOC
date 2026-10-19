@@ -1,0 +1,3 @@
+/* Original source: radhimaa-main/assets/css/hero.css:398. Retain source context and custom properties. */
+.is-revealed .curtain { opacity: 0;
+  transition: opacity 2200ms cubic-bezier(.36, 0, .28, 1); }

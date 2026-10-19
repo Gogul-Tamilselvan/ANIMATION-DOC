@@ -1,0 +1,83 @@
+:root {
+  /* Black */
+  --black: #000000;
+  --ink: #080808;
+  --ink-2: #111111;
+  /* Warm light */
+  --gold: #c29b5a;
+  --gold-hi: #e2c58e;
+  --ivory: #ebe3d3;
+  --white: #f6f2ea;
+  --ivory-dim: rgba(235, 227, 211, 0.62);
+  --hair: rgba(235, 227, 211, 0.22);
+  /* Controlled Paradise red — the crimson of the poster's "THE". */
+  --red: #c7282d;
+  --line: rgba(235, 227, 211, 0.1); /* 1px structural borders */
+
+  --ease-cine: cubic-bezier(0.16, 1, 0.3, 1);
+  --gutter: clamp(20px, 3.4vw, 56px);
+  --safe-b: env(safe-area-inset-bottom, 0px);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--black);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--black);
+  color: var(--ivory);
+  font-family: var(--font-ui), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+/* Scroll is locked until the reel is loaded, so nobody scrubs into
+   frames that don't exist yet. */
+html.is-loading,
+html.is-loading body {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--gold);
+  color: var(--black);
+}
+
+:focus-visible {
+  outline: 1px solid var(--gold-hi);
+  outline-offset: 6px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

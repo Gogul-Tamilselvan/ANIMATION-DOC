@@ -1,0 +1,3 @@
+/* Original source: one-piece--main/css/style.css:863. Retain source context and custom properties. */
+
+.is-static .voyage__space { position: relative; inset: auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 18px; perspective: none; }

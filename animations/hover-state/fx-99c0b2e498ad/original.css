@@ -1,0 +1,4 @@
+/* Original source: radhimaa-main/assets/css/hero.css:728. Retain source context and custom properties. */
+.ending__links a:hover,
+.ending__links a:focus-visible { color: rgba(245, 213, 24, .88);
+  transform: translateY(-2px); }

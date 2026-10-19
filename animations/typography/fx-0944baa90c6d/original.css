@@ -1,0 +1,13 @@
+/* Original source: GIRL-main/space.css:243. Retain source context and custom properties. */
+
+
+.space__hint{
+  position:absolute;
+  left:50%; bottom:calc(26 * var(--au));
+  transform:translateX(-50%);
+  font-size:calc(9.5 * var(--au));
+  letter-spacing:.15em;
+  text-transform:uppercase;
+  color:rgba(255,255,255,.26);
+  transition:opacity .7s ease;
+}

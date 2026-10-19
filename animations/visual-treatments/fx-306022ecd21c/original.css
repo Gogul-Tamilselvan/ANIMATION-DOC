@@ -1,0 +1,10 @@
+/* Original source: Ghost-Rider--main/styles/main.css:258. Retain source context and custom properties. */
+.hint-ring::after {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 122, 26, 0.5);
+  animation: pulse 2.6s var(--ease-cine) infinite;
+}
+.hint-ring::after { animation: none; }

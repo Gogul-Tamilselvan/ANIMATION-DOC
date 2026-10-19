@@ -1,0 +1,16 @@
+/* Original source: GIRL-main/hero.css:107. Retain source context and custom properties. */
+
+
+
+/* ============================================================================
+   STAGE — 1024u tall, vertically centred, full hero width.
+   Vertical positions come from the stage; horizontal gutters from the edges.
+   ========================================================================== */
+.stage{
+  position:absolute;
+  left:0; right:0; top:50%;
+  height:calc(1024 * var(--u));
+  transform:translateY(-50%) translate3d(var(--px-x,0px),var(--px-y,0px),0);
+  z-index:3;
+  pointer-events:none;
+}

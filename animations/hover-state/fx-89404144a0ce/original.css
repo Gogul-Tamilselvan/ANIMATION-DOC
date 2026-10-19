@@ -1,0 +1,6 @@
+/* Original source: gireesh-main/styles.css:138. Retain source context and custom properties. */
+.back-top:hover{transform:translateY(-3px)}
+.back-top{margin-left:auto;font-size:.83rem}
+.back-top:hover{color:var(--accent)}
+.back-top{font-size:.8rem}
+.back-top{transition:color .3s,transform .4s var(--ease-out)}

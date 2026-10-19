@@ -1,0 +1,8 @@
+/* Original source: -paradise-main/src/components/site/Concept.module.css:182. Retain source context and custom properties. */
+.arrow {
+  position: relative;
+  width: 14px;
+  height: 1px;
+  background: currentColor;
+  transition: transform 0.45s var(--ease-cine);
+}

@@ -1,0 +1,704 @@
+{
+  "records": [
+    {
+      "project": "GIRL-main",
+      "tests": [
+        {
+          "name": "Queue next control",
+          "status": "verified",
+          "before": {
+            "scroll": 8190,
+            "progress": "0.0000",
+            "active": "0",
+            "transform": "translate3d(0px, 0px, 0px) rotateY(-1.5deg) rotateZ(0deg)"
+          },
+          "after": {
+            "scroll": 8970,
+            "progress": "0.9883",
+            "active": "1",
+            "transform": "translate3d(-810.4px, 9.9px, -296.5px) rotateY(-19.78deg) rotateZ(-0.79deg)"
+          },
+          "sourceEntries": [
+            {
+              "file": "behind.js",
+              "line": 75,
+              "name": "behind · h"
+            },
+            {
+              "file": "behind.js",
+              "line": 147,
+              "name": "behind · lerp"
+            },
+            {
+              "file": "behind.js",
+              "line": 195,
+              "name": "Continuous three-dimensional print queue and scroll-controlled handoffs · frame"
+            },
+            {
+              "file": "behind.js",
+              "line": 211,
+              "name": "behind · start"
+            },
+            {
+              "file": "behind.js",
+              "line": 233,
+              "name": "behind · scroll To State"
+            },
+            {
+              "file": "behind.js",
+              "line": 231,
+              "name": "Print queue drag, controls and hover focus"
+            }
+          ]
+        },
+        {
+          "name": "Queue horizontal pointer drag",
+          "status": "verified",
+          "before": {
+            "scroll": 8970,
+            "progress": "0.9883",
+            "active": "1",
+            "transform": "translate3d(-810.4px, 9.9px, -296.5px) rotateY(-19.78deg) rotateZ(-0.79deg)"
+          },
+          "after": {
+            "scroll": 9570,
+            "progress": "1.7659",
+            "active": "2",
+            "transform": "translate3d(-1180px, 14.6px, -499.1px) rotateY(-23.06deg) rotateZ(-1.11deg)"
+          }
+        },
+        {
+          "name": "Keyboard activation of queue previous control",
+          "status": "exercised",
+          "before": {
+            "scroll": 9570,
+            "progress": "1.7659",
+            "active": "2",
+            "transform": "translate3d(-1180px, 14.6px, -499.1px) rotateY(-23.06deg) rotateZ(-1.11deg)"
+          },
+          "after": {
+            "scroll": 8970,
+            "progress": "1.0046",
+            "active": "1",
+            "transform": "translate3d(-822.1px, 10px, -301.2px) rotateY(-20.02deg) rotateZ(-0.8deg)"
+          }
+        }
+      ],
+      "errors": [],
+      "failedRequests": [
+        {
+          "status": 404,
+          "url": "http://127.0.0.1:4173/p/GIRL-main/projects/08.jpg"
+        }
+      ],
+      "blockedNonGET": []
+    },
+    {
+      "project": "GoT-main",
+      "tests": [
+        {
+          "name": "World scroll camera 0.02",
+          "status": "exercised",
+          "evidence": {
+            "scroll": 6773,
+            "canvas": {
+              "x": -45.14404296875,
+              "y": -28.21502685546875,
+              "width": 1530.2880859375,
+              "height": 956.4300537109375,
+              "top": -28.21502685546875,
+              "right": 1485.14404296875,
+              "bottom": 928.2150268554688,
+              "left": -45.14404296875
+            },
+            "transform": "matrix(1.0627, 0, 0, 1.0627, 0, 0)",
+            "kickerOpacity": "0.0008",
+            "captionText": "Seven kingdoms, one throneFrom the Wall to the Narrow SeaWinter never forgets",
+            "media": [
+              {
+                "src": "http://127.0.0.1:4173/p/GoT-main/assets/.web/ending/ending.web.mp4",
+                "ready": 0,
+                "time": 0,
+                "duration": null
+              },
+              {
+                "src": "http://127.0.0.1:4173/p/GoT-main/assets/.web/epilogue/epilogue.web.mp4",
+                "ready": 0,
+                "time": 0,
+                "duration": null
+              }
+            ]
+          },
+          "sourceEntries": [
+            {
+              "file": "src/world/world.js",
+              "line": 83,
+              "name": "world · choreography"
+            }
+          ]
+        },
+        {
+          "name": "World scroll camera 0.2",
+          "status": "exercised",
+          "evidence": {
+            "scroll": 7789,
+            "canvas": {
+              "x": -6.76800537109375,
+              "y": -4.230010986328125,
+              "width": 1453.5361328125,
+              "height": 908.4599609375,
+              "top": -4.230010986328125,
+              "right": 1446.7681274414062,
+              "bottom": 904.2299499511719,
+              "left": -6.76800537109375
+            },
+            "transform": "matrix(1.0094, 0, 0, 1.0094, 0, 0)",
+            "kickerOpacity": "0",
+            "captionText": "Seven kingdoms, one throneFrom the Wall to the Narrow SeaWinter never forgets",
+            "media": [
+              {
+                "src": "http://127.0.0.1:4173/p/GoT-main/assets/.web/ending/ending.web.mp4",
+                "ready": 0,
+                "time": 0,
+                "duration": null
+              },
+              {
+                "src": "http://127.0.0.1:4173/p/GoT-main/assets/.web/epilogue/epilogue.web.mp4",
+                "ready": 0,
+                "time": 0,
+                "duration": null
+              }
+            ]
+          },
+          "sourceEntries": [
+            {
+              "file": "src/world/world.js",
+              "line": 83,
+              "name": "world · choreography"
+            }
+          ]
+        },
+        {
+          "name": "World scroll camera 0.6",
+          "status": "exercised",
+          "evidence": {
+            "scroll": 10046,
+            "canvas": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 900,
+              "top": 0,
+              "right": 1440,
+              "bottom": 900,
+              "left": 0
+            },
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "kickerOpacity": "0",
+            "captionText": "Seven kingdoms, one throneFrom the Wall to the Narrow SeaWinter never forgets",
+            "media": [
+              {
+                "src": "http://127.0.0.1:4173/p/GoT-main/assets/.web/ending/ending.web.mp4",
+                "ready": 0,
+                "time": 0,
+                "duration": null
+              },
+              {
+                "src": "http://127.0.0.1:4173/p/GoT-main/assets/.web/epilogue/epilogue.web.mp4",
+                "ready": 0,
+                "time": 0,
+                "duration": null
+              }
+            ]
+          },
+          "sourceEntries": [
+            {
+              "file": "src/world/world.js",
+              "line": 83,
+              "name": "world · choreography"
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "failedRequests": [],
+      "blockedNonGET": []
+    },
+    {
+      "project": "HABU--main",
+      "tests": [
+        {
+          "name": "helmet original scroll inspection",
+          "status": "exercised",
+          "fraction": 0.32,
+          "evidence": {
+            "scroll": 15822,
+            "camera": "translate(0%, 60%) scale(2.2, 2.2)",
+            "groupOpacity": "1",
+            "panelOpacity": "1",
+            "panelBlur": "blur(0px)",
+            "text": "Command HelmetSealed optics and a full-face HUD that keeps vision calm at crushing depth.Rated depth1,200 mField of view210°HUD refresh120 Hz",
+            "video": {
+              "src": "http://127.0.0.1:4173/p/HABU--main/assets/section-07.mp4",
+              "ready": 4,
+              "time": 7.989834
+            }
+          },
+          "sourceEntries": [
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 122,
+              "name": "product section · Product Section"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 354,
+              "name": "product section · backdrop-blur-xl"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 379,
+              "name": "product section · backdrop-blur-xl"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 411,
+              "name": "product section · backdrop-blur-xl"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 431,
+              "name": "product section · sticky"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 38,
+              "name": "Command Helmet camera inspection"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 53,
+              "name": "Arm Protection camera inspection"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 66,
+              "name": "Life-Support Core camera inspection"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 80,
+              "name": "Propulsion Boots camera inspection"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 198,
+              "name": "Four-stop camera inspection with holographic callouts"
+            }
+          ]
+        },
+        {
+          "name": "arm original scroll inspection",
+          "status": "exercised",
+          "fraction": 0.46,
+          "evidence": {
+            "scroll": 16956,
+            "camera": "translate(25.3%, -11%) scale(2.2, 2.2)",
+            "groupOpacity": "1",
+            "panelOpacity": "1",
+            "panelBlur": "blur(0px)",
+            "text": "Arm ProtectionLayered composite armor that bends like fabric and lands like a shield.MaterialGraphene-ceramic weaveImpact rating40 kNMobilityFull articulation",
+            "video": {
+              "src": "http://127.0.0.1:4173/p/HABU--main/assets/section-07.mp4",
+              "ready": 4,
+              "time": 7.989834
+            }
+          },
+          "sourceEntries": [
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 122,
+              "name": "product section · Product Section"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 354,
+              "name": "product section · backdrop-blur-xl"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 379,
+              "name": "product section · backdrop-blur-xl"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 411,
+              "name": "product section · backdrop-blur-xl"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 431,
+              "name": "product section · sticky"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 38,
+              "name": "Command Helmet camera inspection"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 53,
+              "name": "Arm Protection camera inspection"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 66,
+              "name": "Life-Support Core camera inspection"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 80,
+              "name": "Propulsion Boots camera inspection"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 198,
+              "name": "Four-stop camera inspection with holographic callouts"
+            }
+          ]
+        },
+        {
+          "name": "oxygen original scroll inspection",
+          "status": "exercised",
+          "fraction": 0.6,
+          "evidence": {
+            "scroll": 18090,
+            "camera": "translate(0%, 24%) scale(2, 2)",
+            "groupOpacity": "1",
+            "panelOpacity": "1",
+            "panelBlur": "blur(0px)",
+            "text": "Life-Support CoreA closed-loop breathing system that manages pressure faster than the ocean can change it.Capacity18 h mixed-gasPressureAdaptive 4–310 barEmergency reserve45 min isolated loop",
+            "video": {
+              "src": "http://127.0.0.1:4173/p/HABU--main/assets/section-07.mp4",
+              "ready": 4,
+              "time": 7.989834
+            }
+          },
+          "sourceEntries": [
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 122,
+              "name": "product section · Product Section"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 354,
+              "name": "product section · backdrop-blur-xl"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 379,
+              "name": "product section · backdrop-blur-xl"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 411,
+              "name": "product section · backdrop-blur-xl"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 431,
+              "name": "product section · sticky"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 38,
+              "name": "Command Helmet camera inspection"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 53,
+              "name": "Arm Protection camera inspection"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 66,
+              "name": "Life-Support Core camera inspection"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 80,
+              "name": "Propulsion Boots camera inspection"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 198,
+              "name": "Four-stop camera inspection with holographic callouts"
+            }
+          ]
+        },
+        {
+          "name": "boots original scroll inspection",
+          "status": "exercised",
+          "fraction": 0.74,
+          "evidence": {
+            "scroll": 19224,
+            "camera": "translate(0%, -62.5%) scale(2.25, 2.25)",
+            "groupOpacity": "1",
+            "panelOpacity": "1",
+            "panelBlur": "blur(0px)",
+            "text": "Propulsion BootsGrounded on rock, weightless off it — stability and thrust in one platform.GripMicro-spine solesPropulsionVectored micro-thrustBalanceGyro auto-trim",
+            "video": {
+              "src": "http://127.0.0.1:4173/p/HABU--main/assets/section-07.mp4",
+              "ready": 4,
+              "time": 7.989834
+            }
+          },
+          "sourceEntries": [
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 122,
+              "name": "product section · Product Section"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 354,
+              "name": "product section · backdrop-blur-xl"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 379,
+              "name": "product section · backdrop-blur-xl"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 411,
+              "name": "product section · backdrop-blur-xl"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 431,
+              "name": "product section · sticky"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 38,
+              "name": "Command Helmet camera inspection"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 53,
+              "name": "Arm Protection camera inspection"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 66,
+              "name": "Life-Support Core camera inspection"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 80,
+              "name": "Propulsion Boots camera inspection"
+            },
+            {
+              "file": "components/sections/film/product-section.tsx",
+              "line": 198,
+              "name": "Four-stop camera inspection with holographic callouts"
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "failedRequests": [],
+      "blockedNonGET": []
+    },
+    {
+      "project": "hidden-main",
+      "tests": [
+        {
+          "name": "Touch mobile navigation expansion",
+          "status": "exercised",
+          "evidence": {
+            "expanded": "true",
+            "class": "hs-header nav-open"
+          },
+          "sourceEntries": [
+            {
+              "file": "platform.js",
+              "line": 898,
+              "name": "Responsive mobile header navigation toggle"
+            },
+            {
+              "file": "platform.js",
+              "line": 863,
+              "name": "Delegated wishlist hearts and bounded guest stepper"
+            }
+          ]
+        },
+        {
+          "status": "blocked",
+          "blocker": "locator.tap: Timeout 6000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-wish]').first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" class=\"pf-heart fx\" aria-pressed=\"false\" data-wish=\"amara-villa\" aria-label=\"Save to wishlist: The Amara Villa\">♡</button>\u001b[22m\n\u001b[2m  - attempting tap action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying tap action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying tap action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    11 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying tap action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        }
+      ],
+      "errors": [],
+      "failedRequests": [],
+      "blockedNonGET": []
+    },
+    {
+      "project": "GIRL-main",
+      "tests": [
+        {
+          "name": "Mobile reduced-motion source branch",
+          "status": "rendered",
+          "evidence": {
+            "reduced": true,
+            "width": 390,
+            "overflow": false,
+            "bodyClass": "",
+            "intro": false,
+            "camera": false,
+            "overview": false,
+            "behindProgress": "0.0000"
+          }
+        }
+      ],
+      "errors": [],
+      "failedRequests": [
+        {
+          "status": 404,
+          "url": "http://127.0.0.1:4173/p/GIRL-main/projects/08.jpg"
+        }
+      ],
+      "blockedNonGET": []
+    },
+    {
+      "project": "GoT-main",
+      "tests": [
+        {
+          "name": "Mobile reduced-motion source branch",
+          "status": "rendered",
+          "evidence": {
+            "reduced": true,
+            "width": 390,
+            "overflow": false,
+            "bodyClass": "",
+            "intro": false,
+            "camera": false,
+            "overview": false,
+            "worldCanvas": {
+              "x": 0,
+              "y": 2700.796875,
+              "width": 390,
+              "height": 844,
+              "top": 2700.796875,
+              "right": 390,
+              "bottom": 3544.796875,
+              "left": 0
+            }
+          }
+        }
+      ],
+      "errors": [
+        "Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node."
+      ],
+      "failedRequests": [],
+      "blockedNonGET": []
+    },
+    {
+      "project": "HABU--main",
+      "tests": [
+        {
+          "name": "Mobile reduced-motion source branch",
+          "status": "rendered",
+          "evidence": {
+            "reduced": true,
+            "width": 390,
+            "overflow": false,
+            "bodyClass": "",
+            "intro": false,
+            "camera": false,
+            "overview": true
+          }
+        }
+      ],
+      "errors": [],
+      "failedRequests": [],
+      "blockedNonGET": []
+    },
+    {
+      "project": "hidden-main",
+      "tests": [
+        {
+          "name": "Mobile reduced-motion source branch",
+          "status": "rendered",
+          "evidence": {
+            "reduced": true,
+            "width": 390,
+            "overflow": false,
+            "bodyClass": "story-page app-mode",
+            "intro": false,
+            "camera": false,
+            "overview": false
+          }
+        }
+      ],
+      "errors": [],
+      "failedRequests": [],
+      "blockedNonGET": []
+    },
+    {
+      "project": "hidden-main",
+      "tests": [
+        {
+          "name": "Active app wishlist heart tap",
+          "status": "verified",
+          "before": "false",
+          "after": "true"
+        },
+        {
+          "name": "Mobile filter sheet",
+          "status": "verified",
+          "open": "pf-filters open",
+          "closed": "pf-filters"
+        },
+        {
+          "name": "Wishlist route local state persistence",
+          "status": "verified",
+          "evidence": "SAVED\n\nYOUR WISHLIST\n\nStays you have saved for later.\n\nINSTANT BOOK\n★ 4.9 · 86 REVIEWS\n♥\n\nLUXURY VILLA\n\nTHE AMARA VILLA\n\nJubilee Hills, Hyderabad\n\n8 guests · 4 bedrooms · 4 baths\n\n₹28,500 / night\n\n→\n\nSaved on this device. Sign in to keep your wishlist everywhere."
+        },
+        {
+          "name": "Login screen no network submission",
+          "status": "rendered",
+          "evidence": "SIGN IN TO HIDDEN STORIES\n\nWelcome to Hidden Stories.\n\nDemo mode: accounts are kept in this browser only until Firebase is connected.\n\nEmail\nGoogle\nOTP\nEMAIL ADDRESS\nPASSWORD\nForgot password?\nSign in\n\nNew to Hidden Stories? Create an account\n\nBy continuing you agree to Hidden Stories' terms and privacy policy."
+        }
+      ],
+      "blockedNonGET": []
+    },
+    {
+      "project": "GoT-main",
+      "tests": [
+        {
+          "name": "Reduced-motion insertBefore exception source diagnosis",
+          "status": "blocked-source",
+          "errors": [
+            {
+              "message": "Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.",
+              "stack": "NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.\n    at buildJon (http://127.0.0.1:4173/p/GoT-main/_build/module-index.html-0.js:9250:17)\n    at http://127.0.0.1:4173/p/GoT-main/_build/module-index.html-0.js:10357:11"
+            }
+          ],
+          "evidence": {
+            "jonVeilParent": "jon-viewport",
+            "jonShakeChildren": [
+              "",
+              "jon-cold",
+              "jon-flash",
+              ""
+            ],
+            "worldVeilParent": "world-viewport",
+            "danyVeilParent": "dany-viewport"
+          }
+        }
+      ]
+    }
+  ]
+}

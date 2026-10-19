@@ -1,0 +1,10 @@
+/* Original source: geetha-main/css/bangles.css:262. Retain source context and custom properties. */
+.gjbn__arc path {
+  fill: none;
+  stroke: rgba(169, 133, 60, 0.55);
+  stroke-width: 1.1;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 1.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.gjbn__arc path { transition: none; }

@@ -1,0 +1,5 @@
+/* Original source: HABU--main/app/globals.css:225. Retain source context and custom properties. */
+
+  .skip-link:focus-visible {
+    top: 1rem;
+  }

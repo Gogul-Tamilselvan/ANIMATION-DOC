@@ -1,0 +1,8 @@
+/* Original source: one-piece--main/css/style.css:286. Retain source context and custom properties. */
+
+@keyframes cue {
+  0%   { transform: scaleY(0); transform-origin: 50% 0; }
+  45%  { transform: scaleY(1); transform-origin: 50% 0; }
+  55%  { transform: scaleY(1); transform-origin: 50% 100%; }
+  100% { transform: scaleY(0); transform-origin: 50% 100%; }
+}

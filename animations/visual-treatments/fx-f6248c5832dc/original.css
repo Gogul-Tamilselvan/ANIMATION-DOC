@@ -1,0 +1,8 @@
+/* Original source: GoT-main/src/styles/base.css:43. Retain source context and custom properties. */
+
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+  border-radius: 2px;
+}

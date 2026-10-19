@@ -1,0 +1,8 @@
+/* Original source: Bahubali-main/src/app/globals.css:629. Retain source context and custom properties. */
+.cursor-ring {
+  width: 34px;
+  height: 34px;
+  border: 1px solid rgba(127, 193, 255, 0.55);
+  box-shadow: 0 0 22px 3px rgba(90, 169, 255, 0.28), inset 0 0 12px rgba(90, 169, 255, 0.18);
+  transition: opacity 0.3s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}

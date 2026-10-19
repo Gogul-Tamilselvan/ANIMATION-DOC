@@ -1,0 +1,3 @@
+/* Original source: gireesh-main/styles.css:4. Retain source context and custom properties. */
+.button-outline:hover{background:var(--text);color:var(--bg)}
+.button-outline{border-color:#6a6960}

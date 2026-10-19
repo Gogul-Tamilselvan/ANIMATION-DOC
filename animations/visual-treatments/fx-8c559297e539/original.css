@@ -1,0 +1,14 @@
+/* Original source: Ghost-Rider--main/styles/main.css:1535. Retain source context and custom properties. */
+#cr-top {
+  background: none;
+  border: none;
+  cursor: none;
+  font-family: var(--font-ui);
+  font-size: 0.56rem;
+  font-weight: 300;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: var(--ember-dim);
+  transition: color 0.5s;
+}
+#cr-top:hover { color: var(--molten); }

@@ -1,0 +1,11 @@
+/* Original source: GIRL-main/folio.css:123. Retain source context and custom properties. */
+
+/* the soft darkness a near screen throws behind it — a gradient, not a blur */
+.fp__cast{
+  position:absolute;
+  left:-36%; right:-36%; top:-16%; bottom:-34%;
+  transform:translateZ(calc(var(--th,3) * var(--fu) * -11));
+  background:radial-gradient(52% 54% at 50% 56%,
+             rgba(0,0,0,.9) 0%, rgba(0,0,0,.5) 46%, rgba(0,0,0,0) 74%);
+  pointer-events:none;
+}

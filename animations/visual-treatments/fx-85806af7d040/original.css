@@ -1,0 +1,3 @@
+/* Original source: hidden-main/experience.css:64. Retain source context and custom properties. */
+
+dialog[open]{animation:dialogIn .6s var(--ease-out)}

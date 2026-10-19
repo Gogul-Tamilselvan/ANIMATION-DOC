@@ -1,0 +1,4 @@
+/* Original source: siaara-main/css/hero.css:115. Retain source context and custom properties. */
+.nav-link,
+.lang-btn,
+.icon-btn { transition-property: opacity, transform, color; }

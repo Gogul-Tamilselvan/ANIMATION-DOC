@@ -1,0 +1,23 @@
+/* Original source: geetha-main/css/about.css:265. Retain source context and custom properties. */
+.gj-about__annot-plus {
+  position: absolute;
+  left: 64.3%;
+  top: 58%;
+  width: clamp(24px, 2vw, 32px);
+  height: clamp(24px, 2vw, 32px);
+  transform: translate(-50%, -50%);
+  border: 1.5px solid rgba(253, 249, 240, 0.9);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: clamp(13px, 1.05vw, 17px);
+  font-weight: 300;
+  line-height: 1;
+  pointer-events: auto;
+  cursor: pointer;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+.gj-about__annot-plus:hover {
+  transform: translate(-50%, -50%) scale(1.14);
+  box-shadow: 0 0 18px rgba(255, 240, 200, 0.55);
+}

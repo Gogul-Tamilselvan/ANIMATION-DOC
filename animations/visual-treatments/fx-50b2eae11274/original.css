@@ -1,0 +1,11 @@
+/* Original source: -paradise-main/src/components/LoadingState.module.css:97. Retain source context and custom properties. */
+.corner {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  opacity: 0.28;
+  border-color: var(--ivory);
+  border-style: solid;
+  border-width: 0;
+  transition: opacity 0.8s var(--ease-cine), transform 1.4s var(--ease-cine);
+}

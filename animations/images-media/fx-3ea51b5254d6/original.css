@@ -1,0 +1,5 @@
+/* Original source: Aivinci-main/src/components/ui/MediaSlot.module.css:28. Retain source context and custom properties. */
+.video {
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}

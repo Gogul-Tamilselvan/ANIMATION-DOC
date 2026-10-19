@@ -1,0 +1,10 @@
+/* Original source: HABU--main/app/globals.css:175. Retain source context and custom properties. */
+
+  /* Center-nav links: soft glow + underline that draws in over 300ms. */
+  .nav-link {
+    position: relative;
+    color: var(--color-mist);
+    transition:
+      color 300ms ease,
+      text-shadow 300ms ease;
+  }

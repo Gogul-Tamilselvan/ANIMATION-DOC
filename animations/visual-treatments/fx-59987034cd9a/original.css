@@ -1,0 +1,10 @@
+/* Original source: geetha-main/css/earrings.css:85. Retain source context and custom properties. */
+.gje__hang {
+  position: relative;
+  display: block;
+  transform-origin: 50% 0;
+  animation: gje-sway var(--swayd, 7.5s) ease-in-out var(--swayo, 0s) infinite alternate;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+.gje__hang { animation: none; transition: none; }

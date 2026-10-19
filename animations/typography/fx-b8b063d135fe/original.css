@@ -1,0 +1,12 @@
+/* Original source: GIRL-main/story.css:86. Retain source context and custom properties. */
+
+.story__title{
+  margin-top:calc(64 * var(--su));
+  font-stretch:62%;                 /* the reference cut is ultra-condensed */
+  font-weight:640;
+  font-size:calc(54 * var(--su));   /* sized to clear frame 01: the
+                                       reference cut compresses beyond
+                                       Archivo's 62% floor            */
+  line-height:1.26;
+  text-transform:uppercase;
+}

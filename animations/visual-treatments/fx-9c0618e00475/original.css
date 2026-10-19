@@ -1,0 +1,12 @@
+/* Original source: Minimalistic-main/src/components/forms/datepicker/datepicker.scss:211. Retain source context and custom properties. */
+
+
+.qs-datepicker .qs-arrow::after {
+	content: "";
+	position: absolute;
+	top: 50%;
+
+	border: 0.39062em solid transparent;
+
+	transition: border 0.2s;
+}

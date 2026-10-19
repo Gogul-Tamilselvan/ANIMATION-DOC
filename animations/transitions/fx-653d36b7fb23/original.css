@@ -1,0 +1,19 @@
+/* Original source: siaara-main/css/section5.css:265. Retain source context and custom properties. */
+.bs-shop { position: absolute;
+  left: 50%;
+  bottom: 2.4vh;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9em;
+  color: #F6ECDA;
+  text-decoration: none;
+  font-family: 'Jost', sans-serif;
+  font-weight: 300;
+  font-size: clamp(8px, 1.25vh, 12px);
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  opacity: 0.85;
+  transition: opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1); }

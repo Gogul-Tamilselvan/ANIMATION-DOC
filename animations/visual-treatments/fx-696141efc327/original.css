@@ -1,0 +1,7 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/styles/includes/extends.scss:71. Retain source context and custom properties. */
+
+
+// Mirror reflection
+%mirror {
+	transform: scale(-1, 1);
+}

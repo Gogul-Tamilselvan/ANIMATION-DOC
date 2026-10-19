@@ -1,0 +1,11 @@
+/* Original source: one-piece--main/css/style.css:514. Retain source context and custom properties. */
+
+.opener__kanji {
+  font-weight: 800;
+  font-size: min(38vh, 27vw);
+  line-height: .84;
+  letter-spacing: -.02em;
+  white-space: nowrap;
+  opacity: 0;
+  text-shadow: 0 10px 80px rgba(18, 0, 4, .45);
+}

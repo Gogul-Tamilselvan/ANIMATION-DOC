@@ -1,0 +1,9 @@
+/* Original source: -Gireesh-Portfolio-master/components/ui/Button.module.css:78. Retain source context and custom properties. */
+.lead {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.72em;
+  transition: color 0.35s ease;
+}

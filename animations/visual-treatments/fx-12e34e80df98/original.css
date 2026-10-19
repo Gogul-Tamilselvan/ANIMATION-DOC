@@ -1,0 +1,13 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Journey/Journey.module.css:182. Retain source context and custom properties. */
+.stage3d .corridor {
+  position: absolute;
+  inset: 0;
+  perspective: 1000px;
+  perspective-origin: 50% 44%;
+  transform-style: preserve-3d;
+}
+.stage3d .corridor {
+    position: relative;
+    inset: auto;
+    perspective: none;
+  }

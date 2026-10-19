@@ -1,0 +1,14 @@
+/* Original source: Mahira-main/css/shop.css:406. Retain source context and custom properties. */
+
+
+/* ============================================================
+   5 · ADDED TO CART
+   ============================================================ */
+.sheet {
+  position: fixed; inset: 0; z-index: 150;
+  display: flex; align-items: center; justify-content: center;
+  padding: 20px;
+  background: rgba(23, 38, 27, 0.5);
+  opacity: 0; visibility: hidden;
+  transition: opacity 0.36s var(--ease), visibility 0.36s;
+}

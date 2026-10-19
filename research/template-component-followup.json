@@ -1,0 +1,42 @@
+{
+  "marquee": {
+    "before": {
+      "transform": "matrix(1, 0, 0, 1, -66.6556, 0)",
+      "animation": "marqueeAnimation-2452210"
+    },
+    "after": "matrix(1, 0, 0, 1, -91.6626, 0)",
+    "changed": true,
+    "errors": []
+  },
+  "parallax": [
+    "translate3d(0px, -55.34px, 0px)",
+    "translate3d(0px, -55.34px, 0px)"
+  ],
+  "datepicker": {
+    "calendar": true,
+    "errors": []
+  },
+  "select": {
+    "html": "<div class=\"select\"><select data-anim-select=\"\" name=\"form[]\" data-anim-select-modif=\"form\" data-anim-select-id=\"1\" hidden=\"\">\n\t<option value=\"1\" selected=\"\">Пункт №1</option>\n\t<option value=\"2\">Пункт №2</option>\n\t<option value=\"3\">Пункт №3</option>\n\t<option value=\"4\">Пункт №4</option>\n</select></div>",
+    "errors": [
+      "this.getSelectPlaceholder is not a function"
+    ]
+  },
+  "masonry": {
+    "html": "<div class=\"masonry\">\n\t<ul class=\"masonry__filter filter-masonry\">\n\t\t<li class=\"filter-masonry__item\"><a href=\"#\" data-anim-masonry-filter-link=\"*\" class=\"filter-masonry__link\">All</a></li>\n\t\t<li class=\"filter-masonry__item\"><a href=\"#\" data-anim-masonry-filter-link=\"a\" class=\"filter-masonry__link\">Filter А</a></li>\n\t\t<li class=\"filter-masonry__item\"><a href=\"#\" data-anim-masonry-filter-link=\"b\" class=\"filter-masonry__link\">Filter B</a></li>\n\t\t<li class=\"filter-masonry__item\"><a href=\"#\" data-anim-masonry-filter-link=\"c\" class=\"filter-masonry__link\">Filter C</a></li>\n\t</ul>\n\t<div data-anim-masonry=\"\" class=\"masonry__items\" style=\"position: relative; width: 263.266px; height: 80px;\">\n\t\t<div data-anim-masonry-item=\"\" data-anim-masonry-filter=\"a\" class=\"masonry__item\" style=\"position: absolute; left: 0px; top: 0px;\">A</div>\n\t\t<div data-anim-masonry-item=\"\" data-anim-masonry-filter=\"b\" class=\"masonry__item\" style=\"position: absolute; left: 94.4219px; top: 0px;\">B</div>\n\t\t<div data-anim-masonry-item=\"\" data-anim-masonry-filter=\"c\" class=\"masonry__item\" style=\"position: absolute; left: 188.844px; top: 0px;\">C</div>\n\t</div>\n</div>",
+    "errors": []
+  },
+  "range": {
+    "rect": {
+      "x": -16,
+      "y": -5,
+      "width": 34,
+      "height": 28,
+      "top": -5,
+      "right": 18,
+      "bottom": 23,
+      "left": -16
+    },
+    "errors": []
+  }
+}

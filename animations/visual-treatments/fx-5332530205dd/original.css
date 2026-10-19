@@ -1,0 +1,14 @@
+/* Original source: GoT-main/src/styles/nav.css:51. Retain source context and custom properties. */
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 4px;
+  height: 1px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.45s var(--ease-out);
+}

@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/motion.css:9. Retain source context and custom properties. */
+.motion-ready .industry-card { opacity:0;transform:translateY(50px) rotate(2deg);transition:opacity .8s var(--ease),transform 1.05s var(--ease);transition-delay:var(--card-delay,0ms) }

@@ -1,0 +1,4 @@
+/* Original source: Mahira-main/css/shop.css:446. Retain source context and custom properties. */
+
+.ad-orna::after { content: ""; position: absolute; left: 50%; top: -3.5px; width: 7px; height: 7px;
+  transform: translateX(-50%) rotate(45deg); background: var(--s-gold); box-shadow: 0 0 0 4px var(--s-ivory-hi); }

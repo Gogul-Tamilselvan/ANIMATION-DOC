@@ -1,0 +1,9 @@
+/* Original source: Aivinci-main/src/sections/Contact.module.css:353. Retain source context and custom properties. */
+.email:hover {
+  color: var(--white);
+}
+.email {
+  color: rgba(255, 255, 255, 0.7);
+  text-transform: none;
+  letter-spacing: 0.02em;
+}

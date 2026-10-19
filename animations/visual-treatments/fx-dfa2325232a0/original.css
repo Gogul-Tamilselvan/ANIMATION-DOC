@@ -1,0 +1,7 @@
+/* Original source: Aivinci-main/src/sections/ProductSystem.module.css:337. Retain source context and custom properties. */
+.object {
+  position: absolute;
+  inset: 0;
+  will-change: transform;
+  transition: transform 0.9s var(--ease-cine);
+}

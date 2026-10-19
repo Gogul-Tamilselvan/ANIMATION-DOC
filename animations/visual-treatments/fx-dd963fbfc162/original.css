@@ -1,0 +1,9 @@
+/* Original source: one-piece--main/css/style.css:159. Retain source context and custom properties. */
+
+/* the colour burn: hot orange in one corner, crimson in the other */
+.film__grade::after {
+  content: "";
+  position: absolute; inset: 0;
+  background: linear-gradient(118deg, rgba(255, 92, 20, .5) 0%, transparent 34%, transparent 62%, rgba(177, 0, 31, .55) 100%);
+  mix-blend-mode: color-burn;
+}

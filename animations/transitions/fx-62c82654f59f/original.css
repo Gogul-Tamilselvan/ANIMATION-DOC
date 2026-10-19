@@ -1,0 +1,9 @@
+/* Original source: radhimaa-main/assets/css/hero.css:211. Retain source context and custom properties. */
+@keyframes grain {
+  0%   { transform: translate3d(0, 0, 0); }
+  20%  { transform: translate3d(-6%, 4%, 0); }
+  40%  { transform: translate3d(5%, -5%, 0); }
+  60%  { transform: translate3d(-4%, -3%, 0); }
+  80%  { transform: translate3d(6%, 3%, 0); }
+  100% { transform: translate3d(0, 0, 0); }
+}

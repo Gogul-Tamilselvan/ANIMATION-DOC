@@ -1,0 +1,11 @@
+/* Original source: GIRL-main/hero.css:92. Retain source context and custom properties. */
+
+.girl__img{
+  position:absolute; inset:0;
+  width:100%; height:100%;
+  object-fit:cover;
+  object-position:50% 42%;
+  /* measured placement: photo drawn at 102.5% with top-left (-49,-59) in the
+     1536x1024 reference frame (template-match correlation 0.983).            */
+  transform:translate(-1.94%,-4.51%) scale(1.025);
+}

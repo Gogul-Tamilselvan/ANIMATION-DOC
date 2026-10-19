@@ -1,0 +1,7 @@
+/* Original source: Enigma-main/src/app/globals.css:573. Retain source context and custom properties. */
+.studio-row .polaroid-slot:hover {
+    opacity: 1;
+  }
+.studio-row:hover .polaroid-slot {
+    opacity: 0.92;
+  }

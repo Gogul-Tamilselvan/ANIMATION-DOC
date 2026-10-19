@@ -1,0 +1,14 @@
+/* Original source: Project1-main/src/app/globals.css:198. Retain source context and custom properties. */
+
+
+  /* ===========================================================================
+     TYPE
+     =========================================================================== */
+  .display {
+    font-family: var(--font-display);
+    font-weight: 900;
+    font-stretch: 118%;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+  }

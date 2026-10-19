@@ -1,0 +1,7 @@
+/* Original source: -Gireesh-Portfolio-master/components/ui/Button.module.css:66. Retain source context and custom properties. */
+.btn:hover .labelStack {
+  transform: translateY(-50%);
+}
+.btn:active .labelStack {
+    transform: translateY(-50%);
+  }

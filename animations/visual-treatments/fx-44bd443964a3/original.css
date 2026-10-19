@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/bangles.css:358. Retain source context and custom properties. */
+@keyframes gjbn-wheel {
+  0%, 100% { transform: translateY(0); opacity: 1; }
+  55%      { transform: translateY(70%); opacity: 0.35; }
+}

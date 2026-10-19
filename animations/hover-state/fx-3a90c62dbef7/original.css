@@ -1,0 +1,5 @@
+/* Original source: -paradise-main/src/styles/site.css:25. Retain source context and custom properties. */
+.js [data-reveal="secondary"]:not([data-in]) {
+  opacity: 0;
+  transform: translate3d(var(--dist-secondary), 0, 0);
+}

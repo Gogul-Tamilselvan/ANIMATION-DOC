@@ -1,0 +1,5 @@
+/* Original source: Mahira-main/css/styles.css:1724. Retain source context and custom properties. */
+
+.c-item svg { height: clamp(30px, 2.6vw, 44px); width: auto; color: var(--gold);
+  filter: drop-shadow(0 0 10px rgba(201, 163, 95, 0.25));
+  transition: filter 0.5s var(--ease), transform 0.5s var(--ease); }

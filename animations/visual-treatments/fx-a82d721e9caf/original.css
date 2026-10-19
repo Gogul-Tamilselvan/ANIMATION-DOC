@@ -1,0 +1,8 @@
+/* Original source: GoT-main/src/styles/stage.css:46. Retain source context and custom properties. */
+
+
+#light-cold {
+  background: radial-gradient(62% 52% at 50% 10%,
+    rgba(142, 172, 212, 0.55), rgba(90, 116, 158, 0.16) 48%, transparent 72%);
+  opacity: var(--cold);
+}

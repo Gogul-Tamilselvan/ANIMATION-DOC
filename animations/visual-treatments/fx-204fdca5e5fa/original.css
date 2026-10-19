@@ -1,0 +1,8 @@
+/* Original source: geetha-main/css/bangles.css:142. Retain source context and custom properties. */
+.gjbn__bud img:nth-child(2) {
+  /* inner-left petal group - the finial column (42-58% above 24%) is excluded
+     so the gold cap never splits; it lifts away whole via the fifth layer */
+  clip-path: polygon(30% 0, 43% 0, 43% 18%, 52% 18%, 52% 100%, 30% 100%);
+  transform-origin: 91% 100%;
+  transform: rotate(calc(var(--po) * -30deg)) translateY(calc(var(--po) * 3%));
+}

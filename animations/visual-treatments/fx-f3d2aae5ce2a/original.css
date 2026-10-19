@@ -1,0 +1,7 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/components/forms/datepicker/datepicker.scss:360. Retain source context and custom properties. */
+
+
+// QS Datepicker: hover on active day squares
+.qs-datepicker .qs-square:not(.qs-empty):not(.qs-disabled):not(.qs-day):not(.qs-active):hover {
+	background: orange;
+}

@@ -1,0 +1,13 @@
+/* Original source: Bahubali-main/src/app/globals.css:610. Retain source context and custom properties. */
+.cursor-dot,
+.cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0;
+  z-index: 9999;
+  mix-blend-mode: screen;
+  will-change: transform, opacity;
+}

@@ -1,0 +1,2 @@
+/* Original source: thenga-main/app/globals.css:7. Retain source context and custom properties. */
+.flavour-disc { position:absolute;width:82%;aspect-ratio:1;border-radius:50%;background:var(--flavour);opacity:.95;transition:transform .7s }

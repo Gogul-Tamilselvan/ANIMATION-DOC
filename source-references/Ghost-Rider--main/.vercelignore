@@ -1,0 +1,41 @@
+# Files that live in the repo but must never reach the deployed site.
+# The live experience only needs index.html, js/, styles/ and assets/.
+
+# Raw camera/source masters — transcoded copies in assets/video/ are what
+# the site actually plays. Keeping these out cuts the deploy from ~192MB
+# to ~77MB without losing anything the visitor can see.
+*.MOV
+*.mov
+1st video phase 2 .mov
+Bike video.mp4
+Ghost Rider intro.mp4
+
+# Original image uploads — the site serves the processed copies in
+# assets/img/scenes/ and assets/img/archive/
+Image 1.jpg
+Image 2.jpg
+Image 3.jpg
+Image 4.jpg
+Image 5.jpg
+Image 6.jpg
+Image 8.jpg
+Ryan Gosling.jpg
+one.jpg
+two.jpg
+three.jpg
+four.jpg
+five.jpg
+six.jpg
+seven.jpg
+eight.jpg
+nine.jpg
+
+# Mis-upload: a saved web page, not an image
+Image 7.html
+Image 7_files/
+
+# Local tooling — not part of the site
+.claude/
+start.bat
+DOCUMENTATION.md
+README.md

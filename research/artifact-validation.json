@@ -1,0 +1,1095 @@
+{
+  "created": "2026-10-16T05:09:52.642Z",
+  "limitations": [
+    "Bundled Python exists but skill-creator quick_validate.py could not import PyYAML. Used installed Node yaml package and equivalent semantic checks instead.",
+    "Checks are static/module-import validation only; no browser rendering or isolated-port certification."
+  ],
+  "originalSources": {
+    "expected": 1807,
+    "checked": 1807,
+    "unchanged": 1807,
+    "failures": []
+  },
+  "skills": {
+    "method": "Node yaml parse + equivalent quick_validate.py frontmatter/name/description/TODO rules, folder-name consistency and relative Markdown-link existence; missing paths retried once",
+    "folders": 5334,
+    "names": 5334,
+    "relativeLinksChecked": 21336,
+    "passed": 5334,
+    "failures": []
+  },
+  "implementations": {
+    "count": 5334,
+    "relativeImportsChecked": 5334,
+    "defaultMountFunctions": 5334,
+    "sharedMountOriginalScene": true,
+    "failures": [],
+    "limitation": "Importing confirms exported API and module syntax; does not invoke DOM-based mount or certify live playback."
+  },
+  "auditCoverage": {
+    "sourceCensusFiles": 1807,
+    "auditUniqueFilesListed": 1699,
+    "censusFilesListedByAudits": 1581,
+    "censusFilesNotExplicitlyListed": 226,
+    "auditFilesOutsideCensus": 118,
+    "byAudit": [
+      {
+        "audit": "a",
+        "projects": 12,
+        "listedInspectedFiles": 434
+      },
+      {
+        "audit": "b",
+        "projects": 12,
+        "listedInspectedFiles": 658
+      },
+      {
+        "audit": "c",
+        "projects": 12,
+        "listedInspectedFiles": 275
+      },
+      {
+        "audit": "supplement",
+        "projects": 11,
+        "listedInspectedFiles": 387
+      }
+    ],
+    "unlisted": {
+      "likely static/configuration/tooling asset; verify source census exclusion": [
+        {
+          "project": "-Gireesh-Portfolio-master",
+          "file": "public/file.svg"
+        },
+        {
+          "project": "-Gireesh-Portfolio-master",
+          "file": "public/globe.svg"
+        },
+        {
+          "project": "-Gireesh-Portfolio-master",
+          "file": "public/next.svg"
+        },
+        {
+          "project": "-Gireesh-Portfolio-master",
+          "file": "public/vercel.svg"
+        },
+        {
+          "project": "-Gireesh-Portfolio-master",
+          "file": "public/window.svg"
+        },
+        {
+          "project": "Aivinci-main",
+          "file": "public/favicon.svg"
+        },
+        {
+          "project": "Aivinci-main",
+          "file": "public/icons.svg"
+        },
+        {
+          "project": "Bahubali-main",
+          "file": "public/file.svg"
+        },
+        {
+          "project": "Bahubali-main",
+          "file": "public/globe.svg"
+        },
+        {
+          "project": "Bahubali-main",
+          "file": "public/next.svg"
+        },
+        {
+          "project": "Bahubali-main",
+          "file": "public/vercel.svg"
+        },
+        {
+          "project": "Bahubali-main",
+          "file": "public/window.svg"
+        },
+        {
+          "project": "GIRL-main",
+          "file": ".probe/dec.html"
+        },
+        {
+          "project": "GIRL-main",
+          "file": ".probe/imgcheck.html"
+        },
+        {
+          "project": "GIRL-main",
+          "file": ".probe/sec.html"
+        },
+        {
+          "project": "GIRL-main",
+          "file": ".probe/slow.html"
+        },
+        {
+          "project": "GIRL-main",
+          "file": ".probe/why.html"
+        },
+        {
+          "project": "GoT-main",
+          "file": "public/favicon.svg"
+        },
+        {
+          "project": "HABU--main",
+          "file": "eslint.config.mjs"
+        },
+        {
+          "project": "HABU--main",
+          "file": "postcss.config.mjs"
+        },
+        {
+          "project": "Priya-main",
+          "file": "eslint.config.mjs"
+        },
+        {
+          "project": "Priya-main",
+          "file": "postcss.config.mjs"
+        },
+        {
+          "project": "Priya-main",
+          "file": "public/favicon.svg"
+        },
+        {
+          "project": "Priya-main",
+          "file": "public/file.svg"
+        },
+        {
+          "project": "Priya-main",
+          "file": "public/globe.svg"
+        },
+        {
+          "project": "Priya-main",
+          "file": "public/window.svg"
+        },
+        {
+          "project": "Project1-main",
+          "file": "next.config.mjs"
+        },
+        {
+          "project": "Project1-main",
+          "file": "postcss.config.mjs"
+        },
+        {
+          "project": "R-VERIE-A-Waking-Dream-main",
+          "file": "next.config.mjs"
+        },
+        {
+          "project": "R-VERIE-A-Waking-Dream-main",
+          "file": "postcss.config.mjs"
+        },
+        {
+          "project": "stepai-main",
+          "file": "scripts/check.mjs"
+        },
+        {
+          "project": "thenga-main",
+          "file": "eslint.config.mjs"
+        },
+        {
+          "project": "thenga-main",
+          "file": "postcss.config.mjs"
+        },
+        {
+          "project": "thenga-main",
+          "file": "public/favicon.svg"
+        },
+        {
+          "project": "vara-studio-main",
+          "file": "scripts/verify-motion.mjs"
+        },
+        {
+          "project": "varasaree-main",
+          "file": "scripts/verify-motion.mjs"
+        },
+        {
+          "project": "velora-code-main",
+          "file": "eslint.config.mjs"
+        },
+        {
+          "project": "velora-code-main",
+          "file": "postcss.config.mjs"
+        },
+        {
+          "project": "velora-main",
+          "file": "eslint.config.mjs"
+        },
+        {
+          "project": "velora-main",
+          "file": "postcss.config.mjs"
+        },
+        {
+          "project": "velora-main",
+          "file": "public/favicon.svg"
+        },
+        {
+          "project": "VISITE-main",
+          "file": "eslint.config.mjs"
+        },
+        {
+          "project": "VISITE-main",
+          "file": "postcss.config.mjs"
+        },
+        {
+          "project": "VISITE-main",
+          "file": "public/favicon.svg"
+        },
+        {
+          "project": "VISITE-main",
+          "file": "public/file.svg"
+        },
+        {
+          "project": "VISITE-main",
+          "file": "public/globe.svg"
+        },
+        {
+          "project": "VISITE-main",
+          "file": "public/window.svg"
+        }
+      ],
+      "not explicitly listed by audit; requires coverage review": [
+        {
+          "project": "a-small-idea-main",
+          "file": "build.mjs"
+        },
+        {
+          "project": "a-small-idea-main",
+          "file": "docs/index.html"
+        },
+        {
+          "project": "Aivinci-main",
+          "file": "public/api/contact.php"
+        },
+        {
+          "project": "geetha-main",
+          "file": "whatsapp-button.svg"
+        },
+        {
+          "project": "geetha-main",
+          "file": "whatsapp.svg"
+        },
+        {
+          "project": "gireesh-main",
+          "file": "tests/enquiry.test.js"
+        },
+        {
+          "project": "gireesh-main",
+          "file": "validation.js"
+        },
+        {
+          "project": "HABU--main",
+          "file": "app/icon.svg"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/components/layout/gallery/assets/lg-autoplay.css"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/components/layout/gallery/assets/lg-comments.css"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/components/layout/gallery/assets/lg-fullscreen.css"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/components/layout/gallery/assets/lg-medium-zoom.css"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/components/layout/gallery/assets/lg-pager.css"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/components/layout/gallery/assets/lg-relative-caption.css"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/components/layout/gallery/assets/lg-rotate.css"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/components/layout/gallery/assets/lg-share.css"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/components/layout/gallery/assets/lg-thumbnail.css"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/components/layout/gallery/assets/lg-transitions.css"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/components/layout/gallery/assets/lg-video.css"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/components/layout/gallery/assets/lg-zoom.css"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/components/layout/gallery/assets/lightgallery-bundle.css"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/components/layout/gallery/assets/lightgallery-core.css"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/components/layout/gallery/assets/lightgallery.css"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/get_oauth_token.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-af.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-ar.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-az.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-ba.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-be.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-bg.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-ca.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-ch.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-cs.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-da.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-de.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-el.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-eo.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-es.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-et.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-fa.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-fi.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-fo.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-fr.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-gl.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-he.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-hi.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-hr.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-hu.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-hy.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-id.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-it.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-ja.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-ka.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-ko.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-lt.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-lv.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-mg.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-ms.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-nb.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-nl.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-pl.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-pt.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-pt_br.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-ro.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-ru.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-sk.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-sl.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-sr.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-sv.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-tl.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-tr.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-uk.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-vi.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-zh.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-zh_cn.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/src/Exception.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/src/OAuth.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/src/PHPMailer.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/src/POP3.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "src/php/sendmail/phpmailer/src/SMTP.php"
+        },
+        {
+          "project": "jagadeeswar-reddy-kannam-main",
+          "file": "template_modules/wordpress/wp-config.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/components/layout/gallery/assets/lg-autoplay.css"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/components/layout/gallery/assets/lg-comments.css"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/components/layout/gallery/assets/lg-fullscreen.css"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/components/layout/gallery/assets/lg-medium-zoom.css"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/components/layout/gallery/assets/lg-pager.css"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/components/layout/gallery/assets/lg-relative-caption.css"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/components/layout/gallery/assets/lg-rotate.css"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/components/layout/gallery/assets/lg-share.css"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/components/layout/gallery/assets/lg-thumbnail.css"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/components/layout/gallery/assets/lg-transitions.css"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/components/layout/gallery/assets/lg-video.css"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/components/layout/gallery/assets/lg-zoom.css"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/components/layout/gallery/assets/lightgallery-bundle.css"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/components/layout/gallery/assets/lightgallery-core.css"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/components/layout/gallery/assets/lightgallery.css"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/get_oauth_token.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-af.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-ar.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-az.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-ba.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-be.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-bg.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-ca.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-ch.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-cs.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-da.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-de.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-el.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-eo.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-es.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-et.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-fa.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-fi.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-fo.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-fr.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-gl.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-he.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-hi.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-hr.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-hu.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-hy.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-id.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-it.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-ja.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-ka.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-ko.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-lt.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-lv.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-mg.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-ms.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-nb.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-nl.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-pl.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-pt.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-pt_br.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-ro.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-ru.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-sk.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-sl.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-sr.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-sv.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-tl.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-tr.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-uk.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-vi.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-zh.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/language/phpmailer.lang-zh_cn.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/src/Exception.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/src/OAuth.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/src/PHPMailer.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/src/POP3.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "src/php/sendmail/phpmailer/src/SMTP.php"
+        },
+        {
+          "project": "Minimalistic-main",
+          "file": "template_modules/wordpress/wp-config.php"
+        },
+        {
+          "project": "stepai-main",
+          "file": "dist/assets/brands/integrations/calendly.svg"
+        },
+        {
+          "project": "stepai-main",
+          "file": "dist/assets/brands/integrations/google-calendar.svg"
+        },
+        {
+          "project": "stepai-main",
+          "file": "dist/assets/brands/integrations/google-drive.svg"
+        },
+        {
+          "project": "stepai-main",
+          "file": "dist/assets/brands/integrations/hubspot.svg"
+        },
+        {
+          "project": "stepai-main",
+          "file": "dist/assets/brands/integrations/notion.svg"
+        },
+        {
+          "project": "stepai-main",
+          "file": "dist/assets/brands/integrations/shopify.svg"
+        },
+        {
+          "project": "stepai-main",
+          "file": "dist/assets/brands/integrations/woocommerce.svg"
+        },
+        {
+          "project": "stepai-main",
+          "file": "dist/assets/brands/integrations/zendesk.svg"
+        },
+        {
+          "project": "stepai-main",
+          "file": "dist/assets/favicon.svg"
+        },
+        {
+          "project": "stepai-main",
+          "file": "dist/assets/file.svg"
+        },
+        {
+          "project": "stepai-main",
+          "file": "dist/assets/globe.svg"
+        },
+        {
+          "project": "stepai-main",
+          "file": "dist/assets/window.svg"
+        },
+        {
+          "project": "stepai-main",
+          "file": "original-assets/brands/integrations/calendly.svg"
+        },
+        {
+          "project": "stepai-main",
+          "file": "original-assets/brands/integrations/google-calendar.svg"
+        },
+        {
+          "project": "stepai-main",
+          "file": "original-assets/brands/integrations/google-drive.svg"
+        },
+        {
+          "project": "stepai-main",
+          "file": "original-assets/brands/integrations/hubspot.svg"
+        },
+        {
+          "project": "stepai-main",
+          "file": "original-assets/brands/integrations/notion.svg"
+        },
+        {
+          "project": "stepai-main",
+          "file": "original-assets/brands/integrations/shopify.svg"
+        },
+        {
+          "project": "stepai-main",
+          "file": "original-assets/brands/integrations/woocommerce.svg"
+        },
+        {
+          "project": "stepai-main",
+          "file": "original-assets/brands/integrations/zendesk.svg"
+        },
+        {
+          "project": "stepai-main",
+          "file": "original-assets/favicon.svg"
+        },
+        {
+          "project": "stepai-main",
+          "file": "original-assets/file.svg"
+        },
+        {
+          "project": "stepai-main",
+          "file": "original-assets/globe.svg"
+        },
+        {
+          "project": "stepai-main",
+          "file": "original-assets/window.svg"
+        },
+        {
+          "project": "Telangana-tech-main",
+          "file": "dist/assets/favicon.svg"
+        }
+      ]
+    },
+    "extraListed": [
+      "-Gireesh-Portfolio-master/AGENTS.md",
+      "-Gireesh-Portfolio-master/CLAUDE.md",
+      "-Gireesh-Portfolio-master/package.json",
+      "-Gireesh-Portfolio-master/README.md",
+      "-Gireesh-Portfolio-master/tsconfig.json",
+      "-paradise-main/jsconfig.json",
+      "-paradise-main/package.json",
+      "-paradise-main/public/media/arena/manifest.json",
+      "-paradise-main/public/media/smoker/manifest.json",
+      "-paradise-main/public/media/warrior/manifest.json",
+      "-paradise-main/README.md",
+      "a-small-idea-main/README.md",
+      "Aivinci-main/.oxlintrc.json",
+      "Aivinci-main/package.json",
+      "Aivinci-main/public/assets/products/hand.json",
+      "Aivinci-main/README.md",
+      "Aivinci-main/src/data/video-manifest.json",
+      "Aivinci-main/tsconfig.app.json",
+      "Aivinci-main/tsconfig.json",
+      "Aivinci-main/tsconfig.node.json",
+      "Aivinci-main/vercel.json",
+      "AVENGERS-DOOMSDAY--main/package.json",
+      "AVENGERS-DOOMSDAY--main/README.md",
+      "AVENGERS-DOOMSDAY--main/tsconfig.json",
+      "Bahubali-main/.claude/launch.json",
+      "Bahubali-main/AGENTS.md",
+      "Bahubali-main/CLAUDE.md",
+      "Bahubali-main/DEPLOYMENT.md",
+      "Bahubali-main/package.json",
+      "Bahubali-main/README.md",
+      "Bahubali-main/tsconfig.json",
+      "cinematic-portofilo-main/.claude/launch.json",
+      "cinematic-portofilo-main/public/fin/fin.json",
+      "cinematic-portofilo-main/public/media/manifest.json",
+      "cinematic-portofilo-main/public/projects/layout4.json",
+      "cinematic-portofilo-main/public/years/meta.json",
+      "cinematic-portofilo-main/README.md",
+      "durga-main/components/assets.json",
+      "durga-main/package.json",
+      "durga-main/README.md",
+      "durga-main/tsconfig.json",
+      "Enigma-main/.claude/launch.json",
+      "Enigma-main/package.json",
+      "Enigma-main/public/assets/README.md",
+      "Enigma-main/README.md",
+      "Enigma-main/tsconfig.json",
+      "geetha-main/images/gjb-manifest.json",
+      "geetha-main/images/gjb-smanifest.json",
+      "geetha-main/images/gje-manifest.json",
+      "geetha-main/images/gjn-manifest.json",
+      "geetha-main/images/gjr-manifest.json",
+      "geetha-main/images/gjs-manifest.json",
+      "geetha-main/images/gjv-manifest.json",
+      "geetha-main/images/hd-upscaled.json",
+      "geetha-main/images/manifest.json",
+      "geetha-main/README.md",
+      "Ghost-Rider--main/.claude/launch.json",
+      "Ghost-Rider--main/DOCUMENTATION.md",
+      "Ghost-Rider--main/README.md",
+      "Ghost-Rider--main/vercel.json",
+      "gireesh-main/package.json",
+      "gireesh-main/README.md",
+      "gireesh-main/vercel.json",
+      "R-VERIE-A-Waking-Dream-main/.eslintrc.json",
+      "R-VERIE-A-Waking-Dream-main/package.json",
+      "R-VERIE-A-Waking-Dream-main/README.md",
+      "R-VERIE-A-Waking-Dream-main/tsconfig.json",
+      "R-VERIE-A-Waking-Dream-main/.claude/launch.json",
+      "radhimaa-main/README.md",
+      "radhimaa-main/SETUP.md",
+      "radhimaa-main/.claude/launch.json",
+      "siaara-main/README.md",
+      "Software-Developer-main/ANIMATIONS_AND_EFFECTS.md",
+      "Software-Developer-main/GUIDE.md",
+      "Software-Developer-main/README.md",
+      "Software-Developer-main/.claude/launch.json",
+      "stepai-main/package.json",
+      "stepai-main/README.md",
+      "stepai-main/vercel.json",
+      "stepai-main/dist/content.json",
+      "stepai-main/docs/analysis.md",
+      "Telangana-tech-main/CREDITS.md",
+      "Telangana-tech-main/README.md",
+      "Telangana-tech-main/.openai/hosting.json",
+      "Telangana-tech-main/dist/assets/official/provenance.json",
+      "thenga-main/.openai/hosting.json",
+      "thenga-main/IMAGE-CREDITS.md",
+      "thenga-main/README.md",
+      "thenga-main/REFERENCE-NOTES.md",
+      "thenga-main/components.json",
+      "thenga-main/package.json",
+      "thenga-main/tsconfig.json",
+      "vara-studio-main/ASSET_PROVENANCE.md",
+      "vara-studio-main/MOTION_BLUEPRINT.md",
+      "vara-studio-main/package.json",
+      "vara-studio-main/README.md",
+      "vara-studio-main/promo/package.json",
+      "vara-studio-main/promo/README.md",
+      "vara-studio-main/promo/tsconfig.json",
+      "vara-studio-main/saree-archive/ASSET_PROVENANCE.md",
+      "varasaree-main/ASSET_PROVENANCE.md",
+      "varasaree-main/MOTION_BLUEPRINT.md",
+      "varasaree-main/package.json",
+      "varasaree-main/README.md",
+      "velora-code-main/components.json",
+      "velora-code-main/package.json",
+      "velora-code-main/README.md",
+      "velora-code-main/tsconfig.json",
+      "velora-main/components.json",
+      "velora-main/package.json",
+      "velora-main/README.md",
+      "velora-main/tsconfig.json",
+      "velora-main/.openai/hosting.json",
+      "VISITE-main/components.json",
+      "VISITE-main/package.json",
+      "VISITE-main/README.md",
+      "VISITE-main/tsconfig.json",
+      "VISITE-main/.openai/hosting.json"
+    ],
+    "limitation": "Audit files list actual inspected files under differing scopes; census includes static SVG and infrastructure. An unlisted census file is not silently counted as inspected."
+  },
+  "failures": {
+    "originalHashes": 0,
+    "skills": 0,
+    "implementationImportsOrExports": 0
+  },
+  "status": "checks-passed-with-coverage-limitations"
+}

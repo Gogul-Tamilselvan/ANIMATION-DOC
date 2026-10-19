@@ -1,0 +1,12 @@
+/* Original source: siaara-main/css/commerce.css:136. Retain source context and custom properties. */
+.commerce .cf-row input { width: 100%;
+  padding: 1.5vh 1.1em;
+  background: rgba(255, 252, 245, 0.75);
+  border: 1px solid rgba(90, 23, 18, 0.22);
+  border-radius: 2px;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: max(16px, clamp(14px, 1.9vh, 17px));                           
+  color: #3E100A;
+  transition: border-color 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+              background 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  appearance: none; }

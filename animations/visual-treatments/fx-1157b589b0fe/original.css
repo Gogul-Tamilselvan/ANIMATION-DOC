@@ -1,0 +1,3 @@
+/* Original source: GIRL-main/behind.css:286. Retain source context and custom properties. */
+
+.bsp__edge:hover{ border-color:var(--red); }

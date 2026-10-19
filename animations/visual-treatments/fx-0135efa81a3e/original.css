@@ -1,0 +1,12 @@
+/* Original source: GoT-main/src/styles/hero.css:151. Retain source context and custom properties. */
+
+.hero-cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, rgba(201, 163, 95, 0.96), rgba(232, 164, 77, 0.96));
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.55s var(--ease-out);
+  z-index: -1;
+}

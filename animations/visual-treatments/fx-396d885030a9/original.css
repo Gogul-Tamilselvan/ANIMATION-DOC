@@ -1,0 +1,11 @@
+/* Original source: -paradise-main/src/components/WalkSection.module.css:59. Retain source context and custom properties. */
+.sideFire {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 22% 70% at 0% 85%, rgba(255, 110, 30, 0.5), transparent 70%),
+    radial-gradient(ellipse 22% 70% at 100% 85%, rgba(255, 110, 30, 0.5), transparent 70%);
+  opacity: calc(var(--fire) * 0.9);
+  animation: burn 1.4s ease-in-out infinite alternate;
+  pointer-events: none;
+}

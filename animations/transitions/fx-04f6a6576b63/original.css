@@ -1,0 +1,9 @@
+/* Original source: velora-code-main/app/refresh.css:59. Retain source context and custom properties. */
+@keyframes riseUp {
+  from {
+    transform: translateY(115%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}

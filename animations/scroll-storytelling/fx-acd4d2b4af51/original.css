@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/app.css:519. Retain source context and custom properties. */
+.gj-scroll-hint.is-ending {
+  opacity: 0;
+  transform: translateY(2px);
+}

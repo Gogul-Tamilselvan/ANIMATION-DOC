@@ -1,0 +1,8 @@
+/* Original source: GIRL-main/behind.css:168. Retain source context and custom properties. */
+
+.bsp__slab{
+  position:absolute; inset:0;
+  transform:translateZ(calc(-4 * var(--bu)));
+  background:#070708;
+  border-radius:calc(12 * var(--bu));
+}

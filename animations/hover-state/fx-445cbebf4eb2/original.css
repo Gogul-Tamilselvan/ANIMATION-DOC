@@ -1,0 +1,12 @@
+/* Original source: radhimaa-main/assets/css/hero.css:962. Retain source context and custom properties. */
+.menu.is-open { opacity: 1;
+  visibility: visible;
+  transform: none;
+  pointer-events: auto;
+                                                                   
+  -webkit-backdrop-filter: blur(18px) saturate(112%);
+          backdrop-filter: blur(18px) saturate(112%);
+  transition:
+    opacity 400ms ease,
+    transform 460ms cubic-bezier(.16, .8, .26, 1),
+    visibility 0s; }

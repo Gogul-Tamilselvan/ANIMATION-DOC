@@ -1,0 +1,14 @@
+/* Original source: geetha-main/css/bangles.css:345. Retain source context and custom properties. */
+.gjbn__cue-mouse::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 22%;
+  width: 2px;
+  height: 22%;
+  margin-left: -1px;
+  border-radius: 2px;
+  background: #8a6f3a;
+  animation: gjbn-wheel 1.9s ease-in-out infinite;
+}
+.gjbn__cue-mouse::after { animation: none; }

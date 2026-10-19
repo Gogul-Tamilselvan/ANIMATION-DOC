@@ -1,0 +1,3 @@
+/* Original source: geetha-main/css/bangles.css:610. Retain source context and custom properties. */
+.gjbn__cards li:hover h4,
+.gjbn__cards li:focus-visible h4 { color: var(--gjbn-brown); }

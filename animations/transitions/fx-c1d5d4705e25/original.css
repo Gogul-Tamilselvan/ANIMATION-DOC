@@ -1,0 +1,6 @@
+/* Original source: siaara-main/css/commerce.css:1241. Retain source context and custom properties. */
+.tc-media img { display: block;
+  width: 100%;
+  aspect-ratio: 3 / 3.6;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1); }

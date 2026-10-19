@@ -1,0 +1,17 @@
+/* Original source: geetha-main/css/about.css:49. Retain source context and custom properties. */
+.gj-about__scene {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 66%;
+  margin: 0;
+  z-index: 1;
+  -webkit-mask-image: linear-gradient(to right, #000 86%, transparent 100%);
+  mask-image: linear-gradient(to right, #000 86%, transparent 100%);
+}
+.gj-about__scene {
+    position: relative;
+    width: 100%;
+    height: clamp(360px, 56svh, 560px);
+    -webkit-mask-image: none;
+    mask-image: none;
+  }

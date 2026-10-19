@@ -1,0 +1,3 @@
+/* Original source: durga-main/app/live.css:43. Retain source context and custom properties. */
+.intro-cel-reveal{position:absolute;inset:0;z-index:1;background:#073e3c;clip-path:circle(0% at 50% 80%)}
+.intro-cel-reveal{clip-path:none!important}

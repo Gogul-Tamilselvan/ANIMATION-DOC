@@ -1,0 +1,9 @@
+/* Original source: radhimaa-main/assets/css/hero.css:1146. Retain source context and custom properties. */
+.foot__scroll { display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(7px, 1.2vh, 13px);
+  padding-bottom: 2px;
+  color: var(--ui-dim);
+  text-decoration: none;
+  transition: color 420ms ease; }

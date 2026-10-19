@@ -1,0 +1,10 @@
+/* Original source: GoT-main/src/styles/stage.css:34. Retain source context and custom properties. */
+
+  .reduced-still {
+    height: auto;
+    top: 50%;
+    bottom: auto;
+    transform: translateY(-50%);
+    -webkit-mask-image: linear-gradient(to bottom, transparent, #000 16%, #000 84%, transparent);
+    mask-image: linear-gradient(to bottom, transparent, #000 16%, #000 84%, transparent);
+  }

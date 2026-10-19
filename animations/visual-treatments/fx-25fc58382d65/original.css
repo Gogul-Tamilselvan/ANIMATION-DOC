@@ -1,0 +1,28 @@
+/* Original source: -Gireesh-Portfolio-master/components/ui/Button.module.css:3. Retain source context and custom properties. */
+.btn {
+  --btn-bg: var(--accent);
+  --btn-fg: #ffffff;
+  --btn-fill: var(--ink);
+  --btn-fill-fg: #ffffff;
+
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 999px;
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  font-weight: 700;
+  overflow: hidden;
+  isolation: isolate;
+  white-space: nowrap;
+  will-change: transform;
+  transition: border-color 0.3s ease;
+}
+.btn:active {
+  scale: 0.97;
+}
+.btn:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}

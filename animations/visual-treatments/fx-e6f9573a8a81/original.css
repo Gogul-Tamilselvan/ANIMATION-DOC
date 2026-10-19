@@ -1,0 +1,6 @@
+/* Original source: GIRL-main/behind.css:137. Retain source context and custom properties. */
+
+.behind.is-lit .behind__scene,
+.behind.is-lit .behind__wall,
+.behind.is-lit .behind__rail,
+.behind.is-lit .behind__foot{ opacity:1; transform:none; }

@@ -1,0 +1,19 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/components/pages/index/index.scss:675. Retain source context and custom properties. */
+
+	// LAYOUT
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+	// SIZE
+	@include adaptiveValue('width', 50, 30);
+	@include adaptiveValue('height', 60, 40);
+
+	// EFFECTS
+	transform: rotate(90deg);
+	transition: transform 1s cubic-bezier(0.075, 0.82, 0.165, 1);
+
+	&.active {
+		// EFFECTS
+		transform: rotate(-90deg);
+	}

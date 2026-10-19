@@ -1,0 +1,17 @@
+/* Original source: geetha-main/css/rings.css:444. Retain source context and custom properties. */
+.gjr__card-wa-icon {
+  position: absolute;
+  top: clamp(6px, 0.8vw, 10px);
+  right: clamp(6px, 0.8vw, 10px);
+  z-index: 4;
+  width: clamp(24px, 2.2vw, 34px);
+  height: clamp(24px, 2.2vw, 34px);
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.45));
+  transition: transform 0.35s cubic-bezier(0.2, 1, 0.3, 1);
+}
+.gjr__card-wa-icon:hover {
+  transform: scale(1.18) rotate(-6deg);
+}

@@ -1,0 +1,16 @@
+/* Original source: GIRL-main/looks.css:460. Retain source context and custom properties. */
+
+
+/* ---------------------------------------------------------------------------
+   PROGRESS — 01 · 02 · 03 · 04 at the foot of the pin
+   --------------------------------------------------------------------------*/
+.looks__dots{
+  position:absolute;
+  left:50%; bottom:calc(52 * var(--ku));
+  transform:translateX(-50%);
+  display:flex; gap:calc(44 * var(--ku));
+  z-index:6;
+  font-family:"Archivo",Arial,sans-serif;
+  opacity:0;
+  transition:opacity .55s ease .2s;
+}

@@ -1,0 +1,7 @@
+/* Original source: cinematic-portofilo-main/src/styles/chrono.css:146. Retain source context and custom properties. */
+.chrono__deck {
+  position: absolute;
+  inset: 0;
+  perspective: 1400px;
+  pointer-events: none;
+}

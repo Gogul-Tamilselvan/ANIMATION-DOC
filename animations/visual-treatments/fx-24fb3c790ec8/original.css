@@ -1,0 +1,10 @@
+/* Original source: Bahubali-main/src/app/globals.css:1288. Retain source context and custom properties. */
+@keyframes godrayDrift {
+  0%,
+  100% {
+    transform: rotate(-2.4deg) scale(1.02) translateZ(0);
+  }
+  50% {
+    transform: rotate(2.4deg) scale(1.06) translateZ(0);
+  }
+}

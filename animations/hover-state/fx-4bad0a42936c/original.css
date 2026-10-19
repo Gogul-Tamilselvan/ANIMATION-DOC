@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/styles.css:4. Retain source context and custom properties. */
+.hero-card:hover .hero-card-face { transform:translateY(-30px) rotate(-5deg) scale(1.07) }

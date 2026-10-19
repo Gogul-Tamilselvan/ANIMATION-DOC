@@ -1,0 +1,14 @@
+/* Original source: cinematic-portofilo-main/src/styles/app.css:392. Retain source context and custom properties. */
+.menu {
+  position: absolute; inset: 0;
+  z-index: 18;
+  display: grid;
+  place-content: center;
+  gap: 8px;
+  background: rgba(0, 0, 0, .93);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .45s ease, visibility .45s;
+}

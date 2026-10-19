@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/live.css:106. Retain source context and custom properties. */
+.nav-link.is-current::after { content: ''; position: absolute; left: 50%; bottom: 2px; width: 4px; height: 4px; margin-left: -2px; border-radius: 50%; background: var(--blue) }

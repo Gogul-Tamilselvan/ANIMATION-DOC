@@ -1,0 +1,2 @@
+/* Original source: Telangana-tech-main/dist/styles.css:3. Retain source context and custom properties. */
+.resource-row { display:grid;grid-template-columns:55px 1fr 130px 44px;align-items:center;gap:22px;padding:28px 0;border-bottom:1px solid #d7dddf;transition:padding .3s,background .3s }

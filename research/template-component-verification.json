@@ -1,0 +1,17 @@
+{
+  "ripple": {
+    "animation": "button-circle",
+    "duration": "1.5s",
+    "left": "-620px"
+  },
+  "rippleRemoved": true,
+  "beforeafter": {
+    "handle": {
+      "x": 640,
+      "y": 0,
+      "width": 3,
+      "height": 0
+    },
+    "style": null
+  }
+}

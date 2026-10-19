@@ -1,0 +1,4 @@
+/* Original source: Enigma-main/src/app/globals.css:567. Retain source context and custom properties. */
+.polaroid-slot {
+    transition: opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+  }

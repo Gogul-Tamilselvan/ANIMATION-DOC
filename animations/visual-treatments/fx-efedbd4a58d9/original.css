@@ -1,0 +1,11 @@
+/* Original source: -paradise-main/src/components/CinematicText.module.css:321. Retain source context and custom properties. */
+.endBlock {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(var(--lbh) + 1.5vh);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform: translate3d(calc(var(--mx, 0) * -6px), calc(var(--my, 0) * -3px), 0);
+}

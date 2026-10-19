@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/live.css:391. Retain source context and custom properties. */
+.li-send { flex-shrink: 0; width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; background: var(--blue); color: #fff; transition: transform .25s var(--ease), background .25s }

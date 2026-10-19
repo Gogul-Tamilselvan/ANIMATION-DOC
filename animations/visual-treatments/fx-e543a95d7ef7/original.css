@@ -1,0 +1,13 @@
+/* Original source: Aivinci-main/src/components/layout/Header.module.css:108. Retain source context and custom properties. */
+.indicator {
+  position: absolute;
+  top: 5px;
+  bottom: 5px;
+  left: 0;
+  width: 0;
+  border-radius: var(--radius-pill);
+  background: var(--active-bg);
+  transition: background-color 0.5s ease;
+  z-index: 0;
+  will-change: transform, width;
+}

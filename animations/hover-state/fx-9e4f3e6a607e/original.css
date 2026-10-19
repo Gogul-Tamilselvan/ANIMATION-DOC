@@ -1,0 +1,5 @@
+/* Original source: Software-Developer-main/styles.css:1522. Retain source context and custom properties. */
+.ab-detail.is-open { visibility: visible;
+  opacity: 1;
+  transform: scale(1);
+  transition: transform 0.65s var(--ease-cine), opacity 0.45s var(--ease-soft); }

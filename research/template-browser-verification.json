@@ -1,0 +1,70 @@
+[
+  {
+    "project": "Minimalistic-main",
+    "initial": {
+      "title": "Gireesh — Operations and Marketing Analyst",
+      "hero": "GIREESH",
+      "canvases": 2,
+      "canvasSizes": [
+        [
+          "menu-scene",
+          719,
+          900
+        ],
+        [
+          "scene",
+          1440,
+          900
+        ]
+      ],
+      "sections": 9,
+      "unresolved": false,
+      "bg": "rgb(229, 229, 224)",
+      "gsap": true
+    },
+    "menu": {
+      "open": true,
+      "navVisible": 720,
+      "menuScene": [
+        719,
+        900
+      ]
+    },
+    "errors": [],
+    "requests": []
+  },
+  {
+    "project": "jagadeeswar-reddy-kannam-main",
+    "initial": {
+      "title": "Jagadeeswar Reddy — Supply Chain Analyst",
+      "hero": "JAGADEESWAR",
+      "canvases": 2,
+      "canvasSizes": [
+        [
+          "menu-scene",
+          719,
+          900
+        ],
+        [
+          "scene",
+          1440,
+          900
+        ]
+      ],
+      "sections": 9,
+      "unresolved": false,
+      "bg": "rgb(229, 229, 224)",
+      "gsap": true
+    },
+    "menu": {
+      "open": true,
+      "navVisible": 720,
+      "menuScene": [
+        719,
+        900
+      ]
+    },
+    "errors": [],
+    "requests": []
+  }
+]

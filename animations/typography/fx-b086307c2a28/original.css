@@ -1,0 +1,13 @@
+/* Original source: -paradise-main/src/components/site/CubeHero.module.css:163. Retain source context and custom properties. */
+@keyframes title-in {
+  from {
+    opacity: 0;
+    transform: translate3d(-24px, 0, 0);
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    clip-path: inset(0 0 0 0);
+  }
+}

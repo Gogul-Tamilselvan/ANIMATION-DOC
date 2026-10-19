@@ -1,0 +1,3 @@
+/* Original source: Mahira-main/css/shop.css:561. Retain source context and custom properties. */
+
+.af input:focus { border-color: var(--s-gold); box-shadow: 0 0 0 3px rgba(184, 154, 98, 0.16); }

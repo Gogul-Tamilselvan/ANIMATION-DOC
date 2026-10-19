@@ -1,0 +1,9 @@
+/* Original source: geetha-main/css/men-chains.css:93. Retain source context and custom properties. */
+.gjmc-light--sheen {
+  inset: -10% -30%;
+  z-index: 2;
+  background: linear-gradient(100deg,
+    rgba(255, 250, 236, 0) 30%, rgba(255, 250, 236, 0.28) 46%, rgba(255, 255, 250, 0.38) 50%,
+    rgba(255, 250, 236, 0.28) 54%, rgba(255, 250, 236, 0) 70%);
+  mix-blend-mode: soft-light;
+}

@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/rings.css:785. Retain source context and custom properties. */
+@keyframes gjr-sheen-move {
+  from { transform: translateX(0) skewX(-14deg); }
+  to   { transform: translateX(440%) skewX(-14deg); }
+}

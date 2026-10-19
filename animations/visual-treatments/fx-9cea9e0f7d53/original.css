@@ -1,0 +1,2 @@
+/* Original source: durga-main/app/live.css:31. Retain source context and custom properties. */
+.intro-halo:before{content:'';position:absolute;inset:16%;border-radius:50%;background:radial-gradient(circle,#ffd98a70 0%,#f6c25a24 45%,transparent 70%);animation:halo-breathe 5s ease-in-out infinite}

@@ -1,0 +1,8 @@
+/* Original source: Mahira-main/css/styles.css:1623. Retain source context and custom properties. */
+
+.b-go {
+  width: 2.3cqw; height: 2.3cqw; min-width: 22px; min-height: 22px;
+  border: 1px solid currentColor; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+  transition: background .4s, color .4s, border-color .4s, transform .4s var(--ease);
+}

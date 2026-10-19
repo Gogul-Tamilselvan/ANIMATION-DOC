@@ -1,0 +1,12 @@
+/* Original source: GIRL-main/looks.css:192. Retain source context and custom properties. */
+
+/* the red arc segment that travels with the ring */
+.orb__arc{
+  position:absolute;
+  left:calc(-231 * var(--ku)); top:calc(-231 * var(--ku));
+  width:calc(462 * var(--ku)); height:calc(462 * var(--ku));
+  border-radius:50%;
+  border:1px solid transparent;
+  border-top-color:rgba(206,1,15,.65);
+  transform:rotate(calc(var(--spin,0) * 1deg + 38deg));
+}

@@ -1,0 +1,12 @@
+/* Original source: geetha-main/css/necklace.css:172. Retain source context and custom properties. */
+.gjn__shadow {
+  position: absolute;
+  left: 49.7%;
+  top: 58.6%;
+  width: calc(26% * (0.4 + 0.6 * var(--pn, 0)));
+  height: 3%;
+  transform: translateX(-50%);
+  background: radial-gradient(ellipse at center, rgba(122, 84, 40, 0.4), rgba(122, 84, 40, 0) 70%);
+  opacity: calc(var(--pn, 0) * 0.75);
+  z-index: 1;
+}

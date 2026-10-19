@@ -1,0 +1,16 @@
+/* Original source: geetha-main/css/stage.css:450. Retain source context and custom properties. */
+.gj-display__reflection {
+  position: absolute;
+  left: 0;
+  top: 100%;
+  width: 100%;
+  height: 100%;
+  transform: translateY(74%) scaleY(-0.74);   /* mirror about the pedestal's bottom edge, foreshortened so the jewellery's reflection stays in view */
+  transform-origin: 50% 0;
+  opacity: 0.62;
+  filter: saturate(1.25) contrast(1.08);
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(to top, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.8) 25%, rgba(0, 0, 0, 0.62) 62%, rgba(0, 0, 0, 0.28) 84%, rgba(0, 0, 0, 0) 96%);
+  mask-image: linear-gradient(to top, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.8) 25%, rgba(0, 0, 0, 0.62) 62%, rgba(0, 0, 0, 0.28) 84%, rgba(0, 0, 0, 0) 96%);
+}
+.gj-display__reflection { filter: saturate(1.2) contrast(1.06); opacity: 0.55; }

@@ -1,0 +1,35 @@
+/* Original source: Project1-main/src/app/globals.css:454. Retain source context and custom properties. */
+
+
+  /* =========================================================================
+     IDENTITY MARQUEE
+     A slow left-to-right drift, and the whole difficulty is that it must never
+     restart. Scroll into it, resize the window, re-render React, hover it —
+     the phase has to survive all of that or the strip stops reading as one
+     continuous physical thing.
+
+     So it is a plain CSS animation on a stable node, and every one of those
+     hazards falls away for a structural reason rather than a workaround:
+
+       scroll / in-view   CSS animations do not care where the viewport is,
+                          so the marquee is never gated on an observer
+       React re-render    the node is not remounted and the animation-name
+                          never changes, so the running animation is untouched
+       resize             the travel is a PERCENTAGE of the track, so a new
+                          viewport changes the distance but not the progress —
+                          it re-lays-out mid-stride instead of jumping. And
+                          because the type is sized in vw, the track scales
+                          with the viewport, so a fixed duration already gives
+                          a constant perceived speed. Nothing to recompute,
+                          therefore nothing to jump.
+       hover              there is no hover handler at all
+
+     Three copies rather than two: the loop shifts by exactly one copy, and
+     with three the viewport is still covered at the moment of the reset even
+     where the clamp caps the type on a very wide screen.
+     ========================================================================= */
+  .marquee-track {
+    display: flex;
+    width: max-content;
+    animation: marquee-drift var(--marquee-duration, 22s) linear infinite;
+  }

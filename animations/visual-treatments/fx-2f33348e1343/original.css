@@ -1,0 +1,12 @@
+/* Original source: Mahira-main/css/styles.css:2167. Retain source context and custom properties. */
+
+
+  /* ---------- hero CTA legibility ----------
+     The primary label is dark ink meant to sit on the gold fill. On the narrow
+     portrait crop the CTA row lands over the lit drape rather than the dark
+     floor, so the label must not commit to dark until the fill is all the way
+     home (fill runs 0.85s -> 1.70s). Desktop keeps its earlier, overlapping cue. */
+  .slide-content.in .btn-primary {
+    transition: opacity .9s var(--ease), transform .9s var(--ease),
+                color .3s var(--ease) 1.66s;
+  }

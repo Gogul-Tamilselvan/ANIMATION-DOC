@@ -1,0 +1,9 @@
+/* Original source: Mahira-main/css/styles.css:73. Retain source context and custom properties. */
+
+.flare-line {
+  width: 46vw; height: 2px;
+  transform: translate(-50%, -50%) scaleX(0.12);
+  background: linear-gradient(90deg, transparent 0%, rgba(233, 190, 106, 0.35) 22%, #f4d98d 50%, rgba(233, 190, 106, 0.35) 78%, transparent 100%);
+  box-shadow: 0 0 22px 3px rgba(233, 190, 106, 0.35);
+  filter: blur(0.4px);
+}

@@ -1,0 +1,15 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/components/forms/datepicker/datepicker.scss:270. Retain source context and custom properties. */
+
+
+// QS Datepicker: grid of day squares
+.qs-datepicker .qs-squares {
+	display: flex;
+	flex-wrap: wrap;
+
+	padding: 0.3125em;
+
+	color: #fff;
+
+	filter: blur(0);
+	transition: filter 0.3s;
+}

@@ -1,0 +1,10 @@
+/* Original source: siaara-main/css/section2.css:275. Retain source context and custom properties. */
+.na-color::after { content: '';
+  position: absolute;
+  left: 12%;
+  right: 12%;
+  bottom: -0.55em;
+  height: 1px;
+  background: rgba(90, 23, 18, 0.6);
+  transform: scaleX(0);
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1); }

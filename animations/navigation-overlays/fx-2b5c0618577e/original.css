@@ -1,0 +1,9 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Experience/Experience.module.css:408. Retain source context and custom properties. */
+.navItem i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  opacity: 0.4;
+  box-shadow: inset 0 0 0 1px rgba(20, 20, 20, 0.12);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}

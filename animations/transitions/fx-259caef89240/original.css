@@ -1,0 +1,2 @@
+/* Original source: thenga-main/app/globals.css:8. Retain source context and custom properties. */
+.pill-button { display:inline-flex;align-items:center;justify-content:center;gap:32px;border:1px solid var(--green);border-radius:40px;background:none;color:var(--green);font-size:12px;padding:16px 23px;transition:background .3s,color .3s;margin-top:20px }

@@ -1,0 +1,15 @@
+/* Original source: GIRL-main/looks.css:120. Retain source context and custom properties. */
+
+
+/* the hairline rule far left, red pip riding it */
+.looks__rule{
+  position:absolute;
+  left:calc(42 * var(--ku));
+  top:calc(200 * var(--ku));
+  height:calc(480 * var(--ku));
+  width:1px;
+  background:rgba(255,255,255,.20);
+  z-index:6;
+  opacity:0;
+  transition:opacity .55s ease;
+}

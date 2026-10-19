@@ -1,0 +1,21 @@
+/* Original source: Minimalistic-main/src/components/pages/index/index.scss:130. Retain source context and custom properties. */
+
+	// LAYOUT
+	position: sticky;
+	top: 0;
+
+	// VISUAL
+	background-color: $mainColor;
+	border-top: 2px solid $opWhiteColor;
+
+	// EFFECTS
+	transform: none !important;
+	will-change: auto !important;
+
+	// SIZE
+	@include adaptiveValue('padding-top', 24, 20);
+
+	&:not(:last-child) {
+		// SIZE
+		@include adaptiveValue('padding-bottom', 48, 35);
+	}

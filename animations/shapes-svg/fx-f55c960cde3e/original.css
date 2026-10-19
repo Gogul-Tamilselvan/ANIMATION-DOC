@@ -1,0 +1,11 @@
+/* Original source: GoT-main/src/styles/dany.css:281. Retain source context and custom properties. */
+
+  .dany-viewport .reduced-still {
+    height: 100%;
+    top: 0;
+    bottom: 0;
+    transform: none;
+    object-fit: cover;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }

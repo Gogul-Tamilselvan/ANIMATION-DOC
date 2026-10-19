@@ -1,0 +1,7 @@
+/* Original source: Mahira-main/css/styles.css:1021. Retain source context and custom properties. */
+
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.2s !important;
+    transition-delay: 0s !important;
+  }

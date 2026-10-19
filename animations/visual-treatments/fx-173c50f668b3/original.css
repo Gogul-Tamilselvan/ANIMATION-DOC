@@ -1,0 +1,21 @@
+/* Original source: Aivinci-main/src/components/ui/MediaSlot.module.css:71. Retain source context and custom properties. */
+.play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: var(--white);
+  background: rgba(20, 20, 22, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(6px);
+  transition: transform 0.35s var(--ease-out), background-color 0.25s ease;
+  z-index: 2;
+}
+.play:hover {
+  transform: translate(-50%, -50%) scale(1.06);
+  background: rgba(20, 20, 22, 0.65);
+}

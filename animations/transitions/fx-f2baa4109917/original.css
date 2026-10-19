@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/live.css:502. Retain source context and custom properties. */
+.flow-edge-label { position: absolute; z-index: 2; translate: -50% -50%; padding: 3px 8px; border-radius: 10px; background: #fff; border: 1px solid #dde5f0; font-size: 9.5px; font-weight: 700; color: var(--muted); pointer-events: none; transition: background .3s, color .3s, opacity .3s, border-color .3s }

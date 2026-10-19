@@ -1,0 +1,5 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/components/layout/spollers/spollers.scss:60. Retain source context and custom properties. */
+
+		&::after {
+			transform: translate(0, -50%) rotate(-40deg);
+		}

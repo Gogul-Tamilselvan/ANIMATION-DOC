@@ -1,0 +1,8 @@
+/* Original source: -Gireesh-Portfolio-master/app/page.module.css:104. Retain source context and custom properties. */
+a.secondary:hover {
+    background: var(--button-secondary-hover);
+    border-color: transparent;
+  }
+a.secondary {
+  border-color: var(--button-secondary-border);
+}

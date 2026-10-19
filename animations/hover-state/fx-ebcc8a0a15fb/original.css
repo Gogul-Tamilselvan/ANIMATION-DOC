@@ -1,0 +1,7 @@
+/* Original source: geetha-main/css/mens.css:268. Retain source context and custom properties. */
+.gjm__cta:hover,
+.gjm__cta:focus-visible {
+  background: var(--gjm-gold);
+  border-color: var(--gjm-gold);
+  color: #fffcf4;
+}

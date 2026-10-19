@@ -1,0 +1,7 @@
+/* Original source: Aivinci-main/src/sections/ProductSystem.module.css:561. Retain source context and custom properties. */
+.card.selected {
+    transform: translateZ(14px);
+  }
+.card.selected {
+  transform: translateZ(26px);
+}

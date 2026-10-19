@@ -1,0 +1,7 @@
+/* Original source: Mahira-main/css/auth.css:126. Retain source context and custom properties. */
+
+.au-eyebrow span {
+  font-size: clamp(9px, 0.66vw, 11.5px);
+  letter-spacing: 0.34em; text-transform: uppercase;
+  color: rgba(238, 230, 208, 0.96);
+}

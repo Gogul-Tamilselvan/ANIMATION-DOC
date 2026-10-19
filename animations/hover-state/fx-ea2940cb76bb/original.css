@@ -1,0 +1,6 @@
+/* Original source: geetha-main/css/bangles.css:679. Retain source context and custom properties. */
+.js .gjbn [data-at]:not(.gjbn__arc) {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.75s ease, transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}

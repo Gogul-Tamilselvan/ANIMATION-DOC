@@ -1,0 +1,11 @@
+/* Original source: GIRL-main/folio.css:40. Retain source context and custom properties. */
+
+.folio__pin{
+  position:sticky;
+  top:0;
+  height:100vh;
+  height:100dvh;
+  min-height:520px;
+  overflow:hidden;
+  isolation:isolate;
+}

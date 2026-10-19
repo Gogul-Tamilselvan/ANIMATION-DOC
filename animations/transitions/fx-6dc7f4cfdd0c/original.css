@@ -1,0 +1,2 @@
+/* Original source: vara-studio-main/dist/styles.css:85. Retain source context and custom properties. */
+.text-link:after,.light-link:after,.footer-explore:after { content:'';position:absolute;left:0;right:0;bottom:-1px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .7s var(--ease) }

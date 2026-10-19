@@ -1,0 +1,14 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Experience/Experience.module.css:25. Retain source context and custom properties. */
+.tint {
+  position: absolute;
+  left: 50%;
+  top: 52%;
+  transform: translate(-50%, -50%);
+  width: min(1200px, 118vw);
+  height: min(720px, 92vh);
+  border-radius: 50%;
+  background: rgba(0, 114, 227, 0.07);
+  filter: blur(80px);
+  transition: background 0.9s ease;
+  pointer-events: none;
+}

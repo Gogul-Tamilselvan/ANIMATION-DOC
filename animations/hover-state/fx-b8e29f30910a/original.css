@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/mens.css:120. Retain source context and custom properties. */
+.gjm__panel:hover .gjm__hang,
+.gjm__panel:focus-visible .gjm__hang {
+  transform: translateY(-1.2cqw) scale(1.04);
+}

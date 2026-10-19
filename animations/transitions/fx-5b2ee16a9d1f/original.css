@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/live.css:168. Retain source context and custom properties. */
+.nav-burger span { position: absolute; left: 14px; right: 14px; top: 50%; height: 1.7px; margin-top: -1px; border-radius: 2px; background: currentColor; transition: transform .45s var(--ease) }

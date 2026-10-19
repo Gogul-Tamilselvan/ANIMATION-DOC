@@ -1,0 +1,15 @@
+/* Original source: Aivinci-main/src/components/layout/Header.module.css:242. Retain source context and custom properties. */
+.menuLink {
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--night-line-soft);
+  font-size: clamp(30px, 8vw, 42px);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  opacity: 0;
+  transform: translateX(-14px);
+  transition: opacity 0.5s var(--ease-out), transform 0.5s var(--ease-out);
+}

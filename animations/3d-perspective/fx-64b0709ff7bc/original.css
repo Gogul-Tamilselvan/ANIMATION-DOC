@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/store.css:176. Retain source context and custom properties. */
+.gjv__card--info:hover, .gjv__card--info:focus-within {
+  box-shadow: 0 34px 62px rgba(90, 65, 20, 0.2), 0 6px 20px rgba(90, 65, 20, 0.1);
+  border-color: rgba(212, 175, 55, 0.55);
+}

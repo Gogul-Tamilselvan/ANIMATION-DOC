@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/men-rings.css:546. Retain source context and custom properties. */
+.gjmr[data-active-metal="silver"] .gjmr__badge {
+  background: radial-gradient(circle at 35% 30%, #eef1f3, var(--gjmr-silver) 68%, var(--gjmr-silver-dark));
+  box-shadow: 0 10px 24px rgba(91, 97, 103, 0.35), inset 0 1px 6px rgba(255, 255, 255, 0.75);
+}

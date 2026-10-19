@@ -1,0 +1,7 @@
+/* Original source: durga-main/app/globals.css:12. Retain source context and custom properties. */
+.divine-title{position:absolute;top:30%;left:0;width:100%;font-family:var(--serif);font-size:clamp(86px,13.8vw,220px);letter-spacing:-.035em;line-height:.78;text-align:center;z-index:2;pointer-events:none;mix-blend-mode:screen}
+.divine-title{font-size:14vw}
+.divine-title{font-size:16vw;top:36%;line-height:.9}
+.divine-title{z-index:1;top:30%;font-family:var(--sans);font-size:14.3vw;font-weight:500;line-height:.83;letter-spacing:-.07em;mix-blend-mode:normal}
+.divine-title{font-size:15vw}
+.divine-title{font-size:20vw;top:26%;line-height:1}

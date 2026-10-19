@@ -1,0 +1,84 @@
+[
+  {
+    "project": "Minimalistic-main",
+    "missingOptionalImports": {
+      "html2canvas": [
+        "src/components/effects/screenshot/screenshot.js"
+      ],
+      "split-type": [
+        "src/components/effects/splittype/splittype.js"
+      ],
+      "tippy.js": [
+        "src/components/effects/tippy/tippy.js"
+      ],
+      "js-datepicker": [
+        "src/components/forms/datepicker/datepicker.js"
+      ],
+      "inputmask/dist/inputmask.min.js": [
+        "src/components/forms/input/plugins/mask.js"
+      ],
+      "nouislider": [
+        "src/components/forms/range/range.js"
+      ],
+      "chart.js/auto": [
+        "src/components/layout/chart/chart.js"
+      ],
+      "lightgallery": [
+        "src/components/layout/gallery/gallery.js"
+      ],
+      "@googlemaps/js-api-loader": [
+        "src/components/layout/map/map.js"
+      ],
+      "isotope-layout/js/isotope.js": [
+        "src/components/layout/masonry/masonry.js"
+      ],
+      "swiper": [
+        "src/components/layout/slider/slider.js"
+      ],
+      "swiper/modules": [
+        "src/components/layout/slider/slider.js"
+      ]
+    }
+  },
+  {
+    "project": "jagadeeswar-reddy-kannam-main",
+    "missingOptionalImports": {
+      "html2canvas": [
+        "src/components/effects/screenshot/screenshot.js"
+      ],
+      "split-type": [
+        "src/components/effects/splittype/splittype.js"
+      ],
+      "tippy.js": [
+        "src/components/effects/tippy/tippy.js"
+      ],
+      "js-datepicker": [
+        "src/components/forms/datepicker/datepicker.js"
+      ],
+      "inputmask/dist/inputmask.min.js": [
+        "src/components/forms/input/plugins/mask.js"
+      ],
+      "nouislider": [
+        "src/components/forms/range/range.js"
+      ],
+      "chart.js/auto": [
+        "src/components/layout/chart/chart.js"
+      ],
+      "lightgallery": [
+        "src/components/layout/gallery/gallery.js"
+      ],
+      "@googlemaps/js-api-loader": [
+        "src/components/layout/map/map.js"
+      ],
+      "isotope-layout/js/isotope.js": [
+        "src/components/layout/masonry/masonry.js"
+      ],
+      "swiper": [
+        "src/components/layout/slider/slider.js"
+      ],
+      "swiper/modules": [
+        "src/components/layout/slider/slider.js"
+      ]
+    }
+  }
+]

@@ -1,0 +1,14 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/components/layout/popup/popup.scss:1. Retain source context and custom properties. */
+body::after {
+	content: "";
+	background-color: rgba(0, 0, 0, 0.5);
+	position: fixed;
+	width: 100%;
+	height: 100%;
+	top: 0;
+	left: 0;
+	opacity: 0;
+	transition: opacity 0.8s ease 0s;
+	pointer-events: none;
+	z-index: 149;
+}

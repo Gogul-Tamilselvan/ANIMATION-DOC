@@ -1,0 +1,4 @@
+/* Original source: Software-Developer-main/styles.css:363. Retain source context and custom properties. */
+.nav-link.is-active::after { opacity: 1;
+  transform: scaleX(1);
+  box-shadow: 0 0 10px rgba(255, 90, 31, 0.65); }

@@ -1,0 +1,8 @@
+/* Original source: GIRL-main/fin.css:93. Retain source context and custom properties. */
+
+.fin__mark img{
+  display:block;
+  width:100%; height:auto;
+  filter:url(#enigma-ink);               /* the same ink as Section 01 */
+  -webkit-user-drag:none;
+}

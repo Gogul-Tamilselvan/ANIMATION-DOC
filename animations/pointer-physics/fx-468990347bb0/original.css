@@ -1,0 +1,5 @@
+/* Original source: Bahubali-main/src/app/globals.css:636. Retain source context and custom properties. */
+.cursor-ring[data-hover="true"] {
+  border-color: rgba(170, 214, 255, 0.9);
+  box-shadow: 0 0 34px 6px rgba(90, 169, 255, 0.5), inset 0 0 16px rgba(90, 169, 255, 0.3);
+}

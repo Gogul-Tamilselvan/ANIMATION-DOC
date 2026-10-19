@@ -1,0 +1,3 @@
+/* Original source: Mahira-main/css/shop.css:145. Retain source context and custom properties. */
+
+.sh-cta:hover::before { transform: scaleX(1); }

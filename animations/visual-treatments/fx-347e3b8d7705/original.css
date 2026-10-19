@@ -1,0 +1,3 @@
+/* Original source: gireesh-main/styles.css:246. Retain source context and custom properties. */
+.meet-invitation i{transition:width .4s var(--ease-out)}
+.meet-invitation:hover i{width:62px}

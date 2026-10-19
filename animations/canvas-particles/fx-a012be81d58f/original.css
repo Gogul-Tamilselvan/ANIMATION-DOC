@@ -1,0 +1,2 @@
+/* Original source: durga-main/app/intro.css:3. Retain source context and custom properties. */
+.intro-embers>i{position:absolute;left:var(--x);bottom:-10px;width:3px;height:5px;background:#ffd18d;box-shadow:0 0 8px 2px #efab4944;border-radius:50%;opacity:0;animation:intro-ember var(--time) var(--delay) linear infinite}

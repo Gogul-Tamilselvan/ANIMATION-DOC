@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/men-rings.css:517. Retain source context and custom properties. */
+.gjmr[data-active-metal="silver"] .gjmr__orn::after,
+.gjmr[data-active-metal="silver"] .gjmr__featured-orn::after {
+  border-color: var(--gjmr-silver-dark);
+}

@@ -1,0 +1,10 @@
+/* Original source: Bahubali-main/src/app/globals.css:1318. Retain source context and custom properties. */
+@keyframes heatShimmer {
+  0%,
+  100% {
+    transform: translateY(0) scaleY(1);
+  }
+  50% {
+    transform: translateY(-2%) scaleY(1.03);
+  }
+}

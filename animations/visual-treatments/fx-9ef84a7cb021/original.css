@@ -1,0 +1,8 @@
+/* Original source: -Gireesh-Portfolio-master/app/work/[slug]/case.module.css:54. Retain source context and custom properties. */
+.hero {
+  padding: 96px 0 0;
+  animation: rise 0.9s var(--ease-out-expo) both;
+}
+.hero {
+    padding-top: 64px;
+  }

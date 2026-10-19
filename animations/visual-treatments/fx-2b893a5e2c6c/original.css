@@ -1,0 +1,5 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Connect/Connect.module.css:222. Retain source context and custom properties. */
+.arrow {
+  font-size: 12px;
+  transition: transform 0.4s var(--ease-out-expo), color 0.3s ease;
+}

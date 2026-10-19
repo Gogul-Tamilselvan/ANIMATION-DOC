@@ -1,0 +1,2 @@
+/* Original source: vara-studio-main/dist/styles.css:172. Retain source context and custom properties. */
+@keyframes twinkle{0%{transform:scale(0) rotate(0deg);opacity:1}30%{transform:scale(1) rotate(60deg);opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(0) rotate(200deg);opacity:0}}

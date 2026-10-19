@@ -1,0 +1,4 @@
+/* Original source: Software-Developer-main/styles.css:1200. Retain source context and custom properties. */
+.is-transitioning .s3-atmo,
+.is-transitioning .s3-window,
+.is-transitioning .p3 { visibility: visible; opacity: 1; }

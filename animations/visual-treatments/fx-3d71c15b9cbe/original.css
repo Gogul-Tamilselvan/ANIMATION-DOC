@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/stage.css:145. Retain source context and custom properties. */
+@keyframes gj-breathe {
+  0%, 100% { opacity: 0.86; }
+  50%      { opacity: 1; }
+}

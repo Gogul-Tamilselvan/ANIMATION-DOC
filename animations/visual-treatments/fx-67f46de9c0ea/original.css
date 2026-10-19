@@ -1,0 +1,13 @@
+/* Original source: mamitha-baiju-main/src/index.css:206. Retain source context and custom properties. */
+
+
+/* A photographic butterfly gets the same beat, faked with a gentle squeeze. */
+@keyframes wing-photo {
+  0%,
+  100% {
+    transform: scaleX(1);
+  }
+  50% {
+    transform: scaleX(0.82) scaleY(1.02);
+  }
+}

@@ -1,0 +1,3 @@
+/* Original source: geetha-main/css/rings.css:671. Retain source context and custom properties. */
+.js .gjr .gjr__copy [data-until].is-out,
+.js .gjr .gjr__aside [data-until].is-out { transform: translateY(-12px); }

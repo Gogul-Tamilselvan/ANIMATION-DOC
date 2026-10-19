@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/styles.css:2. Retain source context and custom properties. */
+.button { display:inline-flex;align-items:center;justify-content:center;gap:25px;min-height:45px;padding:13px 22px;border-radius:30px;font-size:12px;font-weight:500;white-space:nowrap;transition:background .25s,transform .4s var(--ease);background:var(--ink);color:#fff }

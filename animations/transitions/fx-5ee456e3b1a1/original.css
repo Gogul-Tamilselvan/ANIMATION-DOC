@@ -1,0 +1,2 @@
+/* Original source: Telangana-tech-main/dist/styles.css:3. Retain source context and custom properties. */
+.pill .arrow { display:grid;place-items:center;border-radius:50%;width:36px;height:36px;flex-shrink:0;font-size:1.2rem;transition:transform .3s }

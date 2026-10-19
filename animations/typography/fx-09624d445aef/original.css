@@ -1,0 +1,13 @@
+/* Original source: Mahira-main/css/shop.css:581. Retain source context and custom properties. */
+
+
+/* ============================================================
+   9 · ORDER PLACED
+   ============================================================ */
+.ok {
+  position: relative; overflow: hidden;
+  max-width: 760px; margin: clamp(10px, 2vh, 26px) auto clamp(40px, 8vh, 90px);
+  padding: clamp(28px, 5vw, 54px) clamp(22px, 4vw, 48px) clamp(30px, 5vw, 50px);
+  background: linear-gradient(180deg, var(--s-ivory-hi), var(--s-ivory));
+  border: 1px solid var(--s-line); text-align: center;
+}

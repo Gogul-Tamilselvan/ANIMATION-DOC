@@ -1,0 +1,15 @@
+/* Original source: geetha-main/css/rings.css:401. Retain source context and custom properties. */
+.gjr__thumb {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  color: var(--gjr-ink);
+  font: inherit;
+  transition: transform 0.4s cubic-bezier(0.2, 1, 0.3, 1);
+}
+.gjr__thumb { --disc: 76px; }

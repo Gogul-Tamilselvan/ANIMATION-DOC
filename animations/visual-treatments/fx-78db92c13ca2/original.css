@@ -1,0 +1,5 @@
+/* Original source: AVENGERS-DOOMSDAY--main/components/overlays/story.module.css:35. Retain source context and custom properties. */
+@keyframes kenburns {
+  from { transform: scale(1.03); }
+  to { transform: scale(1.1); }
+}

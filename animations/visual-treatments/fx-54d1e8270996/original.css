@@ -1,0 +1,9 @@
+/* Original source: GoT-main/src/styles/dany.css:242. Retain source context and custom properties. */
+
+
+.dany-finale-rule {
+  width: clamp(120px, 18vw, 240px);
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(232, 194, 122, 0.75), transparent);
+  transform: scaleX(0);
+}

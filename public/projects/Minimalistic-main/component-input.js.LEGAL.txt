@@ -1,0 +1,30 @@
+Bundled license information:
+
+inputmask/dist/inputmask.min.js:
+  /*!
+   * dist/inputmask.min
+   * https://github.com/RobinHerbots/Inputmask
+   * Copyright (c) 2010 - 2026 Robin Herbots
+   * Licensed under the MIT license
+   * Version: 5.0.10
+   */
+
+gsap/gsap-core.js:
+  /*!
+   * GSAP 3.13.0
+   * https://gsap.com
+   *
+   * @license Copyright 2008-2025, GreenSock. All rights reserved.
+   * Subject to the terms at https://gsap.com/standard-license
+   * @author: Jack Doyle, jack@greensock.com
+  */
+
+gsap/CSSPlugin.js:
+  /*!
+   * CSSPlugin 3.13.0
+   * https://gsap.com
+   *
+   * Copyright 2008-2025, GreenSock. All rights reserved.
+   * Subject to the terms at https://gsap.com/standard-license
+   * @author: Jack Doyle, jack@greensock.com
+  */

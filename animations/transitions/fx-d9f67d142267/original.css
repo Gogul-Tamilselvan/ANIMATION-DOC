@@ -1,0 +1,2 @@
+/* Original source: thenga-main/app/globals.css:95. Retain source context and custom properties. */
+@keyframes df-in{from{opacity:0;transform:translateY(60%) rotate(calc(var(--r) * 2.2)) scale(.4)}to{opacity:1;transform:rotate(var(--r))}}

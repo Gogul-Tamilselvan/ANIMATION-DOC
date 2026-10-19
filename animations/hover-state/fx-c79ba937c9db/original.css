@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/scheme.css:267. Retain source context and custom properties. */
+.js .gjrs:not(.is-in) .gjrs__tier[data-rv] {
+  opacity: 0;
+  transform: perspective(1000px) rotateX(-38deg) rotateY(calc(var(--ry, 0deg) * 2)) rotateZ(calc(var(--rot, 0deg) * 2.4)) translateY(90px) translateZ(-120px) scale(0.68);
+}

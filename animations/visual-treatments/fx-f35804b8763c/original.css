@@ -1,0 +1,3 @@
+/* Original source: GIRL-main/story.css:220. Retain source context and custom properties. */
+
+.sfp.is-live:hover .sfp__veil{ opacity:calc(var(--v) * .45); }

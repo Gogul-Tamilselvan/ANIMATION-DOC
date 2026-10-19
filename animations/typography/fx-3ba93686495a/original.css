@@ -1,0 +1,9 @@
+/* Original source: one-piece--main/css/style.css:99. Retain source context and custom properties. */
+
+.hud__label {
+  overflow: hidden;
+  line-height: 1.5;
+  font-size: clamp(10px, .7vw, 12px);
+  letter-spacing: .26em;
+  text-transform: uppercase;
+}

@@ -1,0 +1,13 @@
+/* Original source: GoT-main/src/styles/epilogue.css:20. Retain source context and custom properties. */
+
+
+/* the seam: the ending's blackness dissolves into the scene, and the scene
+   deepens again toward the very end of the page */
+.epilogue-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom,
+    var(--ink-0) 0%, transparent 26%,
+    transparent 55%, rgba(3, 3, 5, 0.88) 100%);
+  pointer-events: none;
+}

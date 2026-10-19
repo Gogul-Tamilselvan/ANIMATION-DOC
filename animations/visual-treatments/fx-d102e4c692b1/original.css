@@ -1,0 +1,9 @@
+/* Original source: cinematic-portofilo-main/src/styles/universe.css:108. Retain source context and custom properties. */
+.universe__veil {
+  position: absolute;
+  inset: 0;
+  background: #000;
+  opacity: 1;
+  pointer-events: none;
+  transition: opacity 0.45s ease;
+}

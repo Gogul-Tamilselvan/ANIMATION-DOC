@@ -1,0 +1,4 @@
+/* Original source: siaara-main/css/section4.css:336. Retain source context and custom properties. */
+.sc-card.is-hot .sc-arrow,
+.sc-card.is-active .sc-arrow { background: rgba(246, 236, 218, 0.16);
+  transform: translateY(-2px); }

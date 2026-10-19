@@ -1,0 +1,2 @@
+/* Original source: Ghost-Rider--main/styles/main.css:991. Retain source context and custom properties. */
+#gallery.choosing .gw-card { transition: opacity 0.8s var(--ease-cine), filter 0.8s var(--ease-cine), box-shadow 0.7s, border-color 0.5s; }

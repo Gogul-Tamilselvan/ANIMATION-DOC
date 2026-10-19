@@ -1,0 +1,2 @@
+/* Original source: gireesh-main/styles.css:357. Retain source context and custom properties. */
+.call-dialog[open]{animation:dialog-enter .25s var(--ease-out)}

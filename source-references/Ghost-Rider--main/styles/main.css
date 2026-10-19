@@ -1,0 +1,1713 @@
+/* ═══════════════════════════════════════════════════════════════
+   SPIRIT OF VENGEANCE — Phase 1: Hero Experience
+   Forged in fire. Deep black / charcoal / burnt red / molten ember.
+   ═══════════════════════════════════════════════════════════════ */
+
+:root {
+  --black:        #050302;
+  --charcoal:     #14100d;
+  --ash:          #8a7f76;
+  --bone:         #d9cfc4;
+  --burnt-red:    #7a1e0c;
+  --crimson:      #4a0d08;
+  --hellfire:     #ff7a1a;
+  --molten:       #ffb347;
+  --ember-dim:    #b3541e;
+
+  --font-display: "Italiana", serif;
+  --font-serif:   "Cormorant Garamond", serif;
+  --font-ui:      "Inter", sans-serif;
+
+  --ease-cine: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body {
+  min-height: 100%;
+  /* clip, not hidden: hidden would create a scroll container and
+     break position: sticky for the pinned chapter */
+  overflow-x: clip;
+  background: var(--black);
+}
+
+/* scroll is earned: locked until the opening sequence completes */
+body.locked { overflow: hidden; height: 100dvh; }
+
+body {
+  font-family: var(--font-ui);
+  color: var(--bone);
+  -webkit-font-smoothing: antialiased;
+  cursor: none;
+}
+
+@media (pointer: coarse) { body { cursor: auto; } }
+
+::selection { background: var(--burnt-red); color: var(--bone); }
+
+.src-media {
+  position: absolute;
+  width: 2px; height: 2px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ══ Header ══ */
+
+#site-head {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: clamp(1.2rem, 2.5vw, 2.2rem) clamp(1.4rem, 3.5vw, 3.4rem);
+  opacity: 0;                      /* revealed by timeline */
+  pointer-events: none;
+}
+#site-head.live { pointer-events: auto; }
+
+.head-left {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.mark {
+  width: 17px;
+  height: 17px;
+  fill: var(--ember-dim);
+  filter: drop-shadow(0 0 6px rgba(255, 122, 26, 0.45));
+}
+
+.wordmark {
+  font-family: var(--font-ui);
+  font-weight: 400;
+  font-size: 0.64rem;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: var(--ash);
+}
+.wordmark em {
+  font-family: var(--font-serif);
+  font-style: italic;
+  text-transform: lowercase;
+  letter-spacing: 0.08em;
+  color: var(--ember-dim);
+  font-size: 0.85rem;
+}
+
+.head-right {
+  display: flex;
+  align-items: center;
+  gap: clamp(1.4rem, 3vw, 2.8rem);
+}
+
+.chapter {
+  font-size: 0.6rem;
+  font-weight: 300;
+  letter-spacing: 0.38em;
+  text-transform: uppercase;
+  color: var(--ash);
+}
+
+#sound-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  background: none;
+  border: none;
+  cursor: none;
+  font-family: var(--font-ui);
+  font-size: 0.6rem;
+  font-weight: 300;
+  letter-spacing: 0.38em;
+  text-transform: uppercase;
+  color: var(--ash);
+  transition: color 0.4s;
+}
+#sound-toggle:hover { color: var(--bone); }
+#sound-toggle .snd-state {
+  color: var(--ember-dim);
+  min-width: 2.2em;
+  text-align: left;
+}
+#sound-toggle[aria-pressed="true"] .snd-state { color: var(--hellfire); }
+
+/* ══ Hero ══ */
+
+#hero {
+  position: relative;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+#rig {
+  position: absolute;
+  inset: 0;
+}
+
+#stage {
+  /* fullscreen compositor: environment + figure in one pass */
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;                      /* revealed by burn-through */
+}
+
+/* ══ Typography — left column, never over the face ══ */
+
+#title-block {
+  position: absolute;
+  left: clamp(1.6rem, 4.5vw, 4.6rem);
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  pointer-events: none;
+}
+
+.eyebrow {
+  font-size: clamp(0.55rem, 0.7vw, 0.68rem);
+  font-weight: 300;
+  letter-spacing: 0.62em;
+  text-transform: uppercase;
+  color: var(--ember-dim);
+  margin-bottom: clamp(1.2rem, 2.4vh, 2rem);
+  opacity: 0;
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.8);
+}
+
+.display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  color: var(--bone);
+  line-height: 0.98;
+  text-transform: uppercase;
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.75);
+}
+.display span {
+  display: block;
+  opacity: 0;                      /* animated in */
+}
+.display .l1 { font-size: clamp(2.6rem, 5.6vw, 5.4rem); letter-spacing: 0.14em; }
+.display .l2 {
+  margin: 0.4rem 0 0.35rem 0.15em;
+  text-transform: none;
+}
+.display .l2 em {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 300;
+  font-size: clamp(1.1rem, 1.7vw, 1.7rem);
+  letter-spacing: 0.12em;
+  color: var(--ember-dim);
+}
+.display .l3 {
+  font-size: clamp(2.9rem, 6.4vw, 6.2rem);
+  letter-spacing: 0.06em;
+  background: linear-gradient(175deg, var(--bone) 30%, #b08d64 68%, var(--ember-dim) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.rule {
+  width: 0;                        /* animated to 5.5rem */
+  height: 1px;
+  margin: clamp(1.4rem, 3vh, 2.4rem) 0;
+  background: linear-gradient(90deg, var(--hellfire), rgba(179, 84, 30, 0));
+}
+
+.sub {
+  max-width: 30vw;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 300;
+  font-size: clamp(0.95rem, 1.15vw, 1.15rem);
+  line-height: 1.75;
+  letter-spacing: 0.04em;
+  color: var(--ash);
+  opacity: 0;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.85);
+}
+
+/* ══ Hint ══ */
+
+#hint {
+  position: absolute;
+  left: 50%;
+  bottom: clamp(5.4rem, 12vh, 7.5rem);
+  transform: translateX(-50%);
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.hint-ring {
+  position: relative;
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: var(--hellfire);
+  box-shadow: 0 0 10px rgba(255, 122, 26, 0.8);
+}
+.hint-ring::after {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 122, 26, 0.5);
+  animation: pulse 2.6s var(--ease-cine) infinite;
+}
+@keyframes pulse {
+  0%   { transform: scale(0.5); opacity: 1; }
+  70%, 100% { transform: scale(2.1); opacity: 0; }
+}
+
+.hint-text {
+  font-size: 0.62rem;
+  font-weight: 300;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--ash);
+}
+
+/* ══ Corner meta ══ */
+
+.meta {
+  position: absolute;
+  bottom: clamp(1.6rem, 4vh, 3rem);
+  z-index: 10;
+  font-size: 0.56rem;
+  font-weight: 300;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: #5c534b;
+  opacity: 0;
+  pointer-events: none;
+}
+.meta-left  { left:  clamp(1.4rem, 3.5vw, 3.4rem); }
+.meta-right { right: clamp(1.4rem, 3.5vw, 3.4rem); }
+
+/* ══ Scroll cue ══ */
+
+#cue {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.7rem;
+  opacity: 0;
+  pointer-events: none;
+}
+.cue-label {
+  font-size: 0.56rem;
+  font-weight: 300;
+  letter-spacing: 0.5em;
+  text-transform: uppercase;
+  color: var(--ash);
+}
+.cue-line {
+  width: 1px;
+  height: 44px;
+  background: linear-gradient(180deg, var(--ember-dim), rgba(179, 84, 30, 0));
+  overflow: hidden;
+  position: relative;
+}
+.cue-line::after {
+  content: "";
+  position: absolute;
+  left: 0; top: -40%;
+  width: 100%; height: 40%;
+  background: var(--molten);
+  animation: cue-drop 2.2s cubic-bezier(0.6, 0, 0.4, 1) infinite;
+}
+@keyframes cue-drop {
+  0%   { top: -40%; }
+  70%, 100% { top: 110%; }
+}
+
+/* ══ Chapter II — the ride ══ */
+
+#ride {
+  position: relative;
+  height: 880vh;                   /* 16 s of footage, ~55vh per second */
+  background: var(--black);
+}
+
+.ride-pin {
+  position: sticky;
+  top: 0;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+#ride-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* captions — movie-title cards: bold, clean, instantly readable */
+.cap {
+  position: absolute;
+  z-index: 5;
+  margin: 0;
+  opacity: 0;
+  pointer-events: none;
+  font-family: "Cinzel", var(--font-display), serif;
+  font-weight: 600;
+  font-size: clamp(1.25rem, 2.6vw, 2.3rem);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #f2e9dc;
+  text-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.95),
+    0 3px 18px rgba(0, 0, 0, 0.8),
+    0 0 36px rgba(255, 122, 26, 0.25);
+}
+.cap-1 { left: clamp(1.6rem, 8vw, 9rem); bottom: 24vh; }
+.cap-2 { right: clamp(1.6rem, 8vw, 9rem); bottom: 26vh; }
+.cap-3 { left: 50%; bottom: 22vh; transform: translateX(-50%); }
+
+.cap-card {
+  left: 50%;
+  top: 60%;
+  text-align: center;
+  transform: translate(-50%, -50%);
+}
+.cap-card .card-line {
+  font-family: "Cinzel", var(--font-display), serif;
+  font-weight: 700;
+  font-size: clamp(1.6rem, 3.2vw, 2.9rem);
+  letter-spacing: 0.14em;
+  margin-bottom: 1.3rem;
+}
+.cap-card .card-chapter {
+  font-family: var(--font-ui);
+  font-size: 0.62rem;
+  font-weight: 400;
+  letter-spacing: 0.52em;
+  text-transform: uppercase;
+  color: var(--molten);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.95), 0 2px 14px rgba(0, 0, 0, 0.8);
+}
+
+@media (max-width: 720px) {
+  .cap { font-size: clamp(0.95rem, 4.2vw, 1.35rem); letter-spacing: 0.12em; }
+  .cap-1 { left: clamp(1.2rem, 6vw, 3rem); }
+  .cap-2 { right: clamp(1.2rem, 6vw, 3rem); }
+}
+
+/* ══ Interlude — the Hell Cycle ══ */
+
+#bike {
+  position: relative;
+  height: 1150vh;
+  background: var(--black);
+}
+
+.bk-pin {
+  position: sticky;
+  top: 0;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+#bk-atmos {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  z-index: 4;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+
+/* both movements are full-bleed — no frame, no card */
+.bk-stage {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  opacity: 0;
+  visibility: hidden;
+  will-change: opacity;
+}
+.bk-stage video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: 50% 50%;
+}
+/* the approach beat, until its own footage arrives */
+.bk-stage.is-awaiting::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(70% 55% at 50% 108%, rgba(122, 30, 12, 0.34) 0%, rgba(5, 3, 2, 0) 68%),
+    radial-gradient(50% 40% at 50% 45%, rgba(255, 122, 26, 0.07) 0%, rgba(5, 3, 2, 0) 72%);
+  animation: bec-breathe 7s ease-in-out infinite;
+}
+
+.bk-head {
+  position: absolute;
+  top: clamp(4.6rem, 12vh, 8rem);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
+  text-align: center;
+  pointer-events: none;
+}
+/* the title keeps its own pool of dark over bright footage */
+.bk-head::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 210%;
+  height: 460%;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+  background: radial-gradient(closest-side, rgba(3, 2, 1, 0.86) 0%, rgba(3, 2, 1, 0.6) 46%, rgba(3, 2, 1, 0) 100%);
+}
+.bk-kicker {
+  display: block;
+  font-size: 0.56rem;
+  font-weight: 400;
+  letter-spacing: 0.55em;
+  text-transform: uppercase;
+  color: var(--ember-dim);
+  margin-bottom: 0.9rem;
+}
+.bk-name {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(1.7rem, 3.6vw, 3.1rem);
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--bone);
+  margin-right: -0.32em;
+  text-shadow: 0 2px 26px rgba(0, 0, 0, 0.9);
+}
+
+/* the ignition flare between the two movements */
+#bk-flash {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  opacity: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(60% 60% at 50% 55%, rgba(255, 150, 50, 0.55) 0%, rgba(255, 80, 12, 0.20) 45%, rgba(5, 3, 2, 0) 78%);
+  mix-blend-mode: screen;
+}
+
+/* specification panels — one at a time, never a wall of text */
+#bk-specs {
+  position: absolute;
+  right: clamp(1.6rem, 5vw, 5rem);
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 5;
+  width: min(34vw, 400px);
+  list-style: none;
+  pointer-events: none;
+}
+/* a soft pool of dark so the copy reads over any frame — no card */
+#bk-specs::before {
+  content: "";
+  position: absolute;
+  inset: -14vh -4vw -14vh -55%;
+  z-index: -1;
+  background: radial-gradient(65% 52% at 78% 50%, rgba(0, 0, 0, 0.78) 0%, rgba(0, 0, 0, 0) 74%);
+}
+.bk-spec {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  width: 100%;
+  transform: translateY(-50%);
+  opacity: 0;
+  will-change: opacity, transform, filter;
+  text-align: right;
+  padding-right: 1.1rem;
+  border-right: 1px solid rgba(255, 122, 26, 0.38);
+}
+.bk-spec-no {
+  display: block;
+  font-size: 0.5rem;
+  font-weight: 400;
+  letter-spacing: 0.42em;
+  color: var(--ember-dim);
+  margin-bottom: 0.7rem;
+  font-variant-numeric: tabular-nums;
+}
+.bk-spec-k {
+  display: block;
+  font-family: "Cinzel", var(--font-display), serif;
+  font-weight: 700;
+  font-size: clamp(1.05rem, 2vw, 1.7rem);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #f2e9dc;
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.95);
+  margin-bottom: 0.7rem;
+}
+.bk-spec-v {
+  display: block;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 300;
+  font-size: clamp(0.85rem, 1.15vw, 1.05rem);
+  line-height: 1.65;
+  color: var(--ash);
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.9);
+}
+
+@media (max-width: 900px) {
+  #bk-specs {
+    right: auto;
+    left: 50%;
+    top: auto;
+    bottom: clamp(3rem, 10vh, 6rem);
+    transform: translateX(-50%);
+    width: 82vw;
+    text-align: center;
+  }
+  #bk-specs::before {
+    inset: -8vh -18vw -14vh -18vw;
+    background: radial-gradient(60% 62% at 50% 62%, rgba(0, 0, 0, 0.82) 0%, rgba(0, 0, 0, 0) 76%);
+  }
+  .bk-spec {
+    right: auto;
+    top: auto;
+    bottom: 0;
+    transform: none;
+    text-align: center;
+    padding-right: 0;
+    padding-top: 1rem;
+    border-right: none;
+    border-top: 1px solid rgba(255, 122, 26, 0.34);
+  }
+}
+
+/* ══ Chapter III — the becoming ══ */
+
+#becoming {
+  position: relative;
+  height: 1400vh;                  /* the transformation needs real room */
+  background: var(--black);
+}
+
+.bec-pin {
+  position: sticky;
+  top: 0;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+/* the supernatural world: hellfire, embers, smoke, heat, sparks */
+/* the world drifts IN FRONT of everything — embers and smoke pass
+   over the imagery and the transformation alike. Screen blending
+   means only the fire and embers carry; the black never darkens. */
+#bec-atmos {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  z-index: 5;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+
+/* heavy burning chains passing through the dark */
+.bec-chains {
+  position: absolute;
+  inset: 0;
+  z-index: 4;                      /* chains pass in front of the frames */
+  pointer-events: none;
+  overflow: hidden;
+}
+.bec-chain {
+  position: absolute;
+  opacity: 0;
+  will-change: transform, opacity;
+  /* real interlocking links: upright and flat links alternating */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='38' viewBox='0 0 26 38'%3E%3Cg fill='none' stroke='%23b8571d' stroke-width='3.4'%3E%3Cellipse cx='13' cy='9' rx='5.6' ry='9'/%3E%3Cellipse cx='13' cy='28' rx='9' ry='5.6'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 26px 38px;
+  background-repeat: repeat-y;
+  filter:
+    drop-shadow(0 0 5px rgba(255, 104, 20, 0.55))
+    drop-shadow(0 0 14px rgba(255, 70, 10, 0.3));
+}
+.bec-chain--swing {
+  top: -34vh;
+  left: 12%;
+  width: 26px;
+  height: 78vh;
+  transform-origin: 50% 0%;
+}
+.bec-chain--slide {
+  top: 6%;
+  left: -30vw;
+  width: 26px;
+  height: 94vh;
+  transform-origin: 50% 50%;
+}
+
+/* faint ember atmosphere seating the whole beat */
+#bec-glow {
+  position: absolute;
+  left: 50%;
+  top: 55%;
+  width: min(110vh, 85vw);
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(
+    circle,
+    rgba(122, 30, 12, 0.16) 0%,
+    rgba(74, 13, 8, 0.08) 40%,
+    rgba(5, 3, 2, 0) 70%
+  );
+  animation: bec-breathe 8s ease-in-out infinite;
+}
+@keyframes bec-breathe {
+  0%, 100% { opacity: 0.7; }
+  50%      { opacity: 1; }
+}
+
+/* ── the diagonal train of memory frames ── */
+
+#bec-train {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+
+.bec-frame {
+  position: absolute;
+  left: 0;
+  top: 0;
+  margin: 0;
+  width: clamp(420px, 54vw, 880px);      /* cinematic, not a card */
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  will-change: transform;
+  background: linear-gradient(160deg, #171310 0%, #0c0908 55%, #090605 100%);
+  border: 1px solid rgba(179, 84, 30, 0.28);
+  box-shadow:
+    0 30px 80px rgba(0, 0, 0, 0.65),
+    inset 0 0 60px rgba(0, 0, 0, 0.55);
+}
+
+/* the imagery itself — seated in the world, never a bright cut-out */
+.bec-media {
+  position: absolute;
+  inset: 0;
+}
+.bec-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: saturate(0.88) contrast(1.06) brightness(0.82);
+}
+/* firelight pooling over the picture + a soft inner vignette */
+.bec-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(120% 120% at 78% 92%, rgba(255, 92, 20, 0.16) 0%, rgba(5, 3, 2, 0) 58%),
+    radial-gradient(115% 115% at 50% 50%, rgba(0, 0, 0, 0) 52%, rgba(0, 0, 0, 0.62) 100%);
+  mix-blend-mode: screen;
+}
+.bec-media.is-empty::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(60% 70% at 50% 60%, rgba(255, 122, 26, 0.10) 0%, rgba(5, 3, 2, 0) 72%);
+  animation: bec-breathe 7s ease-in-out infinite;
+}
+
+/* ── the horizontal row: a single band travelling left → right ── */
+
+#bec-row-wrap {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  z-index: 2;
+  transform: translateY(-50%);
+  width: 100%;
+  visibility: hidden;
+}
+
+#bec-row {
+  display: flex;
+  align-items: center;
+  gap: clamp(1.4rem, 3.5vw, 3.6rem);
+  width: max-content;
+  will-change: transform;
+}
+
+.bec-card {
+  position: relative;
+  flex: 0 0 auto;
+  margin: 0;
+  width: clamp(400px, 46vw, 760px);      /* cinematic, not a card */
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  will-change: transform, opacity;
+  background: linear-gradient(168deg, #171310 0%, #0c0908 55%, #090605 100%);
+  border: 1px solid rgba(179, 84, 30, 0.26);
+  box-shadow:
+    0 30px 80px rgba(0, 0, 0, 0.65),
+    inset 0 0 60px rgba(0, 0, 0, 0.55);
+}
+
+/* ── the chapter title ── */
+
+#bec-title {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 3;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+}
+.bt-kicker {
+  font-family: var(--font-ui);
+  font-size: 0.6rem;
+  font-weight: 400;
+  letter-spacing: 0.55em;
+  text-transform: uppercase;
+  color: var(--ember-dim);
+  margin-bottom: 1.5rem;
+}
+.bt-name {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(2.2rem, 4.6vw, 4.2rem);
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--bone);
+  margin-right: -0.34em;          /* optically recentre tracked caps */
+  text-shadow: 0 2px 26px rgba(0, 0, 0, 0.8);
+}
+.bt-rule {
+  width: 4.5rem;
+  height: 1px;
+  margin: 1.7rem auto;
+  background: linear-gradient(90deg, rgba(179, 84, 30, 0), var(--hellfire), rgba(179, 84, 30, 0));
+}
+.bt-sub {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 300;
+  font-size: clamp(0.95rem, 1.3vw, 1.2rem);
+  letter-spacing: 0.06em;
+  color: var(--ash);
+}
+
+/* ── the transformation media placeholder ── */
+
+/* the transformation: the whole viewport, no container of any kind */
+#bec-media {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  visibility: hidden;
+  will-change: opacity;
+}
+#bec-video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  /* fills the viewport, original ratio kept, subject centred */
+  object-fit: cover;
+  object-position: 50% 50%;
+}
+
+
+@media (max-width: 720px) {
+  .bec-frame { width: 72vw; }
+  .bec-card { width: 68vw; }
+  }
+
+/* ══ Chapter IV — the archive ══ */
+
+#gallery {
+  position: relative;
+  height: 100dvh;
+  overflow: hidden;
+  background: var(--black);
+}
+
+#gw-ambient {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.gw-head {
+  position: absolute;
+  left: 50%;
+  top: clamp(4.5rem, 11vh, 7rem);
+  transform: translateX(-50%);
+  z-index: 6;
+  text-align: center;
+  pointer-events: none;
+}
+/* the title floats in its own pool of darkness */
+.gw-head::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 190%;
+  height: 420%;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(closest-side, rgba(3, 2, 1, 0.92) 0%, rgba(3, 2, 1, 0.75) 45%, rgba(3, 2, 1, 0) 100%);
+  z-index: -1;
+}
+.gw-kicker {
+  display: block;
+  font-size: 0.58rem;
+  font-weight: 400;
+  letter-spacing: 0.55em;
+  text-transform: uppercase;
+  color: var(--ember-dim);
+  margin-bottom: 0.85rem;
+}
+.gw-name {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(1.7rem, 3.4vw, 3rem);
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--bone);
+  margin-right: -0.3em;
+  text-shadow: 0 2px 26px rgba(0, 0, 0, 0.9);
+}
+.gw-hint {
+  margin-top: 0.9rem;
+  font-size: 0.55rem;
+  font-weight: 300;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: #6b5f55;
+}
+
+/* the wall */
+#gw-wall {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(0.7rem, 1.6vw, 1.6rem);
+  padding: clamp(0.7rem, 1.6vw, 1.6rem);
+  /* the wall fades at top and bottom so cards are never cut hard */
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 24%, #000 86%, transparent 100%);
+  mask-image: linear-gradient(180deg, transparent 0%, #000 24%, #000 86%, transparent 100%);
+}
+
+.gw-col {
+  position: relative;
+  overflow: hidden;
+}
+
+.gw-track {
+  position: absolute;
+  left: 0; top: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(0.7rem, 1.6vw, 1.6rem);
+  will-change: transform;
+}
+
+.gw-card {
+  position: relative;
+  margin: 0;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  cursor: none;
+  background:
+    radial-gradient(120% 130% at 50% 100%, rgba(122, 30, 12, 0.22) 0%, rgba(5, 3, 2, 0) 58%),
+    linear-gradient(165deg, #171310 0%, #0c0908 55%, #080605 100%);
+  border: 1px solid rgba(179, 84, 30, 0.22);
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.6), inset 0 0 50px rgba(0, 0, 0, 0.5);
+  transition: transform 0.7s var(--ease-cine), border-color 0.5s, box-shadow 0.7s;
+}
+.gw-card:hover,
+.gw-card:focus-visible {
+  transform: scale(1.028);
+  border-color: rgba(255, 122, 26, 0.5);
+  box-shadow: 0 26px 70px rgba(0, 0, 0, 0.7), 0 0 40px rgba(255, 122, 26, 0.12);
+  outline: none;
+}
+/* the chosen scene ignites; the rest of the archive recedes */
+.gw-card.is-chosen {
+  z-index: 4;
+  border-color: rgba(255, 122, 26, 0.85);
+  box-shadow:
+    0 30px 90px rgba(0, 0, 0, 0.75),
+    0 0 70px rgba(255, 122, 26, 0.35),
+    inset 0 0 70px rgba(122, 30, 12, 0.5);
+}
+.gw-card.is-chosen .gc-sheen {
+  opacity: 1;
+  background: linear-gradient(100deg, transparent 20%, rgba(255, 179, 71, 0.30) 50%, transparent 80%);
+}
+#gallery.choosing .gw-card:not(.is-chosen) {
+  opacity: 0.28;
+  filter: saturate(0.55) brightness(0.75);
+}
+#gallery.choosing .gw-card { transition: opacity 0.8s var(--ease-cine), filter 0.8s var(--ease-cine), box-shadow 0.7s, border-color 0.5s; }
+#gallery.choosing .gw-head { opacity: 0.25; transition: opacity 0.8s var(--ease-cine); }
+
+.gc-media { position: absolute; inset: 0; }
+.gc-media video,
+.gc-media img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;                 /* fills the card, never stretched */
+  object-position: 50% 42%;          /* faces sit above centre */
+}
+/* placeholder state: a slow ember breath where the clip will live */
+.gc-media.is-placeholder::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(60% 70% at 50% 60%, rgba(255, 122, 26, 0.11) 0%, rgba(5, 3, 2, 0) 72%);
+  animation: bec-breathe 7s ease-in-out infinite;
+}
+
+/* light passing across the card */
+.gc-sheen {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 38%, rgba(255, 179, 71, 0.07) 50%, transparent 62%);
+  opacity: 0;
+  transition: opacity 0.6s;
+}
+.gw-card:hover .gc-sheen { opacity: 1; }
+
+.gc-meta {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  padding: clamp(0.6rem, 1.1vw, 1rem);
+  background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.72) 65%);
+}
+.gc-kind {
+  display: block;
+  font-size: 0.46rem;
+  font-weight: 400;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--ember-dim);
+  margin-bottom: 0.35rem;
+}
+.gc-title {
+  display: block;
+  font-family: "Cinzel", var(--font-display), serif;
+  font-weight: 600;
+  font-size: clamp(0.72rem, 1.05vw, 0.95rem);
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: #ece2d5;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.95);
+}
+.gc-no {
+  position: absolute;
+  top: clamp(0.5rem, 1vw, 0.9rem);
+  right: clamp(0.5rem, 1vw, 0.9rem);
+  font-size: 0.5rem;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  color: rgba(217, 207, 196, 0.32);
+  font-variant-numeric: tabular-nums;
+}
+
+/* burning chains between the columns */
+.gw-chains {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.gw-chain {
+  position: relative;
+  grid-column: span 1;
+  justify-self: end;
+  width: 1px;
+  height: 100%;
+  background: repeating-linear-gradient(
+    180deg,
+    rgba(179, 84, 30, 0.20) 0px,
+    rgba(179, 84, 30, 0.20) 7px,
+    rgba(179, 84, 30, 0) 7px,
+    rgba(179, 84, 30, 0) 14px
+  );
+  opacity: 0.55;
+}
+/* fire running down the chain */
+.gw-chain::after {
+  content: "";
+  position: absolute;
+  left: -2px;
+  width: 5px;
+  height: 90px;
+  background: linear-gradient(180deg, rgba(255,122,26,0) 0%, rgba(255,122,26,0.55) 50%, rgba(255,122,26,0) 100%);
+  filter: blur(2px);
+  animation: chain-fire 9s linear infinite;
+}
+.gw-chain:nth-child(2)::after { animation-duration: 11s; animation-delay: -4s; }
+@keyframes chain-fire {
+  0%   { top: -12%; opacity: 0; }
+  12%  { opacity: 1; }
+  88%  { opacity: 1; }
+  100% { top: 104%; opacity: 0; }
+}
+
+/* ── Chapter V — the scroll-directed film ── */
+
+#phase5 {
+  position: relative;
+  height: 620vh;
+  background: var(--black);
+}
+
+.film-pin {
+  position: sticky;
+  top: 0;
+  height: 100dvh;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+}
+
+.film-atmos {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(65% 45% at 50% 108%, rgba(122, 30, 12, 0.28) 0%, rgba(5, 3, 2, 0) 68%),
+    radial-gradient(90% 70% at 50% 45%, rgba(30, 10, 5, 0.5) 0%, rgba(3, 2, 1, 0) 75%);
+  animation: bec-breathe 9s ease-in-out infinite;
+}
+
+.film-head {
+  position: absolute;
+  top: clamp(4.6rem, 12vh, 8rem);
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  pointer-events: none;
+  z-index: 3;
+}
+.film-kicker {
+  display: block;
+  font-size: 0.58rem;
+  font-weight: 400;
+  letter-spacing: 0.55em;
+  text-transform: uppercase;
+  color: var(--ember-dim);
+  margin-bottom: 0.9rem;
+}
+.film-name {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(1.7rem, 3.6vw, 3.1rem);
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--bone);
+  margin-right: -0.32em;
+  text-shadow: 0 2px 26px rgba(0, 0, 0, 0.9);
+}
+
+/* the whole viewport — no container, border, padding or margin */
+.film-frame {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  opacity: 0;
+  will-change: transform, opacity;
+  background: var(--black);
+}
+
+.film-media { position: absolute; inset: 0; }
+/* fills the viewport at the original ratio, subject centred */
+.film-media video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: 50% 50%;
+}
+.film-media.is-placeholder::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(55% 65% at 50% 55%, rgba(255, 122, 26, 0.12) 0%, rgba(5, 3, 2, 0) 72%);
+  animation: bec-breathe 6s ease-in-out infinite;
+}
+/* a whisper of grade so the frame never looks flat */
+.film-grade {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(120% 120% at 50% 50%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.5) 100%);
+}
+
+
+.film-cap {
+  position: absolute;
+  left: 50%;
+  bottom: clamp(3.4rem, 9vh, 6rem);
+  transform: translateX(-50%);
+  z-index: 4;
+  margin: 0;
+  opacity: 0;
+  white-space: nowrap;
+  font-family: "Cinzel", var(--font-display), serif;
+  font-weight: 600;
+  font-size: clamp(0.95rem, 1.9vw, 1.6rem);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #f2e9dc;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.95), 0 3px 20px rgba(0,0,0,0.85), 0 0 34px rgba(255,122,26,0.22);
+}
+
+/* ── Chapter VI — sequential frames ── */
+
+#frames {
+  position: relative;
+  height: 620vh;
+  background: var(--black);
+}
+
+.ff-pin {
+  position: sticky;
+  top: 0;
+  height: 100dvh;
+  overflow: hidden;
+  /* title above, panels below — they never share space */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(1.4rem, 4vh, 2.8rem);
+  padding: clamp(4.5rem, 11vh, 7rem) 0 clamp(3.4rem, 8vh, 5rem);
+}
+
+.ff-atmos {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(60% 42% at 50% 106%, rgba(122, 30, 12, 0.24) 0%, rgba(5, 3, 2, 0) 66%);
+  animation: bec-breathe 8s ease-in-out infinite;
+}
+
+.ff-head {
+  position: relative;
+  flex: 0 0 auto;
+  text-align: center;
+  pointer-events: none;
+  z-index: 3;
+}
+.ff-kicker {
+  display: block;
+  font-size: 0.56rem;
+  font-weight: 400;
+  letter-spacing: 0.55em;
+  text-transform: uppercase;
+  color: var(--ember-dim);
+  margin-bottom: 0.8rem;
+}
+.ff-name {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(1.4rem, 3vw, 2.5rem);
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: rgba(217, 207, 196, 0.72);
+  margin-right: -0.3em;
+  text-shadow: 0 2px 22px rgba(0, 0, 0, 0.9);
+}
+
+/* four tall panels, assembled side by side — the gaps stay open
+   so the burning dark behind them is always part of the frame */
+.ff-stack {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  gap: clamp(0.5rem, 1.5vw, 1.5rem);
+  width: min(92vw, 1500px);
+  flex: 1 1 auto;
+  min-height: 0;
+  max-height: 780px;
+}
+
+.vc-col {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  margin: 0;
+  opacity: 0;
+  overflow: hidden;
+  transform-origin: 50% 100%;
+  will-change: transform, opacity, filter;
+  background:
+    radial-gradient(130% 90% at 50% 100%, rgba(122, 30, 12, 0.24) 0%, rgba(5, 3, 2, 0) 62%),
+    linear-gradient(168deg, #171310 0%, #0c0908 55%, #080605 100%);
+  border: 1px solid rgba(179, 84, 30, 0.24);
+  box-shadow: 0 40px 110px rgba(0, 0, 0, 0.75), inset 0 0 70px rgba(0, 0, 0, 0.55);
+  transition: border-color 1s var(--ease-cine), box-shadow 1s var(--ease-cine);
+}
+/* locked in place: the panel wakes */
+.vc-col.is-live {
+  border-color: rgba(255, 122, 26, 0.42);
+  box-shadow:
+    0 40px 110px rgba(0, 0, 0, 0.75),
+    0 0 54px rgba(255, 122, 26, 0.13),
+    inset 0 0 70px rgba(0, 0, 0, 0.5);
+}
+
+.ff-media { position: absolute; inset: 0; }
+.ff-media video { width: 100%; height: 100%; object-fit: cover; }
+.ff-media.is-placeholder::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(70% 46% at 50% 52%, rgba(255, 122, 26, 0.11) 0%, rgba(5, 3, 2, 0) 74%);
+}
+/* the placeholder only "plays" once its panel has locked in */
+.vc-col.is-live .ff-media.is-placeholder::after {
+  animation: bec-breathe 4.5s ease-in-out infinite;
+}
+
+.ff-overlay { position: absolute; inset: 0; }   /* reserved for future overlays */
+
+.vc-sheen {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(165deg, transparent 34%, rgba(255, 179, 71, 0.06) 50%, transparent 66%);
+  opacity: 0;
+  transition: opacity 1.2s var(--ease-cine);
+}
+.vc-col.is-live .vc-sheen { opacity: 1; }
+
+.vc-bar {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 2px;
+  background: rgba(179, 84, 30, 0.18);
+}
+.vc-bar span {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, var(--burnt-red), var(--hellfire));
+  box-shadow: 0 0 10px rgba(255, 122, 26, 0.5);
+}
+
+.vc-cap {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  padding: clamp(0.9rem, 1.6vw, 1.6rem) clamp(0.7rem, 1.2vw, 1.2rem) clamp(1.1rem, 2vw, 1.8rem);
+  background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.78) 62%);
+  text-align: center;
+}
+.vc-no {
+  display: block;
+  font-size: 0.48rem;
+  font-weight: 400;
+  letter-spacing: 0.42em;
+  color: var(--ember-dim);
+  margin-bottom: 0.55rem;
+  font-variant-numeric: tabular-nums;
+}
+.vc-title {
+  display: block;
+  font-family: "Cinzel", var(--font-display), serif;
+  font-weight: 600;
+  font-size: clamp(0.72rem, 1.15vw, 1.05rem);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #f2e9dc;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.95);
+  margin-bottom: 0.45rem;
+}
+.vc-line {
+  display: block;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 300;
+  font-size: clamp(0.7rem, 0.95vw, 0.88rem);
+  line-height: 1.5;
+  letter-spacing: 0.03em;
+  color: var(--ash);
+}
+
+.ff-dots {
+  position: absolute;
+  left: 50%;
+  bottom: clamp(1.8rem, 5vh, 3.4rem);
+  transform: translateX(-50%);
+  z-index: 4;
+  display: flex;
+  gap: 0.75rem;
+}
+.ff-dot {
+  width: 5px; height: 5px;
+  border-radius: 50%;
+  background: rgba(179, 84, 30, 0.32);
+  transition: background 0.6s, box-shadow 0.6s, transform 0.6s var(--ease-cine);
+}
+.ff-dot.on {
+  background: var(--hellfire);
+  box-shadow: 0 0 10px rgba(255, 122, 26, 0.8);
+  transform: scale(1.35);
+}
+
+/* ── Closing credits ── */
+
+#credits {
+  --emerge: 0;
+  position: relative;
+  min-height: 84vh;
+  display: grid;
+  place-items: center;
+  padding: clamp(4rem, 12vh, 9rem) clamp(1.4rem, 4vw, 3.4rem) clamp(2.6rem, 7vh, 4.5rem);
+  background: var(--black);
+  overflow: hidden;
+}
+
+/* the closing scene, playing behind the credits */
+#cr-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;                 /* fills it — no bars, no distortion */
+  object-position: 50% 50%;
+  z-index: 0;
+  opacity: calc(0.30 + 0.70 * var(--emerge));
+}
+
+/* keeps every word readable over moving footage */
+.cr-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    radial-gradient(58% 62% at 50% 52%, rgba(3, 2, 1, 0.82) 0%, rgba(3, 2, 1, 0.42) 62%, rgba(3, 2, 1, 0.20) 100%),
+    linear-gradient(180deg, rgba(3, 2, 1, 0.86) 0%, rgba(3, 2, 1, 0.28) 26%, rgba(3, 2, 1, 0.34) 70%, rgba(3, 2, 1, 0.88) 100%);
+}
+
+/* the last embers of the story pooling under the credits */
+.cr-glow {
+  position: absolute;
+  z-index: 2;
+  left: 50%;
+  top: 0;
+  width: min(120vh, 96vw);
+  height: 60%;
+  transform: translateX(-50%) scaleY(calc(0.4 + 0.6 * var(--emerge)));
+  transform-origin: top center;
+  opacity: calc(0.25 + 0.75 * var(--emerge));
+  background: radial-gradient(60% 100% at 50% 0%, rgba(122, 30, 12, 0.34) 0%, rgba(5, 3, 2, 0) 72%);
+}
+
+.cr-inner {
+  position: relative;
+  z-index: 3;                        /* the credits sit above the scene */
+  text-align: center;
+  /* the footage brightens in places — this keeps every line legible
+     on any frame, not just the dark ones */
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95), 0 2px 18px rgba(0, 0, 0, 0.85);
+  opacity: calc(0.15 + 0.85 * var(--emerge));
+  transform: translate3d(0, calc((1 - var(--emerge)) * 40px), 0);
+}
+
+.cr-mark {
+  width: 20px; height: 20px;
+  fill: var(--ember-dim);
+  filter: drop-shadow(0 0 8px rgba(255, 122, 26, 0.5));
+  margin: 0 auto clamp(1.6rem, 4vh, 2.4rem);
+}
+.cr-line {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 300;
+  font-size: clamp(1rem, 1.5vw, 1.3rem);
+  color: var(--ash);
+  margin-bottom: clamp(1rem, 2.6vh, 1.7rem);
+}
+.cr-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(1.6rem, 4vw, 3.2rem);
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--bone);
+  margin-right: -0.26em;
+}
+.cr-title em {
+  font-family: var(--font-serif);
+  font-style: italic;
+  text-transform: lowercase;
+  letter-spacing: 0.06em;
+  color: var(--ember-dim);
+  font-size: 0.62em;
+}
+.cr-rule {
+  width: clamp(4rem, 12vw, 8rem);
+  height: 1px;
+  margin: clamp(1.8rem, 4.5vh, 2.8rem) auto;
+  background: linear-gradient(90deg, rgba(179,84,30,0), var(--hellfire), rgba(179,84,30,0));
+}
+
+.cr-chapters {
+  list-style: none;
+  display: grid;
+  gap: 0.6rem;
+  margin-bottom: clamp(2rem, 5vh, 3rem);
+}
+.cr-chapters li {
+  font-size: 0.58rem;
+  font-weight: 300;
+  letter-spacing: 0.38em;
+  text-transform: uppercase;
+  color: #8d8076;
+}
+.cr-chapters span {
+  display: inline-block;
+  min-width: 2.6em;
+  color: var(--ember-dim);
+  font-variant-numeric: tabular-nums;
+}
+
+.cr-meta {
+  display: flex;
+  justify-content: center;
+  gap: clamp(1.4rem, 4vw, 3.2rem);
+  flex-wrap: wrap;
+  font-size: 0.52rem;
+  font-weight: 300;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: #786a5f;
+  margin-bottom: clamp(1.8rem, 4.5vh, 2.6rem);
+}
+
+#cr-top {
+  background: none;
+  border: none;
+  cursor: none;
+  font-family: var(--font-ui);
+  font-size: 0.56rem;
+  font-weight: 300;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: var(--ember-dim);
+  transition: color 0.5s;
+}
+#cr-top:hover { color: var(--molten); }
+
+@media (max-width: 720px) {
+  .film-cap { white-space: normal; text-align: center; width: 84vw; }
+  .ff-stack { width: 94vw; gap: 0.4rem; }
+  .vc-line { display: none; }
+  .vc-title { font-size: 0.6rem; letter-spacing: 0.1em; }
+  .vc-cap { padding: 0.7rem 0.35rem 0.9rem; }
+}
+
+/* ── placeholder hand-off wipe ── */
+
+#p5-wipe {
+  position: fixed;
+  inset: 0;
+  z-index: 95;
+  pointer-events: none;
+  visibility: hidden;
+}
+#p5-wipe.run { visibility: visible; }
+.pw-seam {
+  position: absolute;
+  left: 0; top: 50%;
+  width: 100%;
+  height: 2px;
+  transform: scaleX(0);
+  transform-origin: left center;
+  background: linear-gradient(90deg, rgba(255,122,26,0), var(--molten), var(--hellfire), rgba(255,122,26,0));
+  box-shadow: 0 0 26px rgba(255, 122, 26, 0.8);
+}
+.pw-veil {
+  position: absolute;
+  inset: 0;
+  transform: scaleY(0);
+  transform-origin: center center;
+  background:
+    radial-gradient(70% 40% at 50% 50%, rgba(122, 30, 12, 0.4) 0%, rgba(3, 2, 1, 1) 70%),
+    var(--black);
+}
+
+@media (max-width: 720px) {
+  #gw-wall { grid-template-columns: repeat(2, 1fr); }
+  .gw-chains { grid-template-columns: repeat(2, 1fr); }
+  .gw-chain:nth-child(2) { display: none; }
+  .gw-head { top: 3.6rem; }
+  .gw-name {
+    font-size: 1.35rem;
+    letter-spacing: 0.24em;
+    margin-right: -0.24em;
+    white-space: nowrap;
+  }
+  .gw-head::before { height: 560%; }
+  .gw-hint { margin-top: 0.7rem; }
+}
+
+/* ══ Overlays ══ */
+
+#ignition {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100dvh;
+  z-index: 60;
+  pointer-events: none;
+}
+
+#vignette {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 120% 90% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.55) 100%),
+    linear-gradient(90deg, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0) 36%),
+    linear-gradient(180deg, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0) 14%, rgba(0,0,0,0) 82%, rgba(0,0,0,0.6) 100%);
+}
+
+#grain {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100dvh;
+  z-index: 70;
+  pointer-events: none;
+  opacity: 0.045;
+  mix-blend-mode: overlay;
+}
+
+/* ══ Custom cursor ══ */
+
+#cursor {
+  position: fixed;
+  left: 0; top: 0;
+  z-index: 90;
+  pointer-events: none;
+  opacity: 0;
+}
+.c-dot {
+  position: absolute;
+  width: 4px; height: 4px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: var(--molten);
+  box-shadow: 0 0 8px rgba(255, 122, 26, 0.9);
+}
+.c-ring {
+  position: absolute;
+  width: 30px; height: 30px;
+  transform: translate(-50%, -50%) scale(1);
+  border-radius: 50%;
+  border: 1px solid rgba(217, 207, 196, 0.28);
+  transition: transform 0.45s var(--ease-cine), border-color 0.45s;
+}
+#cursor.on-stage .c-ring {
+  transform: translate(-50%, -50%) scale(1.9);
+  border-color: rgba(255, 122, 26, 0.55);
+}
+@media (pointer: coarse) { #cursor { display: none; } }
+
+/* ══ Skip ══ */
+
+#skip {
+  position: fixed;
+  right: clamp(1.4rem, 3.5vw, 3.4rem);
+  bottom: clamp(1.4rem, 4vh, 2.8rem);
+  z-index: 80;
+  background: none;
+  border: none;
+  cursor: none;
+  font-family: var(--font-ui);
+  font-size: 0.6rem;
+  font-weight: 300;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: #6b5f55;
+  opacity: 0;
+  transition: color 0.4s;
+}
+#skip:hover { color: var(--bone); }
+#skip.gone { display: none; }
+
+/* ══ Narrow or tall viewports: the cover-fit frame zooms the Rider,
+      so the type stacks below him instead of beside him ══ */
+
+@media (max-width: 900px), (max-aspect-ratio: 5/4) {
+  #title-block {
+    top: auto;
+    bottom: clamp(4.6rem, 12vh, 7rem);
+    transform: none;
+  }
+  .sub { display: none; }        /* restraint: the title stands alone */
+  /* poster-credit scrim: seat the type on the zoomed frame */
+  #vignette {
+    background:
+      radial-gradient(ellipse 120% 90% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.55) 100%),
+      linear-gradient(180deg, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0) 14%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.82) 100%);
+  }
+  #hint .hint-text { letter-spacing: 0.22em; font-size: 0.56rem; }
+  .meta { display: none; }
+  .chapter { display: none; }
+}
+
+/* ══ Reduced motion ══ */
+
+@media (prefers-reduced-motion: reduce) {
+  .hint-ring::after { animation: none; }
+}

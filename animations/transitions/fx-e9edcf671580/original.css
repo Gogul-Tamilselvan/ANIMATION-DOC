@@ -1,0 +1,10 @@
+/* Original source: velora-main/app/globals.css:516. Retain source context and custom properties. */
+.scent-card { position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  text-align: left;
+  height: 400px;
+  padding: 0;
+  color: var(--cream);
+  isolation: isolate;
+  transition: box-shadow 0.4s; }

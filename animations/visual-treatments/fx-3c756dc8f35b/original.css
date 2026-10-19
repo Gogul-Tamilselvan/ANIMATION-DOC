@@ -1,0 +1,28 @@
+/* Original source: Aivinci-main/src/sections/Work.module.css:201. Retain source context and custom properties. */
+.tileOpen {
+  position: absolute;
+  right: 0.7cqw;
+  bottom: 0.9cqw;
+  width: 2cqw;
+  height: 2cqw;
+  min-width: 26px;
+  min-height: 26px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: var(--white);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  pointer-events: none;
+  z-index: 2;
+  transition: background-color 0.25s ease;
+}
+.tileOpen {
+    right: 10px;
+    bottom: 10px;
+    width: 30px;
+    height: 30px;
+  }

@@ -1,0 +1,5 @@
+/** display: grid; grid template rows: 1fr auto; row gap: 40px; position: fixed; width: 100%; right: 100%; top: 0; overflow: auto; pad visual treatment — fx-5fee9c098630
+ * Preserves original context. Isolated extraction is not certified. */
+import {mountOriginalScene} from '../../../components/original-scene.mjs';
+export const config={"id":"fx-5fee9c098630","project":"jagadeeswar-reddy-kannam-main","url":"/p/jagadeeswar-reddy-kannam-main/","selector":"display: grid;\n\t\tgrid-template-rows: 1fr auto;\n\t\trow-gap: 40px;\n\t\tposition: fixed;\n\t\twidth: 100%;\n\t\tright: -100%;\n\t\ttop: 0;\n\t\toverflow: auto;\n\t\tpadding: 150px 15px 30px 40px;\n\t\t@include adaptiveValue('padding-top', 150, 100);\n\t\t@include adaptiveValue('padding-left', 30, 15, 0, $containerWidth, 768.98);\n\t\theight: 100%;\n\t\tbackground-color: $mainColor;\n\t\tz-index: 998;\n\t\ttransition: right 0.6s cubic-bezier(0.76, 0, 0.24, 1);\n\n\t\t@media (min-width: toEm($mobile))","trigger":"Mount, timeline, or component state"};
+export default function mount(container,options={}){return mountOriginalScene(container,{...config,...options});}

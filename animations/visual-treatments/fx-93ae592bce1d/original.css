@@ -1,0 +1,13 @@
+/* Original source: -paradise-main/src/components/site/Billboard.module.css:2. Retain source context and custom properties. */
+.scene {
+  --u: 380px;
+  position: relative;
+  width: var(--u);
+  height: calc(var(--u) * 1.56);
+  /* Low, close camera near the front-right corner: both faces recede from
+     it, like the concept (strong two-point perspective, looking up). */
+  perspective: calc(var(--u) * 2.6);
+  perspective-origin: 72% 96%;
+  animation: bb-in var(--h-cube-dur, 2s) var(--ease) var(--h-cube-delay, 0.8s) both;
+}
+.scene { animation: fade-only 0.8s linear both; }

@@ -1,0 +1,22 @@
+/* Original source: Minimalistic-main/src/styles/style.scss:309. Retain source context and custom properties. */
+
+
+//selection bounce effect
+
+// One definition drives the main menu and the experience section, so a
+// selection feels identical wherever it happens. Movement is in px rather
+// than em so a 96px nav link and a small card travel the same distance.
+@keyframes anim-bounce {
+	0% {
+		transform: translateY(0);
+	}
+	40% {
+		transform: translateY(-7px);
+	}
+	70% {
+		transform: translateY(2px);
+	}
+	100% {
+		transform: translateY(0);
+	}
+}

@@ -1,0 +1,3 @@
+/* Original source: hidden-main/platform.css:192. Retain source context and custom properties. */
+
+.pf-section-title{font-family:var(--display);font-stretch:62.5%;font-weight:400;text-transform:uppercase;font-size:clamp(30px,2.6vw,40px);line-height:1}

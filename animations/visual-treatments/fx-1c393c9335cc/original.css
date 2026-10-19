@@ -1,0 +1,8 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Work/Work.module.css:284. Retain source context and custom properties. */
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #e1e1e3;
+  transition: background 0.3s ease, transform 0.3s ease;
+}

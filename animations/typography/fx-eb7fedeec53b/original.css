@@ -1,0 +1,13 @@
+/* Original source: Project1-main/src/app/globals.css:737. Retain source context and custom properties. */
+
+
+  /* Section headings: EDUCATION / SKILLS / EXPERIENCE all sit at one size. */
+  .section-head {
+    font-family: var(--font-display);
+    font-weight: 900;
+    font-stretch: 108%;
+    text-transform: uppercase;
+    letter-spacing: -0.03em;
+    line-height: 0.92;
+    font-size: clamp(1.5rem, 2.75vw, 3.5rem);
+  }

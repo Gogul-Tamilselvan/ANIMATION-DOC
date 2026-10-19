@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/about.css:402. Retain source context and custom properties. */
+.gj-about__values li.is-lead {
+  border-color: rgba(190, 150, 70, 0.85);
+  box-shadow: 0 0 0 1px rgba(214, 180, 105, 0.35), 0 12px 30px rgba(150, 110, 50, 0.12);
+}

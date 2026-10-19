@@ -1,0 +1,14 @@
+/* Original source: geetha-main/css/app.css:397. Retain source context and custom properties. */
+.gjf__map {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 20px;
+  padding: 11px 24px;
+  border: 1px solid rgba(169, 133, 60, 0.7);
+  border-radius: 999px;
+  font-size: clamp(12.5px, 1vw, 15px);
+  color: #9d6b28;
+  text-decoration: none;
+  transition: background 0.35s ease, color 0.35s ease;
+}

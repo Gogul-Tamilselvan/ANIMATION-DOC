@@ -1,0 +1,10 @@
+/* Original source: Minimalistic-main/src/components/forms/datepicker/datepicker.scss:54. Retain source context and custom properties. */
+
+
+// QS Datepicker: centered mode (modal-like)
+.qs-datepicker-container.qs-centered {
+	position: fixed;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+}

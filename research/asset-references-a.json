@@ -1,0 +1,45 @@
+{
+  "method": "Exact static root-relative literals only; dynamic template paths not validated",
+  "missing": [
+    {
+      "project": "Bahubali-main",
+      "file": "src/components/hero/Navbar.tsx",
+      "url": "/brand/logo.svg"
+    },
+    {
+      "project": "durga-main",
+      "file": "app/layout.tsx",
+      "url": "/favicon.svg"
+    },
+    {
+      "project": "durga-main",
+      "file": "components/DevotionalIntro.tsx",
+      "url": "/assets/generated/durga-face.webp"
+    },
+    {
+      "project": "durga-main",
+      "file": "components/DevotionalIntro.tsx",
+      "url": "/assets/generated/festival-night.webp"
+    },
+    {
+      "project": "durga-main",
+      "file": "components/DevotionalIntro.tsx",
+      "url": "/assets/generated/garba-left.webp"
+    },
+    {
+      "project": "durga-main",
+      "file": "components/DevotionalIntro.tsx",
+      "url": "/assets/generated/garba-right.webp"
+    },
+    {
+      "project": "durga-main",
+      "file": "components/Experience.tsx",
+      "url": "/assets/generated/bridal-monochrome.webp"
+    },
+    {
+      "project": "durga-main",
+      "file": "components/OpeningRite.tsx",
+      "url": "/assets/generated/durga-face.webp"
+    }
+  ]
+}

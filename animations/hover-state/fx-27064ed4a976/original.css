@@ -1,0 +1,5 @@
+/* Original source: -paradise-main/src/components/site/Concept.module.css:200. Retain source context and custom properties. */
+.outline:hover .arrow,
+.tile:hover .arrow {
+  transform: translateX(5px);
+}

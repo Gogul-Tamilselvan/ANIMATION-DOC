@@ -1,0 +1,7 @@
+/* Original source: Mahira-main/css/shop.css:214. Retain source context and custom properties. */
+
+.cg-go {
+  position: absolute; right: 14px; bottom: 16px; width: 26px; color: var(--s-gold);
+  opacity: 0; transform: translateX(-6px);
+  transition: opacity 0.4s var(--ease), transform 0.4s var(--ease);
+}

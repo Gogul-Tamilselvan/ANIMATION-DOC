@@ -1,0 +1,5 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/styles/style.scss:269. Retain source context and custom properties. */
+
+		.block:nth-child(1) {
+			transform: translateY(-120%);
+		}

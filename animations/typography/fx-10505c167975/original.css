@@ -1,0 +1,8 @@
+/* Original source: GIRL-main/hero.css:254. Retain source context and custom properties. */
+
+.edn__l1{
+  font-weight:350;
+  font-size:calc(19.2 * var(--u));
+  letter-spacing:.0525em;
+  text-transform:uppercase;
+}

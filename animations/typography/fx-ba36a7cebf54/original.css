@@ -1,0 +1,9 @@
+/* Original source: mamitha-baiju-main/src/index.css:69. Retain source context and custom properties. */
+
+
+.label {
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-weight: 500;
+}

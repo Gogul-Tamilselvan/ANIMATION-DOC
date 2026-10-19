@@ -1,0 +1,8 @@
+/* Original source: Minimalistic-main/src/components/layout/fullpage/fullpage.scss:46. Retain source context and custom properties. */
+
+
+	.--fullpage-init .fade-mode & {
+		transition:
+			opacity 0.5s ease-in-out 0s,
+			visibility 0.5s ease-in-out 0s;
+	}

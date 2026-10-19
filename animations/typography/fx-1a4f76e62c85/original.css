@@ -1,0 +1,14 @@
+/* Original source: Bahubali-main/src/app/globals.css:1093. Retain source context and custom properties. */
+.ptitle__sweep {
+  position: absolute;
+  top: -12%;
+  bottom: -12%;
+  left: 0;
+  width: 42%;
+  background: linear-gradient(90deg, transparent, rgba(160, 205, 255, 0.6), transparent);
+  filter: blur(2px);
+  mix-blend-mode: screen;
+  opacity: 0;
+  pointer-events: none;
+  animation: sweepMove 2.4s linear infinite;
+}

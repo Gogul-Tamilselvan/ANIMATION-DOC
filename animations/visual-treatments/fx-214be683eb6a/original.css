@@ -1,0 +1,18 @@
+/* Original source: GoT-main/src/styles/epilogue.css:100. Retain source context and custom properties. */
+
+
+/* ---- the quiet facts at the very bottom ----------------------------------- */
+.epilogue-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: clamp(14px, 2.4vh, 22px) clamp(22px, 4.5vw, 64px);
+  background: linear-gradient(to top, rgba(3, 3, 5, 0.55), transparent);
+  opacity: 0;
+}

@@ -1,0 +1,14 @@
+/* Original source: Minimalistic-main/src/components/pages/index/index.scss:500. Retain source context and custom properties. */
+
+		// LAYOUT
+		display: grid;
+		place-items: center;
+
+		// EFFECTS
+		transition: color 0.2s ease, transform 0.2s ease;
+
+		svg {
+			// SIZE
+			@include adaptiveValue('width', 30, 20);
+			@include adaptiveValue('height', 30, 20);
+		}

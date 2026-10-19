@@ -1,0 +1,10 @@
+/* Original source: GIRL-main/hero.css:220. Retain source context and custom properties. */
+
+.bts__rule{
+  display:block;
+  height:1px;
+  margin-top:calc(12.99 * var(--u));
+  background:var(--red);
+  transform-origin:left center;
+  transition:transform .6s var(--e-fine);
+}

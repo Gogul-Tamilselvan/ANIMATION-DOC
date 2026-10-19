@@ -1,0 +1,4 @@
+/* Original source: durga-main/app/globals.css:9. Retain source context and custom properties. */
+.opening{height:180svh;position:relative;background:var(--wine);color:var(--ivory)}
+.opening{height:140svh}
+.opening{height:100svh;min-height:600px}

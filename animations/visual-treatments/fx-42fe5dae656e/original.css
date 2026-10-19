@@ -1,0 +1,3 @@
+/* Original source: Priya-main/app/globals.css:342. Retain source context and custom properties. */
+
+.spin-scene[data-panels=on] .heat-meter svg.is-on{animation:heat-pop .5s cubic-bezier(.3,1.8,.5,1) both}

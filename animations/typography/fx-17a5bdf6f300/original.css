@@ -1,0 +1,10 @@
+/* Original source: GIRL-main/story.css:347. Retain source context and custom properties. */
+
+.story__mgrid dt{
+  font-stretch:100%;
+  font-weight:400;
+  font-size:calc(11.5 * var(--su));
+  letter-spacing:.13em;
+  text-transform:uppercase;
+  color:rgba(255,255,255,.55);
+}

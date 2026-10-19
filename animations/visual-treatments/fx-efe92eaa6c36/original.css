@@ -1,0 +1,3 @@
+/* Original source: Priya-main/app/globals.css:308. Retain source context and custom properties. */
+
+@keyframes drift{from{transform:translate(-6px,-16px) rotate(-40deg)}to{transform:translate(8px,18px) rotate(70deg)}}

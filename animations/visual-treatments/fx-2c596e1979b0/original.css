@@ -1,0 +1,10 @@
+/* Original source: Minimalistic-main/src/styles/style.scss:212. Retain source context and custom properties. */
+
+	text-transform: uppercase;
+	font-weight: 500;
+	@include adaptiveValue('font-size', 152, 40);
+	// .title--white
+
+	&--white {
+		color: $secondaryColor;
+	}

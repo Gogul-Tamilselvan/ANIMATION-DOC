@@ -1,0 +1,21 @@
+/* Original source: mamitha-baiju-main/src/index.css:177. Retain source context and custom properties. */
+
+
+/* Wing beat — both wings fold toward the body line, which sits on the centre
+   of the sprite, so a scaleX about 50% folds the pair correctly.
+
+   The animation runs on the WHOLE <svg> element, not on groups inside it:
+   animating SVG interior transforms forces the browser to repaint the vector
+   every frame, and twenty butterflies repainting forever was a standing GPU
+   cost that starved video decoding. A transform on the svg element itself is
+   compositor-only — zero repaint. The hind pair trails the fore pair by a
+   fraction of a beat, which is what makes it read as a wing-beat. */
+@keyframes wing-fold {
+  0%,
+  100% {
+    transform: scaleX(1);
+  }
+  50% {
+    transform: scaleX(0.36);
+  }
+}

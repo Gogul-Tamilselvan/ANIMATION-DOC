@@ -1,0 +1,4 @@
+/* Original source: velora-code-main/app/refresh.css:525. Retain source context and custom properties. */
+.note-progress span.is-paused { animation: none;
+  transform: scaleX(1);
+  opacity: 0.6; }

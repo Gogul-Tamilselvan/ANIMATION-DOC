@@ -1,0 +1,11 @@
+/* Original source: geetha-main/css/store.css:125. Retain source context and custom properties. */
+.gjv__card {
+  position: relative;
+  border-radius: 20px;
+  background: linear-gradient(165deg, rgba(255, 253, 248, 0.95), rgba(250, 242, 226, 0.88));
+  border: 1px solid rgba(169, 133, 60, 0.28);
+  box-shadow: 0 22px 46px rgba(90, 65, 20, 0.14), 0 4px 14px rgba(90, 65, 20, 0.07);
+  padding: clamp(20px, 2.2vw, 28px);
+  will-change: transform;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.5s ease, border-color 0.5s ease;
+}

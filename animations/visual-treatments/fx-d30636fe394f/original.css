@@ -1,0 +1,9 @@
+/* Original source: AVENGERS-DOOMSDAY--main/components/ui/ui.module.css:48. Retain source context and custom properties. */
+.eq span {
+  width: 3px;
+  height: 100%;
+  background: var(--green);
+  transform-origin: bottom;
+  border-radius: 1px;
+  animation: bar 1.1s ease-in-out infinite;
+}

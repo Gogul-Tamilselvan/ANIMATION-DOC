@@ -1,0 +1,101 @@
+/* ───────────────────────────────────────────────────────────────────────────
+   Microsite globals: directional scroll reveals + film grain.
+
+   Reveals only hide content when JS is running (html.js, set in the root
+   layout before paint). Without JS — or with reduced motion — everything is
+   simply visible. Timing/distances come from MOTION (lib/motion.js) through
+   the custom properties set on <main>.
+   ─────────────────────────────────────────────────────────────────────────── */
+
+[data-reveal] {
+  transition-property: opacity, transform, clip-path;
+  transition-timing-function: var(--ease);
+  transition-delay: var(--delay, 0s);
+}
+
+/* LEFT → RIGHT — major headlines */
+[data-reveal="headline"] { transition-duration: var(--dur-headline); }
+.js [data-reveal="headline"]:not([data-in]) {
+  opacity: 0;
+  transform: translate3d(var(--dist-headline), 0, 0);
+}
+
+/* RIGHT → LEFT — secondary imagery / titles entering from the right */
+[data-reveal="secondary"] { transition-duration: var(--dur-secondary); }
+.js [data-reveal="secondary"]:not([data-in]) {
+  opacity: 0;
+  transform: translate3d(var(--dist-secondary), 0, 0);
+}
+
+/* BOTTOM → TOP — supporting copy */
+[data-reveal="copy"] { transition-duration: var(--dur-copy); }
+.js [data-reveal="copy"]:not([data-in]) {
+  opacity: 0;
+  transform: translate3d(0, var(--dist-copy), 0);
+}
+
+/* BOTTOM → TOP — cards / tiles */
+[data-reveal="card"] { transition-duration: var(--dur-card); }
+.js [data-reveal="card"]:not([data-in]) {
+  opacity: 0;
+  transform: translate3d(0, var(--dist-card), 0);
+}
+
+/* FADE — small metadata */
+[data-reveal="meta"] { transition-duration: var(--dur-meta); }
+.js [data-reveal="meta"]:not([data-in]) { opacity: 0; }
+
+/* FADE + SCALE — cinematic images (the frame fades, the picture settles) */
+[data-reveal="image"] { transition-duration: var(--dur-image); overflow: hidden; }
+[data-reveal="image"] img {
+  transition: transform var(--dur-image) var(--ease) var(--delay, 0s);
+}
+.js [data-reveal="image"]:not([data-in]) { opacity: 0; }
+.js [data-reveal="image"]:not([data-in]) img { transform: scale(var(--image-from)); }
+
+/* MASK — an image uncovered from the left edge (Story) */
+[data-reveal="mask"] {
+  transition-duration: calc(var(--dur-image) * 1.3);
+  overflow: hidden;
+  clip-path: inset(0 0 0 0);
+}
+[data-reveal="mask"] img {
+  transition: transform calc(var(--dur-image) * 1.3) var(--ease) var(--delay, 0s);
+}
+.js [data-reveal="mask"]:not([data-in]) { clip-path: inset(0 100% 0 0); }
+.js [data-reveal="mask"]:not([data-in]) img { transform: scale(var(--image-from)); }
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal],
+  [data-reveal] img {
+    transition: opacity 0.3s linear !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
+}
+
+/* ── Film grain over these sections (the film above has its own) ─────── */
+.site-page::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 90;
+  pointer-events: none;
+  background: url("/media/grain.png") repeat fixed;
+  background-size: 180px;
+  opacity: 0.045;
+}
+
+/* Directional reveals start up to 35px off to the side — never let that
+   (or anything else) widen the page. `clip` keeps sticky/fixed working. */
+.site-page {
+  position: relative;
+  overflow-x: clip;
+}
+
+/* Anchored sections clear the fixed navbar. */
+[data-section] { scroll-margin-top: 72px; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

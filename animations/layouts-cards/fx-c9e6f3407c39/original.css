@@ -1,0 +1,12 @@
+/* Original source: GIRL-main/folio.css:290. Retain source context and custom properties. */
+
+.folio__step button{
+  width:calc(44 * var(--fu)); height:calc(44 * var(--fu));
+  border:1px solid rgba(255,255,255,.35);
+  border-radius:50%;
+  color:rgba(255,255,255,.8);
+  font-size:calc(20 * var(--fu));
+  line-height:1;
+  display:grid; place-items:center;
+  transition:border-color .4s ease, color .4s ease, background .4s ease;
+}

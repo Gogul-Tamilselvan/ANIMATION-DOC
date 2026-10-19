@@ -1,0 +1,1372 @@
+{
+  "projects": [
+    {
+      "project": "-Gireesh-Portfolio-master",
+      "url": "/project-fonts/-Gireesh-Portfolio-master.css",
+      "bodyFamily": null,
+      "requests": [
+        {
+          "factory": "Inter",
+          "family": "Inter",
+          "slug": "inter",
+          "options": {
+            "subsets": [
+              "latin"
+            ],
+            "variable": "--font-ui"
+          },
+          "file": "app/layout.tsx",
+          "constant": "inter",
+          "provider": "@fontsource-variable/inter",
+          "providerStyles": [
+            "standard.css"
+          ],
+          "variableAxesPreserved": true
+        },
+        {
+          "factory": "Instrument_Serif",
+          "family": "Instrument Serif",
+          "slug": "instrument-serif",
+          "options": {
+            "subsets": [
+              "latin"
+            ],
+            "weight": "400",
+            "style": [
+              "normal",
+              "italic"
+            ],
+            "variable": "--font-serif"
+          },
+          "file": "app/layout.tsx",
+          "constant": "instrumentSerif",
+          "provider": "@fontsource/instrument-serif",
+          "providerStyles": [
+            "400-italic.css",
+            "400.css"
+          ],
+          "variableAxesPreserved": false
+        },
+        {
+          "factory": "Caveat",
+          "family": "Caveat",
+          "slug": "caveat",
+          "options": {
+            "subsets": [
+              "latin"
+            ],
+            "weight": [
+              "600",
+              "700"
+            ],
+            "variable": "--font-script"
+          },
+          "file": "app/layout.tsx",
+          "constant": "caveat",
+          "provider": "@fontsource-variable/caveat",
+          "providerStyles": [
+            "wght.css"
+          ],
+          "variableAxesPreserved": true
+        }
+      ]
+    },
+    {
+      "project": "-paradise-main",
+      "url": "/project-fonts/-paradise-main.css",
+      "bodyFamily": null,
+      "requests": [
+        {
+          "factory": "Cormorant_Garamond",
+          "family": "Cormorant Garamond",
+          "slug": "cormorant-garamond",
+          "options": {
+            "subsets": [
+              "latin"
+            ],
+            "weight": [
+              "300",
+              "400",
+              "500"
+            ],
+            "style": [
+              "normal",
+              "italic"
+            ],
+            "variable": "--font-display",
+            "display": "swap"
+          },
+          "file": "src/app/layout.js",
+          "constant": "display",
+          "provider": "@fontsource-variable/cormorant-garamond",
+          "providerStyles": [
+            "wght.css",
+            "wght-italic.css"
+          ],
+          "variableAxesPreserved": true
+        },
+        {
+          "factory": "Anton",
+          "family": "Anton",
+          "slug": "anton",
+          "options": {
+            "subsets": [
+              "latin"
+            ],
+            "weight": "400",
+            "variable": "--font-title",
+            "display": "swap"
+          },
+          "file": "src/app/layout.js",
+          "constant": "title",
+          "provider": "@fontsource/anton",
+          "providerStyles": [
+            "400.css"
+          ],
+          "variableAxesPreserved": false
+        },
+        {
+          "factory": "Permanent_Marker",
+          "family": "Permanent Marker",
+          "slug": "permanent-marker",
+          "options": {
+            "subsets": [
+              "latin"
+            ],
+            "weight": "400",
+            "variable": "--font-script",
+            "display": "swap"
+          },
+          "file": "src/app/layout.js",
+          "constant": "script",
+          "provider": "@fontsource/permanent-marker",
+          "providerStyles": [
+            "400.css"
+          ],
+          "variableAxesPreserved": false
+        },
+        {
+          "factory": "Inter",
+          "family": "Inter",
+          "slug": "inter",
+          "options": {
+            "subsets": [
+              "latin"
+            ],
+            "weight": [
+              "300",
+              "400",
+              "500"
+            ],
+            "variable": "--font-ui",
+            "display": "swap"
+          },
+          "file": "src/app/layout.js",
+          "constant": "ui",
+          "provider": "@fontsource-variable/inter",
+          "providerStyles": [
+            "standard.css"
+          ],
+          "variableAxesPreserved": true
+        }
+      ]
+    },
+    {
+      "project": "AVENGERS-DOOMSDAY--main",
+      "url": "/project-fonts/AVENGERS-DOOMSDAY--main.css",
+      "bodyFamily": null,
+      "requests": [
+        {
+          "factory": "Anton",
+          "family": "Anton",
+          "slug": "anton",
+          "options": {
+            "weight": "400",
+            "subsets": [
+              "latin"
+            ],
+            "variable": "--font-anton",
+            "display": "swap"
+          },
+          "file": "app/layout.tsx",
+          "constant": "anton",
+          "provider": "@fontsource/anton",
+          "providerStyles": [
+            "400.css"
+          ],
+          "variableAxesPreserved": false
+        },
+        {
+          "factory": "Chakra_Petch",
+          "family": "Chakra Petch",
+          "slug": "chakra-petch",
+          "options": {
+            "weight": [
+              "400",
+              "500",
+              "600",
+              "700"
+            ],
+            "subsets": [
+              "latin"
+            ],
+            "variable": "--font-chakra",
+            "display": "swap"
+          },
+          "file": "app/layout.tsx",
+          "constant": "chakra",
+          "provider": "@fontsource/chakra-petch",
+          "providerStyles": [
+            "400.css",
+            "500.css",
+            "600.css",
+            "700.css"
+          ],
+          "variableAxesPreserved": false
+        }
+      ]
+    },
+    {
+      "project": "Bahubali-main",
+      "url": "/project-fonts/Bahubali-main.css",
+      "bodyFamily": null,
+      "requests": [
+        {
+          "factory": "Cinzel",
+          "family": "Cinzel",
+          "slug": "cinzel",
+          "options": {
+            "subsets": [
+              "latin"
+            ],
+            "weight": [
+              "400",
+              "500",
+              "600",
+              "700",
+              "800",
+              "900"
+            ],
+            "variable": "--font-cinzel",
+            "display": "swap"
+          },
+          "file": "src/app/layout.tsx",
+          "constant": "cinzel",
+          "provider": "@fontsource-variable/cinzel",
+          "providerStyles": [
+            "wght.css"
+          ],
+          "variableAxesPreserved": true
+        },
+        {
+          "factory": "Inter",
+          "family": "Inter",
+          "slug": "inter",
+          "options": {
+            "subsets": [
+              "latin"
+            ],
+            "variable": "--font-inter",
+            "display": "swap"
+          },
+          "file": "src/app/layout.tsx",
+          "constant": "inter",
+          "provider": "@fontsource-variable/inter",
+          "providerStyles": [
+            "standard.css"
+          ],
+          "variableAxesPreserved": true
+        }
+      ]
+    },
+    {
+      "project": "HABU--main",
+      "url": "/project-fonts/HABU--main.css",
+      "bodyFamily": null,
+      "requests": [
+        {
+          "factory": "Geist",
+          "family": "Geist",
+          "slug": "geist",
+          "options": {
+            "subsets": [
+              "latin"
+            ],
+            "variable": "--font-geist-sans",
+            "display": "swap"
+          },
+          "file": "app/layout.tsx",
+          "constant": "geist",
+          "provider": "@fontsource-variable/geist",
+          "providerStyles": [
+            "wght.css"
+          ],
+          "variableAxesPreserved": true
+        }
+      ]
+    },
+    {
+      "project": "R-VERIE-A-Waking-Dream-main",
+      "url": "/project-fonts/R-VERIE-A-Waking-Dream-main.css",
+      "bodyFamily": null,
+      "requests": [
+        {
+          "factory": "Inter",
+          "family": "Inter",
+          "slug": "inter",
+          "options": {
+            "subsets": [
+              "latin"
+            ],
+            "display": "swap",
+            "variable": "--font-sans",
+            "weight": [
+              "300",
+              "400",
+              "500",
+              "600"
+            ]
+          },
+          "file": "src/lib/fonts.ts",
+          "constant": "inter",
+          "provider": "@fontsource-variable/inter",
+          "providerStyles": [
+            "standard.css"
+          ],
+          "variableAxesPreserved": true
+        },
+        {
+          "factory": "Cormorant_Garamond",
+          "family": "Cormorant Garamond",
+          "slug": "cormorant-garamond",
+          "options": {
+            "subsets": [
+              "latin"
+            ],
+            "display": "swap",
+            "variable": "--font-serif",
+            "weight": [
+              "300",
+              "400",
+              "500",
+              "600",
+              "700"
+            ],
+            "style": [
+              "normal",
+              "italic"
+            ]
+          },
+          "file": "src/lib/fonts.ts",
+          "constant": "cormorant",
+          "provider": "@fontsource-variable/cormorant-garamond",
+          "providerStyles": [
+            "wght.css",
+            "wght-italic.css"
+          ],
+          "variableAxesPreserved": true
+        }
+      ]
+    },
+    {
+      "project": "a-small-idea-main",
+      "url": "/project-fonts/a-small-idea-main.css",
+      "bodyFamily": null,
+      "requests": [
+        {
+          "family": "Cormorant Garamond",
+          "slug": "cormorant-garamond",
+          "file": "docs/index.html",
+          "options": {
+            "style": [
+              "normal",
+              "italic"
+            ],
+            "weight": [
+              "300",
+              "400",
+              "500",
+              "300",
+              "400"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Cormorant Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@400;500;600&display=swap",
+          "provider": "@fontsource-variable/cormorant-garamond",
+          "providerStyles": [
+            "wght.css",
+            "wght-italic.css"
+          ],
+          "variableAxesPreserved": true
+        },
+        {
+          "family": "Manrope",
+          "slug": "manrope",
+          "file": "docs/index.html",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "weight": [
+              "400",
+              "500",
+              "600"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Manrope:wght@400;500;600",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@400;500;600&display=swap",
+          "provider": "@fontsource-variable/manrope",
+          "providerStyles": [
+            "wght.css"
+          ],
+          "variableAxesPreserved": true
+        }
+      ],
+      "remoteStyleSheets": [
+        "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@400;500;600&display=swap"
+      ]
+    },
+    {
+      "project": "geetha-main",
+      "url": "/project-fonts/geetha-main.css",
+      "bodyFamily": null,
+      "requests": [
+        {
+          "family": "Cinzel",
+          "slug": "cinzel",
+          "file": "index.html",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "weight": [
+              "400",
+              "500"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Cinzel:wght@400;500",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap",
+          "provider": "@fontsource-variable/cinzel",
+          "providerStyles": [
+            "wght.css"
+          ],
+          "variableAxesPreserved": true
+        },
+        {
+          "family": "Cormorant Garamond",
+          "slug": "cormorant-garamond",
+          "file": "index.html",
+          "options": {
+            "style": [
+              "normal",
+              "italic"
+            ],
+            "weight": [
+              "500",
+              "600",
+              "700",
+              "500"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Cormorant Garamond:ital,wght@0,500;0,600;0,700;1,500",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap",
+          "provider": "@fontsource-variable/cormorant-garamond",
+          "providerStyles": [
+            "wght.css",
+            "wght-italic.css"
+          ],
+          "variableAxesPreserved": true
+        },
+        {
+          "family": "Great Vibes",
+          "slug": "great-vibes",
+          "file": "index.html",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Great Vibes",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap",
+          "provider": "@fontsource/great-vibes",
+          "providerStyles": [
+            "400.css"
+          ],
+          "variableAxesPreserved": false
+        },
+        {
+          "family": "Jost",
+          "slug": "jost",
+          "file": "index.html",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "weight": [
+              "300",
+              "400",
+              "500"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Jost:wght@300;400;500",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap",
+          "provider": "@fontsource-variable/jost",
+          "providerStyles": [
+            "wght.css"
+          ],
+          "variableAxesPreserved": true
+        }
+      ],
+      "remoteStyleSheets": [
+        "https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap"
+      ]
+    },
+    {
+      "project": "Ghost-Rider--main",
+      "url": "/project-fonts/Ghost-Rider--main.css",
+      "bodyFamily": null,
+      "requests": [
+        {
+          "family": "Italiana",
+          "slug": "italiana",
+          "file": "index.html",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Italiana",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Italiana&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@300;400;500&display=swap",
+          "provider": "@fontsource/italiana",
+          "providerStyles": [
+            "400.css"
+          ],
+          "variableAxesPreserved": false
+        },
+        {
+          "family": "Cinzel",
+          "slug": "cinzel",
+          "file": "index.html",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "weight": [
+              "500",
+              "600",
+              "700"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Cinzel:wght@500;600;700",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Italiana&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@300;400;500&display=swap",
+          "provider": "@fontsource-variable/cinzel",
+          "providerStyles": [
+            "wght.css"
+          ],
+          "variableAxesPreserved": true
+        },
+        {
+          "family": "Cormorant Garamond",
+          "slug": "cormorant-garamond",
+          "file": "index.html",
+          "options": {
+            "style": [
+              "normal",
+              "italic"
+            ],
+            "weight": [
+              "300",
+              "400",
+              "300",
+              "400"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Cormorant Garamond:ital,wght@0,300;0,400;1,300;1,400",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Italiana&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@300;400;500&display=swap",
+          "provider": "@fontsource-variable/cormorant-garamond",
+          "providerStyles": [
+            "wght.css",
+            "wght-italic.css"
+          ],
+          "variableAxesPreserved": true
+        },
+        {
+          "family": "Inter",
+          "slug": "inter",
+          "file": "index.html",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "weight": [
+              "300",
+              "400",
+              "500"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Inter:wght@300;400;500",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Italiana&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@300;400;500&display=swap",
+          "provider": "@fontsource-variable/inter",
+          "providerStyles": [
+            "standard.css"
+          ],
+          "variableAxesPreserved": true
+        }
+      ],
+      "remoteStyleSheets": [
+        "https://fonts.googleapis.com/css2?family=Italiana&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@300;400;500&display=swap"
+      ]
+    },
+    {
+      "project": "gireesh-main",
+      "url": "/project-fonts/gireesh-main.css",
+      "bodyFamily": null,
+      "requests": [
+        {
+          "family": "DM Sans",
+          "slug": "dm-sans",
+          "file": "styles.css",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "weight": [
+              "400",
+              "450",
+              "500",
+              "550",
+              "600",
+              "650",
+              "700"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "DM Sans:wght@400;450;500;550;600;650;700",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Manrope:wght@400;500;600;650;700;750;800&display=swap",
+          "provider": "@fontsource-variable/dm-sans",
+          "providerStyles": [
+            "standard.css"
+          ],
+          "variableAxesPreserved": true
+        },
+        {
+          "family": "Manrope",
+          "slug": "manrope",
+          "file": "styles.css",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "weight": [
+              "400",
+              "500",
+              "600",
+              "650",
+              "700",
+              "750",
+              "800"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Manrope:wght@400;500;600;650;700;750;800",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Manrope:wght@400;500;600;650;700;750;800&display=swap",
+          "provider": "@fontsource-variable/manrope",
+          "providerStyles": [
+            "wght.css"
+          ],
+          "variableAxesPreserved": true
+        }
+      ],
+      "remoteStyleSheets": [
+        "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Manrope:wght@400;500;600;650;700;750;800&display=swap"
+      ]
+    },
+    {
+      "project": "hidden-main",
+      "url": "/project-fonts/hidden-main.css",
+      "bodyFamily": null,
+      "requests": [
+        {
+          "family": "Noto Serif Display",
+          "slug": "noto-serif-display",
+          "file": "index.html",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "weight": [
+              "300",
+              "400",
+              "500"
+            ],
+            "display": "block"
+          },
+          "originalDeclaration": "Noto Serif Display:wdth,wght@62.5,300;62.5,400;62.5,500",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Noto+Serif+Display:wdth,wght@62.5,300;62.5,400;62.5,500&family=Pinyon+Script&display=block",
+          "provider": "@fontsource-variable/noto-serif-display",
+          "providerStyles": [
+            "standard.css"
+          ],
+          "variableAxesPreserved": true
+        },
+        {
+          "family": "Pinyon Script",
+          "slug": "pinyon-script",
+          "file": "index.html",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "display": "block"
+          },
+          "originalDeclaration": "Pinyon Script",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Noto+Serif+Display:wdth,wght@62.5,300;62.5,400;62.5,500&family=Pinyon+Script&display=block",
+          "provider": "@fontsource/pinyon-script",
+          "providerStyles": [
+            "400.css"
+          ],
+          "variableAxesPreserved": false
+        }
+      ],
+      "remoteStyleSheets": [
+        "https://fonts.googleapis.com/css2?family=Noto+Serif+Display:wdth,wght@62.5,300;62.5,400;62.5,500&family=Pinyon+Script&display=block"
+      ]
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "url": "/project-fonts/jagadeeswar-reddy-kannam-main.css",
+      "bodyFamily": null,
+      "requests": [
+        {
+          "family": "Inter",
+          "slug": "inter",
+          "file": "src/styles/style.scss",
+          "options": {
+            "style": [
+              "normal",
+              "italic"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Inter:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic",
+          "sourceUrl": "https://fonts.googleapis.com/css?family=Inter:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic&display=swap",
+          "provider": "@fontsource-variable/inter",
+          "providerStyles": [
+            "standard.css",
+            "standard-italic.css"
+          ],
+          "variableAxesPreserved": true
+        }
+      ],
+      "remoteStyleSheets": [
+        "https://fonts.googleapis.com/css?family=Inter:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic&display=swap"
+      ]
+    },
+    {
+      "project": "Mahira-main",
+      "url": "/project-fonts/Mahira-main.css",
+      "bodyFamily": null,
+      "requests": [
+        {
+          "family": "Playfair Display",
+          "slug": "playfair-display",
+          "file": "cart.html",
+          "options": {
+            "style": [
+              "normal",
+              "italic"
+            ],
+            "weight": [
+              "400",
+              "500",
+              "600",
+              "400"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Playfair Display:ital,wght@0,400;0,500;0,600;1,400",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Montserrat:wght@300;400;500;600&family=Great+Vibes&display=swap",
+          "provider": "@fontsource-variable/playfair-display",
+          "providerStyles": [
+            "wght.css",
+            "wght-italic.css"
+          ],
+          "variableAxesPreserved": true
+        },
+        {
+          "family": "Cormorant Garamond",
+          "slug": "cormorant-garamond",
+          "file": "cart.html",
+          "options": {
+            "style": [
+              "normal",
+              "italic"
+            ],
+            "weight": [
+              "400",
+              "500",
+              "400",
+              "500"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Cormorant Garamond:ital,wght@0,400;0,500;1,400;1,500",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Montserrat:wght@300;400;500;600&family=Great+Vibes&display=swap",
+          "provider": "@fontsource-variable/cormorant-garamond",
+          "providerStyles": [
+            "wght.css",
+            "wght-italic.css"
+          ],
+          "variableAxesPreserved": true
+        },
+        {
+          "family": "Montserrat",
+          "slug": "montserrat",
+          "file": "cart.html",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "weight": [
+              "300",
+              "400",
+              "500",
+              "600"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Montserrat:wght@300;400;500;600",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Montserrat:wght@300;400;500;600&family=Great+Vibes&display=swap",
+          "provider": "@fontsource-variable/montserrat",
+          "providerStyles": [
+            "wght.css"
+          ],
+          "variableAxesPreserved": true
+        },
+        {
+          "family": "Great Vibes",
+          "slug": "great-vibes",
+          "file": "cart.html",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Great Vibes",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Montserrat:wght@300;400;500;600&family=Great+Vibes&display=swap",
+          "provider": "@fontsource/great-vibes",
+          "providerStyles": [
+            "400.css"
+          ],
+          "variableAxesPreserved": false
+        }
+      ],
+      "remoteStyleSheets": [
+        "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Montserrat:wght@300;400;500;600&family=Great+Vibes&display=swap",
+        "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Montserrat:wght@300;400;500;600&display=swap"
+      ]
+    },
+    {
+      "project": "mamitha-baiju-main",
+      "url": "/project-fonts/mamitha-baiju-main.css",
+      "bodyFamily": null,
+      "requests": [
+        {
+          "family": "Anton",
+          "slug": "anton",
+          "file": "index.html",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Anton",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800;900&family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap",
+          "provider": "@fontsource/anton",
+          "providerStyles": [
+            "400.css"
+          ],
+          "variableAxesPreserved": false
+        },
+        {
+          "family": "Archivo",
+          "slug": "archivo",
+          "file": "index.html",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "weight": [
+              "400",
+              "500",
+              "600",
+              "700",
+              "800",
+              "900"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Archivo:wght@400;500;600;700;800;900",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800;900&family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap",
+          "provider": "@fontsource-variable/archivo",
+          "providerStyles": [
+            "standard.css"
+          ],
+          "variableAxesPreserved": true
+        },
+        {
+          "family": "Cormorant Garamond",
+          "slug": "cormorant-garamond",
+          "file": "index.html",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "weight": [
+              "400",
+              "500",
+              "600",
+              "700"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Cormorant Garamond:wght@400;500;600;700",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800;900&family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap",
+          "provider": "@fontsource-variable/cormorant-garamond",
+          "providerStyles": [
+            "wght.css"
+          ],
+          "variableAxesPreserved": true
+        },
+        {
+          "family": "Inter",
+          "slug": "inter",
+          "file": "index.html",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "weight": [
+              "300",
+              "400",
+              "500",
+              "600",
+              "700",
+              "800"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Inter:wght@300;400;500;600;700;800",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800;900&family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap",
+          "provider": "@fontsource-variable/inter",
+          "providerStyles": [
+            "standard.css"
+          ],
+          "variableAxesPreserved": true
+        }
+      ],
+      "remoteStyleSheets": [
+        "https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800;900&family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap"
+      ]
+    },
+    {
+      "project": "Minimalistic-main",
+      "url": "/project-fonts/Minimalistic-main.css",
+      "bodyFamily": null,
+      "requests": [
+        {
+          "family": "Inter",
+          "slug": "inter",
+          "file": "src/styles/style.scss",
+          "options": {
+            "style": [
+              "normal",
+              "italic"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Inter:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic",
+          "sourceUrl": "https://fonts.googleapis.com/css?family=Inter:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic&display=swap",
+          "provider": "@fontsource-variable/inter",
+          "providerStyles": [
+            "standard.css",
+            "standard-italic.css"
+          ],
+          "variableAxesPreserved": true
+        }
+      ],
+      "remoteStyleSheets": [
+        "https://fonts.googleapis.com/css?family=Inter:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic&display=swap"
+      ]
+    },
+    {
+      "project": "one-piece--main",
+      "url": "/project-fonts/one-piece--main.css",
+      "bodyFamily": null,
+      "requests": [
+        {
+          "family": "Big Shoulders Display",
+          "slug": "big-shoulders-display",
+          "file": "index.html",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "weight": [
+              "600",
+              "800",
+              "900"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Big Shoulders Display:wght@600;800;900",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Shippori+Mincho+B1:wght@400;500;600;700;800&family=Ultra&display=swap",
+          "provider": "@fontsource-variable/big-shoulders-display",
+          "providerStyles": [
+            "wght.css"
+          ],
+          "variableAxesPreserved": true
+        },
+        {
+          "family": "Shippori Mincho B1",
+          "slug": "shippori-mincho-b1",
+          "file": "index.html",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "weight": [
+              "400",
+              "500",
+              "600",
+              "700",
+              "800"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Shippori Mincho B1:wght@400;500;600;700;800",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Shippori+Mincho+B1:wght@400;500;600;700;800&family=Ultra&display=swap",
+          "provider": "@fontsource/shippori-mincho-b1",
+          "providerStyles": [
+            "400.css",
+            "500.css",
+            "600.css",
+            "700.css",
+            "800.css"
+          ],
+          "variableAxesPreserved": false
+        },
+        {
+          "family": "Ultra",
+          "slug": "ultra",
+          "file": "index.html",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Ultra",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Shippori+Mincho+B1:wght@400;500;600;700;800&family=Ultra&display=swap",
+          "provider": "@fontsource/ultra",
+          "providerStyles": [
+            "400.css"
+          ],
+          "variableAxesPreserved": false
+        }
+      ],
+      "remoteStyleSheets": [
+        "https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Shippori+Mincho+B1:wght@400;500;600;700;800&family=Ultra&display=swap"
+      ]
+    },
+    {
+      "project": "Portfolio2-main",
+      "url": "/project-fonts/Portfolio2-main.css",
+      "bodyFamily": null,
+      "requests": [
+        {
+          "family": "Kanit",
+          "slug": "kanit",
+          "file": "index.html",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "weight": [
+              "300",
+              "400",
+              "500",
+              "600",
+              "700",
+              "800",
+              "900"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Kanit:wght@300;400;500;600;700;800;900",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&display=swap",
+          "provider": "@fontsource/kanit",
+          "providerStyles": [
+            "300.css",
+            "400.css",
+            "500.css",
+            "600.css",
+            "700.css",
+            "800.css",
+            "900.css"
+          ],
+          "variableAxesPreserved": false
+        }
+      ],
+      "remoteStyleSheets": [
+        "https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&display=swap"
+      ]
+    },
+    {
+      "project": "radhimaa-main",
+      "url": "/project-fonts/radhimaa-main.css",
+      "bodyFamily": null,
+      "requests": [
+        {
+          "family": "Cormorant Garamond",
+          "slug": "cormorant-garamond",
+          "file": "index.html",
+          "options": {
+            "style": [
+              "normal",
+              "italic"
+            ],
+            "weight": [
+              "300",
+              "400",
+              "300",
+              "400"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Cormorant Garamond:ital,wght@0,300;0,400;1,300;1,400",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap",
+          "provider": "@fontsource-variable/cormorant-garamond",
+          "providerStyles": [
+            "wght.css",
+            "wght-italic.css"
+          ],
+          "variableAxesPreserved": true
+        }
+      ],
+      "remoteStyleSheets": [
+        "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap"
+      ]
+    },
+    {
+      "project": "siaara-main",
+      "url": "/project-fonts/siaara-main.css",
+      "bodyFamily": null,
+      "requests": [
+        {
+          "family": "Cormorant",
+          "slug": "cormorant",
+          "file": "account.html",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "weight": [
+              "500",
+              "600"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Cormorant:wght@500;600",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Cormorant:wght@500;600&family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Jost:wght@300;400;500&family=Noto+Serif+Telugu:wght@400;500;600&display=swap",
+          "provider": "@fontsource-variable/cormorant",
+          "providerStyles": [
+            "wght.css"
+          ],
+          "variableAxesPreserved": true
+        },
+        {
+          "family": "Cormorant Garamond",
+          "slug": "cormorant-garamond",
+          "file": "account.html",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "weight": [
+              "400",
+              "500",
+              "600"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Cormorant Garamond:wght@400;500;600",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Cormorant:wght@500;600&family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Jost:wght@300;400;500&family=Noto+Serif+Telugu:wght@400;500;600&display=swap",
+          "provider": "@fontsource-variable/cormorant-garamond",
+          "providerStyles": [
+            "wght.css"
+          ],
+          "variableAxesPreserved": true
+        },
+        {
+          "family": "Great Vibes",
+          "slug": "great-vibes",
+          "file": "account.html",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Great Vibes",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Cormorant:wght@500;600&family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Jost:wght@300;400;500&family=Noto+Serif+Telugu:wght@400;500;600&display=swap",
+          "provider": "@fontsource/great-vibes",
+          "providerStyles": [
+            "400.css"
+          ],
+          "variableAxesPreserved": false
+        },
+        {
+          "family": "Jost",
+          "slug": "jost",
+          "file": "account.html",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "weight": [
+              "300",
+              "400",
+              "500"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Jost:wght@300;400;500",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Cormorant:wght@500;600&family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Jost:wght@300;400;500&family=Noto+Serif+Telugu:wght@400;500;600&display=swap",
+          "provider": "@fontsource-variable/jost",
+          "providerStyles": [
+            "wght.css"
+          ],
+          "variableAxesPreserved": true
+        },
+        {
+          "family": "Noto Serif Telugu",
+          "slug": "noto-serif-telugu",
+          "file": "account.html",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "weight": [
+              "400",
+              "500",
+              "600"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Noto Serif Telugu:wght@400;500;600",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Cormorant:wght@500;600&family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Jost:wght@300;400;500&family=Noto+Serif+Telugu:wght@400;500;600&display=swap",
+          "provider": "@fontsource-variable/noto-serif-telugu",
+          "providerStyles": [
+            "wght.css"
+          ],
+          "variableAxesPreserved": true
+        }
+      ],
+      "remoteStyleSheets": [
+        "https://fonts.googleapis.com/css2?family=Cormorant:wght@500;600&family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Jost:wght@300;400;500&family=Noto+Serif+Telugu:wght@400;500;600&display=swap"
+      ]
+    },
+    {
+      "project": "Software-Developer-main",
+      "url": "/project-fonts/Software-Developer-main.css",
+      "bodyFamily": null,
+      "requests": [
+        {
+          "family": "Anton",
+          "slug": "anton",
+          "file": "index.html",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Anton",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wdth,wght@100..125,500..700&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,700&display=swap",
+          "provider": "@fontsource/anton",
+          "providerStyles": [
+            "400.css"
+          ],
+          "variableAxesPreserved": false
+        },
+        {
+          "family": "Archivo",
+          "slug": "archivo",
+          "file": "index.html",
+          "options": {
+            "style": [
+              "normal"
+            ],
+            "weight": [
+              "500..700"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Archivo:wdth,wght@100..125,500..700",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wdth,wght@100..125,500..700&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,700&display=swap",
+          "provider": "@fontsource-variable/archivo",
+          "providerStyles": [
+            "standard.css"
+          ],
+          "variableAxesPreserved": true
+        },
+        {
+          "family": "Inter",
+          "slug": "inter",
+          "file": "index.html",
+          "options": {
+            "style": [
+              "normal",
+              "italic"
+            ],
+            "weight": [
+              "400",
+              "500",
+              "600",
+              "700",
+              "700"
+            ],
+            "display": "swap"
+          },
+          "originalDeclaration": "Inter:ital,wght@0,400;0,500;0,600;0,700;1,700",
+          "sourceUrl": "https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wdth,wght@100..125,500..700&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,700&display=swap",
+          "provider": "@fontsource-variable/inter",
+          "providerStyles": [
+            "standard.css",
+            "standard-italic.css"
+          ],
+          "variableAxesPreserved": true
+        }
+      ],
+      "remoteStyleSheets": [
+        "https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wdth,wght@100..125,500..700&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,700&display=swap"
+      ]
+    }
+  ],
+  "method": "Original Next font declarations and authored Google Fonts URLs determine font families. Licensed local Fontsource files preserve named families, Unicode glyph subsets, weights, italic styles and available variable width/weight axes. Original CSS chooses the same family names and stretch settings. This restores offline typography; binary/version differences from the original remote or Next-generated files are not certified frame-identical.",
+  "remoteFontsFrozen": true,
+  "issues": []
+}

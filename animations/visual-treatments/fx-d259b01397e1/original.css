@@ -1,0 +1,23 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Journey/LightJourney.module.css:86. Retain source context and custom properties. */
+.chapter {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: min(700px, 88vw);
+  text-align: center;
+  opacity: 0;
+  transform: translate(-50%, -50%) translateY(26px) scale(0.985);
+  filter: blur(2px);
+  transition:
+    opacity 0.5s ease,
+    transform 0.75s var(--ease-out-expo),
+    filter 0.5s ease;
+}
+.chapter {
+    width: 90vw;
+    /* blur costs more than it gives on mobile GPUs */
+    filter: none;
+    transition:
+      opacity 0.45s ease,
+      transform 0.65s var(--ease-out-expo);
+  }

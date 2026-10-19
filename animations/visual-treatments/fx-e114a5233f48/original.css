@@ -1,0 +1,14 @@
+/* Original source: Mahira-main/css/shop.css:27. Retain source context and custom properties. */
+
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+#shopHeader {
+  position: fixed; inset: 0 0 auto 0; z-index: 90;
+  height: var(--s-hdr);
+  display: flex; align-items: center; gap: clamp(12px, 2vw, 34px);
+  padding: 0 var(--s-pad);
+  background: linear-gradient(180deg, var(--s-ivory-hi) 0%, var(--s-ivory) 100%);
+  box-shadow: 0 1px 0 var(--s-line), 0 10px 30px rgba(45, 34, 20, 0.06);
+}

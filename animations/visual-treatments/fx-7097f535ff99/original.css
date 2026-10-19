@@ -1,0 +1,9 @@
+/* Original source: AVENGERS-DOOMSDAY--main/components/overlays/cinematic.module.css:81. Retain source context and custom properties. */
+.chroma::before,
+.chroma::after {
+  content: attr(data-text);
+  position: absolute;
+  inset: 0;
+  mix-blend-mode: screen;
+  pointer-events: none;
+}

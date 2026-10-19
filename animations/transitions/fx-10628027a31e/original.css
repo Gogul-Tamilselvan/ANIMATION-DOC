@@ -1,0 +1,5 @@
+/* Original source: Software-Developer-main/styles.css:3293. Retain source context and custom properties. */
+.ft-col a { position: relative;
+  font-size: clamp(12.5px, 1.8svh, 15px);
+  color: rgba(245, 240, 238, 0.78);
+  transition: color 0.35s var(--ease-soft); }

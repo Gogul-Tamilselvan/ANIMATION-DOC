@@ -1,0 +1,5 @@
+/* Original source: velora-code-main/app/refresh.css:679. Retain source context and custom properties. */
+.product-modal-picture > img { transition:
+    transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1),
+    scale 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+  transform-origin: var(--zx, 50%) var(--zy, 50%); }

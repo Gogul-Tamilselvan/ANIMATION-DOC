@@ -1,0 +1,20 @@
+/* Original source: GoT-main/src/styles/dany.css:137. Retain source context and custom properties. */
+
+
+/* gold forged in fire — a soft glow and a slow shine travelling the letters */
+.dany-moment-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(1.45rem, 3vw, 2.5rem);
+  line-height: 1.16;
+  letter-spacing: 0.05em;
+  text-wrap: balance;
+  background: linear-gradient(110deg,
+    #8a6a34 0%, #d9b36a 22%, #f7e3ac 38%, #fff3d2 50%, #f7e3ac 62%, #d9b36a 78%, #8a6a34 100%);
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 22px rgba(232, 164, 77, 0.38)) drop-shadow(0 2px 22px rgba(8, 4, 2, 0.9));
+  animation: gold-shine 7s ease-in-out infinite;
+}

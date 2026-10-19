@@ -1,0 +1,10 @@
+/* Original source: -Gireesh-Portfolio-master/app/work/[slug]/case.module.css:28. Retain source context and custom properties. */
+.back:hover {
+  color: var(--ink);
+}
+.back {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-2);
+  transition: color 0.25s ease;
+}

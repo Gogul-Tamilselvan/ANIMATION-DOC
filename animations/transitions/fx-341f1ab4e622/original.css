@@ -1,0 +1,3 @@
+/* Original source: velora-code-main/app/refresh.css:280. Retain source context and custom properties. */
+.signature { background: var(--mood, var(--peach));
+  transition: background 0.9s; }

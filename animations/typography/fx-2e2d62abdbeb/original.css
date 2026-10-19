@@ -1,0 +1,3 @@
+/* Original source: durga-main/app/globals.css:7. Retain source context and custom properties. */
+.text-link svg{transition:transform .4s var(--ease)}
+.text-link:hover svg{transform:translate(3px,-3px)}

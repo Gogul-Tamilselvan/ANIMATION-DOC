@@ -1,0 +1,6 @@
+/* Original source: geetha-main/css/app.css:459. Retain source context and custom properties. */
+.gj-whatsapp:hover,
+.gj-whatsapp:focus-visible {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(126, 87, 25, 0.4);
+}

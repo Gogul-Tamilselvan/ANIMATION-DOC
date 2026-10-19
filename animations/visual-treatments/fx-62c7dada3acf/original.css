@@ -1,0 +1,8 @@
+/* Original source: Mahira-main/css/styles.css:293. Retain source context and custom properties. */
+
+.util svg {
+  width: 21px; height: 21px;
+  fill: none; stroke: currentColor; stroke-width: 1.35;
+  stroke-linecap: round; stroke-linejoin: round;
+  transition: transform 0.35s var(--ease);
+}

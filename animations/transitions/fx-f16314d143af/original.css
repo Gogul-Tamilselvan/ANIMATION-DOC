@@ -1,0 +1,2 @@
+/* Original source: thenga-main/app/globals.css:10. Retain source context and custom properties. */
+@keyframes can-float{0%,100%{transform:rotate(3deg) translateY(0)}50%{transform:rotate(-3deg) translateY(-12px)}}

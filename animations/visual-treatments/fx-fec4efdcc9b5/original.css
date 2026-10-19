@@ -1,0 +1,4 @@
+/* Original source: Mahira-main/css/styles.css:2264. Retain source context and custom properties. */
+
+#mobileNav .mn-panel a:active .chev,
+#mobileNav .mn-panel button:active .chev { color: var(--mn-walnut); }

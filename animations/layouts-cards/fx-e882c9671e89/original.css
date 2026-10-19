@@ -1,0 +1,18 @@
+/* Original source: GoT-main/src/styles/hero.css:1. Retain source context and custom properties. */
+/* ---------------------------------------------------------------------------
+   The hero — rises out of the prologue's final darkness and stays alive:
+   parallax layers, drifting light shafts, a cursor-following glow.
+--------------------------------------------------------------------------- */
+#hero {
+  position: relative;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  overflow: clip;
+  /* transparent at the top so the living atmosphere shows through the seam */
+  background: linear-gradient(to bottom,
+    transparent 0%,
+    rgba(5, 5, 7, 0.35) 26%,
+    rgba(7, 8, 12, 0.72) 58%,
+    var(--ink-0) 100%);
+}

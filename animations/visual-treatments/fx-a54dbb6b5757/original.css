@@ -1,0 +1,8 @@
+/* Original source: one-piece--main/css/style.css:184. Retain source context and custom properties. */
+
+.letterbox i {
+  position: absolute; left: 0; right: 0;
+  height: 9vh;
+  background: #000;
+  transform: scaleY(0);
+}

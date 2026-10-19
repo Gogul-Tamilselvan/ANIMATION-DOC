@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/live.css:257. Retain source context and custom properties. */
+.dp-form button { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: var(--ink); color: #fff; transition: background .25s, transform .25s }

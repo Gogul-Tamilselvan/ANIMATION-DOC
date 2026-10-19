@@ -1,0 +1,11 @@
+/* Original source: Mahira-main/css/shop.css:60. Retain source context and custom properties. */
+
+
+/* mega dropdown */
+.sh-dd {
+  position: absolute; left: 50%; top: 100%; transform: translate(-50%, 8px);
+  min-width: 620px; padding-top: 14px;
+  opacity: 0; visibility: hidden; pointer-events: none;
+  transition: opacity 0.3s var(--ease), transform 0.34s var(--ease-io), visibility 0.3s;
+  z-index: 20;
+}

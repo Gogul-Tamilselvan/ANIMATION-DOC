@@ -1,0 +1,11 @@
+/* Original source: geetha-main/css/intro.css:269. Retain source context and custom properties. */
+.gji__final {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 25vmin;
+  height: auto;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  transition: opacity 0.28s ease;
+}

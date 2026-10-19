@@ -1,0 +1,2 @@
+/* Original source: varasaree-main/dist/styles.css:2. Retain source context and custom properties. */
+.ribbon-card-label { position:absolute;bottom:-28px;width:150%;left:-25%;text-align:center;font-size:8px;letter-spacing:.1em;opacity:0;transform:translateY(4px);transition:opacity .3s,transform .3s;white-space:nowrap }

@@ -1,0 +1,5 @@
+/* Original source: AVENGERS-DOOMSDAY--main/components/ui/ui.module.css:65. Retain source context and custom properties. */
+@keyframes bar {
+  0%, 100% { transform: scaleY(0.28); }
+  50% { transform: scaleY(1); }
+}

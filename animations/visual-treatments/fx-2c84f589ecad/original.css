@@ -1,0 +1,9 @@
+/* Original source: -Gireesh-Portfolio-master/components/layout/Nav.module.css:72. Retain source context and custom properties. */
+.links a {
+  position: relative;
+  padding: 7px 15px;
+  border-radius: 999px;
+  overflow: hidden;
+  isolation: isolate;
+  transition: color 0.3s ease;
+}

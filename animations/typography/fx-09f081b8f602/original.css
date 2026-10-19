@@ -1,0 +1,10 @@
+/* Original source: Mahira-main/css/styles.css:876. Retain source context and custom properties. */
+
+.hero-rail p {
+  display: flex; flex-direction: column; gap: 1.5vh;
+  font-size: clamp(9px, 0.66vw, 13px);
+  font-weight: 400;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: rgba(244, 236, 216, 0.96);
+}

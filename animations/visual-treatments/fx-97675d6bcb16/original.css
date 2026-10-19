@@ -1,0 +1,2 @@
+/* Original source: hidden-main/styles.css:11. Retain source context and custom properties. */
+.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);background:var(--cream);color:var(--red);padding:16px 24px;font-size:15px;z-index:100;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;box-shadow:0 2px 20px #0002}

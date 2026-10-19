@@ -1,0 +1,7 @@
+/* Original source: Aivinci-main/src/sections/Footer.module.css:120. Retain source context and custom properties. */
+.socialLink:hover svg,
+.socialLink:focus-visible svg {
+  background: var(--white);
+  border-color: var(--white);
+  color: var(--ink);
+}

@@ -1,0 +1,6 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Hero/Hero.module.css:343. Retain source context and custom properties. */
+.cueArrow {
+  font-size: 14px;
+  color: var(--accent);
+  animation: cue 1.8s ease-in-out infinite;
+}

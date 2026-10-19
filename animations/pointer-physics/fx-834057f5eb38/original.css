@@ -1,0 +1,15 @@
+/* Original source: Minimalistic-main/src/components/forms/datepicker/datepicker.scss:194. Retain source context and custom properties. */
+
+
+// QS Datepicker: arrow buttons
+.qs-datepicker .qs-arrow {
+	position: relative;
+
+	width: 1.5625em;
+	height: 1.5625em;
+
+	cursor: pointer;
+
+	border-radius: 0.26392em;
+	transition: background 0.15s;
+}

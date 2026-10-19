@@ -1,0 +1,7 @@
+/* Original source: GIRL-main/folio.css:300. Retain source context and custom properties. */
+
+.folio__step button:hover{
+  border-color:rgba(206,1,15,.9);
+  color:#fff;
+  background:rgba(206,1,15,.14);
+}

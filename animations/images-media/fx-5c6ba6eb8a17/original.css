@@ -1,0 +1,11 @@
+/* Original source: Minimalistic-main/src/components/forms/rating/rating.scss:28. Retain source context and custom properties. */
+
+		flex: 0 0 $starWidth;
+		width: $starWidth;
+		height: $starHeight;
+		position: relative;
+		background: url($star) 0 0 / $starWidth no-repeat;
+		transition: all 0.3s;
+		&--active {
+			background: url($starActive) 0 0 / $starWidth no-repeat;
+		}

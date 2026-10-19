@@ -1,0 +1,5 @@
+/* Original source: -paradise-main/src/components/LoadingState.module.css:79. Retain source context and custom properties. */
+.loader[data-done] .word em {
+  font-style: normal;
+  color: #c7282d;
+}

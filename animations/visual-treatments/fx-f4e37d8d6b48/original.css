@@ -1,0 +1,3 @@
+/* Original source: GoT-main/src/styles/hero.css:175. Retain source context and custom properties. */
+
+.hero-cta:active { transform: scale(0.985); }

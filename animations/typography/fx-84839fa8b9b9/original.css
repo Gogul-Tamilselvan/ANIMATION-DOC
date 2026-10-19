@@ -1,0 +1,11 @@
+/* Original source: GIRL-main/behind.css:241. Retain source context and custom properties. */
+
+.bsp__look{
+  display:flex; align-items:center; gap:.7em;
+  font-stretch:100%;
+  font-weight:420;
+  font-size:calc(15.5 * var(--bu));
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:rgba(255,255,255,.9);
+}

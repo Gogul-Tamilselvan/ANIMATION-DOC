@@ -1,0 +1,3 @@
+/* Original source: Software-Developer-main/styles.css:711. Retain source context and custom properties. */
+.is-settled .fx-header::before,
+.is-settled .fx-header::after { animation: none; opacity: 1; }

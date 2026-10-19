@@ -1,0 +1,8 @@
+/* Original source: GIRL-main/space.css:197. Retain source context and custom properties. */
+
+
+/* deep screens lose their rim and their label — they are only presence */
+.pan[data-depth="far"] .pan__frame{
+  box-shadow:0 0 0 1px rgba(255,255,255,.03);
+  filter:blur(calc(.9 * var(--au)));
+}

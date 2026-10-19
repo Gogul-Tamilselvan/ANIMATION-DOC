@@ -1,0 +1,10 @@
+/* Original source: -paradise-main/src/components/Hero.module.css:52. Retain source context and custom properties. */
+.videoLayer {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  /* The curtain: the film is revealed through a horizontal slit that
+     opens like a cinema door, top and bottom at once. */
+  clip-path: inset(calc((1 - var(--c)) * 50%) 0);
+  opacity: calc(0.35 + var(--c) * 0.65);
+}

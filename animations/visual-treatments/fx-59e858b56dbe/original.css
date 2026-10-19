@@ -1,0 +1,16 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Work/Work.module.css:70. Retain source context and custom properties. */
+.stage {
+  flex: 1;
+  position: relative;
+  perspective: 1500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 480px;
+}
+.stage {
+    perspective: none;
+    min-height: 0;
+    display: block;
+    margin-top: 40px;
+  }

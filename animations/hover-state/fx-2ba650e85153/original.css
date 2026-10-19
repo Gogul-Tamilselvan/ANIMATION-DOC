@@ -1,0 +1,24 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Hero/Hero.module.css:272. Retain source context and custom properties. */
+.chip:hover {
+  scale: 1.12;
+  box-shadow: 0 20px 44px -8px rgba(20, 20, 20, 0.23);
+}
+.chip {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 62px;
+  height: 62px;
+  background: #fff;
+  border: 1px solid rgba(20, 20, 20, 0.05);
+  border-radius: 18px;
+  box-shadow: 0 14px 34px -8px rgba(20, 20, 20, 0.15);
+  will-change: transform;
+  pointer-events: auto;
+  transition: scale var(--dur-fast) var(--ease-out-expo), box-shadow var(--dur-fast) ease;
+}
+.chip {
+    width: 50px;
+    height: 50px;
+  }

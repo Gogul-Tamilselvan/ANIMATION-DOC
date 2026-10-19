@@ -1,0 +1,20 @@
+/* Original source: GoT-main/src/styles/world.css:70. Retain source context and custom properties. */
+
+
+.world-kicker {
+  display: grid;
+  place-content: center;
+  padding: 0 8vw;
+  text-align: center;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(1rem, 2.2vw, 1.6rem);
+  letter-spacing: 0.4em;
+  text-indent: 0.4em;
+  text-transform: uppercase;
+  color: rgba(233, 227, 211, 0.92);
+  text-shadow: 0 0 34px rgba(201, 163, 95, 0.4);
+  opacity: 0;
+  pointer-events: none;
+  will-change: opacity, filter;
+}

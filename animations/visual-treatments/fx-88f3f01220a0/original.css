@@ -1,0 +1,3 @@
+/* Original source: GIRL-main/behind.css:348. Retain source context and custom properties. */
+
+  .behind *, .behind *::before, .behind *::after{ transition:none !important; }

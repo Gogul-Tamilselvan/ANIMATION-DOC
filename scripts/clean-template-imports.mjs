@@ -1,0 +1,1 @@
+import fs from 'node:fs/promises';const f='research/template-missing-imports.json',a=JSON.parse(await fs.readFile(f));for(const x of a)for(const key of Object.keys(x.missingOptionalImports))if(key.includes('\n')||key.startsWith('@img/')||key.startsWith('lightgallery/plugins/'))delete x.missingOptionalImports[key];await fs.writeFile(f,JSON.stringify(a,null,2));

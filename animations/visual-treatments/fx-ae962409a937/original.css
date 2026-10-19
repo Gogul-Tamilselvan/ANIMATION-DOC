@@ -1,0 +1,13 @@
+/* Original source: geetha-main/css/app.css:439. Retain source context and custom properties. */
+.gj-whatsapp::before {
+  content: "";
+  position: absolute;
+  inset: -11px;
+  z-index: 0;
+  border: 3px solid rgba(207, 164, 67, 0.92);
+  border-radius: 50%;
+  box-shadow: 0 0 18px rgba(207, 164, 67, 0.72);
+  animation: gj-whatsapp-attention 2.4s ease-out infinite;
+  pointer-events: none;
+}
+.gj-whatsapp::before { animation: none; opacity: 0.9; transform: none; }

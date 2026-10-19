@@ -1,0 +1,7 @@
+/* Original source: GoT-main/src/styles/stage.css:212. Retain source context and custom properties. */
+
+body.in-hero #skip-intro {
+  opacity: 0 !important;
+  visibility: hidden;
+  transition: opacity 0.5s ease, visibility 0s linear 0.5s;
+}

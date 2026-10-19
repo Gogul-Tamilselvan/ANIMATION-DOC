@@ -1,0 +1,4 @@
+/* Original source: GoT-main/src/styles/dany.css:293. Retain source context and custom properties. */
+
+  .dany-grain, .dany-warm::before,
+  .dany-moment-title, .dany-finale-name { animation: none; }

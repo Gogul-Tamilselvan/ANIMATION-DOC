@@ -1,0 +1,9 @@
+/* Original source: cinematic-portofilo-main/src/styles/app.css:460. Retain source context and custom properties. */
+.boot__bar {
+  width: min(148px, 26vw);
+  height: 1px;
+  background: rgba(255, 255, 255, .13);
+  overflow: hidden;
+  opacity: 0;
+  animation: bootIn .5s ease-out .35s forwards;   /* only if loading is slow */
+}

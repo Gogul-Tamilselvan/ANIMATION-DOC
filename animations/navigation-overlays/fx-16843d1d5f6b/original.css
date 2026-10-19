@@ -1,0 +1,4 @@
+/* Original source: Aivinci-main/src/components/layout/Header.module.css:61. Retain source context and custom properties. */
+.header[data-ready='false']::after {
+  opacity: 0;
+}

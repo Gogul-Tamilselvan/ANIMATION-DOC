@@ -1,0 +1,15 @@
+/* Original source: Aivinci-main/src/sections/ProductSystem.module.css:282. Retain source context and custom properties. */
+.contact {
+  position: absolute;
+  left: 4%;
+  right: 4%;
+  bottom: -8%;
+  height: 22%;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.7);
+  filter: blur(14px);
+  transform: translateZ(-1px);
+  z-index: -1;
+  opacity: 0.8;
+  transition: opacity 0.5s ease, transform 0.7s var(--ease-cine);
+}

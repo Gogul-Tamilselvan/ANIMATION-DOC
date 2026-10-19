@@ -1,0 +1,13 @@
+/* Original source: AVENGERS-DOOMSDAY--main/components/overlays/story.module.css:52. Retain source context and custom properties. */
+.glow {
+  position: absolute;
+  right: -12vw;
+  bottom: -16vh;
+  width: 72vw;
+  height: 64vh;
+  pointer-events: none;
+  background: radial-gradient(circle at 68% 70%, color-mix(in srgb, var(--accent) 34%, transparent), transparent 60%);
+  filter: blur(30px);
+  opacity: 0.5;
+  mix-blend-mode: screen;
+}

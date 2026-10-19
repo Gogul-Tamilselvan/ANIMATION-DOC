@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/live.css:500. Retain source context and custom properties. */
+.fn-check { position: absolute; top: -7px; right: -7px; width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; background: var(--blue); color: #fff; scale: 0; transition: scale .45s var(--ease) }

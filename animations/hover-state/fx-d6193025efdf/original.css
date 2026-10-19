@@ -1,0 +1,2 @@
+/* Original source: geetha-main/css/bangles.css:251. Retain source context and custom properties. */
+.gjbn:has(.gjbn__ph--gold.is-past:not(.is-out)) .gjbn__node.is-focus { border-color: var(--gjbn-gold); background: rgba(214, 180, 100, 0.35); }

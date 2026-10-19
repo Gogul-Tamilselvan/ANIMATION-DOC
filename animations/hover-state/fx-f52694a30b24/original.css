@@ -1,0 +1,4 @@
+/* Original source: radhimaa-main/assets/css/hero.css:910. Retain source context and custom properties. */
+.burger:hover,
+.burger:focus-visible { border-color: rgba(244, 201, 98, .7);
+  background: rgba(244, 201, 98, .07); }

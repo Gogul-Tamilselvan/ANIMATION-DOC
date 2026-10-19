@@ -1,0 +1,5 @@
+/** .scene transition — fx-93ae592bce1d
+ * Preserves original context. Isolated extraction is not certified. */
+import {mountOriginalScene} from '../../../components/original-scene.mjs';
+export const config={"id":"fx-93ae592bce1d","project":"-paradise-main","url":"/p/-paradise-main/","selector":".scene","trigger":"Source class, state, viewport condition, or CSS animation"};
+export default function mount(container,options={}){return mountOriginalScene(container,{...config,...options});}

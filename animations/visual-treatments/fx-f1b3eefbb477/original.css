@@ -1,0 +1,4 @@
+/* Original source: Mahira-main/css/styles.css:2262. Retain source context and custom properties. */
+
+#mobileNav .mn-panel a:active,
+#mobileNav .mn-panel button:active { color: var(--mn-forest); }

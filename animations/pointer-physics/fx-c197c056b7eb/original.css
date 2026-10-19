@@ -1,0 +1,7 @@
+/* Original source: Mahira-main/css/shop.css:349. Retain source context and custom properties. */
+
+.p-sw {
+  width: 32px; height: 32px; border-radius: 50%; cursor: pointer;
+  border: 1px solid rgba(59, 48, 37, 0.2);
+  transition: box-shadow 0.3s var(--ease), transform 0.3s var(--ease);
+}

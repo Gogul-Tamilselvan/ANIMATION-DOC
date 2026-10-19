@@ -1,0 +1,16 @@
+/* Original source: GIRL-main/looks.css:104. Retain source context and custom properties. */
+
+.looks__link{
+  display:inline-flex; align-items:center; gap:calc(14 * var(--ku));
+  margin-top:calc(64 * var(--ku));
+  padding-bottom:calc(10 * var(--ku));
+  border-bottom:1px solid rgba(255,255,255,.32);
+  font-stretch:81%;
+  font-weight:420;
+  font-size:calc(14.5 * var(--ku));
+  letter-spacing:.13em;
+  text-transform:uppercase;
+  color:#fff;
+  text-decoration:none;
+  transition:border-color .4s ease;
+}

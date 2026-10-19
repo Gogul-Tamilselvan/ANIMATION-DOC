@@ -1,0 +1,9 @@
+/* Original source: -paradise-main/src/components/CinematicText.module.css:80. Retain source context and custom properties. */
+.chapter::before {
+  content: "";
+  width: 64px;
+  height: 1px;
+  background: var(--gold);
+  transform: scaleX(var(--v));
+  transform-origin: left;
+}

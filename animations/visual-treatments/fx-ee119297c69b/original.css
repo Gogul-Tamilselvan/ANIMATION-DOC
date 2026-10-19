@@ -1,0 +1,9 @@
+/* Original source: Mahira-main/css/styles.css:217. Retain source context and custom properties. */
+
+
+#header::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(180deg, rgba(9, 16, 11, 0.62) 0%, rgba(9, 16, 11, 0.18) 58%, rgba(9, 16, 11, 0) 100%);
+  opacity: 1; transition: opacity 0.5s var(--ease);
+  pointer-events: none;
+}

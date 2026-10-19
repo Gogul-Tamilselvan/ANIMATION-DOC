@@ -1,0 +1,5 @@
+/* Original source: radhimaa-main/assets/css/hero.css:853. Retain source context and custom properties. */
+.hdr__logo { display: block;
+  width: clamp(28px, 2.8vw, 44px);
+  line-height: 0;
+  transition: opacity 400ms ease, transform 600ms cubic-bezier(.16, .8, .26, 1); }

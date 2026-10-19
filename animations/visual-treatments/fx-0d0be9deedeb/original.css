@@ -1,0 +1,10 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Journey/LightJourney.module.css:45. Retain source context and custom properties. */
+.intro {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: min(620px, 86vw);
+  text-align: center;
+  transition: opacity 0.3s ease;
+}

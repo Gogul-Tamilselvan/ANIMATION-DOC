@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/motion.css:11. Retain source context and custom properties. */
+.motion-ready .industry-card:hover .industry-visual>img { transform:scale(1.065);transition-duration:.65s }

@@ -1,0 +1,15 @@
+/* Original source: velora-code-main/app/globals.css:352. Retain source context and custom properties. */
+.pill { border: 1px solid currentColor;
+  border-radius: 100px;
+  min-height: 55px;
+  display: inline-flex;
+  gap: 28px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 6px 0 25px;
+  font-size: 16px;
+  transition:
+    background 0.35s,
+    color 0.35s,
+    border-color 0.35s;
+  line-height: 1.2; }

@@ -1,0 +1,2 @@
+/* Original source: durga-main/app/live.css:5. Retain source context and custom properties. */
+.intro-hero-stage:before,.editorial:before{content:'';position:absolute;inset:0;background-image:var(--grain);background-size:240px;opacity:.45;mix-blend-mode:multiply;pointer-events:none;z-index:0}

@@ -1,0 +1,3 @@
+/* Original source: GIRL-main/story.css:421. Retain source context and custom properties. */
+
+  .story *, .story *::before, .story *::after{ transition:none !important; }

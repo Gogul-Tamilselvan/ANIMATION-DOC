@@ -1,0 +1,3 @@
+/* Original source: GoT-main/src/styles/nav.css:68. Retain source context and custom properties. */
+
+.nav-links a:focus-visible::after { transform: scaleX(1); }

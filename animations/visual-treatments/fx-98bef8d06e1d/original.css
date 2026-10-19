@@ -1,0 +1,10 @@
+/* Original source: Project1-main/src/app/globals.css:424. Retain source context and custom properties. */
+
+
+  /* The proof of the word, printed before anything else. CSS rather than
+     JS so it is on the paper at first paint instead of waiting for hydration
+     — which is the difference between the poster being there when you arrive
+     and the page looking blank for half a second. */
+  .word-ghost {
+    animation: ghost-in 0.9s cubic-bezier(0.4, 0, 0.2, 1) 0.18s both;
+  }

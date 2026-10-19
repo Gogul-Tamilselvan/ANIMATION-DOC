@@ -1,0 +1,9 @@
+/* Original source: GIRL-main/behind.css:149. Retain source context and custom properties. */
+
+/* subtle whole-room response to the pointer — depth does the rest */
+.behind__rig{
+  position:absolute; left:0; top:0;
+  width:0; height:0;
+  transform-style:preserve-3d;
+  transform:rotateY(var(--ox,0deg)) rotateX(var(--oy,0deg));
+}

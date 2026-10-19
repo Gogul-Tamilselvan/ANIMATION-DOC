@@ -1,0 +1,15 @@
+/* Original source: Mahira-main/css/styles.css:316. Retain source context and custom properties. */
+
+
+/* ---------- popovers (account / wishlist / bag) ---------- */
+.pop {
+  position: absolute; top: calc(100% + 12px); right: 0;
+  width: 232px;
+  padding: 20px 20px 18px;
+  background: linear-gradient(180deg, rgba(17, 30, 20, 0.98), rgba(12, 22, 15, 0.99));
+  border: 1px solid rgba(201, 163, 95, 0.34);
+  box-shadow: 0 24px 60px rgba(4, 10, 6, 0.55);
+  opacity: 0; visibility: hidden; transform: translateY(-8px);
+  transition: opacity 0.28s var(--ease), transform 0.28s var(--ease), visibility 0.28s;
+  z-index: 5;
+}

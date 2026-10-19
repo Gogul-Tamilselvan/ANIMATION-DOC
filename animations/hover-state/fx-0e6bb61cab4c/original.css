@@ -1,0 +1,3 @@
+/* Original source: siaara-main/css/hero.css:182. Retain source context and custom properties. */
+.nav-link:hover::after,
+.nav-link.is-active::after { transform: scaleX(1); }

@@ -1,0 +1,9 @@
+/* Original source: one-piece--main/css/style.css:229. Retain source context and custom properties. */
+
+/* a soft pool of shadow so the copy reads over the brightest frames */
+.prologue__intro::before {
+  content: "";
+  position: absolute; inset: -16vh -12vw; z-index: -1;
+  background: radial-gradient(closest-side, rgba(18, 0, 4, .72), rgba(18, 0, 4, .42) 58%, rgba(18, 0, 4, 0));
+  pointer-events: none;
+}

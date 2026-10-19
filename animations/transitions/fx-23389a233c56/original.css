@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/styles.css:4. Retain source context and custom properties. */
+.hero-card { display:block;position:absolute;left:0;top:0;width:clamp(148px,13.4vw,214px);aspect-ratio:.77;transform:translate(calc(var(--i)*64px),calc(var(--i)*28px)) rotate(calc(-5deg + var(--i)*1.5deg));will-change:transform;transform-origin:50% 80%;transition:filter .3s;z-index:calc(3 + var(--i)) }

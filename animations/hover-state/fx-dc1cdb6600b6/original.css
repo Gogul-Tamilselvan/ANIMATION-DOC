@@ -1,0 +1,5 @@
+/* Original source: Aivinci-main/src/components/ui/Editorial.module.css:69. Retain source context and custom properties. */
+.cue:hover .cueRing svg {
+  color: var(--paper);
+  transform: translateY(2px);
+}

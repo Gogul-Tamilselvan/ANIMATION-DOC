@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/live.css:8. Retain source context and custom properties. */
+@keyframes livePing { 0% { box-shadow: 0 0 0 0 rgb(47 191 113 / .55) } 80%, 100% { box-shadow: 0 0 0 8px rgb(47 191 113 / 0) } }

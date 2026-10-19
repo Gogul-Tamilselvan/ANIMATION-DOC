@@ -1,0 +1,9 @@
+/* Original source: Minimalistic-main/src/components/forms/checkbox/checkbox.scss:8. Retain source context and custom properties. */
+
+		position: absolute;
+		width: 0;
+		height: 0;
+		opacity: 0;
+		&:focus-visible + .checkbox__text {
+			outline: 1px solid #000;
+		}

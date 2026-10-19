@@ -1,0 +1,10 @@
+/* Original source: GIRL-main/behind.css:116. Retain source context and custom properties. */
+
+.behind__hand{
+  width:calc(58 * var(--bu)); height:calc(58 * var(--bu));
+  border:1px solid rgba(206,1,15,.85);
+  border-radius:50%;
+  display:grid; place-items:center;
+  color:#fff;
+  box-shadow:0 0 calc(18 * var(--bu)) rgba(206,1,15,.25);
+}

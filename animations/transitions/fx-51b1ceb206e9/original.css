@@ -1,0 +1,8 @@
+/* Original source: siaara-main/css/hero.css:713. Retain source context and custom properties. */
+#mobileMenu .mm-link,
+#mobileMenu .mm-rule,
+#mobileMenu .mm-lang,
+#mobileMenu .mm-ig { opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.55s cubic-bezier(0.22, 1, 0.36, 1); }

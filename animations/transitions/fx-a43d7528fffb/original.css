@@ -1,0 +1,25 @@
+/* Original source: radhimaa-main/assets/css/hero.css:305. Retain source context and custom properties. */
+@keyframes ignite {
+  0% {
+    opacity: 0;
+    --sweep: -30%;
+    filter: blur(var(--ignite-blur));
+    transform: translate3d(0, 22px, 0) scale(.972);
+  }
+  30% {
+    opacity: .55;
+    --sweep: 70%;
+    filter: blur(var(--ignite-blur-mid));
+  }
+  60% {
+    opacity: .93;
+    --sweep: 140%;
+    filter: blur(var(--ignite-blur-late));
+  }
+  100% {
+    opacity: 1;
+    --sweep: 190%;
+    filter: blur(0px);
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}

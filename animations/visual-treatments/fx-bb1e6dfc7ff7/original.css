@@ -1,0 +1,10 @@
+/* Original source: GIRL-main/behind.css:191. Retain source context and custom properties. */
+
+/* depth veil — the darkness of distance */
+.bsp__veil{
+  position:absolute; inset:0;
+  background:#000;
+  opacity:var(--v,.5);
+  pointer-events:none;
+  transition:opacity .3s linear;
+}

@@ -1,0 +1,14 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Stack/DesignStack.module.css:180. Retain source context and custom properties. */
+.name {
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--ink-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: color 0.3s ease;
+}
+.name {
+    display: none;
+  }

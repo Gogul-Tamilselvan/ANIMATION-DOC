@@ -1,0 +1,10 @@
+/* Original source: GIRL-main/story.css:370. Retain source context and custom properties. */
+
+.story__pvenue{
+  margin-top:calc(8 * var(--su));
+  font-stretch:100%;
+  font-weight:420;
+  font-size:calc(17 * var(--su));
+  letter-spacing:.05em;
+  text-transform:uppercase;
+}

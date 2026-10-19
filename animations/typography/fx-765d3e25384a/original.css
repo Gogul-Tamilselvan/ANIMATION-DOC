@@ -1,0 +1,13 @@
+/* Original source: GIRL-main/story.css:313. Retain source context and custom properties. */
+
+.story__plabel{
+  display:inline-block;
+  padding-bottom:calc(7 * var(--su));
+  border-bottom:1px solid rgba(255,255,255,.65);
+  font-stretch:100%;
+  font-weight:420;
+  font-size:calc(14.5 * var(--su));
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:rgba(255,255,255,.92);
+}

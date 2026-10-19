@@ -1,0 +1,11 @@
+/* Original source: GIRL-main/story.css:167. Retain source context and custom properties. */
+
+.sfp__frame{
+  position:absolute; inset:0;
+  overflow:hidden;
+  background:#0a090a;
+  border:1px solid rgba(255,255,255,.22);
+  transition:border-color .45s ease,
+             transform .5s cubic-bezier(.22,.61,.36,1),
+             box-shadow .45s ease;
+}

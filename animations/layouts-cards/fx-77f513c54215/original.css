@@ -1,0 +1,3 @@
+/* Original source: hidden-main/platform.css:78. Retain source context and custom properties. */
+
+.pf-card-go{width:40px;height:40px;border-radius:50%;border:1px solid var(--line-2);display:grid;place-items:center;color:var(--ink);transition:background .3s,color .3s,rotate .4s var(--ease-out)}

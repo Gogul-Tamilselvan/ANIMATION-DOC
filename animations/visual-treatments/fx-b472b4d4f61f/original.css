@@ -1,0 +1,12 @@
+/* Original source: GIRL-main/fin.css:222. Retain source context and custom properties. */
+
+
+/* socials — labels with the red pip, lower left */
+.fin__soc{
+  position:absolute;
+  left:calc(64 * var(--fu2));
+  bottom:calc(120 * var(--fu2));
+  display:flex; gap:calc(44 * var(--fu2));
+  opacity:var(--e-soc,0);
+  transform:translateY(calc((1 - var(--e-soc,0)) * 10 * var(--fu2)));
+}

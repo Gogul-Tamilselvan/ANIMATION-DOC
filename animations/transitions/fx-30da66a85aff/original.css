@@ -1,0 +1,6 @@
+/* Original source: velora-code-main/app/refresh.css:477. Retain source context and custom properties. */
+@keyframes marquee {
+  to {
+    transform: translateX(-100%);
+  }
+}

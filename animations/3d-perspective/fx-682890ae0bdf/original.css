@@ -1,0 +1,8 @@
+/* Original source: one-piece--main/css/style.css:348. Retain source context and custom properties. */
+
+.poster {
+  width: min(18vw, 34vh);
+  display: flex; flex-direction: column; align-items: center;
+  perspective: 1000px;
+  pointer-events: auto;
+}

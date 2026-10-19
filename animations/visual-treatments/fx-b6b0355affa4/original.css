@@ -1,0 +1,9 @@
+/* Original source: geetha-main/css/offer.css:234. Retain source context and custom properties. */
+.gjo__fl, .gjo__fr {
+  position: absolute;
+  top: 36%;
+  width: clamp(70px, 9vw, 150px);
+  pointer-events: none;
+  transition: opacity 1.2s ease 0.5s;
+}
+.gjo__fl, .gjo__fr { width: 64px; opacity: 0.85; }

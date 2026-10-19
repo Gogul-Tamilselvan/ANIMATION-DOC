@@ -1,0 +1,4 @@
+/* Original source: Aivinci-main/src/sections/ProductSystem.module.css:392. Retain source context and custom properties. */
+.section:not([data-selected='none']) .armTint {
+  opacity: 0.55;
+}

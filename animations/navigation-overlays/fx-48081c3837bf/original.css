@@ -1,0 +1,3 @@
+/* Original source: geetha-main/css/stage.css:363. Retain source context and custom properties. */
+.gj-menu a:hover,
+.gj-menu a:focus-visible { color: var(--gj-gold); }

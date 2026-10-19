@@ -1,0 +1,5 @@
+/* Original source: hidden-main/story.css:26. Retain source context and custom properties. */
+
+
+/* Header */
+.hs-header{position:fixed;inset:0 0 auto;z-index:70;display:flex;justify-content:space-between;align-items:flex-start;padding:22px clamp(18px,3vw,44px);pointer-events:none;color:var(--cream);transition:color .5s}

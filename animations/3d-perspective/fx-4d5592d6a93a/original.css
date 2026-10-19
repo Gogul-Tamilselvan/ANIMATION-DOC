@@ -1,0 +1,5 @@
+/* Original source: GIRL-main/behind.css:221. Retain source context and custom properties. */
+
+.bsp.is-live:hover .bsp__frame{
+  transform:translateZ(calc(14 * var(--bu))) scale(1.015);
+}

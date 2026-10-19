@@ -1,0 +1,10 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Experience/Experience.module.css:232. Retain source context and custom properties. */
+.logoWrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 16px;
+  box-shadow: 0 16px 34px -14px rgba(20, 20, 20, 0.34);
+  transition: transform 0.5s var(--ease-out-expo), box-shadow 0.5s ease;
+}

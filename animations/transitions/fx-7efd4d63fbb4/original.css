@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/live.css:469. Retain source context and custom properties. */
+.wire-halo { fill: rgb(44 156 250 / .22); opacity: 0; transition: opacity .2s; animation: halo .8s ease-in-out infinite }

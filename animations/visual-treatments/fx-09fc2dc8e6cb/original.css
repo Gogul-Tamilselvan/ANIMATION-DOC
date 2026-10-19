@@ -1,0 +1,27 @@
+/* Original source: HABU--main/app/globals.css:12. Retain source context and custom properties. */
+
+  --color-abyss: #020b16;
+  --color-glow: #a7e7ff;
+  --color-mist: #b7c2cf;
+
+  --animate-mouse-wheel: mouse-wheel 2.4s ease-in-out infinite;
+  --animate-dive-hint: dive-hint 2.4s ease-in-out infinite;
+  --animate-veil-scan: veil-scan 1.6s ease-in-out infinite;
+
+  @keyframes mouse-wheel {
+    0% {
+      transform: translateY(0);
+      opacity: 0;
+    }
+    18% {
+      opacity: 1;
+    }
+    62% {
+      transform: translateY(9px);
+      opacity: 0;
+    }
+    100% {
+      transform: translateY(9px);
+      opacity: 0;
+    }
+  }

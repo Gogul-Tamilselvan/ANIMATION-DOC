@@ -1,0 +1,9 @@
+/* Original source: velora-main/app/globals.css:174. Retain source context and custom properties. */
+@keyframes loading {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}

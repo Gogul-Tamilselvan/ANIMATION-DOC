@@ -1,0 +1,51 @@
+{
+  "method": "Static import graph from original main entry + root layout, then manual route/alternate-owner checks. Non-main reachability does not imply broken code.",
+  "guidance": [
+    {
+      "project": "-Gireesh-Portfolio-master",
+      "file": "app/page.module.css",
+      "consumers": [],
+      "reachableFromMain": false,
+      "disposition": "unreferenced-source-styles",
+      "instructions": "No source consumer imports this stylesheet. Preserve as dormant source styling; it cannot be claimed as an active original animation without a source-faithful DOM context.",
+      "route": null,
+      "details": "Unused starter stylesheet: app/page.tsx does not import it. Keep source-only/dormant; no original rendered DOM context is established."
+    },
+    {
+      "project": "-Gireesh-Portfolio-master",
+      "file": "app/work/[slug]/case.module.css",
+      "consumers": [
+        "app/work/[slug]/CaseView.tsx"
+      ],
+      "reachableFromMain": false,
+      "disposition": "alternate-component-or-route",
+      "instructions": "Render the exact listed original consumer under its original root Layout/providers, preserving the module import and local dependencies. Do not apply hashed module classes to generic preview markup.",
+      "route": "/p/-Gireesh-Portfolio-master/work/heeding-marketplace/",
+      "details": "Now compiled by dynamic-route-previews.mjs for all 14 real slugs. CaseView requires slug; Layout supplies LanguageProvider/SmoothScroll. .hero rise .9s and .cover rise .9s delay .12, link hover and glass sticky bar belong to these routes."
+    },
+    {
+      "project": "-Gireesh-Portfolio-master",
+      "file": "components/lab/TunnelType.module.css",
+      "consumers": [
+        "components/lab/TunnelType.tsx"
+      ],
+      "reachableFromMain": false,
+      "disposition": "alternate-component-or-route",
+      "instructions": "Render the exact listed original consumer under its original root Layout/providers, preserving the module import and local dependencies. Do not apply hashed module classes to generic preview markup.",
+      "route": "/p/-Gireesh-Portfolio-master/tunnel/",
+      "details": "Existing /tunnel route is the correct original consumer. Wheel/touch camera movement and pointer lean differ from homepage pinned TunnelIntro."
+    },
+    {
+      "project": "-Gireesh-Portfolio-master",
+      "file": "components/sections/Journey/Journey.module.css",
+      "consumers": [
+        "components/sections/Journey/Journey.tsx"
+      ],
+      "reachableFromMain": false,
+      "disposition": "alternate-component-or-route",
+      "instructions": "Render the exact listed original consumer under its original root Layout/providers, preserving the module import and local dependencies. Do not apply hashed module classes to generic preview markup.",
+      "route": null,
+      "details": "Dormant alternate Journey.tsx; main page imports LightJourney.tsx. To faithfully preview, render original Journey inside original Scene with id journey and a runway; sceneScrub relies on sibling data-runway. Include Layout and optionally Nav. Keep CSS perspective planes, floor grid and rail. Do not redirect these entries to the active light-cable tunnel."
+    }
+  ]
+}

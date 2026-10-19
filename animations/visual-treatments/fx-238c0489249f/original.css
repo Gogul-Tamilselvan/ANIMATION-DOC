@@ -1,0 +1,12 @@
+/* Original source: GoT-main/src/styles/stage.css:172. Retain source context and custom properties. */
+
+.scroll-cue-line::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: -30%;
+  width: 100%;
+  height: 30%;
+  background: linear-gradient(to bottom, transparent, var(--gold-bright));
+  animation: cue-drop 2.6s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}

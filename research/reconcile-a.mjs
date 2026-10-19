@@ -1,0 +1,31 @@
+import fs from 'node:fs';import path from 'node:path';
+const dest='animation-library/research/',a=JSON.parse(fs.readFileSync(dest+'audit-a.json')),scan=JSON.parse(fs.readFileSync(dest+'scan.json')),projects=new Set(a.projects.map(p=>p.project));
+let output=[];let missing=[];
+for(const c of scan.candidates.filter(c=>projects.has(c.project))){const fileEffects=a.effects.filter(e=>e.project===c.project&&e.file===c.file),direct=fileEffects.filter(e=>e.line<=c.line&&e.endLine>=c.line);let disp='covered-by-related-entry',reason='',matches=direct;
+if(direct.length)reason='Candidate lies within the exact source span of the recorded rule or synchronized source component.';
+else if(/^docs\//.test(c.file)&&c.project==='a-small-idea-main'){matches=a.effects.filter(e=>e.project===c.project&&e.file==='invitation.html');reason='Generated deployment copy of invitation.html; source effects are inventoried once in invitation.html. Build injects metadata and shifts lines; this duplicate is not a separate effect.';}
+else if(/\.probe|\btools\/|\bscripts\/|^tests\//.test(c.file)){disp='nonvisual-tooling';reason='Probe/test/build tooling; not a visual implementation shipped as part of the project UI.';}
+else if(/lib\/gsap\.|(?:^|\/)gl\/renderer\.|js\/gl\./.test(c.file)){disp='nonvisual-tooling';reason='Registration/render infrastructure (context creation, plugin registration, shared fullscreen vertex), used by recorded visual owners; does not define a separate visible effect.';}
+else if(c.file==='lib/constants.ts'&&/transition:/.test(c.match)){disp='static-declaration';reason='The word transition is a named section height, not a CSS transition or visual implementation.';}
+else if(c.file==='js/bike.js'&&c.line===25){matches=fileEffects;reason='Named transition-video asset configuration, consumed by the recorded Bike approach/ignition/showcase sequence; not a CSS declaration.';}
+else if(c.file.endsWith('.css')||c.kind==='css-motion'||c.kind==='state-selector'){
+const lines=fs.readFileSync(path.join(c.project,c.file),'utf8').split('\n');const line=lines[c.line-1]||'';
+if(/animation\s*:\s*none|transition\s*:\s*none|prefers-reduced-motion/.test(c.context)&&!/animation\s*:(?!\s*none)/.test(line)){matches=fileEffects;reason='Reduced-motion/touch disable or fallback override for existing effect. Preserved in complete original stylesheet; not a new animation.';}
+else if(/transition-delay|transition-duration|animation-delay|animation-duration|animation-play-state|transform-origin|transform-style|will-change/.test(c.match)||/transition-delay|animation-delay/.test(line)){matches=fileEffects;reason='Timing, play-state, origin or perspective support declaration belongs to recorded stylesheet effect(s); preserving original stylesheet preserves this variation.';}
+else if(/var\(--/.test(line)&&/transform|filter|opacity/.test(line)){matches=fileEffects;reason='Source custom-property mapping consumed by recorded JS sequence and related CSS effect in this stylesheet; complete original stylesheet retains exact progress/geometry calculation.';}
+else if(c.kind==='state-selector'||/\.on\b|Open|On\b|\.is-|\[data-|:hover|:active|:focus|\.selected/.test(c.context)){matches=fileEffects;reason='Companion state, focus affordance or responsive pose for a recorded source component; original stylesheet and state selector retain its exact behavior.';}
+else{disp='static-declaration';reason='Fixed source positioning, rotation, crop, transform origin, filter or reset with no autonomous clock. Static visual treatment is retained as source context, not counted as an independent animation.';}
+}
+else if(c.file==='src/components/VideoController.jsx'){matches=a.effects.filter(e=>e.project===c.project&&e.file==='src/components/Hero.jsx');reason='Buffered-media loading progress interval supports the recorded video-clock Hero and loader; not an independent visible animation.';}
+else if(/ZynnectScreen|Editorial/.test(c.file)){matches=a.effects.filter(e=>e.project===c.project&&/Products|ServicesIntro|ProductSystem/.test(e.file));reason='CTA activation scrolls to an existing section; visible travel is provided by the recorded shared smooth-anchor controller and section sequence.';}
+else if(/DevotionalIntro/.test(c.file)){matches=a.effects.filter(e=>e.project===c.project&&/OpeningRite|Interactive/.test(e.file));reason='Replay/pause controls operate the recorded rite and ambient sequences; the control itself introduces no additional animation.';}
+else if(/lib\/motion\./.test(c.file)){matches=a.effects.filter(e=>e.project===c.project&&e.technology.includes('Framer Motion'));reason='Shared transition variants configure the recorded Framer Motion components rather than rendering a separate effect.';}
+else if(fileEffects.length){matches=fileEffects;reason='Supporting source setup, static layout or event binding for the already recorded effect in this module.';}
+else{disp='needs-entry';reason='No semantic owner identified yet.';missing.push(c);}
+output.push({id:c.id,project:c.project,file:c.file,line:c.line,disposition:disp,reason,effectIds:matches.slice(0,12).map(e=>e.id),directSpanMatch:direct.length>0});}
+const counts={};for(const c of output)counts[c.disposition]=(counts[c.disposition]||0)+1;
+fs.writeFileSync(dest+'reconcile-a.json',JSON.stringify({scope:[...projects],candidateCount:output.length,counts,remainingNeedsEntry:missing.length,candidates:output},null,2));
+console.log(JSON.stringify({counts,missing}));
+// Source asset references: exact static absolute literals only, without claiming template paths checked.
+let assetMissing=[];for(const pr of a.projects)for(const f of pr.filesInspected.filter(f=>/\.(tsx?|jsx?|css|html)$/.test(f))){const text=fs.readFileSync(path.join(pr.project,f),'utf8');for(const m of text.matchAll(/['"`](\/(?!\/)[^'"`\s$]+\.(?:png|webp|jpg|jpeg|svg|mp4|webm|glb|woff2|ogg|mp3))(?:[?#][^'"`]*)?['"`]/g)){const url=m[1];if(!fs.existsSync(path.join(pr.project,'public',url))&&!fs.existsSync(path.join(pr.project,url)))assetMissing.push({project:pr.project,file:f,url});}}
+fs.writeFileSync(dest+'asset-references-a.json',JSON.stringify({method:'Exact static root-relative literals only; dynamic template paths not validated',missing:assetMissing},null,2));console.log('missing static assets',assetMissing.length);

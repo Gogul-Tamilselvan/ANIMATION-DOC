@@ -1,0 +1,5 @@
+/* Original source: Priya-main/app/globals.css:292. Retain source context and custom properties. */
+
+.ingredient-particle{--sz:var(--size);--spread:calc(.2 + .8 * var(--arrival,0));position:absolute;left:50%;top:50%;width:var(--sz);height:var(--sz);margin:calc(var(--sz) / -2) 0 0 calc(var(--sz) / -2);pointer-events:auto;
+ transform:translate(calc(var(--x) * var(--spread) + var(--px) * var(--depth) * 36px),calc(var(--y) * var(--spread) + var(--py) * var(--depth) * 36px)) rotate(var(--r));
+ opacity:clamp(0,calc(var(--arrival,0) * 1.8 - .25),1)}

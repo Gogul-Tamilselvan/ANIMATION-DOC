@@ -1,0 +1,3 @@
+/* Original source: hidden-main/experience.css:26. Retain source context and custom properties. */
+
+.intro-skip{position:absolute;right:clamp(16px,3vw,40px);bottom:clamp(16px,3vh,36px);padding:12px 20px;border:1px solid #4b0b1b40;border-radius:40px;color:var(--red);font-size:14px;letter-spacing:.05em;transition:background .3s,color .3s,border-color .3s}

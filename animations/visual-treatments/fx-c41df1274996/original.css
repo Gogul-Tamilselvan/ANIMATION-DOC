@@ -1,0 +1,14 @@
+/* Original source: geetha-main/css/offer.css:266. Retain source context and custom properties. */
+.gjo__why li + li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10%;
+  height: 78%;
+  width: 1px;
+  background: rgba(169, 133, 60, 0.32);
+  transform: scaleY(1);
+  transform-origin: top center;
+  transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1) var(--ds, 0.3s);
+}
+.gjo__why li + li::before { display: none; }

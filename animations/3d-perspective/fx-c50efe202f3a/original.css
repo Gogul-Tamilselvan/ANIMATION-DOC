@@ -1,0 +1,12 @@
+/* Original source: GIRL-main/looks.css:338. Retain source context and custom properties. */
+
+
+/* the faint outer ring hugging the face, as drawn in the reference */
+.med__ring{
+  position:absolute;
+  left:calc(-190 * var(--ku)); top:calc(-190 * var(--ku));
+  width:calc(380 * var(--ku)); height:calc(380 * var(--ku));
+  border-radius:50%;
+  border:1px solid rgba(255,255,255,.08);
+  transform:translateZ(calc(6 * var(--ku)));
+}

@@ -1,0 +1,46 @@
+{
+  "route": "http://127.0.0.1:4173/p/vara-studio-main/drape-preview.html",
+  "status": 200,
+  "source": "vara-studio-main/promo/src/lib/Drape.tsx",
+  "exportName": "DenimDrape",
+  "props": {
+    "top": 180,
+    "bottom": 900,
+    "size": 1.6,
+    "amp": 40,
+    "swing": 0
+  },
+  "player": {
+    "fps": 30,
+    "durationInFrames": 300,
+    "compositionWidth": 1920,
+    "compositionHeight": 1080
+  },
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "frame0Hash": "310f407aa488e3568898bbfab8afa381f9f7623a1654666e6704f88532a9c881",
+    "frame150Hash": "2a027ee9bf379cef1fdace17aa25eea8accf3b9129b3918e89669ded8e51abf6",
+    "repeatFrame0Hash": "310f407aa488e3568898bbfab8afa381f9f7623a1654666e6704f88532a9c881",
+    "changesBetweenFrames": true,
+    "seekIsDeterministic": true
+  },
+  "controls": {
+    "seekControlWorks": true,
+    "playAdvances": true,
+    "pauseHolds": true,
+    "replayResets": true,
+    "nativeRemotionControlsPresent": true
+  },
+  "mobile": {
+    "canvas": 350,
+    "viewport": 390,
+    "overflow": false
+  },
+  "errors": [],
+  "limitations": [
+    "Procedural woven text uses the browser font because original website font assets are absent. Canvas geometry, weave, lighting and frame logic are original.",
+    "Full photographic promo, original grain texture and soundtrack remain blocked separately."
+  ],
+  "passed": true
+}

@@ -1,0 +1,3 @@
+/* Original source: GIRL-main/space.css:215. Retain source context and custom properties. */
+
+.pan.is-near:hover .pan__veil{ opacity:calc(var(--v) * .3); }

@@ -1,0 +1,4 @@
+/* Original source: durga-main/app/live.css:115. Retain source context and custom properties. */
+.footer-v2 .back-top:hover:before{background:var(--gold);transform:scale(1.1)}
+.footer-v2 .back-top:before{content:'';position:absolute;inset:31px;border:1px solid #b89a6290;border-radius:50%;transition:background .45s,transform .55s var(--ease)}
+.footer-v2 .back-top:before{inset:27px}

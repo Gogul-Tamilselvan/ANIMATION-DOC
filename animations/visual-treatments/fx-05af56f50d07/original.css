@@ -1,0 +1,10 @@
+/* Original source: Mahira-main/css/styles.css:1431. Retain source context and custom properties. */
+   /* desktop: panels position against the stage */
+.k-panel {
+  position: absolute; z-index: 3;
+  top: 23.24%; height: 58.59%;
+  overflow: hidden;
+  border: 1px solid rgba(198, 162, 96, 0.55);
+  box-shadow: 0 1.4cqw 3.4cqw rgba(5, 12, 8, 0.45);
+  transition: border-color 0.5s var(--ease), box-shadow 0.5s var(--ease);
+}

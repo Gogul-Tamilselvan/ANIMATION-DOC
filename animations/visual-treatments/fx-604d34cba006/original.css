@@ -1,0 +1,7 @@
+/* Original source: -paradise-main/src/components/site/Finale.module.css:37. Retain source context and custom properties. */
+.dim {
+  position: absolute;
+  inset: 0;
+  background: #000;
+  opacity: calc(var(--fire) * 0.55 + var(--title) * 0.37);
+}

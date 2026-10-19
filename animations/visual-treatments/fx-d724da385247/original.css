@@ -1,0 +1,3 @@
+/* Original source: Priya-main/app/globals.css:323. Retain source context and custom properties. */
+
+.ingredient-row:hover .ingredient-icon,.is-open .ingredient-icon{transform:rotate(-14deg) scale(1.2)}

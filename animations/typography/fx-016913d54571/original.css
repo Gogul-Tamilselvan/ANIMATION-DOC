@@ -1,0 +1,26 @@
+/* Original source: GoT-main/src/styles/dany.css:206. Retain source context and custom properties. */
+
+
+/* the forge twin — the same name burning hot, cooling away as it settles */
+.dany-finale-forge {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  font: inherit;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(2.5rem, 8.4vw, 6.4rem);
+  letter-spacing: 0.1em;
+  text-indent: 0.1em;
+  text-transform: uppercase;
+  line-height: 1.08;
+  text-wrap: balance;
+  color: rgba(255, 158, 64, 0.9);
+  text-shadow:
+    0 0 18px rgba(255, 170, 70, 0.9),
+    0 0 46px rgba(255, 120, 30, 0.7),
+    0 0 90px rgba(255, 90, 20, 0.5);
+  opacity: 0;
+  will-change: opacity;
+}

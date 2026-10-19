@@ -1,0 +1,12 @@
+/* Original source: GIRL-main/looks.css:133. Retain source context and custom properties. */
+
+.looks__rule i{
+  position:absolute;
+  left:calc(-2.5 * var(--ku));
+  top:var(--pip,68%);
+  width:calc(6 * var(--ku)); height:calc(6 * var(--ku));
+  border-radius:50%;
+  background:var(--red);
+  box-shadow:0 0 calc(9 * var(--ku)) rgba(206,1,15,.8);
+  transition:top .5s cubic-bezier(.22,.61,.36,1);
+}

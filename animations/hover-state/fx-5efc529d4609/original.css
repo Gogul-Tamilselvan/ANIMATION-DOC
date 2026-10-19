@@ -1,0 +1,8 @@
+/* Original source: geetha-main/css/earrings.css:369. Retain source context and custom properties. */
+.gje__index .is-here a::after {
+  content: "";
+  width: 22px;
+  height: 1px;
+  background: var(--gje-gold);
+  align-self: center;
+}

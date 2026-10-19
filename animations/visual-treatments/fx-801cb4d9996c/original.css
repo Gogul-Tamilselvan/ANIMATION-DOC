@@ -1,0 +1,5 @@
+/* Original source: Minimalistic-main/src/components/forms/checkbox/checkbox.scss:15. Retain source context and custom properties. */
+
+		&:checked + .checkbox__text:after {
+			transform: scale(1);
+		}

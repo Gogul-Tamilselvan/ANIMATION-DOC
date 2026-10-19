@@ -1,0 +1,15 @@
+/* Original source: one-piece--main/css/style.css:355. Retain source context and custom properties. */
+
+.poster__paper {
+  position: relative;
+  container-type: inline-size;
+  aspect-ratio: 5 / 7;
+  display: flex; flex-direction: column; align-items: center;
+  padding: 6% 8% 5%;
+  text-align: center;
+  color: #2a1b10;
+  background:
+    radial-gradient(140% 110% at 50% 38%, transparent 58%, rgba(112, 72, 22, .32) 100%),
+    linear-gradient(180deg, #f3e9d0, #e8d6b0);
+  box-shadow: 0 38px 60px -34px rgba(46, 22, 0, .55), 0 2px 4px rgba(0, 0, 0, .08);
+}

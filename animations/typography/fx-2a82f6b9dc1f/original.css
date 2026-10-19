@@ -1,0 +1,4 @@
+/* Original source: Aivinci-main/src/components/ui/Button.module.css:113. Retain source context and custom properties. */
+.btn:not(.text):hover .icon svg {
+  transform: translate(1px, -1px);
+}

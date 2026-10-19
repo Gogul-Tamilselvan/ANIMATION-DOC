@@ -1,0 +1,2 @@
+/* Original source: Telangana-tech-main/dist/styles.css:3. Retain source context and custom properties. */
+.motion-ready .reveal { opacity:0;transform:translateY(26px);transition:opacity .85s ease,transform .85s cubic-bezier(.2,.7,.2,1) }

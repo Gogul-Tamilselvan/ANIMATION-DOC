@@ -1,0 +1,12 @@
+/* Original source: GIRL-main/folio.css:204. Retain source context and custom properties. */
+
+.fp__title{
+  margin-top:calc(24 * var(--fu));
+  max-width:40%;                 /* the reference breaks the title to 3 lines */
+  font-stretch:81%;
+  font-weight:600;
+  font-size:calc(42 * var(--fu));
+  line-height:1.02;
+  letter-spacing:.005em;
+  text-transform:uppercase;
+}

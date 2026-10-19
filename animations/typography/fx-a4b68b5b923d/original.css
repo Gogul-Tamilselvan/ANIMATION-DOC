@@ -1,0 +1,11 @@
+/* Original source: one-piece--main/css/style.css:247. Retain source context and custom properties. */
+
+.band__title {
+  font-family: var(--cond);
+  font-weight: 800;
+  font-size: clamp(42px, 6.6vw, 124px);
+  line-height: .9;
+  letter-spacing: .005em;
+  text-transform: uppercase;
+  text-align: center;
+}

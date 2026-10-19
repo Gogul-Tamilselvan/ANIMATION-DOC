@@ -1,0 +1,17 @@
+/* Original source: Bahubali-main/src/app/globals.css:1484. Retain source context and custom properties. */
+.finale-titlecard {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  /* Full-screen: the portrait title card covers the entire viewport. */
+  object-fit: cover;
+  object-position: center center;
+  /* Black background vanishes; the gold title glows over the atmosphere. */
+  mix-blend-mode: screen;
+  background: transparent;
+  will-change: opacity;
+}

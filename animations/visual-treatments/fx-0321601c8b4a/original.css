@@ -1,0 +1,10 @@
+/* Original source: geetha-main/css/men-rings.css:182. Retain source context and custom properties. */
+.gjmr__panel--hero .gjmr__panel-label::after {
+  content: "";
+  display: block;
+  width: 44px;
+  height: 1px;
+  margin: 7px auto 0;
+  background: linear-gradient(to right, rgba(169, 133, 60, 0), rgba(169, 133, 60, 0.8), rgba(169, 133, 60, 0));
+  transition: background 0.4s ease;
+}

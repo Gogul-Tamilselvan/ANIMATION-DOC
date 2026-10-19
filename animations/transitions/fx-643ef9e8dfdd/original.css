@@ -1,0 +1,8 @@
+/* Original source: velora-code-main/app/refresh.css:347. Retain source context and custom properties. */
+.hotspot-dot { width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--cream);
+  box-shadow: 0 0 0 0 #faf1dfaa;
+  animation: pulse 2.2s infinite;
+  transition: transform 0.3s; }

@@ -1,0 +1,5 @@
+/* Original source: -Gireesh-Portfolio-master/components/ui/Button.module.css:104. Retain source context and custom properties. */
+.btn:hover .arrow {
+  transform: rotate(-45deg);
+  color: var(--btn-fill-fg);
+}

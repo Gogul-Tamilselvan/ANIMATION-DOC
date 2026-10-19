@@ -1,0 +1,2 @@
+/* Original source: vara-studio-main/dist/styles.css:61. Retain source context and custom properties. */
+.fade { opacity:0;transform:translateY(22px);transition:opacity 1s var(--ease) var(--d,0s),transform 1.2s var(--ease) var(--d,0s) }

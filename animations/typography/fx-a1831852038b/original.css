@@ -1,0 +1,20 @@
+/* Original source: GIRL-main/fin.css:141. Retain source context and custom properties. */
+
+
+/* the final call — one strong interactive element */
+.fin__call{
+  position:absolute;
+  left:calc(64 * var(--fu2));
+  top:calc(380 * var(--fu2));
+  display:inline-flex; align-items:baseline; gap:calc(18 * var(--fu2));
+  font-stretch:81%;
+  font-weight:560;
+  font-size:calc(44 * var(--fu2));
+  letter-spacing:.015em;
+  text-transform:uppercase;
+  color:#fff;
+  text-decoration:none;
+  opacity:var(--e-copy,0);
+  transform:translate3d(calc(var(--mgx,0) * 1px), calc(var(--mgy,0) * 1px), 0);
+  transition:letter-spacing .5s cubic-bezier(.22,.61,.36,1);
+}

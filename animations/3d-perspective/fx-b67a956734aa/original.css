@@ -1,0 +1,11 @@
+/* Original source: GIRL-main/space.css:206. Retain source context and custom properties. */
+
+
+/* ---------------------------------------------------------------------------
+   HOVER — the screen leans out of the wall. Nothing glows.
+   --------------------------------------------------------------------------*/
+.pan.is-near:hover .pan__frame{
+  transform:translateZ(calc(11 * var(--au))) scale(1.02);
+  box-shadow:0 0 0 1px rgba(255,255,255,.19),
+             inset 0 1px 0 0 rgba(255,255,255,.07);
+}

@@ -1,0 +1,10 @@
+/* Original source: GIRL-main/looks.css:405. Retain source context and custom properties. */
+
+.lkp__name{
+  font-stretch:81%;
+  font-weight:560;
+  font-size:calc(19.5 * var(--ku));
+  letter-spacing:.075em;
+  text-transform:uppercase;
+  color:var(--red);
+}

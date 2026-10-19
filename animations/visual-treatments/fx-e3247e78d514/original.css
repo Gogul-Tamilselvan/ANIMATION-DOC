@@ -1,0 +1,11 @@
+/* Original source: geetha-main/css/men-rings.css:471. Retain source context and custom properties. */
+.gjmr__tile svg {
+  width: 55%;
+  height: 55%;
+  stroke: #a8823f;
+  fill: none;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: stroke 0.4s ease;
+}

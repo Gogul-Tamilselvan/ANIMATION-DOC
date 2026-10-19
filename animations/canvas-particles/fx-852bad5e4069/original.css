@@ -1,0 +1,9 @@
+/* Original source: Bahubali-main/src/app/globals.css:255. Retain source context and custom properties. */
+@keyframes fogDrift {
+  0% {
+    transform: translate3d(-2.2%, 0, 0);
+  }
+  100% {
+    transform: translate3d(2.2%, -2.4%, 0);
+  }
+}

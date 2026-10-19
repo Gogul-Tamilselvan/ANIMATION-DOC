@@ -1,0 +1,8 @@
+/* Original source: Ghost-Rider--main/styles/main.css:1298. Retain source context and custom properties. */
+.vc-col.is-live {
+  border-color: rgba(255, 122, 26, 0.42);
+  box-shadow:
+    0 40px 110px rgba(0, 0, 0, 0.75),
+    0 0 54px rgba(255, 122, 26, 0.13),
+    inset 0 0 70px rgba(0, 0, 0, 0.5);
+}

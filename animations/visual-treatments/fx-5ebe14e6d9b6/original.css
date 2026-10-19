@@ -1,0 +1,8 @@
+/* Original source: GIRL-main/story.css:301. Retain source context and custom properties. */
+
+.story__pimg::after{
+  content:"";
+  position:absolute; inset:0;
+  background:linear-gradient(200deg, rgba(200,14,20,.8) 0%, rgba(110,6,12,.55) 48%, rgba(20,1,2,.7) 100%);
+  mix-blend-mode:screen;
+}

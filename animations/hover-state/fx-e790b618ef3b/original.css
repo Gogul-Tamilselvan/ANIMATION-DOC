@@ -1,0 +1,4 @@
+/* Original source: velora-code-main/app/globals.css:291. Retain source context and custom properties. */
+.header.is-scrolled .header-brand { padding-top: 0;
+  transform: scale(0.87);
+  transform-origin: top center; }

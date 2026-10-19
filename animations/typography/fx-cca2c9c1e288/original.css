@@ -1,0 +1,19 @@
+/* Original source: GIRL-main/fin.css:256. Retain source context and custom properties. */
+
+
+/* back to top — minimal, lower right */
+.fin__top{
+  position:absolute;
+  right:calc(72 * var(--fu2));
+  bottom:calc(120 * var(--fu2));
+  display:inline-flex; align-items:center; gap:calc(12 * var(--fu2));
+  font-stretch:100%;
+  font-weight:420;
+  font-size:calc(13.5 * var(--fu2));
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:rgba(255,255,255,.6);
+  opacity:var(--e-soc,0);
+  transform:translate3d(calc(var(--mgx,0) * 1px), calc(var(--mgy,0) * 1px), 0);
+  transition:color .35s ease;
+}

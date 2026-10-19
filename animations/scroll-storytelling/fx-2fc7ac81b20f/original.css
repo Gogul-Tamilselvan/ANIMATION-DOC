@@ -1,0 +1,9 @@
+/* Original source: GoT-main/src/styles/world.css:7. Retain source context and custom properties. */
+
+
+.world-viewport {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: clip;
+}

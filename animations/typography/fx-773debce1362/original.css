@@ -1,0 +1,14 @@
+/* Original source: GIRL-main/hero.css:336. Retain source context and custom properties. */
+
+
+/* ---------------------------------------------------------------------------
+   FRAMES 05 / 06 — SUPPORTING COPY + DATE
+   --------------------------------------------------------------------------*/
+.copy{
+  position:absolute;
+  left:50%;
+  top:calc(745.06 * var(--u));
+  width:calc(528 * var(--u));   /* holds the reference's 3 line breaks */
+  transform:translateX(-50%);
+  text-align:center;
+}

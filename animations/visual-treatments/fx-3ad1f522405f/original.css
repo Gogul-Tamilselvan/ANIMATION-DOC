@@ -1,0 +1,3 @@
+/* Original source: GoT-main/src/styles/nav.css:84. Retain source context and custom properties. */
+
+.nav-audio .wave { transition: opacity var(--dur-fast) ease; opacity: 0.25; }

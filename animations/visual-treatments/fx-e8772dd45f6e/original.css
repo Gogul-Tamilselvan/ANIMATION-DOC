@@ -1,0 +1,27 @@
+/* Original source: -Gireesh-Portfolio-master/components/layout/Nav.module.css:179. Retain source context and custom properties. */
+.sheet {
+  pointer-events: auto;
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 20px;
+  right: 20px;
+  z-index: 2;
+  background: rgba(255, 255, 255, 0.97);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  box-shadow: 0 24px 60px -18px rgba(20, 20, 20, 0.22);
+  padding: 8px;
+  opacity: 0;
+  transform: translateY(-10px) scale(0.985);
+  transform-origin: 50% 0;
+  transition: opacity 0.32s ease, transform 0.42s var(--ease-out-expo);
+}
+.sheet {
+    left: 14px;
+    right: 14px;
+  }
+.sheet {
+    display: none;
+  }

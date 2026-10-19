@@ -1,0 +1,6 @@
+/* Original source: Software-Developer-main/styles.css:694. Retain source context and custom properties. */
+.is-settled .fx { animation: none;
+  opacity: 1;
+  transform: none;
+  filter: none;
+  will-change: auto; }

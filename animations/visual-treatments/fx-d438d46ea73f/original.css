@@ -1,0 +1,12 @@
+/* Original source: GoT-main/src/styles/dany.css:24. Retain source context and custom properties. */
+
+
+/* warm volumetric light — a fire glow below, golden rays above */
+.dany-warm {
+  background:
+    radial-gradient(78% 60% at 50% 106%, rgba(255, 148, 54, 0.5), rgba(190, 84, 20, 0.16) 46%, transparent 74%),
+    radial-gradient(60% 46% at 50% -8%, rgba(255, 196, 110, 0.28), transparent 70%);
+  mix-blend-mode: screen;
+  opacity: var(--dany-warm);
+  will-change: opacity;
+}

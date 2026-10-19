@@ -1,0 +1,14 @@
+/* Original source: Bahubali-main/src/app/globals.css:1047. Retain source context and custom properties. */
+.ptitle-vlight {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 80vmax;
+  height: 58vmax;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(40% 40% at 50% 50%, rgba(70, 140, 255, 0.3), rgba(30, 70, 160, 0.1) 46%, transparent 72%);
+  filter: blur(34px);
+  mix-blend-mode: screen;
+  opacity: 0;
+  pointer-events: none;
+}

@@ -1,0 +1,2 @@
+/* Original source: hidden-main/styles.css:6. Retain source context and custom properties. */
+.hero-photo>img{height:100%;object-fit:cover;object-position:50% 48%;transform:scale(calc(1.045 - var(--hero-progress)*.045))}

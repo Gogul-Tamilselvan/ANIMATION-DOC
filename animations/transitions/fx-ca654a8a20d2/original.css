@@ -1,0 +1,2 @@
+/* Original source: Telangana-tech-main/dist/styles.css:3. Retain source context and custom properties. */
+.circle-arrow { display:inline-grid;place-items:center;width:43px;height:43px;border:1px solid var(--line);border-radius:50%;font-size:1.2rem;flex-shrink:0;transition:background .25s,color .25s }

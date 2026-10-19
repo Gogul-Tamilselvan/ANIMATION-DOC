@@ -1,0 +1,12 @@
+/* Original source: Bahubali-main/src/app/globals.css:1456. Retain source context and custom properties. */
+.finale-stormfill::before {
+  content: "";
+  position: absolute;
+  inset: -12%;
+  background:
+    radial-gradient(40% 30% at 30% 42%, rgba(60, 120, 220, 0.14), transparent 60%),
+    radial-gradient(45% 32% at 72% 56%, rgba(80, 140, 230, 0.12), transparent 62%);
+  filter: blur(34px);
+  mix-blend-mode: screen;
+  animation: fogDrift 30s ease-in-out infinite alternate;
+}

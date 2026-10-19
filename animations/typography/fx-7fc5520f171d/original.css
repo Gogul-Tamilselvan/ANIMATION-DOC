@@ -1,0 +1,5 @@
+/* Original source: -paradise-main/src/styles/site.css:18. Retain source context and custom properties. */
+.js [data-reveal="headline"]:not([data-in]) {
+  opacity: 0;
+  transform: translate3d(var(--dist-headline), 0, 0);
+}

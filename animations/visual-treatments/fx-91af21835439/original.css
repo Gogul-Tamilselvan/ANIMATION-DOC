@@ -1,0 +1,4 @@
+/* Original source: -paradise-main/src/components/site/CubeHero.module.css:154. Retain source context and custom properties. */
+.inCta {
+  animation: rise-14 var(--h-cta-dur, 0.8s) var(--ease) var(--h-cta-delay, 1.5s) both;
+}

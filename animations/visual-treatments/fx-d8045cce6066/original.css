@@ -1,0 +1,3 @@
+/* Original source: GoT-main/src/styles/portal.css:53. Retain source context and custom properties. */
+
+  .hero-cta.is-igniting, .hero-cta.is-igniting::after { animation: none; }

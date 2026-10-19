@@ -1,0 +1,8 @@
+/* Original source: Project1-main/src/app/globals.css:172. Retain source context and custom properties. */
+
+
+  .paper-crumple {
+    mix-blend-mode: multiply;
+    background-repeat: repeat;
+    background-size: 1200px 1200px;
+  }

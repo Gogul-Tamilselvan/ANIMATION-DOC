@@ -1,0 +1,3 @@
+/* Original source: hidden-main/experience.css:7. Retain source context and custom properties. */
+
+.intro::after{content:'';position:absolute;inset:-50%;background-image:var(--grain);opacity:.12;mix-blend-mode:multiply;pointer-events:none;animation:grain 1.2s steps(6) infinite}

@@ -1,0 +1,7 @@
+/* Original source: siaara-main/css/section3.css:128. Retain source context and custom properties. */
+.or-frame { position: relative;
+  height: 69.9vh;
+  overflow: hidden;
+  background: #C9B295;
+  box-shadow: 0 22px 44px -16px rgba(64, 12, 8, 0);
+  transition: box-shadow 0.65s cubic-bezier(0.22, 1, 0.36, 1); }

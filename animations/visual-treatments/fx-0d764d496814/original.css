@@ -1,0 +1,4 @@
+/* Original source: durga-main/app/globals.css:12. Retain source context and custom properties. */
+.divine-statement a{border:1px solid #b89a6280;height:46px;width:46px;border-radius:50%;display:grid;place-items:center;transition:background .3s}
+.divine-statement a:hover{background:#ffffff12}
+.divine-statement a{height:40px;width:40px}

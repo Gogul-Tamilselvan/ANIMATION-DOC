@@ -1,0 +1,12 @@
+# OS / editor noise
+Thumbs.db
+ehthumbs.db
+desktop.ini
+.DS_Store
+*.swp
+
+# Saved web page mistakenly uploaded in place of "Image 7" — 128 files of
+# third-party scripts and thumbnails, not a project asset.
+# See DOCUMENTATION.md §3 "Known gaps".
+Image 7.html
+Image 7_files/

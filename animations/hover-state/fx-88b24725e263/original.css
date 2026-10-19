@@ -1,0 +1,3 @@
+/* Original source: velora-code-main/app/refresh.css:72. Retain source context and custom properties. */
+.is-loading .hero-copy,
+.is-ready .hero-copy { clip-path: none; }

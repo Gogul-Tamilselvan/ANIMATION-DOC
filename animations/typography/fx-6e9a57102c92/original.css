@@ -1,0 +1,13 @@
+/* Original source: GoT-main/src/styles/epilogue.css:139. Retain source context and custom properties. */
+
+
+.epilogue-contact {
+  font-family: var(--font-display);
+  font-size: 0.62rem;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: rgba(168, 159, 140, 0.62);
+  border-bottom: 1px solid rgba(201, 163, 95, 0.3);
+  padding: 6px 2px;
+  transition: color var(--dur-fast) ease;
+}

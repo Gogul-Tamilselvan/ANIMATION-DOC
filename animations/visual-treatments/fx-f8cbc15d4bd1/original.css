@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/necklace.css:154. Retain source context and custom properties. */
+@keyframes gjn-sweep-move {
+  from { transform: translate3d(26%, 0, 0); }
+  to   { transform: translate3d(-26%, 0, 0); }
+}

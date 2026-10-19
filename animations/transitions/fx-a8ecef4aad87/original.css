@@ -1,0 +1,11 @@
+/* Original source: velora-main/app/globals.css:827. Retain source context and custom properties. */
+@keyframes noteIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

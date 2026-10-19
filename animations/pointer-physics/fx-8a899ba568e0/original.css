@@ -1,0 +1,3 @@
+/* Original source: hidden-main/platform.css:397. Retain source context and custom properties. */
+
+.pf-plan-field{display:grid;align-content:start;padding:14px 16px;border:1px solid var(--line-2);border-radius:14px;background:#fff;cursor:pointer;transition:border-color .25s,box-shadow .25s}

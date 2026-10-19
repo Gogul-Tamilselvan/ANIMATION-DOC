@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/styles.css:10. Retain source context and custom properties. */
+.workflow-node { border:1px solid #c7d7cc;background:#fff;border-radius:9px;display:flex;align-items:center;gap:12px;padding:14px 16px;width:260px;position:relative;transition:border-color .4s,box-shadow .4s }

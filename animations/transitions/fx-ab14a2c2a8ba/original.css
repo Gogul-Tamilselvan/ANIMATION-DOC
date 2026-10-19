@@ -1,0 +1,2 @@
+/* Original source: Telangana-tech-main/dist/styles.css:3. Retain source context and custom properties. */
+nav>a:not(.nav-contact):after { content:'';position:absolute;bottom:7px;left:0;width:0;height:1px;background:var(--blue);transition:width .25s }

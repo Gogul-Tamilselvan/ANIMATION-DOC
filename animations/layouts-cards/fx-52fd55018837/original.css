@@ -1,0 +1,18 @@
+/* Original source: GIRL-main/behind.css:269. Retain source context and custom properties. */
+
+/* the circular step control riding the active frame's right border */
+.bsp__edge{
+  position:absolute;
+  right:calc(-31 * var(--bu)); top:calc(247 * var(--bu));
+  width:calc(62 * var(--bu)); height:calc(62 * var(--bu));
+  border:1px solid rgba(255,255,255,.7);
+  border-radius:50%;
+  background:rgba(0,0,0,.35);
+  color:#fff;
+  font-size:calc(15 * var(--bu));
+  letter-spacing:.05em;
+  display:grid; place-items:center;
+  opacity:0;
+  transition:opacity .4s ease .15s, border-color .35s ease;
+  pointer-events:none;
+}

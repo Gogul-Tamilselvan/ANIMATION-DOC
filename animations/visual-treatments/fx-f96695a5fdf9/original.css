@@ -1,0 +1,13 @@
+/* Original source: GIRL-main/looks.css:233. Retain source context and custom properties. */
+
+.lkn__halo{
+  position:absolute;
+  left:calc(50% - 24 * var(--ku)); top:calc(50% - 24 * var(--ku));
+  width:calc(48 * var(--ku)); height:calc(48 * var(--ku));
+  border-radius:50%;
+  border:1px solid rgba(206,1,15,.85);
+  opacity:0;
+  transform:scale(.55);
+  transition:opacity .45s cubic-bezier(.22,.61,.36,1),
+             transform .45s cubic-bezier(.22,.61,.36,1);
+}

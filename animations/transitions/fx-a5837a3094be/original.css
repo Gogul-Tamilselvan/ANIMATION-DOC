@@ -1,0 +1,5 @@
+/* Original source: radhimaa-main/assets/css/memory.css:393. Retain source context and custom properties. */
+@keyframes flutter {
+  from { transform: scaleX(1); }
+  to   { transform: scaleX(.62); }
+}

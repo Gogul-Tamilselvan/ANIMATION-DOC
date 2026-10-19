@@ -1,0 +1,5 @@
+/** grain shift keyframes — fx-d8f45e710cda
+ * Preserves original context. Isolated extraction is not certified. */
+import {mountOriginalScene} from '../../../components/original-scene.mjs';
+export const config={"id":"fx-d8f45e710cda","project":"GoT-main","url":"/p/GoT-main/","selector":"@keyframes grain-shift","trigger":"Mount, timeline, or component state"};
+export default function mount(container,options={}){return mountOriginalScene(container,{...config,...options});}

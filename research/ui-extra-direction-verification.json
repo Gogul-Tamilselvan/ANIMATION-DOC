@@ -1,0 +1,606 @@
+{
+  "results": [
+    {
+      "project": "thenga-main",
+      "component": "combobox",
+      "side": "left",
+      "passed": true,
+      "evidence": {
+        "side": "left",
+        "state": null,
+        "animation": "enter"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "combobox",
+      "side": "right",
+      "passed": true,
+      "evidence": {
+        "side": "right",
+        "state": null,
+        "animation": "enter"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "combobox",
+      "side": "top",
+      "passed": true,
+      "evidence": {
+        "side": "top",
+        "state": null,
+        "animation": "enter"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "combobox",
+      "side": "bottom",
+      "passed": true,
+      "evidence": {
+        "side": "bottom",
+        "state": null,
+        "animation": "enter"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "sidebar",
+      "side": "left",
+      "passed": true,
+      "evidence": {
+        "side": "left",
+        "state": "collapsed",
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "sidebar",
+      "side": "right",
+      "passed": true,
+      "evidence": {
+        "side": "right",
+        "state": "collapsed",
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "combobox",
+      "side": "left",
+      "passed": true,
+      "evidence": {
+        "side": "left",
+        "state": null,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "combobox",
+      "side": "right",
+      "passed": true,
+      "evidence": {
+        "side": "right",
+        "state": null,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "combobox",
+      "side": "bottom",
+      "passed": true,
+      "evidence": {
+        "side": "bottom",
+        "state": null,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "combobox",
+      "side": "top",
+      "passed": true,
+      "evidence": {
+        "side": "top",
+        "state": null,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "sidebar",
+      "side": "left",
+      "passed": true,
+      "evidence": {
+        "side": "left",
+        "state": "collapsed",
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "sidebar",
+      "side": "right",
+      "passed": true,
+      "evidence": {
+        "side": "right",
+        "state": "collapsed",
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "combobox",
+      "side": "left",
+      "passed": true,
+      "evidence": {
+        "side": "left",
+        "state": null,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "combobox",
+      "side": "right",
+      "passed": true,
+      "evidence": {
+        "side": "right",
+        "state": null,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "combobox",
+      "side": "top",
+      "passed": true,
+      "evidence": {
+        "side": "top",
+        "state": null,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "combobox",
+      "side": "bottom",
+      "passed": true,
+      "evidence": {
+        "side": "bottom",
+        "state": null,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "sidebar",
+      "side": "left",
+      "passed": true,
+      "evidence": {
+        "side": "left",
+        "state": "collapsed",
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "sidebar",
+      "side": "right",
+      "passed": true,
+      "evidence": {
+        "side": "right",
+        "state": "collapsed",
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "combobox",
+      "side": "left",
+      "passed": true,
+      "evidence": {
+        "side": "left",
+        "state": null,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "combobox",
+      "side": "right",
+      "passed": true,
+      "evidence": {
+        "side": "right",
+        "state": null,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "combobox",
+      "side": "top",
+      "passed": true,
+      "evidence": {
+        "side": "top",
+        "state": null,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "combobox",
+      "side": "bottom",
+      "passed": true,
+      "evidence": {
+        "side": "bottom",
+        "state": null,
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "sidebar",
+      "side": "left",
+      "passed": true,
+      "evidence": {
+        "side": "left",
+        "state": "collapsed",
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "sidebar",
+      "side": "right",
+      "passed": true,
+      "evidence": {
+        "side": "right",
+        "state": "collapsed",
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "combobox",
+      "side": "left",
+      "passed": true,
+      "evidence": {
+        "side": "left",
+        "state": null,
+        "animation": "enter"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "combobox",
+      "side": "right",
+      "passed": true,
+      "evidence": {
+        "side": "right",
+        "state": null,
+        "animation": "enter"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "combobox",
+      "side": "top",
+      "passed": true,
+      "evidence": {
+        "side": "top",
+        "state": null,
+        "animation": "enter"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "combobox",
+      "side": "bottom",
+      "passed": true,
+      "evidence": {
+        "side": "bottom",
+        "state": null,
+        "animation": "enter"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "sidebar",
+      "side": "left",
+      "passed": true,
+      "evidence": {
+        "side": "left",
+        "state": "collapsed",
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "sidebar",
+      "side": "right",
+      "passed": true,
+      "evidence": {
+        "side": "right",
+        "state": "collapsed",
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "select",
+      "side": "right",
+      "passed": true,
+      "evidence": {
+        "side": "right",
+        "state": "open",
+        "animation": "enter"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "select",
+      "side": "left",
+      "passed": true,
+      "evidence": {
+        "side": "left",
+        "state": "open",
+        "animation": "enter"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "select",
+      "side": "top",
+      "passed": true,
+      "evidence": {
+        "side": "top",
+        "state": "open",
+        "animation": "enter"
+      },
+      "errors": []
+    },
+    {
+      "project": "thenga-main",
+      "component": "select",
+      "side": "bottom",
+      "passed": true,
+      "evidence": {
+        "side": "bottom",
+        "state": "open",
+        "animation": "enter"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "select",
+      "side": "left",
+      "passed": true,
+      "evidence": {
+        "side": "left",
+        "state": "open",
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "select",
+      "side": "top",
+      "passed": true,
+      "evidence": {
+        "side": "top",
+        "state": "open",
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "select",
+      "side": "right",
+      "passed": true,
+      "evidence": {
+        "side": "right",
+        "state": "open",
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-code-main",
+      "component": "select",
+      "side": "bottom",
+      "passed": true,
+      "evidence": {
+        "side": "bottom",
+        "state": "open",
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "select",
+      "side": "left",
+      "passed": true,
+      "evidence": {
+        "side": "left",
+        "state": "open",
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "select",
+      "side": "right",
+      "passed": true,
+      "evidence": {
+        "side": "right",
+        "state": "open",
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "select",
+      "side": "top",
+      "passed": true,
+      "evidence": {
+        "side": "top",
+        "state": "open",
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "velora-main",
+      "component": "select",
+      "side": "bottom",
+      "passed": true,
+      "evidence": {
+        "side": "bottom",
+        "state": "open",
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "select",
+      "side": "left",
+      "passed": true,
+      "evidence": {
+        "side": "left",
+        "state": "open",
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "select",
+      "side": "right",
+      "passed": true,
+      "evidence": {
+        "side": "right",
+        "state": "open",
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "select",
+      "side": "bottom",
+      "passed": true,
+      "evidence": {
+        "side": "bottom",
+        "state": "open",
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "VISITE-main",
+      "component": "select",
+      "side": "top",
+      "passed": true,
+      "evidence": {
+        "side": "top",
+        "state": "open",
+        "animation": "none"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "select",
+      "side": "left",
+      "passed": true,
+      "evidence": {
+        "side": "left",
+        "state": "open",
+        "animation": "enter"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "select",
+      "side": "right",
+      "passed": true,
+      "evidence": {
+        "side": "right",
+        "state": "open",
+        "animation": "enter"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "select",
+      "side": "top",
+      "passed": true,
+      "evidence": {
+        "side": "top",
+        "state": "open",
+        "animation": "enter"
+      },
+      "errors": []
+    },
+    {
+      "project": "Priya-main",
+      "component": "select",
+      "side": "bottom",
+      "passed": true,
+      "evidence": {
+        "side": "bottom",
+        "state": "open",
+        "animation": "enter"
+      },
+      "errors": []
+    }
+  ],
+  "total": 50,
+  "passed": 50
+}

@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/necklace.css:399. Retain source context and custom properties. */
+@keyframes gjn-drip {
+  from { transform: translateY(-100%); }
+  to   { transform: translateY(240%); }
+}

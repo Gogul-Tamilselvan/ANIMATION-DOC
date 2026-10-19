@@ -1,0 +1,7 @@
+/* Original source: GIRL-main/hero.css:101. Retain source context and custom properties. */
+
+.girl__img--soft{
+  filter:blur(calc(16 * var(--u)));
+  transform:translate(-1.94%,-4.51%) scale(1.055);
+  opacity:1;
+}

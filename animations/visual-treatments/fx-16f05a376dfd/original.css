@@ -1,0 +1,7 @@
+/* Original source: Ghost-Rider--main/styles/main.css:1391. Retain source context and custom properties. */
+.ff-dot {
+  width: 5px; height: 5px;
+  border-radius: 50%;
+  background: rgba(179, 84, 30, 0.32);
+  transition: background 0.6s, box-shadow 0.6s, transform 0.6s var(--ease-cine);
+}

@@ -1,0 +1,17 @@
+/* Original source: Mahira-main/css/auth.css:347. Retain source context and custom properties. */
+
+
+/* ---------- primary CTA ---------- */
+.au-cta {
+  position: relative; overflow: hidden;
+  margin-top: 20px;
+  height: 54px;
+  display: inline-flex; align-items: center; justify-content: center; gap: 14px;
+  background: var(--au-forest);
+  border: 1px solid var(--au-forest);
+  border-radius: 3px;
+  font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase;
+  color: #F4EEE0;
+  cursor: pointer;
+  transition: color 0.4s var(--ease), border-color 0.4s var(--ease), transform 0.3s var(--ease), box-shadow 0.4s var(--ease);
+}

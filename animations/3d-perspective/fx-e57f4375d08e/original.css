@@ -1,0 +1,14 @@
+/* Original source: GIRL-main/behind.css:125. Retain source context and custom properties. */
+
+
+/* ---------------------------------------------------------------------------
+   SCENE — the studio the prints move through
+   --------------------------------------------------------------------------*/
+.behind__scene{
+  position:absolute; inset:0;
+  perspective:calc(1500 * var(--bu));
+  perspective-origin:calc(50.7% + var(--px,0%)) calc(45.8% + var(--py,0%));
+  z-index:2;
+  opacity:0;
+  transition:opacity .65s ease;
+}

@@ -1,0 +1,3 @@
+/* Original source: GIRL-main/hero.css:474. Retain source context and custom properties. */
+
+[data-state="preload"] .secnav__list a[aria-current]::after{ transform:scaleX(0); }

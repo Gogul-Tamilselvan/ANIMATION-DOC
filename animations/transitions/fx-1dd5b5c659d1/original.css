@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/styles.css:15. Retain source context and custom properties. */
+@keyframes unfoldCompact{0%,15%{opacity:0;transform:translate(0,70px) scale(.8)}35%{opacity:1;transform:translate(calc(var(--i)*5px),70px) rotate(calc(var(--i)*-2deg))}100%{opacity:1;transform:translate(calc(var(--i)*51px),calc(var(--i)*29px)) rotate(calc(-5deg + var(--i)*1.5deg))}}

@@ -1,0 +1,12 @@
+/* Original source: Bahubali-main/src/app/globals.css:752. Retain source context and custom properties. */
+.batmo-smoke {
+  position: absolute;
+  inset: -15%;
+  background:
+    radial-gradient(45% 40% at 25% 78%, rgba(20, 30, 50, 0.55), transparent 60%),
+    radial-gradient(50% 45% at 72% 70%, rgba(14, 22, 40, 0.5), transparent 62%),
+    radial-gradient(40% 40% at 50% 92%, rgba(24, 34, 58, 0.5), transparent 60%);
+  filter: blur(40px);
+  opacity: calc(0.55 * var(--duel-fog));
+  animation: fogDrift 38s ease-in-out infinite alternate;
+}

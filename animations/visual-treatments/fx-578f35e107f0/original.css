@@ -1,0 +1,13 @@
+/* Original source: GIRL-main/fin.css:243. Retain source context and custom properties. */
+
+.fin__soc a::before{
+  content:"";
+  position:absolute;
+  left:calc(-13 * var(--fu2)); top:calc(5 * var(--fu2));
+  width:calc(5 * var(--fu2)); height:calc(5 * var(--fu2));
+  border-radius:50%;
+  background:var(--red);
+  opacity:0;
+  transform:scale(.4);
+  transition:opacity .3s ease, transform .3s ease;
+}

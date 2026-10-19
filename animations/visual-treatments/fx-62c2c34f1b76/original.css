@@ -1,0 +1,9 @@
+/* Original source: -paradise-main/src/components/CinematicText.module.css:434. Retain source context and custom properties. */
+.arrow {
+  position: relative;
+  width: 54px;
+  height: 1px;
+  background: var(--ivory);
+  transition: width 0.9s var(--ease-cine), background 0.6s;
+}
+.arrow { width: 32px; }

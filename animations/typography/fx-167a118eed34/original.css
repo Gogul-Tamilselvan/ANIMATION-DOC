@@ -1,0 +1,14 @@
+/* Original source: Minimalistic-main/src/components/forms/radio/radio.scss:42. Retain source context and custom properties. */
+
+		&:after {
+			content: "";
+			transition: all 0.3s ease 0s;
+			transform: scale(0);
+			width: 10px;
+			height: 10px;
+			border-radius: 50%;
+			background-color: #7a956b;
+			position: absolute;
+			left: 5px;
+			top: 5px;
+		}

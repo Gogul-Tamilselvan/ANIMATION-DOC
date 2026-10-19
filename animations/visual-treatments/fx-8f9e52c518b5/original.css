@@ -1,0 +1,7 @@
+/* Original source: geetha-main/css/intro.css:158. Retain source context and custom properties. */
+@keyframes gji-sweep {
+  0% { transform: translateX(-160%) skewX(-16deg); opacity: 0; }
+  18% { opacity: 0.85; }
+  82% { opacity: 0.7; }
+  100% { transform: translateX(760%) skewX(-16deg); opacity: 0; }
+}

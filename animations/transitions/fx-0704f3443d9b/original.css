@@ -1,0 +1,2 @@
+/* Original source: vara-studio-main/dist/styles.css:68. Retain source context and custom properties. */
+.image-button.img-reveal img { scale:1.32;transition:transform 1.2s var(--ease),scale 2.2s var(--ease) }

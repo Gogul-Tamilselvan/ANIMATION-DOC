@@ -1,0 +1,4 @@
+/* Original source: Mahira-main/css/styles.css:1663. Retain source context and custom properties. */
+
+.b-corner-orna::after { content: ""; position: absolute; right: 26%; top: -0.2cqw; width: 0.45cqw; height: 0.45cqw;
+  transform: rotate(45deg); background: #c9a35f; }

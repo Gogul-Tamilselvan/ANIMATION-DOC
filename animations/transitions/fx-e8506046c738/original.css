@@ -1,0 +1,11 @@
+/* Original source: velora-main/app/globals.css:1077. Retain source context and custom properties. */
+@keyframes dialogIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

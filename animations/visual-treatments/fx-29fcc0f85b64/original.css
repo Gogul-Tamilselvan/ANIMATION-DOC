@@ -1,0 +1,6 @@
+/* Original source: geetha-main/css/bangles.css:136. Retain source context and custom properties. */
+.gjbn__bud img:nth-child(1) {
+  clip-path: inset(0 66% 0 0);
+  transform-origin: 147% 100%;
+  transform: rotate(calc(var(--po) * -62deg)) translateY(calc(var(--po) * 5%));
+}

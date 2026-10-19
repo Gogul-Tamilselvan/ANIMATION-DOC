@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/styles.css:8. Retain source context and custom properties. */
+.integration-tile { width:105px;height:100px;padding:20px 13px 12px;border:1px solid #e9ecf2;border-radius:14px;background:#fff;transform:rotate(var(--tilt));display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;box-shadow:0 5px 8px #0c347405;transition:transform .3s }

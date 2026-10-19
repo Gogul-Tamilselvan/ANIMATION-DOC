@@ -1,0 +1,17 @@
+/* Original source: GIRL-main/fin.css:279. Retain source context and custom properties. */
+
+
+/* the small print — the very last line of the magazine */
+.fin__base{
+  position:absolute;
+  left:calc(64 * var(--fu2)); right:calc(72 * var(--fu2));
+  bottom:calc(38 * var(--fu2));
+  display:flex; justify-content:space-between; align-items:baseline;
+  font-stretch:81%;
+  font-weight:400;
+  font-size:calc(12.5 * var(--fu2));
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:rgba(255,255,255,.42);
+  opacity:var(--e-base,0);
+}

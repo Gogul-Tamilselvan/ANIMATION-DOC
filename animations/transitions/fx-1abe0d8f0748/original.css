@@ -1,0 +1,9 @@
+/* Original source: stepai-main/dist/live.css:65. Retain source context and custom properties. */
+.nav-island { pointer-events: auto; position: relative; width: var(--wrap); margin-inline: auto; height: 62px;
+  display: flex; align-items: center; gap: 16px; padding: 0 9px 0 18px; border-radius: 40px;
+  background: rgb(252 252 252 / .8);
+  border: 1px solid rgb(12 52 116 / .08);
+  backdrop-filter: blur(18px) saturate(1.5); -webkit-backdrop-filter: blur(18px) saturate(1.5);
+  box-shadow: 0 1px 0 rgb(255 255 255 / .7) inset, 0 12px 34px -20px rgb(12 52 116 / .4);
+  color: #102d57;
+  transition: width .7s var(--ease), height .5s var(--ease), box-shadow .4s; }

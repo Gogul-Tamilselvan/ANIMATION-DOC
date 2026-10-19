@@ -1,0 +1,62 @@
+Bundled license information:
+
+get-size/get-size.js:
+  /*!
+   * getSize v2.0.3
+   * measure size of elements
+   * MIT license
+   */
+
+outlayer/outlayer.js:
+  /*!
+   * Outlayer v2.1.1
+   * the brains and guts of a layout library
+   * MIT license
+   */
+
+masonry-layout/masonry.js:
+  /*!
+   * Masonry v4.2.2
+   * Cascading grid layout library
+   * https://masonry.desandro.com
+   * MIT License
+   * by David DeSandro
+   */
+
+isotope-layout/js/layout-modes/masonry.js:
+  /*!
+   * Masonry layout mode
+   * sub-classes Masonry
+   * https://masonry.desandro.com
+   */
+
+isotope-layout/js/isotope.js:
+  /*!
+   * Isotope v3.0.6
+   *
+   * Licensed GPLv3 for open source use
+   * or Isotope Commercial License for commercial use
+   *
+   * https://isotope.metafizzy.co
+   * Copyright 2010-2018 Metafizzy
+   */
+
+gsap/gsap-core.js:
+  /*!
+   * GSAP 3.13.0
+   * https://gsap.com
+   *
+   * @license Copyright 2008-2025, GreenSock. All rights reserved.
+   * Subject to the terms at https://gsap.com/standard-license
+   * @author: Jack Doyle, jack@greensock.com
+  */
+
+gsap/CSSPlugin.js:
+  /*!
+   * CSSPlugin 3.13.0
+   * https://gsap.com
+   *
+   * Copyright 2008-2025, GreenSock. All rights reserved.
+   * Subject to the terms at https://gsap.com/standard-license
+   * @author: Jack Doyle, jack@greensock.com
+  */

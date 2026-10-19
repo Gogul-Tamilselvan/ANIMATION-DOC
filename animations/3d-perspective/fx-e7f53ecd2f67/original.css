@@ -1,0 +1,8 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Stack/DesignStack.module.css:147. Retain source context and custom properties. */
+.card:hover .face {
+  transform: scale(1.14);
+  background: #fff;
+  border-color: rgba(255, 46, 15, 0.3);
+  box-shadow: 0 22px 50px -14px rgba(20, 20, 20, 0.24),
+    0 0 0 4px rgba(255, 46, 15, 0.08);
+}

@@ -1,0 +1,15 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Experience/Experience.module.css:416. Retain source context and custom properties. */
+.navItem:hover {
+  color: var(--ink-2);
+}
+.navItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #b9b9bf;
+  padding: 5px 2px;
+  cursor: pointer;
+  transition: color 0.25s ease;
+}

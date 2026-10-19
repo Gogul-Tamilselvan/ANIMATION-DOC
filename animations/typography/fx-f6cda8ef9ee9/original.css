@@ -1,0 +1,23 @@
+/* Original source: GoT-main/src/styles/epilogue.css:62. Retain source context and custom properties. */
+
+
+.epilogue-heading {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(1.9rem, 5.2vw, 4.2rem);
+  letter-spacing: 0.26em;
+  text-indent: 0.26em;
+  text-transform: uppercase;
+  line-height: 1.15;
+  text-wrap: balance;
+  background: linear-gradient(180deg,
+    #fbfaf6 0%, #e6e2d6 32%, #9b968a 48%, #f2eee2 58%, #746f62 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter:
+    drop-shadow(0 1px 1px rgba(255, 255, 250, 0.22))
+    drop-shadow(0 3px 24px rgba(6, 8, 14, 0.9));
+  opacity: 0;
+  will-change: opacity, transform, filter;
+}

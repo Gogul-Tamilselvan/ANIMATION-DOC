@@ -1,0 +1,8 @@
+/* Original source: mamitha-baiju-main/src/index.css:196. Retain source context and custom properties. */
+
+
+.wing-fold {
+  transform-origin: 50% 50%;
+  animation: wing-fold var(--flap, 0.9s) ease-in-out infinite;
+  will-change: transform;
+}

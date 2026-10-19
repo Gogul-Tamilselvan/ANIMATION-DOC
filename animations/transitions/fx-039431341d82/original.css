@@ -1,0 +1,8 @@
+/* Original source: velora-main/app/globals.css:858. Retain source context and custom properties. */
+.text-link { display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid currentColor;
+  font-size: 14px;
+  transition: gap 0.3s; }

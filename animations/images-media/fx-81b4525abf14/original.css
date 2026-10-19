@@ -1,0 +1,9 @@
+/* Original source: geetha-main/css/stage.css:543. Retain source context and custom properties. */
+.gj-display__image { transition: filter 0.5s ease; }
+.gj-display__image {
+  display: block;
+  height: 100%;
+  width: auto;
+  -webkit-user-drag: none;
+}
+.gj-display__image { transition: none; }

@@ -1,0 +1,7 @@
+/* Original source: Mahira-main/css/styles.css:793. Retain source context and custom properties. */
+
+.slide-content.in .eyebrow,
+.slide-content.in .headline,
+.slide-content.in .tagline,
+.slide-content.in .subcopy,
+.slide-content.in .cta-row { opacity: 1; transform: translateY(0); }

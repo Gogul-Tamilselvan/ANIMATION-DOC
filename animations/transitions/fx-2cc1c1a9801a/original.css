@@ -1,0 +1,2 @@
+/* Original source: VISITE-main/app/globals.css:4. Retain source context and custom properties. */
+.back-top>svg { width:44px;height:44px;border:1px solid var(--line);border-radius:50%;padding:11px;transform:rotate(-90deg);transition:background .3s }

@@ -1,0 +1,3 @@
+/* Original source: GIRL-main/behind.css:225. Retain source context and custom properties. */
+
+.behind.is-hovering .bsp.is-live:not(:hover){ opacity:calc(var(--o) * .8); }

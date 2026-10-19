@@ -1,0 +1,8 @@
+/* Original source: velora-code-main/app/refresh.css:607. Retain source context and custom properties. */
+.moment-media img { position: absolute;
+  inset: 0 -14%;
+  width: 128%;
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+  transition: filter 0.6s; }

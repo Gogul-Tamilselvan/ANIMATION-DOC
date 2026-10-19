@@ -1,0 +1,2 @@
+/* Original source: Telangana-tech-main/dist/styles.css:56. Retain source context and custom properties. */
+.related-logo img { width:calc(var(--w) * 1px * var(--logo-scale));height:calc(var(--h) * 1px * var(--logo-scale));object-fit:contain;transition:transform .5s cubic-bezier(.2,.8,.2,1) }

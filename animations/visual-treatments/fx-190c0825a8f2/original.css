@@ -1,0 +1,14 @@
+/* Original source: -paradise-main/src/components/Hero.module.css:108. Retain source context and custom properties. */
+.leak {
+  position: absolute;
+  z-index: 4;
+  left: -20vmax;
+  top: -25vmax;
+  width: 90vmax;
+  height: 70vmax;
+  background: radial-gradient(closest-side, rgba(255, 176, 96, 0.55), rgba(255, 120, 40, 0.16) 48%, transparent 72%);
+  mix-blend-mode: screen;
+  opacity: var(--leak);
+  transform: translate3d(calc(var(--mx) * 4vw), calc(var(--my) * 3vh), 0);
+  pointer-events: none;
+}

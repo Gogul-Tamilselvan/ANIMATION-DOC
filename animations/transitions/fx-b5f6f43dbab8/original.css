@@ -1,0 +1,2 @@
+/* Original source: VISITE-main/app/globals.css:7. Retain source context and custom properties. */
+@keyframes firefly{0%,100%{opacity:0;transform:translate3d(0,10px,0)}50%{opacity:.65;transform:translate3d(14px,-20px,0)}}

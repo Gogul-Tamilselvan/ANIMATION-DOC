@@ -1,0 +1,2 @@
+/* Original source: vara-studio-main/dist/styles.css:90. Retain source context and custom properties. */
+.header { transition:background .4s,color .4s,translate .8s var(--ease) }

@@ -1,0 +1,6 @@
+/* Original source: Minimalistic-main/src/components/forms/range/range.scss:72. Retain source context and custom properties. */
+
+.noUi-state-tap .noUi-connect,
+.noUi-state-tap .noUi-origin {
+	transition: transform 0.3s;
+}

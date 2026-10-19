@@ -1,0 +1,2 @@
+/* Original source: vara-studio-main/dist/styles.css:122. Retain source context and custom properties. */
+.tab-bar { position:absolute;left:0;bottom:12px;width:1px;height:1px;background:var(--ink);transform-origin:0 0;transition:transform .7s var(--ease),opacity .3s;pointer-events:none }

@@ -1,0 +1,3 @@
+/* Original source: GIRL-main/story.css:392. Retain source context and custom properties. */
+
+.story__ptix:hover{ border-color:var(--red); }

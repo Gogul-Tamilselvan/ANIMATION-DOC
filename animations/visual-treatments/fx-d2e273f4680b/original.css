@@ -1,0 +1,24 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Gallery/Gallery.module.css:97. Retain source context and custom properties. */
+.wallView {
+  position: relative;
+  /* takes every pixel the title and footer don't need — this is what makes
+     the wall the hero of the frame instead of a widget below the fold */
+  flex: 1;
+  min-height: 0;
+  margin-top: clamp(14px, 2.4vh, 30px);
+  /* a longer lens: the plane still has depth, but the projection no longer
+     magnifies the near side off the edge of the frame */
+  perspective: 2000px;
+  perspective-origin: 50% 44%;
+  overflow: hidden;
+}
+.wallView {
+  }
+.wallView {
+    margin-top: 18px;
+  }
+.wallView {
+    height: auto;
+    perspective: none;
+    padding: 0 24px 28px;
+  }

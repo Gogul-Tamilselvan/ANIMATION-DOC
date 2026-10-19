@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/motion.css:3. Retain source context and custom properties. */
+.motion-ready:not(.reduce-motion) .hero-card:hover .hero-card-face { transform:translateY(-16px) rotate(-3deg) scale(1.03) }

@@ -1,0 +1,3 @@
+/* Original source: velora-main/app/globals.css:388. Retain source context and custom properties. */
+.pill.dark:hover { background: var(--ink);
+  color: var(--cream); }

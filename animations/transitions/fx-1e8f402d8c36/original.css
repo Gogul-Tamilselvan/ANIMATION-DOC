@@ -1,0 +1,2 @@
+/* Original source: thenga-main/app/globals.css:6. Retain source context and custom properties. */
+.three-stage { position:absolute;inset:0;z-index:3;opacity:0;transition:opacity .6s }

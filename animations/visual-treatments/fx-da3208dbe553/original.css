@@ -1,0 +1,10 @@
+/* Original source: geetha-main/css/men-rings.css:121. Retain source context and custom properties. */
+.gjmr__hang {
+  position: relative;
+  display: block;
+  transform-origin: 50% 0;
+  animation: gjmr-sway var(--swayd, 7.5s) ease-in-out var(--swayo, 0s) infinite alternate;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+.gjmr__hang { animation: none; transition: none; }

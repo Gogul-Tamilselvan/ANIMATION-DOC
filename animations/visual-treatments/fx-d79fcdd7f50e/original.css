@@ -1,0 +1,3 @@
+/* Original source: Priya-main/app/globals.css:79. Retain source context and custom properties. */
+
+.gallery-image img{height:100%;width:100%;object-fit:cover;transition:transform 1.8s;transform:scale(1.01)}

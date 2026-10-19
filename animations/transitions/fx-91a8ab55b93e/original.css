@@ -1,0 +1,11 @@
+/* Original source: radhimaa-main/assets/css/hero.css:1075. Retain source context and custom properties. */
+.foot__sound { display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 6px 2px;
+  border: 0;
+  background: none;
+  color: var(--ui-dim);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: color 420ms ease; }

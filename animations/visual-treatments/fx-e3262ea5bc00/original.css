@@ -1,0 +1,12 @@
+/* Original source: GIRL-main/hero.css:479. Retain source context and custom properties. */
+
+  [data-state] [data-in],
+  [data-state] .rail__rule,
+  [data-state] .secnav__track,
+  [data-state] .secnav__dot,
+  [data-state] .secnav__list a[aria-current]::after,
+  [data-state] .bts__rule{
+    opacity:1 !important;
+    transform:none !important;
+    filter:none !important;
+  }

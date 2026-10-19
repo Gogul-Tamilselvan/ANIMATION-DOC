@@ -1,0 +1,13 @@
+/* Original source: Minimalistic-main/src/components/layout/header/header.scss:214. Retain source context and custom properties. */
+
+		position: absolute;
+		width: 50%;
+		height: 2px;
+		background-color: $secondaryColor;
+		border-radius: 2px;
+		transition: transform 0.5s, background-color 0.5s;
+		display: block;
+
+		&:first-child {
+			transform: translateY(-5px);
+		}

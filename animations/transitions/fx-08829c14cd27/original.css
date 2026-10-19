@@ -1,0 +1,5 @@
+/* Original source: siaara-main/css/section3.css:158. Retain source context and custom properties. */
+.or-scrim { position: absolute;
+  inset: 0;
+  pointer-events: none;
+  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1); }

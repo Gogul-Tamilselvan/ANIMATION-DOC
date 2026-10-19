@@ -1,0 +1,9 @@
+/* Original source: Mahira-main/css/styles.css:1458. Retain source context and custom properties. */
+
+.k-go {
+  width: 2.3cqw; height: 2.3cqw; min-width: 20px; min-height: 20px;
+  border: 1px solid rgba(238,228,205,.72); border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+  color: #eee4cd;
+  transition: background .4s, color .4s, border-color .4s, transform .4s var(--ease);
+}

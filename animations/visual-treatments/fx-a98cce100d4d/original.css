@@ -1,0 +1,7 @@
+/* Original source: Mahira-main/css/shop.css:628. Retain source context and custom properties. */
+
+.trk-dot {
+  width: 29px; height: 29px; border-radius: 50%; border: 1px solid var(--s-line);
+  background: var(--s-ivory); display: flex; align-items: center; justify-content: center;
+  transition: background 0.4s var(--ease), border-color 0.4s var(--ease);
+}

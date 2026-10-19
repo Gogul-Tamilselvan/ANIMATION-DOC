@@ -1,0 +1,15 @@
+/* Original source: Project1-main/src/app/globals.css:159. Retain source context and custom properties. */
+
+
+  .paper-grid {
+    background-image:
+      linear-gradient(to right, var(--grid-line) 0 1px, transparent 1px 100%),
+      linear-gradient(to bottom, var(--grid-line) 0 1px, transparent 1px 100%);
+    background-size: var(--grid-cell) var(--grid-cell);
+    /* A scanned sheet is never perfectly square to the screen. */
+    transform: rotate(0.14deg) scale(1.02);
+    transform-origin: center;
+    /* Ink density varies across the page — the detail that kills the CSS look. */
+    mask-size: 900px 900px;
+    -webkit-mask-size: 900px 900px;
+  }

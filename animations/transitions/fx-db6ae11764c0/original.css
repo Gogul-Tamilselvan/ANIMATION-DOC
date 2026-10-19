@@ -1,0 +1,9 @@
+/* Original source: Software-Developer-main/styles.css:1440. Retain source context and custom properties. */
+.ab-line { position: absolute;
+  left: 2.2svh;
+  bottom: 4.6svh;
+  width: 4.5svh;
+  height: 2px;
+  background: #d3382b;
+  transform-origin: 0 50%;
+  transition: transform 0.45s var(--ease-cine); }

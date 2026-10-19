@@ -1,0 +1,19 @@
+[
+  {
+    "project": "-Gireesh-Portfolio-master",
+    "filePrefixes": [
+      "components/lab/TunnelType",
+      "app/tunnel/"
+    ],
+    "url": "/p/-Gireesh-Portfolio-master/tunnel/",
+    "reason": "Exact original lab route renders TunnelType; wheel/touch camera, pointer parallax and type mask."
+  },
+  {
+    "project": "-Gireesh-Portfolio-master",
+    "filePrefixes": [
+      "app/work/[slug]/"
+    ],
+    "url": "/p/-Gireesh-Portfolio-master/work/heeding-marketplace/",
+    "reason": "Original CaseView under original Layout, populated with real heeding-marketplace slug; all 14 original slugs also compiled."
+  }
+]

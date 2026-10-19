@@ -1,0 +1,11 @@
+/* Original source: one-piece--main/css/style.css:166. Retain source context and custom properties. */
+
+.film__grain {
+  position: absolute; inset: -50%;
+  pointer-events: none;
+  background-image: var(--noise);
+  background-size: 170px;
+  opacity: .16;
+  mix-blend-mode: overlay;
+  animation: grain 1s steps(6) infinite;
+}

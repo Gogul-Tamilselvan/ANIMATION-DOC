@@ -1,0 +1,10 @@
+/* Original source: Bahubali-main/src/app/globals.css:710. Retain source context and custom properties. */
+.duel-grade {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  mix-blend-mode: multiply;
+  background:
+    linear-gradient(180deg, rgba(8, 20, 52, 0.5) 0%, rgba(6, 12, 30, 0.18) 44%, rgba(2, 5, 14, 0.62) 100%),
+    radial-gradient(120% 80% at 50% 32%, rgba(24, 64, 150, 0.14), transparent 60%);
+}

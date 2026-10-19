@@ -1,0 +1,10 @@
+/* Original source: siaara-main/css/section4.css:235. Retain source context and custom properties. */
+.sc-pill::after { content: '';
+  position: absolute;
+  inset: 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(242, 228, 202, 0.8);
+  opacity: 0;
+  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+  z-index: 3; }

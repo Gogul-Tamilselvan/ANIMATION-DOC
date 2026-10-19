@@ -1,0 +1,6 @@
+/* Original source: mamitha-baiju-main/src/index.css:217. Retain source context and custom properties. */
+
+
+.wing-photo {
+  animation: wing-photo var(--flap, 0.9s) ease-in-out infinite;
+}

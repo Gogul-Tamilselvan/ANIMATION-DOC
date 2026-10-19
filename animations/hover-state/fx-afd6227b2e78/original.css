@@ -1,0 +1,5 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Connect/Connect.module.css:195. Retain source context and custom properties. */
+.social:hover .glyph {
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+}

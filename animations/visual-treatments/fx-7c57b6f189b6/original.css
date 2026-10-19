@@ -1,0 +1,6 @@
+/* Original source: -paradise-main/src/components/site/Billboard.module.css:95. Retain source context and custom properties. */
+.layer {
+  position: absolute;
+  inset: 0;
+  transition: opacity var(--rot) ease-in-out;
+}

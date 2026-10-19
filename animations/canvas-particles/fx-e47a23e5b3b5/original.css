@@ -1,0 +1,21 @@
+/* Original source: Bahubali-main/src/app/globals.css:289. Retain source context and custom properties. */
+@keyframes grainShift {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  20% {
+    transform: translate3d(-3%, 2%, 0);
+  }
+  40% {
+    transform: translate3d(2%, -3%, 0);
+  }
+  60% {
+    transform: translate3d(-2%, 1%, 0);
+  }
+  80% {
+    transform: translate3d(3%, 2%, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}

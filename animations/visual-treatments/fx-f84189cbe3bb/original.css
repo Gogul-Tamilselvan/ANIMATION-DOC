@@ -1,0 +1,6 @@
+/* Original source: geetha-main/css/stage.css:524. Retain source context and custom properties. */
+.gj-display__sweep--glints {
+  -webkit-mask-mode: luminance, alpha;          /* the glint mask is greyscale: white = stone */
+  mask-mode: luminance, alpha;
+  mix-blend-mode: plus-lighter;
+}

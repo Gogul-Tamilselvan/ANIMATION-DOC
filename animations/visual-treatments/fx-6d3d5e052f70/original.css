@@ -1,0 +1,4 @@
+/* Original source: Mahira-main/css/styles.css:1180. Retain source context and custom properties. */
+
+.x-stage::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 9%; z-index: 2;
+  background: linear-gradient(180deg, rgba(10, 15, 9, 0.5), rgba(10, 15, 9, 0)); pointer-events: none; }

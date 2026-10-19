@@ -1,0 +1,7 @@
+/* Original source: Minimalistic-main/src/components/forms/datepicker/datepicker.scss:167. Retain source context and custom properties. */
+
+
+.qs-datepicker .qs-overlay .qs-overlay-month.active,
+.qs-datepicker .qs-overlay .qs-overlay-month:hover {
+	opacity: 1;
+}

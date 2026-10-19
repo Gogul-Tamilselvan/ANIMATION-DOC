@@ -1,0 +1,2 @@
+/* Original source: hidden-main/styles.css:2. Retain source context and custom properties. */
+.outline-button,.solid-button{display:inline-flex;align-items:center;justify-content:space-between;gap:30px;padding:19px 24px;border:1px solid currentColor;font-size:14px;letter-spacing:.04em;min-height:52px;transition:background .4s,color .4s}

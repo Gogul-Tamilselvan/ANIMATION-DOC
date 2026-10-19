@@ -1,0 +1,4 @@
+/* Original source: Mahira-main/css/styles.css:1166. Retain source context and custom properties. */
+
+.corner-orna { display: block; width: clamp(90px, 8vw, 150px); height: 1px; margin-bottom: 1vh;
+  background: linear-gradient(90deg, transparent, rgba(201,163,95,.8)); position: relative; }

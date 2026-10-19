@@ -1,0 +1,7 @@
+/* Original source: mamitha-baiju-main/src/index.css:232. Retain source context and custom properties. */
+
+
+.wave-bar {
+  transform-origin: center;
+  animation: wave var(--wave-duration, 1.2s) ease-in-out var(--wave-delay, 0s) infinite;
+}

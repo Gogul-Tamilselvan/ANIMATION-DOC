@@ -1,0 +1,5 @@
+/* Original source: siaara-main/css/base.css:30. Retain source context and custom properties. */
+*, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }

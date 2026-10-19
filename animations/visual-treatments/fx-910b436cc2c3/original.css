@@ -1,0 +1,10 @@
+/* Original source: GIRL-main/fin.css:85. Retain source context and custom properties. */
+
+.fin__mark{
+  display:block;
+  width:100%;
+  transform:translate3d(calc(var(--pxm,0) * 1px),
+                        calc((1 - var(--e-mark,0)) * 96% + var(--pym,0) * 1px), 0)
+            scale(calc(.965 + .035 * var(--e-mark,0)));
+  transform-origin:50% 100%;
+}

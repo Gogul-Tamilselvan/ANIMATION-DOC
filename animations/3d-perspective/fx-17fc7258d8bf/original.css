@@ -1,0 +1,14 @@
+/* Original source: GIRL-main/space.css:65. Retain source context and custom properties. */
+
+
+/* ---------------------------------------------------------------------------
+   SCENE + ROOM
+   --------------------------------------------------------------------------*/
+.space__scene{
+  position:absolute; inset:0;
+  perspective:var(--persp);
+  /* camera slightly below centre, looking a little upward and off-axis */
+  perspective-origin:var(--cam-x,47%) var(--cam-y,58%);
+  z-index:1;
+  opacity:var(--enter,0);
+}

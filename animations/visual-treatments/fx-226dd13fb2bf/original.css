@@ -1,0 +1,5 @@
+/* Original source: Priya-main/app/globals.css:309. Retain source context and custom properties. */
+
+
+/* ---------- Ingredient panels ---------- */
+.ingredient-panel{position:absolute;top:50%;width:min(310px,25vw);z-index:5;padding:24px 22px;background:#f9f4efd6;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid #c9b3a066;border-radius:22px;box-shadow:0 30px 60px -40px #3c292366;opacity:0;visibility:hidden;transition:opacity .6s,transform .8s cubic-bezier(.2,.8,.2,1),visibility 0s linear .6s}

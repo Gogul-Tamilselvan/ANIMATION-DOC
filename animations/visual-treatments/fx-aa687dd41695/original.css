@@ -1,0 +1,11 @@
+/* Original source: Minimalistic-main/src/components/effects/ripple/ripple.scss:14. Retain source context and custom properties. */
+
+@keyframes button-circle {
+	0% {
+		transform: scale(0);
+	}
+	100% {
+		transform: scale(10);
+		opacity: 0;
+	}
+}

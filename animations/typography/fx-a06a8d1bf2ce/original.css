@@ -1,0 +1,10 @@
+/* Original source: Mahira-main/css/styles.css:1449. Retain source context and custom properties. */
+
+.k-cap h3 {
+  font-family: var(--serif); font-weight: 500;
+  font-size: clamp(12px, 1.46cqw, 26px);
+  letter-spacing: 0.035em; line-height: 1.16;
+  text-transform: uppercase;
+  color: #f2ecdc;
+  margin-bottom: 0.5cqw;
+}

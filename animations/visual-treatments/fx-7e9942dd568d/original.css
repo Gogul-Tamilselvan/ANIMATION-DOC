@@ -1,0 +1,3 @@
+/* Original source: geetha-main/css/app.css:411. Retain source context and custom properties. */
+.gjf__map span { transition: transform 0.35s ease; }
+.gjf__map:hover span { transform: translateX(4px); }

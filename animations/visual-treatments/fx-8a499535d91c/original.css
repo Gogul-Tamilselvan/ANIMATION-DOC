@@ -1,0 +1,6 @@
+/* Original source: geetha-main/css/app.css:534. Retain source context and custom properties. */
+@keyframes gj-whatsapp-attention {
+  0%, 100% { opacity: 0.12; transform: scale(0.82); }
+  35% { opacity: 1; transform: scale(1); }
+  70% { opacity: 0.08; transform: scale(1.2); }
+}

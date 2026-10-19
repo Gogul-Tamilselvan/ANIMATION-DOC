@@ -1,0 +1,7 @@
+/* Original source: GIRL-main/hero.css:408. Retain source context and custom properties. */
+
+.secnav__list a{
+  display:block;
+  color:rgba(255,255,255,.9);
+  transition:color .4s var(--e-fine);
+}

@@ -1,0 +1,11 @@
+/* Original source: -paradise-main/src/components/site/Billboard.module.css:224. Retain source context and custom properties. */
+@keyframes bb-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 24px, 0) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}

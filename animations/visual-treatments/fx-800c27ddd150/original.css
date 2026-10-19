@@ -1,0 +1,14 @@
+/* Original source: Ghost-Rider--main/styles/main.css:925. Retain source context and custom properties. */
+#gw-wall {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(0.7rem, 1.6vw, 1.6rem);
+  padding: clamp(0.7rem, 1.6vw, 1.6rem);
+  /* the wall fades at top and bottom so cards are never cut hard */
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 24%, #000 86%, transparent 100%);
+  mask-image: linear-gradient(180deg, transparent 0%, #000 24%, #000 86%, transparent 100%);
+}
+#gw-wall { grid-template-columns: repeat(2, 1fr); }

@@ -1,0 +1,6 @@
+/* Original source: Minimalistic-main/src/components/layout/header/plugins/scroll/scroll.scss:12. Retain source context and custom properties. */
+
+	&.--header-scroll {
+		transition: translate 0.3s;
+		translate: 0px -100%;
+	}

@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/necklace.css:166. Retain source context and custom properties. */
+@keyframes gjn-lit {
+  0%, 100% { filter: brightness(1); }
+  45%      { filter: brightness(1.07) saturate(1.05); }
+}

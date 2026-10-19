@@ -1,0 +1,10 @@
+/* Original source: geetha-main/css/stage.css:353. Retain source context and custom properties. */
+.gj-menu a {
+  color: var(--gj-ink);
+  text-decoration: none;
+  font-family: var(--gj-serif);
+  font-size: clamp(16px, 2vw, 22px);
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}

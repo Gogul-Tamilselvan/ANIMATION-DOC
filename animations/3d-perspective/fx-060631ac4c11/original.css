@@ -1,0 +1,16 @@
+/* Original source: GIRL-main/story.css:116. Retain source context and custom properties. */
+
+
+/* ---------------------------------------------------------------------------
+   SCENE — the four frames in one 3D room
+   --------------------------------------------------------------------------*/
+.story__scene{
+  position:absolute;
+  left:0; right:calc(371 * var(--su));   /* the red panel owns the rest */
+  top:0; bottom:0;
+  perspective:calc(1600 * var(--su));
+  perspective-origin:calc(61.7% + var(--px,0%)) calc(47.7% + var(--py,0%));
+  z-index:2;
+  opacity:0;
+  transition:opacity .65s ease;
+}

@@ -1,0 +1,8 @@
+/* Original source: geetha-main/css/bangles.css:248. Retain source context and custom properties. */
+.gjbn__bangle img { transition: filter 0.5s ease; }
+.gjbn__bangle img {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 14px 22px rgba(150, 108, 44, 0.22));
+}

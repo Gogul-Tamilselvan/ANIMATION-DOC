@@ -1,0 +1,3 @@
+/* Original source: gireesh-main/styles.css:65. Retain source context and custom properties. */
+.project-visual:before{content:'';position:absolute;inset:0;background:radial-gradient(circle at var(--glow-x,50%) var(--glow-y,50%),#ffffff1c,transparent 52%);z-index:3;opacity:0;pointer-events:none;transition:opacity .5s}
+.project-visual:before{display:none}

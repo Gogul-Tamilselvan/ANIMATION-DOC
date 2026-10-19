@@ -1,0 +1,14 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Connect/Connect.module.css:59. Retain source context and custom properties. */
+.arc {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 26px;
+  margin-top: 72px;
+  perspective: 1400px;
+  transform-style: preserve-3d;
+}
+.arc {
+    gap: 16px;
+    margin-top: 56px;
+  }

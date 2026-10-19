@@ -1,0 +1,13 @@
+/* Original source: geetha-main/css/men-rings.css:459. Retain source context and custom properties. */
+.gjmr__tile {
+  flex: 0 0 clamp(36px, 3vw, 50px);
+  height: clamp(36px, 3vw, 50px);
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(to bottom, #fbf6ea, #f3ebd8);
+  border: 1px solid rgba(190, 154, 78, 0.45);
+  box-shadow: 0 6px 14px rgba(150, 110, 50, 0.1);
+  transition: background 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+}
+.gjmr__tile { flex-basis: 44px; height: 44px; }

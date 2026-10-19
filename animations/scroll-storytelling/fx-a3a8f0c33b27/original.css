@@ -1,0 +1,14 @@
+/* Original source: geetha-main/css/app.css:476. Retain source context and custom properties. */
+.gj-scroll-hint {
+  position: fixed;
+  left: clamp(18px, 3vw, 42px);
+  bottom: clamp(18px, 3vw, 36px);
+  z-index: 90;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #8a6f3a;
+  pointer-events: none;
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+.gj-scroll-hint { transition: opacity 0.2s ease; }

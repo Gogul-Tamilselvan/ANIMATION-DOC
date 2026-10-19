@@ -1,0 +1,21 @@
+---
+name: fx-45ae14f6152e
+description: "Recreate .bs-item.is-active .bs-arch img interaction from siaara-main using the preserved source implementation. Use when this exact effect is requested."
+---
+
+# .bs-item.is-active .bs-arch img interaction
+
+Use the [implementation guide](../../documentation/fx-45ae14f6152e.md) for setup, exact timing, rendering technique, dependencies, customization and verification limits. Read the [complete original source](../../source-references/siaara-main/css/section5.css) around lines 315–319; the excerpt alone may depend on its surrounding state.
+
+Trigger: Hover/focus/state change. Target: `.bs-item.is-active .bs-arch img`.
+
+- .bs-item.is-active .bs-arch img { transform: scale(1.045);
+  filter: brightness(1.035) saturate(1.02); }
+
+Keep the original CSS implementation and its layering. Preserve source viewport conditions []. Copy companion styles and local assets from the retained source tree. Resolve project aliases and keep React providers, teardown and event ownership. Do not replace the scene with a generic fade, scale or screenshot.
+
+The [reusable context player](../../animations/hover-state/fx-45ae14f6152e/implementation.mjs) is the working integration path where isolation would change behavior. Its shared API lives in [original-scene.mjs](../../components/original-scene.mjs). For a standalone component port, inspect imports and extract the dependency closure before claiming independence.
+
+Verify the actual trigger, before/after state, responsive breakpoint and reduced-motion behavior in the target application. The catalog status is target absent in tested states; a working original context is not proof of a working isolated port.
+
+Check the linked guide for browser adapter and external-resource limitations.

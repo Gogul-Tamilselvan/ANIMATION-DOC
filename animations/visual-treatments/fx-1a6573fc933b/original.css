@@ -1,0 +1,16 @@
+/* Original source: Ghost-Rider--main/styles/main.css:674. Retain source context and custom properties. */
+#bec-glow {
+  position: absolute;
+  left: 50%;
+  top: 55%;
+  width: min(110vh, 85vw);
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(
+    circle,
+    rgba(122, 30, 12, 0.16) 0%,
+    rgba(74, 13, 8, 0.08) 40%,
+    rgba(5, 3, 2, 0) 70%
+  );
+  animation: bec-breathe 8s ease-in-out infinite;
+}

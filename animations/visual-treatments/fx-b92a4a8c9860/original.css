@@ -1,0 +1,6 @@
+/* Original source: geetha-main/css/intro.css:59. Retain source context and custom properties. */
+.gji.play .gji__hall {
+  animation:
+    gji-hall-in 0.5s ease 1.52s both,
+    gji-hall-zoom 1.15s cubic-bezier(0.22, 1, 0.36, 1) 1.52s both;
+}

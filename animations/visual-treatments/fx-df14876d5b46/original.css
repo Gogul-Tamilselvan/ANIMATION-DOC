@@ -1,0 +1,17 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Certifications/Certifications.module.css:427. Retain source context and custom properties. */
+.stageWrap {
+    display: block;
+    perspective: none;
+    margin-top: 28px;
+  }
+.stageWrap {
+  position: relative;
+  z-index: 3;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  perspective: 2000px;
+  perspective-origin: 50% 44%;
+}

@@ -1,0 +1,11 @@
+/* Original source: Ghost-Rider--main/styles/main.css:731. Retain source context and custom properties. */
+.bec-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(120% 120% at 78% 92%, rgba(255, 92, 20, 0.16) 0%, rgba(5, 3, 2, 0) 58%),
+    radial-gradient(115% 115% at 50% 50%, rgba(0, 0, 0, 0) 52%, rgba(0, 0, 0, 0.62) 100%);
+  mix-blend-mode: screen;
+}

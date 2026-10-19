@@ -1,0 +1,8 @@
+/* Original source: Aivinci-main/src/components/ui/Button.module.css:39. Retain source context and custom properties. */
+.solid:hover {
+  background: var(--ink-2);
+  box-shadow: 0 16px 30px -16px rgba(0, 0, 0, 0.6);
+}
+.solid {
+  box-shadow: 0 10px 24px -14px rgba(0, 0, 0, 0.55);
+}

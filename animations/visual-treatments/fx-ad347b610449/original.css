@@ -1,0 +1,23 @@
+/* Original source: Aivinci-main/src/sections/Contact.module.css:262. Retain source context and custom properties. */
+.pill {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55em;
+  padding: 0.5em 0.9em 0.5em 0.6em;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  font-size: max(11px, 0.78cqw);
+  color: rgba(255, 255, 255, 0.85);
+  cursor: pointer;
+  user-select: none;
+  transition: border-color 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+.pill:hover {
+  border-color: rgba(255, 255, 255, 0.6);
+}
+.pill {
+    font-size: 13px;
+    padding: 9px 14px 9px 10px;
+    min-height: 40px;
+  }

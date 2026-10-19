@@ -1,0 +1,10 @@
+/* Original source: Aivinci-main/src/components/ui/Button.module.css:161. Retain source context and custom properties. */
+.tone-glass {
+  background: rgba(255, 255, 255, 0.14);
+  color: var(--white);
+  border-color: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(8px);
+}
+.tone-glass:hover {
+  background: rgba(255, 255, 255, 0.26);
+}

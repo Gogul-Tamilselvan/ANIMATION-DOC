@@ -1,0 +1,12 @@
+/* Original source: GIRL-main/space.css:77. Retain source context and custom properties. */
+
+.space__room{
+  position:absolute;
+  left:50%; top:50%;
+  width:0; height:0;
+  transform-style:preserve-3d;
+  transform:
+    rotateX(var(--pitch,-3.5deg))
+    translateZ(calc(var(--axis) * -1 + var(--dolly,0) * var(--au)))
+    rotateY(calc(var(--spin,0) * 1deg));
+}

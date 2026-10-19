@@ -1,0 +1,16 @@
+/* Original source: GIRL-main/space.css:107. Retain source context and custom properties. */
+
+
+/* the slab behind the face: pushed back by the panel's thickness, so a yawed
+   screen shows a real side edge instead of reading as a pasted cut-out       */
+.pan__slab{
+  position:absolute;
+  left:calc(-1 * var(--th,3) * var(--au));
+  right:calc(-1 * var(--th,3) * var(--au));
+  top:calc(-1 * var(--th,3) * var(--au));
+  bottom:calc(-1 * var(--th,3) * var(--au));
+  transform:translateZ(calc(var(--th,3) * var(--au) * -1));
+  background:#08080a;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.05);
+  border-radius:calc(2 * var(--au));
+}

@@ -1,0 +1,20 @@
+/* Original source: Enigma-main/src/app/globals.css:293. Retain source context and custom properties. */
+.cursor-dot {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 90;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--color-ink);
+    border: 1px solid transparent;
+    pointer-events: none;
+    opacity: 0;
+    transition:
+      width 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+      height 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+      background-color 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+      border-color 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+      opacity 0.2s linear;
+  }

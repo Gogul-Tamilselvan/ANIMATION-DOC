@@ -1,0 +1,5 @@
+/** position: absolute; z index: 9001; display: flex; flex direction: column; width: 15.625em; margin: 5px; padding: 5px; overflow: hi visual treatment — fx-db42e0510147
+ * Preserves original context. Isolated extraction is not certified. */
+import {mountOriginalScene} from '../../../components/original-scene.mjs';
+export const config={"id":"fx-db42e0510147","project":"Minimalistic-main","url":"/p/Minimalistic-main/component-datepicker.html","selector":"position: absolute;\n\tz-index: 9001;\n\tdisplay: flex;\n\tflex-direction: column;\n\n\twidth: 15.625em;\n\tmargin: 5px;\n\tpadding: 5px;\n\toverflow: hidden;\n\n\tfont-family: sans-serif;\n\tfont-size: 1rem;\n\tcolor: #000;\n\n\tuser-select: none;\n\n\tbackground: #000;\n\tborder-right: 1px solid #fff;\n\tborder-left: 1px solid #f1ad70;\n\tbox-shadow: 0 1.25em 1.25em -0.9375em rgba(0, 0, 0, 0.3);\n\n\t// border-radius: 0.26392em;\n\n\t// Decorative top/bottom gradient lines\n\t&::before,\n\t&::after","trigger":"Mount, timeline, or component state"};
+export default function mount(container,options={}){return mountOriginalScene(container,{...config,...options});}

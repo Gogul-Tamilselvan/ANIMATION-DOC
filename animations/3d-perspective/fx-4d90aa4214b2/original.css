@@ -1,0 +1,5 @@
+/* Original source: Ghost-Rider--main/styles/main.css:983. Retain source context and custom properties. */
+.gw-card.is-chosen .gc-sheen {
+  opacity: 1;
+  background: linear-gradient(100deg, transparent 20%, rgba(255, 179, 71, 0.30) 50%, transparent 80%);
+}

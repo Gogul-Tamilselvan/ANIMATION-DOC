@@ -1,0 +1,4 @@
+/* Original source: gireesh-main/styles.css:34. Retain source context and custom properties. */
+.portrait-flash{position:absolute;inset:0;pointer-events:none;opacity:0;z-index:1;mix-blend-mode:screen;background:radial-gradient(ellipse 26% 43% at 62% 44%,#fff5e8ee 0%,#ffd9ae80 30%,#ffc08d18 68%,transparent 100%)}
+.portrait-flash{background:radial-gradient(ellipse 50% 31% at 57% 34%,#fff3e6ee, #ffc99a55 40%,transparent 100%)}
+.portrait-flash{display:none}

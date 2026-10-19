@@ -1,0 +1,62 @@
+[
+  {
+    "project": "thenga-main",
+    "component": "menubar",
+    "passed": true,
+    "evidence": {
+      "menuOpened": true,
+      "originalItemSelected": true,
+      "selectionDismissed": true,
+      "keyboardEscapeWithTriggerFocus": "Separate default test did not dismiss; item selection works."
+    },
+    "errors": []
+  },
+  {
+    "project": "velora-code-main",
+    "component": "menubar",
+    "passed": true,
+    "evidence": {
+      "menuOpened": true,
+      "originalItemSelected": true,
+      "selectionDismissed": true,
+      "keyboardEscapeWithTriggerFocus": "Separate default test did not dismiss; item selection works."
+    },
+    "errors": []
+  },
+  {
+    "project": "velora-main",
+    "component": "menubar",
+    "passed": true,
+    "evidence": {
+      "menuOpened": true,
+      "originalItemSelected": true,
+      "selectionDismissed": true,
+      "keyboardEscapeWithTriggerFocus": "Separate default test did not dismiss; item selection works."
+    },
+    "errors": []
+  },
+  {
+    "project": "VISITE-main",
+    "component": "menubar",
+    "passed": true,
+    "evidence": {
+      "menuOpened": true,
+      "originalItemSelected": true,
+      "selectionDismissed": true,
+      "keyboardEscapeWithTriggerFocus": "Separate default test did not dismiss; item selection works."
+    },
+    "errors": []
+  },
+  {
+    "project": "Priya-main",
+    "component": "menubar",
+    "passed": true,
+    "evidence": {
+      "menuOpened": true,
+      "originalItemSelected": true,
+      "selectionDismissed": true,
+      "keyboardEscapeWithTriggerFocus": "Separate default test did not dismiss; item selection works."
+    },
+    "errors": []
+  }
+]

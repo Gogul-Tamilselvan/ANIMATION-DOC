@@ -1,0 +1,11 @@
+/* Original source: cinematic-portofilo-main/src/styles/chrono.css:310. Retain source context and custom properties. */
+.chrono.is-portrait .yr {
+  transform:
+    translate(-50%, -50%)
+    translateY(calc((1 - var(--near, 0)) * 22px))
+    scale(calc(.94 + .06 * var(--near, 0)));
+  /* only the active card is visible and hittable */
+  opacity: calc(var(--in, 0) * max(0, var(--near, 0) * 3 - 2));
+  pointer-events: none;
+  transition: opacity .45s ease, transform .55s var(--ease-out);
+}

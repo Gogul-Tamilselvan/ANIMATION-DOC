@@ -1,0 +1,17 @@
+/* Original source: Bahubali-main/src/app/globals.css:485. Retain source context and custom properties. */
+@keyframes scrollTravel {
+  0% {
+    transform: translateY(-16px);
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  70% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(52px);
+    opacity: 0;
+  }
+}

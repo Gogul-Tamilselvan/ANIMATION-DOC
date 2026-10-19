@@ -1,0 +1,2 @@
+/* Original source: vara-studio-main/dist/styles.css:58. Retain source context and custom properties. */
+.swi { display:inline-block;transform:translateY(115%) rotate(4deg);transform-origin:0 100%;transition:transform 1.15s var(--ease) calc(var(--o,0s) + var(--i,0)*45ms) }

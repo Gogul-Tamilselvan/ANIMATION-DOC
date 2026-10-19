@@ -1,0 +1,14 @@
+/* Original source: Minimalistic-main/src/components/pages/index/index.scss:623. Retain source context and custom properties. */
+
+
+	&__inner {
+		// LAYOUT
+		display: flex;
+
+		// SIZE
+		@include adaptiveValue('column-gap', 30, 15);
+
+		// EFFECTS
+		will-change: transform;
+		transform: translate3d(0, 0, 0);
+	}

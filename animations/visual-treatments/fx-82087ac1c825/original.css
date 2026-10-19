@@ -1,0 +1,16 @@
+/* Original source: Bahubali-main/src/app/globals.css:1468. Retain source context and custom properties. */
+.finale-endglow {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 72vmax;
+  height: 56vmax;
+  transform: translate(-50%, -50%);
+  z-index: 8;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(45% 45% at 50% 50%, rgba(60, 120, 230, 0.3), rgba(20, 50, 130, 0.1) 45%, transparent 72%);
+  filter: blur(42px);
+  mix-blend-mode: screen;
+  animation: glowPulse 9s ease-in-out infinite;
+}

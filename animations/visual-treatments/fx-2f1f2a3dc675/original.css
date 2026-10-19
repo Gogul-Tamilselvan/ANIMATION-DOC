@@ -1,0 +1,7 @@
+/* Original source: geetha-main/css/bangles.css:778. Retain source context and custom properties. */
+.gjbn__bg8 {
+  position: absolute;
+  inset: 0;
+  opacity: min(1, max(0, calc((var(--p, 0) - 0.56) / 0.16)));
+}
+.gjbn__bg8 { translate: 0 0; transition: none; }

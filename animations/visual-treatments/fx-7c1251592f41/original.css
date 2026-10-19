@@ -1,0 +1,20 @@
+/* Original source: geetha-main/css/reviews.css:73. Retain source context and custom properties. */
+.gjrv__head {
+  position: relative;
+  z-index: 2;
+  flex: 0 0 auto;
+  width: clamp(220px, 21vw, 360px);
+  padding-left: clamp(24px, 5vw, 88px);
+  padding-right: clamp(16px, 2vw, 32px);
+  opacity: calc(1 - var(--xp, 0) * 0.55);
+  transform: translateX(calc(var(--xp, 0) * -18px));
+  transition: opacity 0.2s linear, transform 0.2s linear;
+}
+.gjrv__head {
+    width: auto;
+    opacity: 1;
+    transform: none;
+    padding: 0 clamp(20px, 6vw, 56px);
+    margin-bottom: 32px;
+    text-align: center;
+  }

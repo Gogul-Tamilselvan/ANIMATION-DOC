@@ -1,0 +1,6 @@
+/* Original source: radhimaa-main/assets/css/hero.css:925. Retain source context and custom properties. */
+.burger i { display: block;
+  height: 1.5px;
+  border-radius: 1px;
+  background: #f1ede2;
+  transition: transform 420ms cubic-bezier(.16, .8, .26, 1), opacity 300ms ease; }

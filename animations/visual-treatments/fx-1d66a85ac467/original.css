@@ -1,0 +1,6 @@
+/* Original source: cinematic-portofilo-main/src/styles/app.css:468. Retain source context and custom properties. */
+.boot__bar i {
+  display: block; height: 100%; width: 0%;
+  background: var(--paper);
+  transition: width .3s ease-out;
+}

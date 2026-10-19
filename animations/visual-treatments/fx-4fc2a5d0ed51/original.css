@@ -1,0 +1,14 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/components/layout/popup/popup.scss:48. Retain source context and custom properties. */
+
+[data-anim-popup-body] {
+	visibility: hidden;
+	transform: scale(0);
+	transition:
+		transform 0.3s ease 0s,
+		visibility 0.3s ease 0s;
+	background-color: #eee;
+	padding: 20px;
+	width: 100%;
+	max-width: 900px;
+	border-radius: 20px;
+}

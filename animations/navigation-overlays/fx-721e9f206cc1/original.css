@@ -1,0 +1,22 @@
+/* Original source: Aivinci-main/src/components/layout/Header.module.css:3. Retain source context and custom properties. */
+.header {
+  --hdr-fg: var(--ink);
+  --hdr-bg: rgba(238, 238, 238, 0.92);
+  --hdr-line: rgba(0, 0, 0, 0.1);
+  --pill-bg: rgba(255, 255, 255, 0.92);
+  --pill-shadow: 0 10px 30px -18px rgba(0, 0, 0, 0.35), 0 1px 0 rgba(0, 0, 0, 0.04);
+  --active-bg: var(--ink);
+  --active-fg: var(--white);
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 900;
+  height: var(--header-h);
+  color: var(--hdr-fg);
+  background: var(--hdr-bg);
+  -webkit-backdrop-filter: blur(16px) saturate(1.2);
+  backdrop-filter: blur(16px) saturate(1.2);
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+.header {
+    --hdr-bg: var(--paper);
+  }

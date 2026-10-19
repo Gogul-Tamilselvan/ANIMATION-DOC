@@ -1,0 +1,9 @@
+/* Original source: Enigma-main/src/app/globals.css:778. Retain source context and custom properties. */
+@keyframes ghost-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 0.07;
+  }
+}

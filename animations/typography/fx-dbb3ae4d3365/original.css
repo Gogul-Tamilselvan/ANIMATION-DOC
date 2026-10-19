@@ -1,0 +1,11 @@
+/* Original source: one-piece--main/css/style.css:724. Retain source context and custom properties. */
+
+.awaken__gear {
+  font-family: var(--cond);
+  font-weight: 900;
+  font-size: min(21vw, 34vh);
+  line-height: .84;
+  letter-spacing: .01em;
+  opacity: 0;
+  text-shadow: 0 0 40px rgba(255, 255, 255, .55), 0 0 120px rgba(255, 220, 140, .45);
+}

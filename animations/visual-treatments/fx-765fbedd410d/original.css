@@ -1,0 +1,2 @@
+/* Original source: durga-main/app/intro.css:3. Retain source context and custom properties. */
+.intro-lamp>i{position:absolute;left:43%;bottom:27%;width:19%;height:54%;border-radius:55% 5% 50% 50%;background:radial-gradient(ellipse at 50% 80%,#fffce7 8%,#ffef95 24%,#ffb840 52%,#f76716 78%,transparent 85%);transform-origin:50% 100%;animation:intro-flame 1.8s ease-in-out infinite alternate}

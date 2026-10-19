@@ -1,0 +1,2 @@
+/* Original source: gireesh-main/styles.css:23. Retain source context and custom properties. */
+.desktop-nav a:after,.hero-secondary:after,.service-link:after{content:'';position:absolute;bottom:5px;left:0;right:0;height:1px;background:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease-out)}

@@ -1,0 +1,4 @@
+/* Original source: siaara-main/css/section4.css:173. Retain source context and custom properties. */
+.sc-cta:hover .sc-cta-circle { background: #73170F;
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(64, 12, 8, 0.38); }

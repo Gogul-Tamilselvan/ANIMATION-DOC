@@ -1,0 +1,19 @@
+/* Original source: velora-code-main/app/refresh.css:156. Retain source context and custom properties. */
+.cursor { position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 300;
+  width: 12px;
+  height: 12px;
+  margin: -6px 0 0 -6px;
+  border-radius: 50%;
+  background: #f6e4cc;
+  mix-blend-mode: difference;
+  pointer-events: none;
+  display: none;
+  place-items: center;
+  transition:
+    width 0.35s cubic-bezier(0.2, 0.8, 0.2, 1),
+    height 0.35s cubic-bezier(0.2, 0.8, 0.2, 1),
+    margin 0.35s cubic-bezier(0.2, 0.8, 0.2, 1),
+    opacity 0.3s; }

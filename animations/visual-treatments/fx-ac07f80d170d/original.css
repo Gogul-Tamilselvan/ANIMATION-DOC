@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/mens.css:89. Retain source context and custom properties. */
+@keyframes gjm-sway {
+  from { rotate: calc(var(--swayr, 1.2deg) * -1); }
+  to   { rotate: var(--swayr, 1.2deg); }
+}

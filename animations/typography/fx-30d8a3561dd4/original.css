@@ -1,0 +1,7 @@
+/* Original source: Mahira-main/css/styles.css:1730. Retain source context and custom properties. */
+
+.c-item p span {
+  font-size: clamp(9.5px, 0.7vw, 12.5px);
+  letter-spacing: 0.3em; text-indent: 0.3em; text-transform: uppercase;
+  color: rgba(226, 214, 184, 0.96);
+}

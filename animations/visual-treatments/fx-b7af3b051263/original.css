@@ -1,0 +1,7 @@
+/* Original source: GIRL-main/looks.css:244. Retain source context and custom properties. */
+
+.lkn.is-on .lkn__dot{
+  background:var(--red);
+  transform:scale(1.35);
+  box-shadow:0 0 calc(14 * var(--ku)) rgba(206,1,15,.75);
+}

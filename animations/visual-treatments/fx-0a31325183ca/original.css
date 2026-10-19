@@ -1,0 +1,11 @@
+/* Original source: GoT-main/src/styles/dany.css:46. Retain source context and custom properties. */
+
+
+/* fire bursts */
+.dany-burst {
+  background: radial-gradient(85% 70% at 50% 88%,
+    rgba(255, 190, 90, 0.95), rgba(232, 110, 30, 0.34) 46%, transparent 76%);
+  mix-blend-mode: screen;
+  opacity: var(--dany-burst);
+  will-change: opacity;
+}

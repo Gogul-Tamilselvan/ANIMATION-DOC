@@ -1,0 +1,4 @@
+/* Original source: GoT-main/src/styles/stage.css:219. Retain source context and custom properties. */
+
+  #grain, #light-fire::before,
+  .scroll-cue-line::after, .scroll-cue-label { animation: none; }

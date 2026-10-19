@@ -1,0 +1,5 @@
+/* Original source: radhimaa-main/assets/css/hero.css:157. Retain source context and custom properties. */
+@keyframes breathe {
+  from { transform: scale(1)     translate3d(0, 0, 0); }
+  to   { transform: scale(1.035) translate3d(0, -.6%, 0); }
+}

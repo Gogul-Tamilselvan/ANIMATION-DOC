@@ -1,0 +1,2 @@
+/* Original source: vara-studio-main/dist/styles.css:98. Retain source context and custom properties. */
+.product-card .product-image { transform:perspective(900px) rotateX(var(--rx)) rotateY(var(--ry));transition:--rx .6s var(--ease),--ry .6s var(--ease) }

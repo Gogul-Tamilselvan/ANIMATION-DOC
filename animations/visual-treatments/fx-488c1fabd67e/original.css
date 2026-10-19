@@ -1,0 +1,11 @@
+/* Original source: Mahira-main/css/styles.css:1831. Retain source context and custom properties. */
+
+.f-col a {
+  font-family: var(--serif);
+  font-size: clamp(13.5px, 1vw, 18px);
+  color: rgba(236, 228, 206, 0.96);
+  padding: 0.9vh 0;
+  width: fit-content;
+  position: relative;
+  transition: color 0.35s;
+}

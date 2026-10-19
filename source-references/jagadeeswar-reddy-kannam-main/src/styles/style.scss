@@ -1,0 +1,342 @@
+// ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+// Connecting CSS variables
+// ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+// @use "includes/variables.css";
+
+// ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+// Importing common remote fonts (Google Fonts)
+// IMPORTANT: Always use `&display=swap` for fonts to improve performance and avoid invisible text during loading
+// ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+@import url('https://fonts.googleapis.com/css?family=Inter:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic&display=swap');
+
+// ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+// BODY tag styles
+// ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+body {
+	background-color: $secondaryColor;
+	min-width: #{$minWidth}px;
+	color: $mainColor;
+	font-family: $fontFamily;
+	font-size: #{$fontSize}px;
+
+	// Scroll is locked
+	[data-anim-scrolllock] & {
+		overflow: hidden;
+		touch-action: none;
+		overscroll-behavior: none;
+	}
+	// Site is loaded
+	[data-anim-loaded] & {
+	}
+}
+
+// ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+// WRAPPER shell
+// ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+.wrapper {
+	min-height: 100%;
+	display: flex;
+	flex-direction: column;
+	overflow: clip;
+
+	// Pin the footer to the bottom
+	> main {
+		flex: 1 1 auto;
+	}
+	// Fix for sliders
+	> * {
+		min-width: 0;
+	}
+}
+
+// ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+// Limiting container
+// ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+// Styles will be applied to
+// all classes that contain *__container
+// For example: header__container, main__container, etc.
+// Snippet (HTML): cnt
+
+@if ($responsiveType==1) {
+	// Fluid / responsive
+	[class*='__container'] {
+		@if ($maxWidthContainer>0) {
+			max-width: #{$containerWidth}px;
+			margin: 0 auto;
+		}
+		@if ($containerPadding>0) {
+			@if ($maxWidthContainer>0) {
+				padding-left: #{math.div($containerPadding, 2)}px;
+				padding-right: #{math.div($containerPadding, 2)}px;
+			} @else {
+				@include adaptiveValue(
+					'padding-left',
+					math.div($containerPadding, 2),
+					15
+				);
+				@include adaptiveValue(
+					'padding-right',
+					math.div($containerPadding, 2),
+					15
+				);
+			}
+		}
+	}
+} @else {
+	// Breakpoint-based
+	[class*='__container'] {
+		margin: 0 auto;
+		@if ($maxWidthContainer>0) {
+			max-width: #{$maxWidthContainer}px;
+		} @else {
+			@if ($containerPadding>0) {
+				padding-left: #{math.div($containerPadding, 2)}px;
+				padding-right: #{math.div($containerPadding, 2)}px;
+			}
+		}
+		@media (max-width: toEm($pc)) {
+			max-width: 970px;
+		}
+		@media (max-width: toEm($tablet)) {
+			max-width: 750px;
+		}
+		@media (max-width: toEm($mobile)) {
+			max-width: none;
+			@if ($containerPadding>0 and $maxWidthContainer>0) {
+				padding-left: #{math.div($containerPadding, 2)}px;
+				padding-right: #{math.div($containerPadding, 2)}px;
+			}
+		}
+	}
+}
+
+// ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+// Global styles for the whole site
+// ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+.inner {
+	&:not(:last-child) {
+		@include adaptiveValue('margin-bottom', 50, 30);
+	}
+
+	&--no-margin {
+		margin-bottom: 0;
+	}
+	// .inner__subtitle
+
+	&__subtitle {
+		text-transform: uppercase;
+		@include adaptiveValue('font-size', 14, 7.5);
+		@include adaptiveValue('letter-spacing', 8, 5);
+		font-weight: 300;
+		@media (max-width: toEm($mobile)) {
+			span {
+				display: none;
+			}
+		}
+		@media (max-width: toEm(520)) {
+			text-align: center;
+		}
+
+		&--white {
+			color: $secondaryColor;
+		}
+	}
+
+	// .inner__title-row
+
+	&__title-line {
+		position: relative;
+		&::before {
+			content: '';
+			position: absolute;
+			width: 1000%;
+			background-color: $mainColor;
+			left: -30px;
+			bottom: 0;
+			height: 1.3px;
+		}
+		&:not(:last-child) {
+			@include adaptiveValue('margin-bottom', 55, 30);
+		}
+
+		&--white {
+			&::before {
+				content: '';
+				background-color: $secondaryColor;
+			}
+		}
+	}
+
+	&__title-row {
+		overflow: hidden;
+	}
+
+	// .inner__title
+
+	&__title {
+		@media (max-width: toEm($mobile)) {
+			transform: translateY(15%);
+		}
+		transform: translateY(25%);
+		@media (max-width: toEm(520)) {
+			text-align: center;
+		}
+	}
+
+	&__intro {
+		max-width: 1000px;
+		margin: 0 0 0 auto;
+		p {
+			font-weight: 300;
+			line-height: 1.7;
+			@include adaptiveValue('font-size', 32, 14);
+			text-transform: uppercase;
+			text-align: center;
+			@media (min-width: toEm(520)) {
+				text-align: right;
+			}
+		}
+
+		&--white {
+			p {
+				color: $secondaryColor;
+			}
+		}
+	}
+}
+
+.title {
+	text-transform: uppercase;
+	font-weight: 500;
+	@include adaptiveValue('font-size', 152, 40);
+	// .title--white
+
+	&--white {
+		color: $secondaryColor;
+	}
+
+	&--s {
+		@include adaptiveValue('font-size', 152, 30);
+	}
+}
+
+// --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+//hover text effect
+
+.hv-effect {
+	display: inline-block;
+	overflow: hidden;
+	position: relative;
+	white-space: pre;
+
+	.block-wrapper {
+		position: relative;
+		display: block;
+	}
+
+	.block {
+		display: flex;
+		justify-content: center;
+		gap: 0.02em;
+		// Quick, with a decelerating curve so the roll arrives softly instead
+		// of stopping dead.
+		transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+		line-height: 120%;
+	}
+
+	.block:nth-child(1) {
+		transform: translateY(0%);
+	}
+
+	// The incoming copy is stacked out of flow directly over the outgoing one,
+	// so the element's height never changes and nothing reflows. It is fully
+	// opaque so the label settles as an exact copy of what left.
+	.block:nth-child(2) {
+		position: absolute;
+		top: 0;
+		left: 0;
+		transform: translateY(100%);
+	}
+
+	// The rolled state. Touch devices have no hover, so a tap adds `--rolling`
+	// to play exactly the same movement; pointer devices keep using :hover,
+	// which stays inside the media query so it cannot stick after a tap.
+	&.--rolling {
+		.block:nth-child(1) {
+			transform: translateY(-120%);
+		}
+		.block:nth-child(2) {
+			transform: translateY(0%);
+		}
+	}
+
+	@media (any-hover: hover) {
+		&:hover {
+			.block:nth-child(1) {
+				transform: translateY(-120%);
+			}
+			.block:nth-child(2) {
+				transform: translateY(0%);
+			}
+		}
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.block {
+			transition: none;
+		}
+	}
+
+	.letter {
+		display: inline-block;
+	}
+}
+
+@media (any-hover: hover) {
+	.column-item__body:hover .hv-effect {
+		.block:nth-child(1) {
+			transform: translateY(-120%);
+		}
+		.block:nth-child(2) {
+			transform: translateY(0%);
+		}
+	}
+}
+
+//selection bounce effect
+
+// One definition drives the main menu and the experience section, so a
+// selection feels identical wherever it happens. Movement is in px rather
+// than em so a 96px nav link and a small card travel the same distance.
+@keyframes anim-bounce {
+	0% {
+		transform: translateY(0);
+	}
+	40% {
+		transform: translateY(-7px);
+	}
+	70% {
+		transform: translateY(2px);
+	}
+	100% {
+		transform: translateY(0);
+	}
+}
+
+// Deliberately no `display` override here - the attribute is used on both an
+// inline-block nav link and a block-level card, and forcing either would
+// break one of them.
+[data-anim-bounce].--bouncing {
+	animation: anim-bounce 0.45s cubic-bezier(0.28, 0.84, 0.42, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	[data-anim-bounce].--bouncing {
+		animation: none;
+	}
+}

@@ -1,0 +1,5 @@
+/* Original source: -Gireesh-Portfolio-master/components/layout/Nav.module.css:111. Retain source context and custom properties. */
+.roll span {
+  display: block;
+  transition: transform 0.4s cubic-bezier(0.33, 1, 0.68, 1);
+}

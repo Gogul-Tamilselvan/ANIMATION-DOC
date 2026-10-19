@@ -1,0 +1,3 @@
+/* Original source: durga-main/app/globals.css:13. Retain source context and custom properties. */
+.image-action{position:absolute;bottom:20px;right:20px;width:53px;height:53px;border:1px solid #ffffff9e;border-radius:50%;color:#fff;display:grid;place-items:center;backdrop-filter:blur(6px);transition:background .4s,transform .4s}
+.image-action{width:44px;height:44px;bottom:15px;right:15px}

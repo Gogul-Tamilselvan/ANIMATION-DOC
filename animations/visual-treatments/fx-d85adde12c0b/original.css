@@ -1,0 +1,3 @@
+/* Original source: Mahira-main/css/auth.css:213. Retain source context and custom properties. */
+
+.au-panel::after  { right: -4%; bottom: 0; width: 50%; height: 30%; transform: rotate(180deg); background-position: left top; }

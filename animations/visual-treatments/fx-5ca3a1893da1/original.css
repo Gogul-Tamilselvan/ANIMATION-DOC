@@ -1,0 +1,5 @@
+/* Original source: -paradise-main/src/components/WalkSection.module.css:232. Retain source context and custom properties. */
+@keyframes burn {
+  from { filter: brightness(0.85); }
+  to { filter: brightness(1.15); }
+}

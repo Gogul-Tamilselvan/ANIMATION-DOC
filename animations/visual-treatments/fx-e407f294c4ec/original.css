@@ -1,0 +1,3 @@
+/* Original source: GIRL-main/fin.css:221. Retain source context and custom properties. */
+
+.fin__nav.is-hovering a:not(:hover){ color:rgba(255,255,255,.4); }

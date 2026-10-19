@@ -1,0 +1,15 @@
+/* Original source: Ghost-Rider--main/styles/main.css:953. Retain source context and custom properties. */
+.gw-card {
+  position: relative;
+  margin: 0;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  cursor: none;
+  background:
+    radial-gradient(120% 130% at 50% 100%, rgba(122, 30, 12, 0.22) 0%, rgba(5, 3, 2, 0) 58%),
+    linear-gradient(165deg, #171310 0%, #0c0908 55%, #080605 100%);
+  border: 1px solid rgba(179, 84, 30, 0.22);
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.6), inset 0 0 50px rgba(0, 0, 0, 0.5);
+  transition: transform 0.7s var(--ease-cine), border-color 0.5s, box-shadow 0.7s;
+}

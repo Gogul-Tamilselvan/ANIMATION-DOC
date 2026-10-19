@@ -1,0 +1,15 @@
+/* Original source: geetha-main/css/men-rings.css:236. Retain source context and custom properties. */
+.gjmr__drag {
+  position: absolute;
+  left: 91.3%;
+  top: 72.8%;
+  margin: 0;
+  color: #8a6f3a;
+  font-size: clamp(8px, 0.72cqw, 12px);
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  line-height: 2;
+  text-transform: uppercase;
+  pointer-events: none;
+  transition: color 0.4s ease;
+}

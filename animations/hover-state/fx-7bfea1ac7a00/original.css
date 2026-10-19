@@ -1,0 +1,3 @@
+/* Original source: durga-main/app/globals.css:16. Retain source context and custom properties. */
+.solid-button:hover{background:var(--brown)}
+.solid-button{display:flex;align-items:center;justify-content:space-between;gap:20px;background:var(--wine);color:var(--ivory);font-size:11px;padding:17px 20px;min-height:49px;transition:background .3s}

@@ -1,0 +1,8 @@
+/* Original source: Mahira-main/css/auth.css:118. Retain source context and custom properties. */
+
+.au-ed-copy {
+  position: absolute; z-index: 2;
+  left: clamp(26px, 4.4vw, 76px); right: clamp(20px, 3vw, 60px);
+  top: 50%; transform: translateY(-50%);
+  max-width: 30ch;
+}

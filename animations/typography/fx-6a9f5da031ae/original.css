@@ -1,0 +1,4 @@
+/* Original source: Aivinci-main/src/sections/Contact.module.css:303. Retain source context and custom properties. */
+.pillInput:checked ~ .pillText {
+  color: var(--white);
+}

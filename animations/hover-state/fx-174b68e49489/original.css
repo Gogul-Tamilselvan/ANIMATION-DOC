@@ -1,0 +1,4 @@
+/* Original source: Software-Developer-main/styles.css:433. Retain source context and custom properties. */
+.theme-btn:hover { border-color: rgba(255, 150, 90, 0.5);
+  color: #fff;
+  box-shadow: 0 0 22px -4px rgba(255, 92, 31, 0.4); }

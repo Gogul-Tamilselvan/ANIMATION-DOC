@@ -1,0 +1,21 @@
+/* Original source: siaara-main/css/contact.css:515. Retain source context and custom properties. */
+.cl-open { position: absolute;
+  right: 7%;
+  bottom: 9%;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8em;
+  padding: 1.3vh 1.4em;
+  border-radius: 999px;
+  border: 1px solid rgba(90, 23, 18, 0.4);
+  background: rgba(250, 246, 236, 0.85);
+  color: var(--s2-maroon);
+  text-decoration: none;
+  font-family: 'Jost', sans-serif;
+  font-weight: 400;
+  font-size: clamp(9px, 1.35vh, 13px);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  transition: background 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.45s cubic-bezier(0.22, 1, 0.36, 1); }

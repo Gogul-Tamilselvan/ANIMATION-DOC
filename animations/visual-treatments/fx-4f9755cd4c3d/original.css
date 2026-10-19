@@ -1,0 +1,13 @@
+/* Original source: Bahubali-main/src/app/globals.css:943. Retain source context and custom properties. */
+.patmo-glow {
+  position: absolute;
+  left: 50%;
+  top: 42%;
+  width: 90vmax;
+  height: 70vmax;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(42% 42% at 50% 50%, rgba(40, 90, 190, 0.16), rgba(16, 40, 100, 0.06) 48%, transparent 72%);
+  filter: blur(40px);
+  mix-blend-mode: screen;
+  animation: glowPulse 15s ease-in-out infinite;
+}

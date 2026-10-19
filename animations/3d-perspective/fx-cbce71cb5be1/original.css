@@ -1,0 +1,10 @@
+/* Original source: cinematic-portofilo-main/src/styles/projects.css:65. Retain source context and custom properties. */
+.g-card__in {
+  display: block;
+  transform-style: preserve-3d;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+              filter 0.5s ease;
+  animation: gFloat calc(5.6s + var(--i, 0) * 0.63s) ease-in-out
+             calc(var(--i, 0) * -1.27s) infinite alternate paused;
+}
+.g-card__in { animation: none; }

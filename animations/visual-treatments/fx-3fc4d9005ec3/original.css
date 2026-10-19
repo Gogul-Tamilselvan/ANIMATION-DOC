@@ -1,0 +1,10 @@
+/* Original source: Aivinci-main/src/sections/Footer.module.css:106. Retain source context and custom properties. */
+.socialLink svg {
+  flex: none;
+  width: 34px;
+  height: 34px;
+  padding: 8px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}

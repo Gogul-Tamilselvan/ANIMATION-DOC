@@ -1,0 +1,7 @@
+/* Original source: GoT-main/src/styles/portal.css:18. Retain source context and custom properties. */
+
+
+/* the button gathers its power before the liquid is born */
+.hero-cta.is-igniting {
+  animation: cta-ignite 0.9s var(--ease-in-out);
+}

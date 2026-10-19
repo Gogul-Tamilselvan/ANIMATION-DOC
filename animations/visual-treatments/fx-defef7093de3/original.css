@@ -1,0 +1,10 @@
+/* Original source: Minimalistic-main/src/components/effects/ripple/ripple.scss:6. Retain source context and custom properties. */
+
+.--ripple {
+	position: absolute;
+	border-radius: 50%;
+	background-color: rgba(255, 255, 255, 0.3);
+	border: 1px solid rgba(255, 255, 255, 0.5);
+
+	animation: button-circle 1.5s ease forwards;
+}

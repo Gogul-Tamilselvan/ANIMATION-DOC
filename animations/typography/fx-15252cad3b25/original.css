@@ -1,0 +1,17 @@
+/* Original source: GIRL-main/fin.css:186. Retain source context and custom properties. */
+
+.fin__nav a{
+  position:relative;
+  display:inline-flex; align-items:center; gap:calc(12 * var(--fu2));
+  font-stretch:81%;
+  font-weight:440;
+  font-size:calc(21 * var(--fu2));
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:rgba(255,255,255,.85);
+  text-decoration:none;
+  opacity:var(--lk,0);
+  transform:translate3d(calc(var(--mgx,0) * 1px),
+            calc((1 - var(--lk,0)) * 10 * var(--fu2) + var(--mgy,0) * 1px), 0);
+  transition:color .35s ease, letter-spacing .45s cubic-bezier(.22,.61,.36,1);
+}

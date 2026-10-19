@@ -1,0 +1,7 @@
+/* Original source: geetha-main/css/men-rings.css:98. Retain source context and custom properties. */
+.gjmr__group {
+  position: absolute;
+  inset: 0;
+  transition: opacity 0.5s ease;
+}
+.gjmr__group { transition: none; }

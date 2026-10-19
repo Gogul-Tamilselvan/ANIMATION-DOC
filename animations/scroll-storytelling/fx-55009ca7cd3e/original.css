@@ -1,0 +1,12 @@
+/* Original source: Bahubali-main/src/app/globals.css:474. Retain source context and custom properties. */
+.scroll-indicator__travel {
+  position: absolute;
+  left: -1px;
+  top: 0;
+  width: 3px;
+  height: 14px;
+  border-radius: 2px;
+  background: linear-gradient(to bottom, transparent, var(--cyan));
+  box-shadow: 0 0 8px rgba(127, 193, 255, 0.8);
+  animation: scrollTravel 2.8s cubic-bezier(0.7, 0, 0.3, 1) infinite;
+}

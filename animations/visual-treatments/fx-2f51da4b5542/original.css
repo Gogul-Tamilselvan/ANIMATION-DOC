@@ -1,0 +1,2 @@
+/* Original source: durga-main/app/devotion.css:7. Retain source context and custom properties. */
+.diya-glow i{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,#ffd98a70 0%,#ffb04a2a 28%,transparent 62%);animation:diya-glow 2.4s ease-in-out infinite}

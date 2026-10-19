@@ -1,0 +1,10 @@
+/* Original source: Mahira-main/css/styles.css:901. Retain source context and custom properties. */
+
+.ind {
+  display: inline-flex; align-items: center;
+  font-size: clamp(11px, 0.78vw, 14px);
+  letter-spacing: 0.14em;
+  color: rgba(239, 228, 200, 0.69);
+  transition: color 0.5s var(--ease);
+  padding: 6px 0;
+}

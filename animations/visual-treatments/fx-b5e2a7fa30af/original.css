@@ -1,0 +1,30 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Work/Work.module.css:158. Retain source context and custom properties. */
+.siteChip {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(20, 20, 20, 0.08);
+  border-radius: 999px;
+  padding: 7px 12px;
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--ink);
+  opacity: 0;
+  transform: translateY(-4px);
+  transition: opacity 0.3s ease, transform 0.35s var(--ease-out-expo),
+    background 0.25s ease, color 0.25s ease;
+}
+.siteChip:hover {
+  background: var(--ink);
+  color: #fff;
+}
+.siteChip {
+    opacity: 1;
+    transform: none;
+  }

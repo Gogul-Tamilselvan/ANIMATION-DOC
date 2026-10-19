@@ -1,0 +1,6 @@
+/* Original source: siaara-main/css/hero.css:723. Retain source context and custom properties. */
+#mobileMenu.is-open .mm-link,
+#mobileMenu.is-open .mm-rule,
+#mobileMenu.is-open .mm-lang,
+#mobileMenu.is-open .mm-ig { opacity: 1;
+  transform: translateY(0); }

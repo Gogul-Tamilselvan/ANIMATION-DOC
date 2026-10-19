@@ -1,0 +1,6 @@
+/* Original source: GoT-main/src/styles/dany.css:273. Retain source context and custom properties. */
+
+  .dany-moment .dany-moment-rule {
+    margin-inline: auto;
+    background: linear-gradient(to right, transparent, rgba(232, 194, 122, 0.9), transparent);
+  }

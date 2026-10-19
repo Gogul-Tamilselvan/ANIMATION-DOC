@@ -1,0 +1,14 @@
+/* Original source: GoT-main/src/styles/dany.css:77. Retain source context and custom properties. */
+
+
+/* the dragon reads warm-backlit here */
+.dany-viewport > .dany-dragon {
+  inset: auto;
+  top: 5%;
+  left: 0;
+  width: clamp(300px, 42vw, 640px);
+  color: rgba(10, 6, 4, 0.92);
+  filter: blur(9px);
+  opacity: 0;
+  will-change: transform, opacity;
+}

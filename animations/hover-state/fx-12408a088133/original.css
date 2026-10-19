@@ -1,0 +1,9 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Connect/Connect.module.css:254. Retain source context and custom properties. */
+.top:hover {
+  color: var(--accent);
+}
+.top {
+  font-weight: 800;
+  color: var(--ink-2);
+  transition: color 0.25s ease;
+}

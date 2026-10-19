@@ -1,0 +1,18 @@
+/* Original source: geetha-main/css/earrings.css:317. Retain source context and custom properties. */
+.gje__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8vw;
+  padding: clamp(10px, 0.9vw, 15px) clamp(18px, 1.7vw, 28px);
+  border: 1px solid rgba(169, 133, 60, 0.75);
+  color: var(--gje-brown);
+  background: rgba(255, 252, 244, 0.4);
+  text-decoration: none;
+  font-size: clamp(10px, 0.8vw, 13px);
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: background 0.35s ease, color 0.35s ease;
+}
+.gje__cta { padding: 12px 22px; font-size: 11px; gap: 8px; }

@@ -1,0 +1,12 @@
+/* Original source: GIRL-main/fin.css:164. Retain source context and custom properties. */
+
+.fin__call::after{
+  content:"";
+  position:absolute;
+  left:0; right:0; bottom:calc(-12 * var(--fu2));
+  height:1px;
+  background:var(--red);
+  transform:scaleX(0);
+  transform-origin:left center;
+  transition:transform .6s cubic-bezier(.22,.61,.36,1);
+}

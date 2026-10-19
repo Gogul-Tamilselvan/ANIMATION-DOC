@@ -1,0 +1,9 @@
+/* Original source: Aivinci-main/src/sections/Work.module.css:151. Retain source context and custom properties. */
+.tile3d {
+  position: relative;
+  transform-style: preserve-3d;
+  transform: translate3d(calc(var(--enter) * 70vw), 0, calc(var(--tz) - var(--enter) * 520px)) rotateY(calc(var(--ry) - var(--enter) * 42deg));
+  transform-origin: 50% 50%;
+  will-change: transform;
+  backface-visibility: hidden;
+}

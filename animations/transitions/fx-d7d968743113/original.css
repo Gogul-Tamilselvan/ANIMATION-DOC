@@ -1,0 +1,4 @@
+/* Original source: Software-Developer-main/styles.css:2778. Retain source context and custom properties. */
+.sr-copy { opacity: var(--srIn);
+  transform: translate3d(0, calc((1 - var(--srIn)) * 24px), 0);
+  transition: opacity 1s var(--ease-soft), transform 1.1s var(--ease-cine); }

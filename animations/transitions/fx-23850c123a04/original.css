@@ -1,0 +1,5 @@
+/* Original source: radhimaa-main/assets/css/memory.css:398. Retain source context and custom properties. */
+@keyframes flyBob {
+  from { transform: translate3d(0, -1.1vh, 0) rotate(-5deg); }
+  to   { transform: translate3d(0,  1.4vh, 0) rotate( 6deg); }
+}

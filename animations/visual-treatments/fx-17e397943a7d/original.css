@@ -1,0 +1,6 @@
+/* Original source: Mahira-main/css/auth.css:297. Retain source context and custom properties. */
+
+.au-cc::after {
+  content: ""; position: absolute; right: 0; top: 50%; transform: translateY(-50%);
+  width: 1px; height: 24px; background: rgba(184, 154, 98, 0.42);
+}

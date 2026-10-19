@@ -1,0 +1,18 @@
+/* Original source: Mahira-main/css/styles.css:1103. Retain source context and custom properties. */
+
+
+/* outlined gold CTA — fill travels left to right, button never moves */
+.cta {
+  position: relative;
+  display: inline-flex; align-items: center;
+  height: clamp(42px, 3vw, 54px);
+  padding: 0 clamp(18px, 1.6vw, 30px);
+  border: 1px solid rgba(201, 163, 95, 0.8);
+  font-size: clamp(10px, 0.7vw, 12.5px);
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+  overflow: hidden;
+  white-space: nowrap;
+}

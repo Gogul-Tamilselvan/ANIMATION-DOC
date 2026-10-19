@@ -1,0 +1,4 @@
+/* Original source: geetha-main/css/men-rings.css:150. Retain source context and custom properties. */
+.gjmr__panel.is-active .gjmr__hang img {
+  filter: brightness(1.055) drop-shadow(0 20px 34px rgba(160, 118, 48, 0.26));
+}

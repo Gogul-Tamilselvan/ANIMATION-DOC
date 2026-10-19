@@ -1,0 +1,13 @@
+/* Original source: -paradise-main/src/components/CinematicText.module.css:162. Retain source context and custom properties. */
+.word {
+  display: flex;
+  /* The key art is taller and narrower than the cut — stretch vertically. */
+  transform: scaleY(1.18);
+  transform-origin: 50% 0;
+  margin-bottom: 0.16em; /* reserve the stretched height in layout */
+  /* Worn-print texture: speckled alpha mask, scaled with the type. */
+  -webkit-mask-image: url("/media/logo-wear.png");
+  mask-image: url("/media/logo-wear.png");
+  -webkit-mask-size: 4.2em;
+  mask-size: 4.2em;
+}

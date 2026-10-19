@@ -1,0 +1,7 @@
+/* Original source: geetha-main/css/intro.css:217. Retain source context and custom properties. */
+.gji__lock-gold {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: opacity 0.3s ease;
+}

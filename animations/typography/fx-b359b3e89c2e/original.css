@@ -1,0 +1,10 @@
+/* Original source: Mahira-main/css/shop.css:91. Retain source context and custom properties. */
+
+.sh-badge {
+  position: absolute; top: 3px; right: 2px;
+  min-width: 17px; height: 17px; padding: 0 4px; border-radius: 9px;
+  background: var(--s-forest); color: var(--s-ivory-hi);
+  font-size: 10px; line-height: 17px; text-align: center;
+  opacity: 0; transform: scale(0.6);
+  transition: opacity 0.3s var(--ease), transform 0.3s var(--ease);
+}

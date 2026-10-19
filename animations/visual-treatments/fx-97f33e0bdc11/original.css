@@ -1,0 +1,8 @@
+/* Original source: -paradise-main/src/components/site/Billboard.module.css:126. Retain source context and custom properties. */
+.red::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #d02424;
+  mix-blend-mode: multiply;
+}

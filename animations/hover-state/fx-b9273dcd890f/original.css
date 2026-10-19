@@ -1,0 +1,11 @@
+/* Original source: geetha-main/css/scheme.css:303. Retain source context and custom properties. */
+.js .gjrs .gjrs__tier[data-rv],
+  .js .gjrs:not(.is-in) .gjrs__tier[data-rv],
+  .js .gjrs.is-in .gjrs__tier[data-rv],
+  .js .gjrs.is-in .gjrs__tier[data-rv]:hover,
+  .js .gjrs.is-in .gjrs__tier[data-rv]:focus-within,
+  .gjrs__tier:hover, .gjrs__tier:focus-within {
+    animation: none !important;
+    transform: none !important;
+    transition: opacity 0.6s ease !important;
+  }

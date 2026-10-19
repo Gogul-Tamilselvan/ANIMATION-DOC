@@ -1,0 +1,11 @@
+/* Original source: GIRL-main/fin.css:209. Retain source context and custom properties. */
+
+.fin__nav a::after{
+  content:"";
+  position:absolute;
+  left:calc(27 * var(--fu2)); right:0; bottom:calc(-6 * var(--fu2));
+  height:1px; background:var(--red);
+  transform:scaleX(0);
+  transform-origin:right center;
+  transition:transform .5s cubic-bezier(.22,.61,.36,1);
+}

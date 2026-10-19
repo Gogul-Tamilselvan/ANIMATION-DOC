@@ -1,0 +1,8 @@
+/* Original source: Mahira-main/css/styles.css:2302. Retain source context and custom properties. */
+
+
+.mega-sheet {
+  background: linear-gradient(180deg, #F7F1E6 0%, var(--mn-ivory) 52%, var(--mn-ivory-lo) 100%);
+  border-top: 1px solid rgba(184, 154, 98, 0.55);
+  box-shadow: 0 26px 60px rgba(45, 34, 20, 0.22);
+}

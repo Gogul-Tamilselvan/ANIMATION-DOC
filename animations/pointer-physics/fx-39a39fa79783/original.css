@@ -1,0 +1,3 @@
+/* Original source: Priya-main/app/globals.css:36. Retain source context and custom properties. */
+
+.orbit-product{position:absolute;left:50%;top:52%;width:56vh;height:56vh;max-width:560px;max-height:560px;padding:0;will-change:transform;pointer-events:auto;user-select:none;cursor:pointer;transition:opacity .45s;transform:translate(-50%,-50%)}

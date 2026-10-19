@@ -1,0 +1,10 @@
+/* Original source: GoT-main/src/styles/portal.css:23. Retain source context and custom properties. */
+
+.hero-cta.is-igniting::after {
+  content: '';
+  position: absolute;
+  inset: -3px;
+  border: 1px solid rgba(232, 194, 122, 0.9);
+  animation: cta-ring 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  pointer-events: none;
+}

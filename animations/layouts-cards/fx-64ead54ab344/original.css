@@ -1,0 +1,9 @@
+/* Original source: Mahira-main/css/shop.css:71. Retain source context and custom properties. */
+
+.sh-dd-in {
+  display: grid; grid-auto-flow: column; gap: clamp(20px, 2.4vw, 44px);
+  padding: 26px 30px;
+  background: linear-gradient(180deg, #F7F1E6, var(--s-ivory));
+  border: 1px solid var(--s-line);
+  box-shadow: 0 22px 54px rgba(45, 34, 20, 0.18);
+}

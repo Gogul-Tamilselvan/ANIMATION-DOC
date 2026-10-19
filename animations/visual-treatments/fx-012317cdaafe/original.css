@@ -1,0 +1,18 @@
+/* Original source: -paradise-main/src/components/WalkSection.module.css:91. Retain source context and custom properties. */
+.fire {
+  position: absolute;
+  left: -10%;
+  right: -10%;
+  bottom: 0;
+  height: 48%;
+  background:
+    radial-gradient(ellipse 50% 45% at 8% 100%, rgba(255, 120, 30, 0.3), transparent 70%),
+    radial-gradient(ellipse 50% 45% at 92% 100%, rgba(255, 120, 30, 0.3), transparent 70%),
+    linear-gradient(to top, rgba(0, 16, 16, 0.45), transparent 60%);
+  /* Each strike sets the whole horizon ablaze for a moment. */
+  opacity: calc(var(--storm) * (1 + var(--impact) * 1.2));
+  transform: translate3d(var(--shx), var(--shy), 0) scaleY(calc(1 + var(--impact) * 0.35));
+  transform-origin: bottom;
+  animation: burn 3.2s ease-in-out infinite alternate;
+  pointer-events: none;
+}

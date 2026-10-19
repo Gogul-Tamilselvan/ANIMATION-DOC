@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/rings.css:721. Retain source context and custom properties. */
+@keyframes gjs-turn {
+  from { transform: rotate(-1.5deg); }
+  to   { transform: rotate(1.5deg); }
+}

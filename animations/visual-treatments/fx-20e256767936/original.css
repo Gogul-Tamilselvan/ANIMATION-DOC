@@ -1,0 +1,7 @@
+/* Original source: Ghost-Rider--main/styles/main.css:1094. Retain source context and custom properties. */
+@keyframes chain-fire {
+  0%   { top: -12%; opacity: 0; }
+  12%  { opacity: 1; }
+  88%  { opacity: 1; }
+  100% { top: 104%; opacity: 0; }
+}

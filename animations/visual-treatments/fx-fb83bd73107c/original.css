@@ -1,0 +1,6 @@
+/* Original source: GIRL-main/behind.css:201. Retain source context and custom properties. */
+
+.bsp[data-placeholder][data-grade="crimson"] .bsp__wash{
+  background:linear-gradient(140deg, rgba(190,8,18,.62) 0%, rgba(96,4,10,.5) 50%, rgba(18,1,3,.55) 100%);
+  mix-blend-mode:screen;
+}

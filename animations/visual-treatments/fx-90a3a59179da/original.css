@@ -1,0 +1,7 @@
+/* Original source: Mahira-main/css/styles.css:521. Retain source context and custom properties. */
+
+.menu-btn span {
+  position: absolute; left: 11px; width: 22px; height: 1.5px;
+  background: var(--cream);
+  transition: transform 0.42s var(--ease-io), top 0.42s var(--ease-io), opacity 0.3s;
+}

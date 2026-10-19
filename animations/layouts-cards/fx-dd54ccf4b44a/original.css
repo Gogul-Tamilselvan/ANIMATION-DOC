@@ -1,0 +1,10 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/components/pages/index/index.scss:487. Retain source context and custom properties. */
+
+
+	&__title-row {
+		// LAYOUT
+		overflow: hidden;
+
+		// EFFECTS
+		transition: transform 0.4s ease;
+	}

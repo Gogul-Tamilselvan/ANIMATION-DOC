@@ -1,0 +1,3 @@
+/* Original source: Priya-main/app/globals.css:297. Retain source context and custom properties. */
+
+.particle-float{display:block;width:100%;height:100%;animation:bob var(--dur) ease-in-out var(--delay) infinite alternate;transition:opacity .4s}

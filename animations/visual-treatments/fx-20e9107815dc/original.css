@@ -1,0 +1,13 @@
+/* Original source: mamitha-baiju-main/src/index.css:221. Retain source context and custom properties. */
+
+
+/* Waveform bars inside the “currently playing” card. */
+@keyframes wave {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}

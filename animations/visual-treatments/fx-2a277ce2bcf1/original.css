@@ -1,0 +1,11 @@
+/* Original source: one-piece--main/css/style.css:277. Retain source context and custom properties. */
+
+.scroll-cue::after {
+  content: "";
+  display: block;
+  width: 1px; height: 34px;
+  margin: 10px auto 0;
+  background: currentColor;
+  transform-origin: 50% 0;
+  animation: cue 2.2s cubic-bezier(.7, 0, .3, 1) infinite;
+}

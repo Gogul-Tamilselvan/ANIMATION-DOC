@@ -1,0 +1,6 @@
+/* Original source: gireesh-main/styles.css:156. Retain source context and custom properties. */
+.header{backdrop-filter:blur(14px)}
+.header{height:86px;display:flex;align-items:center;justify-content:space-between;padding:0 4.4%;border-bottom:1px solid #ffffff12;position:relative;z-index:10;background:var(--bg)}
+.header{height:73px;padding:0 22px;gap:20px}
+.header{padding:0 17px;gap:12px}
+.header{position:sticky;top:0;z-index:50;background:#11110ff0;backdrop-filter:blur(18px);transition:background .4s,border-color .4s,box-shadow .4s}

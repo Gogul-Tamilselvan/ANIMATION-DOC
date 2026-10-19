@@ -1,0 +1,8 @@
+/* Original source: GIRL-main/behind.css:109. Retain source context and custom properties. */
+
+.behind__ctl button{
+  color:rgba(255,255,255,.85);
+  font-size:calc(24 * var(--bu));
+  line-height:1;
+  transition:color .35s ease, transform .35s ease;
+}

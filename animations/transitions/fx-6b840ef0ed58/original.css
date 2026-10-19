@@ -1,0 +1,2 @@
+/* Original source: varasaree-main/dist/styles.css:2. Retain source context and custom properties. */
+.desktop-nav button:after,.desktop-nav a:after { content:'';position:absolute;left:0;bottom:2px;width:100%;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .4s }

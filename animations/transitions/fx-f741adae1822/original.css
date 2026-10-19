@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/live.css:560. Retain source context and custom properties. */
+.footer-link { position: relative; z-index: 1; padding: 6px 0; font-size: 13px; color: #d4e0f5; text-align: left; transition: color .25s, transform .4s var(--ease) }

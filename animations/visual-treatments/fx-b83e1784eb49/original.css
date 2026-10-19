@@ -1,0 +1,7 @@
+/* Original source: geetha-main/css/rings.css:790. Retain source context and custom properties. */
+@keyframes gjr-sheen-fade {
+  0%   { opacity: 0; }
+  12%  { opacity: 1; }
+  85%  { opacity: 1; }
+  100% { opacity: 0; }
+}

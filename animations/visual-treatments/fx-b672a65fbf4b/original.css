@@ -1,0 +1,3 @@
+/* Original source: GoT-main/src/styles/nav.css:82. Retain source context and custom properties. */
+
+.nav-audio:hover, .nav-audio.is-on { color: var(--gold-bright); border-color: rgba(232, 194, 122, 0.7); }

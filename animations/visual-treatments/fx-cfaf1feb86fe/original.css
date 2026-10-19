@@ -1,0 +1,15 @@
+/* Original source: Mahira-main/css/auth.css:191. Retain source context and custom properties. */
+
+
+/* ============================================================
+   THE FORM PANEL
+   ============================================================ */
+.au-panel {
+  position: relative;
+  overflow: hidden;                 /* the corner flourishes overhang by design */
+  display: flex; align-items: center; justify-content: center;
+  padding: clamp(28px, 5vh, 66px) clamp(20px, 2.6vw, 54px);
+  background:
+    radial-gradient(80% 42% at 50% 0%, var(--au-ivory-hi) 0%, rgba(251, 246, 236, 0) 66%),
+    linear-gradient(172deg, #F7F1E6 0%, var(--au-ivory) 48%, var(--au-ivory-lo) 100%);
+}

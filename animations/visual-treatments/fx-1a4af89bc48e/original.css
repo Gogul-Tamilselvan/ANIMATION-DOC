@@ -1,0 +1,7 @@
+/* Original source: GIRL-main/looks.css:155. Retain source context and custom properties. */
+
+.looks.is-lit .looks__scene,
+.looks.is-lit .looks__wall,
+.looks.is-lit .looks__rail,
+.looks.is-lit .looks__rule,
+.looks.is-lit .looks__dots{ opacity:1; transform:none; }

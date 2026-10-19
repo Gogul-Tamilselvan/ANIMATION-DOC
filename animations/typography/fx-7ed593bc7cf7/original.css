@@ -1,0 +1,8 @@
+/* Original source: one-piece--main/css/style.css:106. Retain source context and custom properties. */
+
+.hud__label--r {
+  text-align: right;
+  text-transform: none;
+  letter-spacing: .34em;
+  font-size: clamp(12px, .9vw, 15px);
+}

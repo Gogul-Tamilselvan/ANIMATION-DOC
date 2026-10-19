@@ -1,0 +1,12 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Experience/Experience.module.css:189. Retain source context and custom properties. */
+.logoBelow {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: 1fr auto;
+  gap: clamp(14px, 2vh, 24px);
+  min-height: 0;
+  overflow: hidden; /* content clips inside the panel, never spills past it */
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.36s ease, transform 0.5s var(--ease-out-expo);
+  pointer-events: none;
+}

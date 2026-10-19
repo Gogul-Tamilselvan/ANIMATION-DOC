@@ -1,0 +1,6 @@
+/* Original source: -paradise-main/src/styles/site.css:10. Retain source context and custom properties. */
+[data-reveal] {
+  transition-property: opacity, transform, clip-path;
+  transition-timing-function: var(--ease);
+  transition-delay: var(--delay, 0s);
+}

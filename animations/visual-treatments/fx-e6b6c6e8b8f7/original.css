@@ -1,0 +1,11 @@
+/* Original source: one-piece--main/css/style.css:465. Retain source context and custom properties. */
+
+.bounty-line b {
+  font-family: var(--cond);
+  font-weight: 800;
+  font-size: clamp(18px, 1.6vw, 28px);
+  line-height: 1;
+  letter-spacing: .02em;
+  color: var(--ink);
+  transition: color .3s;
+}

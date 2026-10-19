@@ -1,0 +1,11 @@
+/* Original source: Mahira-main/css/styles.css:87. Retain source context and custom properties. */
+
+.flare-core {
+  width: 14px; height: 14px; border-radius: 50%;
+  transform: translate(-50%, -50%) scale(0.4);
+  background: radial-gradient(circle, #fff8e2 0%, #f4d98d 38%, rgba(244, 217, 141, 0) 72%);
+  box-shadow:
+    0 0 18px 6px rgba(246, 224, 158, 0.55),
+    0 0 60px 22px rgba(219, 168, 84, 0.30),
+    0 0 140px 60px rgba(190, 138, 60, 0.16);
+}

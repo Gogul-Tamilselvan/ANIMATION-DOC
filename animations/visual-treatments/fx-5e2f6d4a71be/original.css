@@ -1,0 +1,9 @@
+/* Original source: Mahira-main/css/shop.css:469. Retain source context and custom properties. */
+
+.stp-d {
+  position: relative; z-index: 1; width: 29px; height: 29px; margin: 0 auto; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--s-ivory); border: 1px solid var(--s-line);
+  font-size: 11.5px; color: rgba(59, 48, 37, 0.8);
+  transition: background 0.4s var(--ease), border-color 0.4s var(--ease), color 0.4s var(--ease);
+}

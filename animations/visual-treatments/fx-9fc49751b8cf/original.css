@@ -1,0 +1,8 @@
+/* Original source: GIRL-main/hero.css:185. Retain source context and custom properties. */
+
+.burger span{
+  position:absolute; left:0;
+  width:100%; height:calc(2 * var(--u));
+  background:var(--white);
+  transition:transform .45s var(--e-fine);
+}

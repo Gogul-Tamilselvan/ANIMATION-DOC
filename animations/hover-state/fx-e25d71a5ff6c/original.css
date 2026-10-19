@@ -1,0 +1,5 @@
+/* Original source: velora-main/app/globals.css:282. Retain source context and custom properties. */
+.header.is-scrolled { height: 80px;
+  background: #38271ce0;
+  box-shadow: 0 1px 0 #f4dfc91a;
+  backdrop-filter: blur(16px); }

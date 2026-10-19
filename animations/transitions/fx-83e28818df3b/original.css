@@ -1,0 +1,17 @@
+/* Original source: Software-Developer-main/styles.css:732. Retain source context and custom properties. */
+.cursor-light { position: fixed;
+  left: 0;
+  top: 0;
+  z-index: var(--z-light);
+  width: 620px;
+  height: 620px;
+  margin: -310px 0 0 -310px;
+  border-radius: 50%;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  opacity: 0;
+  transition: opacity 1.8s ease;
+  background: radial-gradient(circle,
+    rgba(255, 130, 70, 0.09) 0%,
+    rgba(255, 95, 40, 0.03) 45%,
+    transparent 68%); }

@@ -1,0 +1,11 @@
+/* Original source: Aivinci-main/src/components/product/PhoneInHand.module.css:51. Retain source context and custom properties. */
+.glass {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+  border-radius: 26px;
+  pointer-events: none;
+  background: linear-gradient(115deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0.03) 22%, rgba(255, 255, 255, 0) 40%, rgba(255, 255, 255, 0) 70%, rgba(255, 255, 255, 0.05) 100%);
+  mix-blend-mode: screen;
+}

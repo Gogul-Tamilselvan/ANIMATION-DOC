@@ -1,0 +1,4 @@
+/* Original source: -Gireesh-Portfolio-master/components/ui/Button.module.css:86. Retain source context and custom properties. */
+.btn:hover .lead {
+  color: var(--btn-fill-fg);
+}

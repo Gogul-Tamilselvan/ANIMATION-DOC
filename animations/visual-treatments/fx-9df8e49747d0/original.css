@@ -1,0 +1,2 @@
+/* Original source: durga-main/app/live.css:145. Retain source context and custom properties. */
+@keyframes lamp-glow{0%,100%{transform:scale(.9);opacity:.8}50%{transform:scale(1.1);opacity:1}}

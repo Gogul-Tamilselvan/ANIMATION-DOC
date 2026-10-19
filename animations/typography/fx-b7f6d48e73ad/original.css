@@ -1,0 +1,9 @@
+/* Original source: Mahira-main/css/styles.css:1612. Retain source context and custom properties. */
+
+
+.b-shop {
+  position: absolute; left: 6.2%; bottom: 5.5%; z-index: 2;
+  display: inline-flex; align-items: center; gap: 0.9cqw;
+  font-size: clamp(8px, 0.78cqw, 14px); letter-spacing: 0.26em; text-transform: uppercase;
+  color: #2e2a20;
+}

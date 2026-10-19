@@ -1,0 +1,3 @@
+/* Original source: radhimaa-main/assets/css/hero.css:887. Retain source context and custom properties. */
+.hdr__nav a:hover,
+.hdr__nav a:focus-visible { color: var(--gold); }

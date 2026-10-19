@@ -1,0 +1,12 @@
+/* Original source: velora-code-main/app/refresh.css:416. Retain source context and custom properties. */
+.mood-picker button { display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px 7px 7px;
+  border-radius: 100px;
+  border: 1px solid currentColor;
+  font-size: 13px;
+  opacity: 0.55;
+  transition:
+    opacity 0.3s,
+    background 0.3s; }

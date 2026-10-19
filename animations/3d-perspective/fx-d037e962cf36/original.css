@@ -1,0 +1,3 @@
+/* Original source: geetha-main/css/bangles.css:862. Retain source context and custom properties. */
+.gjbn__cards--s li:hover .gjbn__card-img::before,
+.gjbn__cards--s li:focus-visible .gjbn__card-img::before { border-color: rgba(140, 138, 132, 0.9); }

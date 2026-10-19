@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/styles.css:13. Retain source context and custom properties. */
+.js .reveal { opacity:0;transform:translateY(25px);transition:opacity .8s var(--ease),transform .8s var(--ease) }

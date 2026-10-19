@@ -1,0 +1,8 @@
+/* Original source: Mahira-main/css/auth.css:310. Retain source context and custom properties. */
+
+
+.au-err {
+  font-size: 11.5px; letter-spacing: 0.02em; color: #8E4630;
+  max-height: 0; opacity: 0; overflow: hidden;
+  transition: max-height 0.3s var(--ease), opacity 0.3s var(--ease), margin 0.3s var(--ease);
+}

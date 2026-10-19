@@ -1,0 +1,20 @@
+/* Original source: GoT-main/src/styles/jon.css:159. Retain source context and custom properties. */
+
+
+.jon-finale-name {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(2.9rem, 10vw, 7rem);
+  letter-spacing: 0.12em;
+  text-indent: 0.12em;
+  text-transform: uppercase;
+  line-height: 1.05;
+  text-wrap: balance;
+  background: linear-gradient(180deg, #f4f7fa 14%, var(--frost) 52%, #6d84a6 92%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 46px rgba(140, 180, 224, 0.28));
+  opacity: 0;
+  will-change: opacity, transform, filter;
+}

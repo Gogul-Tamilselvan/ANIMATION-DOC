@@ -1,0 +1,2 @@
+import fs from 'node:fs/promises';import path from 'node:path';
+const base=path.resolve(import.meta.dirname,'..');const file=path.join(base,'source-references/stepai-main/reference/Steps-AI-Standalone.html');let html=await fs.readFile(file,'utf8');html=html.replace(/<head([^>]*)>/i,'<head$1><base href="/p/stepai-main/"><script src="/preview-runtime.js"></script>');await fs.writeFile(path.join(base,'public/projects/stepai-main/routes/reference-preview.html'),html);console.log('/p/stepai-main/reference-preview.html');

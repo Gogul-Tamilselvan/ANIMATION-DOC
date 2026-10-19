@@ -1,0 +1,11 @@
+/* Original source: -paradise-main/src/components/site/Finale.module.css:143. Retain source context and custom properties. */
+.the {
+  display: block;
+  margin-bottom: 0.3em;
+  font-size: clamp(16px, 1.6vw, 28px);
+  letter-spacing: 0.34em;
+  margin-right: -0.34em;
+  color: #e0262b;
+  opacity: clamp(0, calc(var(--title) * 3 - 0.2), 1);
+  text-shadow: 0 0 22px rgba(255, 60, 30, 0.6);
+}

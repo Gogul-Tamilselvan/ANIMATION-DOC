@@ -1,0 +1,5 @@
+/* Original source: durga-main/app/globals.css:28. Retain source context and custom properties. */
+.emotion-card>img{width:72%;height:180px;object-fit:cover;transition:transform .6s}
+.emotion-card:hover>img{transform:translateY(-7px)}
+.emotion-card>img{width:90%;height:155px}
+.emotion-card>img{height:210px;width:79%}

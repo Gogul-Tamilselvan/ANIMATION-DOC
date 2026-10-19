@@ -1,0 +1,10 @@
+/* Original source: Aivinci-main/src/components/ui/Handwriting.module.css:15. Retain source context and custom properties. */
+.ink {
+  display: inline-block;
+  /* room for Caveat's ascenders/descenders inside the mask box */
+  padding: 0.32em 0.3em 0.32em 0.12em;
+  margin: -0.32em -0.3em -0.32em -0.12em;
+  /* soft-edged reveal that travels with the writing */
+  -webkit-mask-image: linear-gradient(90deg, #000 calc(var(--p) - 5%), transparent var(--p));
+  mask-image: linear-gradient(90deg, #000 calc(var(--p) - 5%), transparent var(--p));
+}

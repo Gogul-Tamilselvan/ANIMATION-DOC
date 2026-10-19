@@ -1,0 +1,11 @@
+/* Original source: GIRL-main/folio.css:272. Retain source context and custom properties. */
+
+.folio__eyebrow{
+  position:absolute;
+  left:calc(44 * var(--fu)); top:calc(38 * var(--fu));
+  font-size:calc(14 * var(--fu));
+  font-weight:400;
+  letter-spacing:.095em;
+  text-transform:uppercase;
+  color:rgba(255,255,255,.55);
+}

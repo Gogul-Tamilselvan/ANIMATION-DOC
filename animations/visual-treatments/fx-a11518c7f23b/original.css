@@ -1,0 +1,12 @@
+/* Original source: Bahubali-main/src/app/globals.css:1254. Retain source context and custom properties. */
+.storm-flash {
+  position: absolute;
+  width: 40vmax;
+  height: 40vmax;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(50% 50% at 50% 50%, rgba(140, 190, 255, 0.7), rgba(70, 130, 230, 0.25) 40%, transparent 72%);
+  filter: blur(20px);
+  mix-blend-mode: screen;
+  opacity: 0;
+  pointer-events: none;
+}

@@ -1,0 +1,3 @@
+/* Original source: geetha-main/css/offer.css:123. Retain source context and custom properties. */
+.js .gjo [data-section]:not(.is-in) .gjo__orn::before,
+.js .gjo [data-section]:not(.is-in) .gjo__orn::after { transform: scaleX(0); }

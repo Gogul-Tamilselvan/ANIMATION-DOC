@@ -1,0 +1,12 @@
+/* Original source: Aivinci-main/src/sections/Work.module.css:351. Retain source context and custom properties. */
+.panel {
+  position: fixed;
+  inset: 0;
+  z-index: 960;
+  display: grid;
+  place-items: center;
+  padding: var(--gutter);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.45s ease, visibility 0s linear 0.45s;
+}

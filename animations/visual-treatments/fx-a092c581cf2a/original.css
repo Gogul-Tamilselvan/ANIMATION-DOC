@@ -1,0 +1,11 @@
+/* Original source: Mahira-main/css/styles.css:804. Retain source context and custom properties. */
+
+/* exit — leaves with the image, same direction, no delays */
+.slide-content.out .eyebrow,
+.slide-content.out .headline,
+.slide-content.out .tagline,
+.slide-content.out .subcopy,
+.slide-content.out .cta-row {
+  opacity: 0; transform: translateX(var(--exit-x, -34px));
+  transition: opacity 0.55s var(--ease-io), transform 0.55s var(--ease-io);
+}

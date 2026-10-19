@@ -1,0 +1,7 @@
+/* Original source: Mahira-main/css/styles.css:623. Retain source context and custom properties. */
+
+.mn-foot .mn-acct {
+  font-size: 10.5px; letter-spacing: 0.24em; text-transform: uppercase;
+  color: var(--gold-light);
+  min-height: 44px; display: inline-flex; align-items: center;
+}

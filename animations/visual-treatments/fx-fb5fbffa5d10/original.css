@@ -1,0 +1,13 @@
+/* Original source: geetha-main/css/men-rings.css:380. Retain source context and custom properties. */
+.gjmr__cue i {
+  width: 30px;
+  height: 30px;
+  border: 1px solid rgba(169, 133, 60, 0.7);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-style: normal;
+  font-size: 13px;
+  animation: gjmr-nudge 2.3s ease-in-out infinite;
+}
+.gjmr__cue i { animation: none; }

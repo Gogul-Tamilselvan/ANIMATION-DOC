@@ -1,0 +1,12 @@
+/* Original source: cinematic-portofilo-main/src/styles/chrono.css:287. Retain source context and custom properties. */
+.yr__go {
+  position: absolute;
+  right: 12px;
+  bottom: 11px;
+  width: 15px;
+  height: 15px;
+  color: #ffd9c2;
+  opacity: 0;
+  transform: translate(-3px, 3px);
+  transition: opacity .4s ease, transform .5s var(--ease-out);
+}

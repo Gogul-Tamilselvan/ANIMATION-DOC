@@ -1,0 +1,9 @@
+/* Original source: cinematic-portofilo-main/src/styles/chrono.css:324. Retain source context and custom properties. */
+.chrono.is-portrait .yr-tag {
+  transform: translate(-50%, -50%) scale(calc(.9 + .18 * var(--near, 0)));
+  padding: 10px 14px;
+  margin: -10px -14px;
+  pointer-events: auto;
+  cursor: pointer;
+  opacity: calc(var(--in, 0) * (.42 + .58 * var(--near, 0)));
+}

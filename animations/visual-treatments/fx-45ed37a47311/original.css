@@ -1,0 +1,5 @@
+/* Original source: Ghost-Rider--main/styles/main.css:689. Retain source context and custom properties. */
+@keyframes bec-breathe {
+  0%, 100% { opacity: 0.7; }
+  50%      { opacity: 1; }
+}

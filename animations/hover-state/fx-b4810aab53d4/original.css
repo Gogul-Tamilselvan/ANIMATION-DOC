@@ -1,0 +1,25 @@
+/* Original source: -Gireesh-Portfolio-master/components/layout/LanguageToggle.module.css:37. Retain source context and custom properties. */
+.opt:hover {
+  color: var(--ink-2);
+  transform: translateY(-1px);
+}
+.opt {
+  min-width: 34px;
+  padding: 5px 9px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--ink-3);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: color 0.3s ease, transform 0.3s var(--ease-out-expo);
+}
+.opt:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.opt {
+    min-width: 28px;
+    padding: 4px 6px;
+    font-size: 10px;
+  }

@@ -1,0 +1,8 @@
+/* Original source: radhimaa-main/assets/css/hero.css:815. Retain source context and custom properties. */
+.reveal.is-in { opacity: 1;
+  transform: translate3d(0, 0, 0);
+  filter: blur(0px);
+  transition:
+    opacity 1100ms cubic-bezier(.26, 0, .26, 1),
+    filter 1100ms cubic-bezier(.26, 0, .26, 1),
+    transform 1300ms cubic-bezier(.16, .8, .26, 1); }

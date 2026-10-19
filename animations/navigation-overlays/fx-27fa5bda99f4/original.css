@@ -1,0 +1,6 @@
+/* Original source: Aivinci-main/src/components/layout/Header.module.css:55. Retain source context and custom properties. */
+.header[data-ready='false'] {
+  background: transparent;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}

@@ -1,0 +1,2 @@
+/* Original source: Software-Developer-main/styles.css:360. Retain source context and custom properties. */
+.nav-link:hover::after { opacity: 0.5; transform: scaleX(0.55); }

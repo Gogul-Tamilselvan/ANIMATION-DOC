@@ -1,0 +1,7 @@
+/* Original source: Enigma-main/src/app/globals.css:315. Retain source context and custom properties. */
+.cursor-dot[data-hover='true'] {
+    width: 30px;
+    height: 30px;
+    background: transparent;
+    border-color: var(--color-ink);
+  }

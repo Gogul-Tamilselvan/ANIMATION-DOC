@@ -1,0 +1,3 @@
+/* Original source: Mahira-main/css/shop.css:544. Retain source context and custom properties. */
+
+.ad input:checked + .ad-tick svg { opacity: 1; transform: scale(1); }

@@ -1,0 +1,8 @@
+/* Original source: Mahira-main/css/shop.css:136. Retain source context and custom properties. */
+
+.sh-cta::before {
+  content: ""; position: absolute; inset: 0; z-index: 0;
+  background: linear-gradient(100deg, #C9A970, var(--s-gold) 55%, #A6884F);
+  transform: scaleX(0); transform-origin: left center;
+  transition: transform 0.55s var(--ease-io);
+}

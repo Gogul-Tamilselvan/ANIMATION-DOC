@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/live.css:382. Retain source context and custom properties. */
+.li-composer { display: flex; align-items: center; gap: 8px; margin: 0 14px 14px; padding: 6px; border-radius: 17px; background: #fff; border: 1px solid var(--bd); box-shadow: 0 10px 24px -18px rgb(12 52 116 / .5); transition: border-color .2s, box-shadow .2s }

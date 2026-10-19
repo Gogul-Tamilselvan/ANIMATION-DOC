@@ -1,0 +1,267 @@
+.track {
+  position: relative;
+  height: 960vh;
+  height: 960lvh;
+  background: var(--black);
+}
+
+.stage {
+  --storm: 0; /* 0 = black void, 1 = the arch */
+  --flash: 0; /* white-out strength */
+  --flash-color: 255, 250, 240;
+  --ambient: 0; /* lightning flickering inside the clouds */
+  --impact: 0; /* a strike's fireball, lighting the horizon */
+  --shx: 0px; /* thunder shake */
+  --shy: 0px;
+  --red: 0; /* Act I red world */
+  --fire: 0; /* side-fire intensity */
+  --mx: 0; /* mouse, -0.5 … 0.5 */
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100lvh;
+  overflow: hidden;
+  background: #000;
+  isolation: isolate;
+}
+
+/* ── ACT I: the red world ──────────────────────────────────────────────── */
+/* Ember haze behind him — rises with him, drifts a little with the mouse. */
+.glow {
+  position: absolute;
+  left: 50%;
+  top: 44%;
+  width: min(160vw, 200vh);
+  height: min(160vw, 200vh);
+  translate: -50% -50%;
+  background:
+    radial-gradient(closest-side, rgba(170, 32, 16, 0.7), rgba(100, 16, 8, 0.32) 42%, transparent 72%),
+    radial-gradient(closest-side at 50% 62%, rgba(240, 130, 60, 0.2), transparent 55%);
+  opacity: var(--red);
+  transform: translate3d(calc(var(--mx) * 5vw), 0, 0) scale(calc(0.75 + var(--red) * 0.25));
+  pointer-events: none;
+}
+
+/* Wet ground catching the red light. */
+.floor {
+  position: absolute;
+  left: 50%;
+  bottom: -6vh;
+  width: 130vw;
+  height: 30vh;
+  translate: -50% 0;
+  background: radial-gradient(closest-side, rgba(190, 50, 24, 0.42), rgba(70, 14, 8, 0.16) 50%, transparent 72%);
+  opacity: var(--red);
+  pointer-events: none;
+}
+
+/* Firelight thrown on the frame by the flames climbing both edges. */
+.sideFire {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 22% 70% at 0% 85%, rgba(255, 110, 30, 0.5), transparent 70%),
+    radial-gradient(ellipse 22% 70% at 100% 85%, rgba(255, 110, 30, 0.5), transparent 70%);
+  opacity: calc(var(--fire) * 0.9);
+  animation: burn 1.4s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+/* ── ACT II: the arch — a frame from the film (public/media/arch.webp).
+   It drifts against the mouse for depth, shakes with the thunder and lights
+   up when lightning moves through the clouds. ─────────────────────────────── */
+.storm {
+  position: absolute;
+  inset: -3%;
+  background: url("/media/arch.webp") center 38% / cover no-repeat;
+  opacity: var(--storm);
+  filter: brightness(calc(0.82 + var(--ambient) * 0.6 + var(--impact) * 0.35)) saturate(1.05);
+  transform: translate3d(calc(var(--shx) + var(--mx) * -2.4vw), var(--shy), 0) scale(calc(1.1 - var(--storm) * 0.06));
+  pointer-events: none;
+}
+.storm::after {
+  /* Darken the sky and the crowd a touch so the three men read in front. */
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.5) 0%, transparent 32%, transparent 62%, rgba(0, 0, 0, 0.45) 100%);
+}
+
+/* Torchlight pooling at the bottom corners, where the frame's fires burn. */
+.fire {
+  position: absolute;
+  left: -10%;
+  right: -10%;
+  bottom: 0;
+  height: 48%;
+  background:
+    radial-gradient(ellipse 50% 45% at 8% 100%, rgba(255, 120, 30, 0.3), transparent 70%),
+    radial-gradient(ellipse 50% 45% at 92% 100%, rgba(255, 120, 30, 0.3), transparent 70%),
+    linear-gradient(to top, rgba(0, 16, 16, 0.45), transparent 60%);
+  /* Each strike sets the whole horizon ablaze for a moment. */
+  opacity: calc(var(--storm) * (1 + var(--impact) * 1.2));
+  transform: translate3d(var(--shx), var(--shy), 0) scaleY(calc(1 + var(--impact) * 0.35));
+  transform-origin: bottom;
+  animation: burn 3.2s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+/* Real-time fire (lib/fire.js), rendered at reduced resolution and added
+   as light. */
+.fireCanvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+
+.canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(to bottom, #000 0%, transparent 16%),
+    radial-gradient(ellipse 78% 82% at 50% 50%, transparent 55%, rgba(0, 0, 0, 0.8) 100%);
+}
+
+/* White-out for the vanish, white-gold for the strikes. */
+.flash {
+  position: absolute;
+  inset: 0;
+  z-index: 8;
+  background: rgb(var(--flash-color));
+  opacity: var(--flash);
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+
+/* ── Copy ─────────────────────────────────────────────────────────────────── */
+.cue {
+  --v: 0;
+  --d: -1;
+  position: absolute;
+  z-index: 6;
+  visibility: hidden;
+  opacity: var(--v);
+  transform: translate3d(0, calc(var(--d) * (var(--v) - 1) * 24px), 0);
+  filter: blur(calc((1 - var(--v)) * 10px));
+  text-shadow: 0 0 40px rgba(0, 0, 0, 0.7);
+}
+.cue p {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 300;
+  text-transform: uppercase;
+  color: var(--ivory);
+}
+.cue em {
+  font-style: italic;
+  text-transform: lowercase;
+  letter-spacing: 0.06em;
+  color: var(--gold-hi);
+}
+
+.kicker {
+  font-size: 10px;
+  letter-spacing: 0.5em;
+  margin-right: -0.5em;
+  text-transform: uppercase;
+  color: var(--gold-hi);
+}
+
+.cueA {
+  left: 50%;
+  top: 16%;
+  translate: -50% 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+}
+.cueA p {
+  font-size: clamp(20px, 2.2vw, 38px);
+  letter-spacing: 0.4em;
+  margin-right: -0.4em;
+  white-space: nowrap;
+}
+
+.cueB {
+  left: var(--gutter);
+  bottom: 14%;
+}
+.cueB p {
+  font-size: clamp(22px, 2.6vw, 46px);
+  line-height: 1.4;
+  letter-spacing: 0.3em;
+}
+
+/* Top-left corner, clear of the figure standing on the arch (centre). */
+.cueC {
+  left: var(--gutter);
+  top: 4%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  text-align: left;
+}
+.cueC .kicker {
+  color: var(--gold-hi);
+}
+.cueC p {
+  font-size: clamp(20px, 2.1vw, 34px);
+  line-height: 1.35;
+  letter-spacing: 0.3em;
+  white-space: nowrap;
+}
+.cueC em {
+  color: var(--gold-hi);
+  text-shadow: 0 0 30px rgba(255, 90, 30, 0.7);
+}
+
+@keyframes burn {
+  from { filter: brightness(0.85); }
+  to { filter: brightness(1.15); }
+}
+
+@media (max-width: 767px) {
+  .track {
+    height: 860vh;
+    height: 860lvh;
+  }
+  .cueA { top: 12%; }
+  .cueB {
+    left: 50%;
+    bottom: auto;
+    top: 10%;
+    translate: -50% 0;
+    text-align: center;
+  }
+  .cueB p {
+    font-size: clamp(18px, 5.4vw, 24px);
+    white-space: nowrap;
+  }
+  /* Narrow column so it stays left of the arch figure on a phone. */
+  .cueC { top: 4%; }
+  .cueC p {
+    font-size: 16px;
+    letter-spacing: 0.24em;
+    white-space: normal;
+    max-width: 36vw;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fire,
+  .sideFire { animation: none; }
+}

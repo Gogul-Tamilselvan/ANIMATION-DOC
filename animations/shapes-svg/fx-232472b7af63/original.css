@@ -1,0 +1,15 @@
+/* Original source: GIRL-main/fin.css:72. Retain source context and custom properties. */
+
+
+/* ---------------------------------------------------------------------------
+   MIDGROUND — the monumental ENIGMA, rising from below the frame
+   --------------------------------------------------------------------------*/
+.fin__markwrap{
+  position:absolute;
+  left:50%; bottom:calc(64 * var(--fu2));
+  width:calc(1500 * var(--fu2));
+  transform:translateX(-50%);
+  overflow:hidden;                       /* the mask the letters rise through */
+  z-index:2;
+  pointer-events:none;
+}

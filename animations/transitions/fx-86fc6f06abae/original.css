@@ -1,0 +1,18 @@
+/* Original source: siaara-main/css/commerce.css:324. Retain source context and custom properties. */
+.pd-wishbtn { display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8em;
+  width: 100%;
+  padding: 1.6vh 1.5em;
+  background: none;
+  border: 1px solid rgba(90, 23, 18, 0.45);
+  border-radius: 3px;
+  color: #581115;
+  cursor: pointer;
+  font-family: 'Jost', sans-serif;
+  font-weight: 300;
+  font-size: clamp(10px, 1.4vh, 13px);
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  transition: background 0.45s, border-color 0.45s; }

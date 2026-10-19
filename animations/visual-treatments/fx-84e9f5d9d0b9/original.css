@@ -1,0 +1,12 @@
+/* Original source: geetha-main/css/reviews.css:120. Retain source context and custom properties. */
+.gjrv__hint i {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1px solid rgba(169, 133, 60, 0.6);
+  font-style: normal;
+  animation: gjrv-nudge 2.2s ease-in-out infinite;
+}
+.gjrv__hint i { animation: none; }

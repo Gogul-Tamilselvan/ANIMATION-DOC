@@ -1,0 +1,10 @@
+/* Original source: Bahubali-main/src/app/globals.css:155. Retain source context and custom properties. */
+@keyframes breathe {
+  0%,
+  100% {
+    transform: scale(1.008);
+  }
+  50% {
+    transform: scale(1.04);
+  }
+}

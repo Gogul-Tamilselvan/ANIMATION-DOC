@@ -1,0 +1,3 @@
+/* Original source: one-piece--main/css/style.css:867. Retain source context and custom properties. */
+
+.is-static .film__grain, .is-static .scroll-cue::after { animation: none; }

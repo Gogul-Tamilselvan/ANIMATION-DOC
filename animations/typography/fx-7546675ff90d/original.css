@@ -1,0 +1,6 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/styles/style.scss:183. Retain source context and custom properties. */
+
+		transform: translateY(25%);
+		@media (max-width: toEm(520)) {
+			text-align: center;
+		}

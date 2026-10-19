@@ -1,0 +1,6 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/components/forms/datepicker/datepicker.scss:235. Retain source context and custom properties. */
+
+
+.qs-datepicker .qs-arrow:hover.qs-left::after {
+	border-right-color: #000;
+}

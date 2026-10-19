@@ -1,0 +1,3 @@
+/* Original source: Mahira-main/css/shop.css:287. Retain source context and custom properties. */
+
+.pc-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.1s var(--ease), opacity 0.55s var(--ease); }

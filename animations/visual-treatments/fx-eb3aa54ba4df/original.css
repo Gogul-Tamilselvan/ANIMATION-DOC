@@ -1,0 +1,9 @@
+/* Original source: GIRL-main/story.css:185. Retain source context and custom properties. */
+
+.sfp__veil{
+  position:absolute; inset:0;
+  background:#000;
+  opacity:var(--v,.4);
+  pointer-events:none;
+  transition:opacity .3s linear;
+}

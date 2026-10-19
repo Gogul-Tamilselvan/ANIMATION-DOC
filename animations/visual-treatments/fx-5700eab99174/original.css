@@ -1,0 +1,14 @@
+/* Original source: HABU--main/app/globals.css:37. Retain source context and custom properties. */
+
+
+  @keyframes dive-hint {
+    0%,
+    100% {
+      transform: translateY(0);
+      opacity: 0.45;
+    }
+    50% {
+      transform: translateY(4px);
+      opacity: 1;
+    }
+  }

@@ -1,0 +1,10 @@
+/* Original source: one-piece--main/css/style.css:648. Retain source context and custom properties. */
+
+.card {
+  position: absolute; left: 50%; top: 50%;
+  margin: 0;
+  opacity: 0;
+  visibility: hidden;
+  will-change: transform, opacity;
+  box-shadow: 0 40px 70px -40px rgba(0, 0, 0, .45);
+}

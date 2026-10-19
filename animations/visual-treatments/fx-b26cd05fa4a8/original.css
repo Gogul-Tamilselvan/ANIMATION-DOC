@@ -1,0 +1,16 @@
+/* Original source: geetha-main/css/men-bracelets.css:74. Retain source context and custom properties. */
+.gjbr__glow {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 26%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 224, 150, 0.6), rgba(255, 224, 150, 0) 68%);
+  filter: blur(6px);
+  opacity: calc(0.35 + var(--open) * 0.5);
+  transition: opacity 0.2s linear;
+  pointer-events: none;
+}

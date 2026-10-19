@@ -1,0 +1,2 @@
+/* Original source: radhimaa-main/assets/css/hero.css:741. Retain source context and custom properties. */
+.ending__links a[data-pending]:hover::after { transform: scaleX(0); }

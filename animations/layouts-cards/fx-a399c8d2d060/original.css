@@ -1,0 +1,12 @@
+/* Original source: one-piece--main/css/style.css:51. Retain source context and custom properties. */
+
+.loader__sun {
+  --d: min(44vh, 62vw);
+  position: absolute; left: 50%; top: 50%;
+  width: var(--d); height: var(--d);
+  margin: calc(var(--d) / -2) 0 0 calc(var(--d) / -2);
+  border-radius: 50%;
+  background: var(--red);
+  transform: scale(.02);
+  display: grid; place-items: center;
+}

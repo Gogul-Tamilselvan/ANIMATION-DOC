@@ -1,0 +1,6 @@
+/* Original source: Mahira-main/css/styles.css:2067. Retain source context and custom properties. */
+
+#explore .x-stage::after {
+  bottom: 0; height: clamp(60px, 7vh, 110px);
+  background: linear-gradient(180deg, rgba(15, 26, 16, 0) 0%, rgba(15, 26, 16, 0.45) 72%, rgba(15, 26, 16, 0.8) 100%);
+}

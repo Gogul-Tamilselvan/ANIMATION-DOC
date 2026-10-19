@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/live.css:408. Retain source context and custom properties. */
+.li-stages li::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 4px; border-radius: 4px; background: #e8edf5; transition: background .5s }

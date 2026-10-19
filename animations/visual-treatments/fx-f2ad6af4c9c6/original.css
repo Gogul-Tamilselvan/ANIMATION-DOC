@@ -1,0 +1,12 @@
+/* Original source: geetha-main/css/stage.css:666. Retain source context and custom properties. */
+.gj-hint i::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 50%;
+  background: var(--gj-gold);
+  animation: gj-drip 1.9s ease-in-out infinite;
+}
+.gj-hint i::after { animation: none; transform: translateY(50%); }

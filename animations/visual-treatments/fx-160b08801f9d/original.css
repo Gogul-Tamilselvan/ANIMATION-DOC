@@ -1,0 +1,2 @@
+/* Original source: durga-main/app/globals.css:17. Retain source context and custom properties. */
+@keyframes line-breath{0%,100%{transform:scaleX(1);opacity:.9}50%{transform:scaleX(.4);opacity:.35}}

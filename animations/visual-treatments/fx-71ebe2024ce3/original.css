@@ -1,0 +1,3 @@
+/* Original source: Mahira-main/css/shop.css:572. Retain source context and custom properties. */
+
+.pay-r::after { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--s-forest); transform: scale(0); transition: transform 0.28s var(--ease); }

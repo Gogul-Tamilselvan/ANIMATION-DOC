@@ -1,0 +1,10 @@
+/* Original source: Software-Developer-main/styles.css:2831. Retain source context and custom properties. */
+.sr-canvas { display: block;
+                                                            
+  width: min(52vw, 640px);
+  height: 62svh;
+  opacity: 0;
+  transition: opacity 1.4s var(--ease-soft);
+                                                                                                         
+  -webkit-mask-image: radial-gradient(72% 66% at 50% 52%, #000 46%, transparent 88%);
+          mask-image: radial-gradient(72% 66% at 50% 52%, #000 46%, transparent 88%); }

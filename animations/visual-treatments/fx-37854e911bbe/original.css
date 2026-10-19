@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/reviews.css:131. Retain source context and custom properties. */
+@keyframes gjrv-nudge {
+  0%, 100% { transform: translateX(0); }
+  50%      { transform: translateX(4px); }
+}

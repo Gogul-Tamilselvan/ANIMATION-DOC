@@ -1,0 +1,9 @@
+/* Original source: siaara-main/css/section3.css:185. Retain source context and custom properties. */
+.or-text h3 { margin: 0;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 600;
+  font-size: clamp(12px, 1.9vh, 18px);
+  letter-spacing: 0.22em;
+  line-height: 1.45;
+  text-transform: uppercase;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1); }

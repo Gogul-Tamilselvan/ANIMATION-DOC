@@ -1,0 +1,11 @@
+/* Original source: geetha-main/css/weight-scheme.css:210. Retain source context and custom properties. */
+.js .gjws .gjws__card[data-rv],
+  .js .gjws:not(.is-in) .gjws__card[data-rv],
+  .js .gjws.is-in .gjws__card[data-rv],
+  .js .gjws.is-in .gjws__card[data-rv]:hover,
+  .js .gjws.is-in .gjws__card[data-rv]:focus-within,
+  .gjws__card:hover, .gjws__card:focus-within {
+    animation: none !important;
+    transform: none !important;
+    transition: opacity 0.6s ease !important;
+  }

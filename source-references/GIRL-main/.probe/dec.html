@@ -1,0 +1,14 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000;overflow:hidden}iframe{border:0;width:1536px;height:1024px;display:block}</style></head><body>
+<iframe id="f" src="/index.html"></iframe>
+<script>
+const SEC=(location.search.match(/sec=(\w+)/)||[0,'story'])[1];
+document.getElementById('f').onload=async()=>{
+  const w=document.getElementById('f').contentWindow,d=w.document;
+  const s=d.getElementById(SEC);
+  w.scrollTo(0,s.offsetTop); w.dispatchEvent(new Event('scroll'));
+  const imgs=[...s.querySelectorAll('img')];
+  await Promise.all(imgs.map(i=>i.decode().catch(()=>{})));
+  await new Promise(r=>setTimeout(r,400));
+  w.dispatchEvent(new Event('scroll'));
+};
+</script></body></html>

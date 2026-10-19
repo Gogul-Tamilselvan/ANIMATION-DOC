@@ -1,0 +1,7 @@
+/* Original source: Project1-main/src/app/globals.css:704. Retain source context and custom properties. */
+
+  /* → becomes ↗, and leaves in the direction it now points. */
+  .connect-cta:hover .connect-cta__arrow,
+  .connect-cta:focus-visible .connect-cta__arrow {
+    transform: translate(6px, -6px) rotate(-45deg);
+  }

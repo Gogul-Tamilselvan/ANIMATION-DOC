@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/men-rings.css:502. Retain source context and custom properties. */
+.gjmr[data-active-metal="silver"] .gjmr__eyebrow,
+.gjmr[data-active-metal="silver"] .gjmr__featured-eyebrow {
+  color: var(--gjmr-silver-dark);
+}

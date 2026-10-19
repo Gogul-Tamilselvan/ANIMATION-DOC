@@ -1,0 +1,23 @@
+/* Original source: Minimalistic-main/src/components/forms/datepicker/datepicker.scss:67. Retain source context and custom properties. */
+
+
+// QS Datepicker: overlay (month/year chooser)
+.qs-datepicker .qs-overlay {
+	position: absolute;
+	top: 0;
+	left: 0;
+	z-index: 1;
+	display: flex;
+	flex-direction: column;
+
+	width: 100%;
+	height: 100%;
+	padding: 0.5em;
+
+	color: #fff;
+
+	background: rgba(0, 0, 0, 0.75);
+
+	opacity: 1;
+	transition: opacity 0.3s;
+}

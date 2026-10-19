@@ -1,0 +1,11 @@
+/* Original source: one-piece--main/css/style.css:456. Retain source context and custom properties. */
+
+.bounty-line li::before {
+  content: "";
+  position: absolute; left: -3px; top: -21px;
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  border: 1px solid var(--ink);
+  background: var(--white);
+  transition: background .3s, border-color .3s, transform .3s;
+}

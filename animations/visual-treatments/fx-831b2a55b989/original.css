@@ -1,0 +1,4 @@
+/* Original source: durga-main/app/devotion.css:22. Retain source context and custom properties. */
+.rite{--S:min(62vmin,480px);position:fixed;inset:0;z-index:200;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(72px,11vh,110px);background:radial-gradient(ellipse at 50% 44%,#2b0f07 0%,#140704 50%,#070302 100%);color:#f7e7c6;-webkit-mask-image:radial-gradient(circle at var(--hx,50%) var(--hy,50%),transparent var(--hole,-8vmax),#000 calc(var(--hole,-8vmax) + 7vmax));mask-image:radial-gradient(circle at var(--hx,50%) var(--hy,50%),transparent var(--hole,-8vmax),#000 calc(var(--hole,-8vmax) + 7vmax));animation:rite-failsafe .8s 9s forwards}
+.rite{--S:min(78vw,420px)}
+.rite{display:none}

@@ -1,0 +1,21 @@
+---
+name: fx-7fae54a400ea
+description: "Recreate Reusable sonner — synchronized original component from velora-main using the preserved source implementation. Use when this exact effect is requested."
+---
+
+# Reusable sonner — synchronized original component
+
+Use the [implementation guide](../../documentation/fx-7fae54a400ea.md) for setup, exact timing, rendering technique, dependencies, customization and verification limits. Read the [complete original source](../../source-references/velora-main/components/ui/sonner.tsx) around lines 1–41; the excerpt alone may depend on its surrounding state.
+
+Trigger: Original controlled/uncontrolled primitive state, pointer, keyboard or value updates. 
+
+- Sonner toast provider renders status icons, custom CSS tokens and loading spinner animate-spin; primitive owns placement, entry/exit, dismiss gesture and stack.
+- Source utility: animate-spin
+
+Keep the original React / Tailwind CSS / lucide-react / next-themes / sonner implementation and its layering. Preserve source viewport conditions []. Copy companion styles and local assets from the retained source tree. Resolve project aliases and keep React providers, teardown and event ownership. Do not replace the scene with a generic fade, scale or screenshot.
+
+The [reusable context player](../../animations/loaders-entrances/fx-7fae54a400ea/implementation.mjs) is the working integration path where isolation would change behavior. Its shared API lives in [original-scene.mjs](../../components/original-scene.mjs). For a standalone component port, inspect imports and extract the dependency closure before claiming independence.
+
+Verify the actual trigger, before/after state, responsive breakpoint and reduced-motion behavior in the target application. The catalog status is original UI composition verified (tested props); a working original context is not proof of a working isolated port.
+
+Check the linked guide for browser adapter and external-resource limitations.

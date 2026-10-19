@@ -1,0 +1,4 @@
+/* Original source: siaara-main/css/commerce.css:832. Retain source context and custom properties. */
+#searchOverlay.is-open { opacity: 1;
+  visibility: visible;
+  transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1); }

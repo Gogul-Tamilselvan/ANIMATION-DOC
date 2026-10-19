@@ -1,0 +1,5 @@
+/* Original source: HABU--main/app/globals.css:270. Retain source context and custom properties. */
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(79, 195, 255, 0.55);
+}

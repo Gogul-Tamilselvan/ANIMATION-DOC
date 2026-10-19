@@ -1,0 +1,8 @@
+/* Original source: siaara-main/css/section3.css:148. Retain source context and custom properties. */
+.or-frame img { position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+              filter 0.75s cubic-bezier(0.22, 1, 0.36, 1); }

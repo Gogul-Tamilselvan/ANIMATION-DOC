@@ -1,0 +1,9 @@
+/* Original source: Mahira-main/css/auth.css:281. Retain source context and custom properties. */
+
+
+.au-eye {
+  flex: 0 0 auto; width: 46px; height: 46px; margin-right: 3px;
+  display: inline-flex; align-items: center; justify-content: center;
+  color: rgba(59, 48, 37, 0.7);
+  transition: color 0.3s var(--ease);
+}

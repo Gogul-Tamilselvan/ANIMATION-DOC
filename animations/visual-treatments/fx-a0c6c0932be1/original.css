@@ -1,0 +1,4 @@
+/* Original source: geetha-main/css/necklace.css:100. Retain source context and custom properties. */
+.gjn.is-settled .gjn__neck-breathe {
+  animation: gjn-breathe 5.2s ease-in-out infinite;
+}

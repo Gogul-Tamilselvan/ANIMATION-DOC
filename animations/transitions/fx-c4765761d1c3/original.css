@@ -1,0 +1,21 @@
+/* Original source: radhimaa-main/assets/css/hero.css:937. Retain source context and custom properties. */
+.menu { position: absolute;
+  top: calc(100% - clamp(6px, 1vh, 12px));
+  right: clamp(18px, 3.1vw, 48px);
+  min-width: 190px;
+  padding: 18px 24px;
+  display: grid;
+  gap: 14px;
+  border: 1px solid rgba(233, 228, 216, .12);
+  border-radius: 4px 4px 18px 18px / 4px 4px 22px 22px;
+  background: rgba(6, 9, 16, .72);
+  box-shadow: 0 24px 48px -20px rgba(0, 0, 0, .85);
+  opacity: 0;
+  visibility: hidden;
+  transform: translate3d(0, -8px, 0);
+  transform-origin: 100% 0;
+  pointer-events: none;
+  transition:
+    opacity 400ms ease,
+    transform 460ms cubic-bezier(.16, .8, .26, 1),
+    visibility 0s linear 400ms; }

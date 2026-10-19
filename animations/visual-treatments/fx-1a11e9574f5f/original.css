@@ -1,0 +1,7 @@
+/* Original source: Mahira-main/css/auth.css:253. Retain source context and custom properties. */
+
+.au-field.is-focus {
+  border-color: var(--au-gold);
+  background: #FFFDF8;
+  box-shadow: 0 0 0 3px rgba(184, 154, 98, 0.16);
+}

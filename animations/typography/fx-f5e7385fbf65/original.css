@@ -1,0 +1,9 @@
+/* Original source: Mahira-main/css/styles.css:1142. Retain source context and custom properties. */
+
+.rail span {
+  font-size: clamp(9px, 0.62vw, 11.5px);
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: rgba(222, 209, 176, 0.96);
+  white-space: nowrap;
+}

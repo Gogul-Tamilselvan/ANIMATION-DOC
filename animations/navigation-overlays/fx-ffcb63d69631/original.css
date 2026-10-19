@@ -1,0 +1,7 @@
+/* Original source: geetha-main/css/stage.css:298. Retain source context and custom properties. */
+.gj-menu-btn span {
+  display: block;
+  height: 1.5px;
+  background: var(--gj-ink);
+  transition: transform 0.35s ease, opacity 0.3s ease;
+}

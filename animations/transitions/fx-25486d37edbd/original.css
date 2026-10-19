@@ -1,0 +1,5 @@
+/* Original source: Software-Developer-main/styles.css:644. Retain source context and custom properties. */
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}

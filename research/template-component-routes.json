@@ -1,0 +1,1886 @@
+{
+  "routes": [
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/effects/cursor/",
+      "prefix": "src/components/effects/cursor/",
+      "status": "blocked",
+      "blocker": "No standalone source HTML fragment or authored consuming markup is available for this module. Primary-page usage, when present, remains separate.",
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/effects/cursor/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/effects/darklite/",
+      "prefix": "src/components/effects/darklite/",
+      "status": "blocked",
+      "blocker": "No standalone source HTML fragment or authored consuming markup is available for this module. Primary-page usage, when present, remains separate.",
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/effects/darklite/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/effects/gsap/gsap.html",
+      "prefix": "src/components/effects/gsap/",
+      "status": "blocked",
+      "blocker": "Original HTML fragment is empty; a visual preview would require inventing consuming markup/content.",
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/effects/gsap/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/effects/marquee/marquee.html",
+      "prefix": "src/components/effects/marquee/",
+      "url": "/p/Minimalistic-main/component-marquee.html",
+      "status": "verified-motion",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/effects/marquee/marquee.js"
+      ],
+      "inspection": {
+        "text": "element one\nelement two\nelement one\nelement two\nelement one\nelement two\nelement one\nelement two\nelement one\nelement two\nelement one\nelement two\nelement one\nelement two\nelement one\n",
+        "images": [],
+        "elements": 24
+      },
+      "interactionEvidence": {
+        "before": {
+          "transform": "matrix(1, 0, 0, 1, -66.6556, 0)",
+          "animation": "marqueeAnimation-2452210"
+        },
+        "after": "matrix(1, 0, 0, 1, -91.6626, 0)",
+        "changed": true,
+        "errors": []
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/effects/marquee/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/effects/mouse/mouse.html",
+      "prefix": "src/components/effects/mouse/",
+      "status": "blocked",
+      "blocker": "Original HTML fragment is empty; a visual preview would require inventing consuming markup/content.",
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/effects/mouse/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/effects/parallax/parallax.html",
+      "prefix": "src/components/effects/parallax/",
+      "url": "/p/Minimalistic-main/component-parallax.html",
+      "status": "verified-render",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/effects/parallax/parallax.js"
+      ],
+      "inspection": {
+        "text": "Content\nContent",
+        "images": [],
+        "elements": 5
+      },
+      "interactionEvidence": {
+        "sourceTransform": [
+          "translate3d(0px, -55.34px, 0px)",
+          "translate3d(0px, -55.34px, 0px)"
+        ]
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/effects/parallax/"
+      },
+      "contextNote": "Original two Content nodes receive parallax transforms. Fragment has no scroll runway; viewport render verified, full travel interaction requires consuming page height."
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/effects/preloader/preloader.html",
+      "prefix": "src/components/effects/preloader/",
+      "status": "blocked",
+      "blocker": "Fragment supplies only preload CSS; no source images or load-progress scene exists to drive a meaningful standalone sequence.",
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/effects/preloader/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/effects/ripple/ripple.html",
+      "prefix": "src/components/effects/ripple/",
+      "url": "/p/Minimalistic-main/component-ripple.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/effects/ripple/ripple.js"
+      ],
+      "inspection": {
+        "text": "Button",
+        "images": [],
+        "elements": 3
+      },
+      "interactionEvidence": {
+        "animation": "button-circle",
+        "cleaned": true
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/effects/ripple/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/effects/screenshot/",
+      "prefix": "src/components/effects/screenshot/",
+      "status": "blocked",
+      "blocker": "No standalone source HTML fragment or authored consuming markup is available for this module. Primary-page usage, when present, remains separate.",
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/effects/screenshot/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/effects/scrollto/",
+      "prefix": "src/components/effects/scrollto/",
+      "status": "verified-main-context",
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/effects/scrollto/"
+      },
+      "url": "/p/Minimalistic-main/",
+      "contextNote": "Actual authored consuming markup is on the complete original page. Standalone fragment is absent; this route intentionally retains its real context."
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/effects/splittype/splittype.html",
+      "prefix": "src/components/effects/splittype/",
+      "url": "/p/Minimalistic-main/component-splittype.html",
+      "status": "verified-static",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/effects/splittype/splittype.js"
+      ],
+      "inspection": {
+        "text": "Lorem ipsum dolor sit amet consectetur, adipisicing elit. At blanditiis, excepturi ut eligendi labore odit quasi? Ipsum\ndistinctio commodi vero velit deserunt sapiente earum aperia",
+        "images": [],
+        "elements": 218
+      },
+      "interactionEvidence": {
+        "words": 30,
+        "chars": 183
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/effects/splittype/"
+      },
+      "contextNote": "Original SplitType creates 30 word and 183 character nodes. Source supplies no follow-on timeline; this is verified DOM splitting rather than claimed text animation."
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/effects/tippy/",
+      "prefix": "src/components/effects/tippy/",
+      "status": "blocked",
+      "blocker": "No standalone source HTML fragment or authored consuming markup is available for this module. Primary-page usage, when present, remains separate.",
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/effects/tippy/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/effects/watcher/",
+      "prefix": "src/components/effects/watcher/",
+      "status": "verified-main-context",
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/effects/watcher/"
+      },
+      "url": "/p/Minimalistic-main/",
+      "contextNote": "Actual authored consuming markup is on the complete original page. Standalone fragment is absent; this route intentionally retains its real context."
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/effects/zoom/zoom.html",
+      "prefix": "src/components/effects/zoom/",
+      "status": "blocked",
+      "blocker": "Original HTML fragment is empty; a visual preview would require inventing consuming markup/content.",
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/effects/zoom/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/layout/beforeafter/beforeafter.html",
+      "prefix": "src/components/layout/beforeafter/",
+      "status": "blocked",
+      "blocker": "Original before/after panels contain no images or dimensions, producing a zero-height drag handle.",
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/layout/beforeafter/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/layout/chart/chart.html",
+      "prefix": "src/components/layout/chart/",
+      "url": "/p/Minimalistic-main/component-chart.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/layout/chart/chart.js"
+      ],
+      "inspection": {
+        "text": "",
+        "images": [],
+        "elements": 3
+      },
+      "interactionEvidence": {
+        "canvas": {
+          "width": 1000,
+          "height": 500,
+          "drawn": true
+        }
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/layout/chart/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/layout/digcounter/digcounter.html",
+      "prefix": "src/components/layout/digcounter/",
+      "url": "/p/Minimalistic-main/component-digcounter.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/effects/watcher/watcher.js",
+        "src/components/layout/digcounter/digcounter.js"
+      ],
+      "inspection": {
+        "text": "574\n191\n306",
+        "images": [],
+        "elements": 6
+      },
+      "interactionEvidence": {
+        "before": [
+          "774",
+          "258",
+          "412"
+        ],
+        "after": [
+          "1500",
+          "500",
+          "800"
+        ]
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/layout/digcounter/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/layout/dynamic/",
+      "prefix": "src/components/layout/dynamic/",
+      "status": "blocked",
+      "blocker": "No standalone source HTML fragment or authored consuming markup is available for this module. Primary-page usage, when present, remains separate.",
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/layout/dynamic/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/layout/fullpage/fullpage.html",
+      "prefix": "src/components/layout/fullpage/",
+      "url": "/p/Minimalistic-main/component-fullpage.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/layout/fullpage/fullpage.js"
+      ],
+      "inspection": {
+        "text": "1\n2",
+        "images": [],
+        "elements": 5
+      },
+      "interactionEvidence": {
+        "before": [
+          "block__section --fullpage-active-section",
+          "block__section --fullpage-next-section"
+        ],
+        "after": [
+          "block__section --fullpage-previous-section",
+          "block__section --fullpage-active-section"
+        ]
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/layout/fullpage/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/layout/gallery/",
+      "prefix": "src/components/layout/gallery/",
+      "status": "blocked",
+      "blocker": "No standalone source HTML fragment or authored consuming markup is available for this module. Primary-page usage, when present, remains separate.",
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/layout/gallery/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/layout/grid/grid.html",
+      "prefix": "src/components/layout/grid/",
+      "url": "/p/Minimalistic-main/component-grid.html",
+      "status": "verified-static",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/layout/grid/grid.js"
+      ],
+      "inspection": {
+        "text": "1\n2\n3",
+        "images": [],
+        "elements": 6
+      },
+      "interactionEvidence": {},
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/layout/grid/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/layout/map/map.html",
+      "prefix": "src/components/layout/map/",
+      "status": "blocked",
+      "blocker": "Google Maps requires an external API key and remote service. Original fragment alone cannot reproduce the map.",
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/layout/map/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/layout/masonry/masonry.html",
+      "prefix": "src/components/layout/masonry/",
+      "url": "/p/Minimalistic-main/component-masonry.html",
+      "status": "blocked-runtime",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/layout/masonry/masonry.js"
+      ],
+      "inspection": {
+        "text": "All\nFilter А\nFilter B\nFilter C\nA\nB\nC",
+        "images": [],
+        "elements": 16
+      },
+      "interactionEvidence": {
+        "styles": []
+      },
+      "errors": [
+        "Cannot read properties of null (reading 'classList')"
+      ],
+      "failedRequests": [],
+      "blocker": "Original filter click reads [data-anim-masonry-filter-link].--active, but no link in source fragment has --active. Its null.classList access throws; initial Isotope layout renders.",
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/layout/masonry/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/layout/menu/menu.html",
+      "prefix": "src/components/layout/menu/",
+      "status": "blocked",
+      "blocker": "Standalone legacy menu fragment lacks data-anim-menu-btn required by the current menu.js controller. Working current navigation is on the original main page.",
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/layout/menu/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/layout/popup/popup.html",
+      "prefix": "src/components/layout/popup/",
+      "status": "blocked",
+      "blocker": "Original popup has an empty content slot and no opener; a meaningful open/close demonstration requires consuming source markup.",
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/layout/popup/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/layout/showmore/showmore.html",
+      "prefix": "src/components/layout/showmore/",
+      "status": "blocked",
+      "blocker": "Original show-more content is empty and its button is hidden; no expandable content exists.",
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/layout/showmore/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/layout/slider/slider.html",
+      "prefix": "src/components/layout/slider/",
+      "url": "/p/Minimalistic-main/component-slider.html",
+      "status": "blocked-assets",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/layout/slider/slider.js"
+      ],
+      "inspection": {
+        "text": "Some title\nSome other title\nTitle number one\nTitle number two\nTitle number three",
+        "images": [
+          {
+            "src": "/p/Minimalistic-main/p/Minimalistic-main/p/Minimalistic-main/assets/img/cover.jpg",
+            "loaded": false
+          },
+          {
+            "src": "/p/Minimalistic-main/p/Minimalistic-main/p/Minimalistic-main/assets/img/cover.avif",
+            "loaded": false
+          },
+          {
+            "src": "/p/Minimalistic-main/p/Minimalistic-main/assets/img/cover.jpg",
+            "loaded": false
+          },
+          {
+            "src": "/p/Minimalistic-main/p/Minimalistic-main/assets/img/cover.avif",
+            "loaded": false
+          },
+          {
+            "src": "/p/Minimalistic-main/p/Minimalistic-main/assets/img/cover.webp",
+            "loaded": false
+          }
+        ],
+        "elements": 21
+      },
+      "interactionEvidence": {
+        "slides": 5,
+        "instances": [
+          true,
+          true
+        ]
+      },
+      "errors": [],
+      "failedRequests": [
+        "404 http://127.0.0.1:4173/p/Minimalistic-main/p/Minimalistic-main/p/Minimalistic-main/assets/img/cover.jpg",
+        "404 http://127.0.0.1:4173/p/Minimalistic-main/p/Minimalistic-main/p/Minimalistic-main/assets/img/cover.avif",
+        "404 http://127.0.0.1:4173/p/Minimalistic-main/p/Minimalistic-main/assets/img/cover.avif",
+        "404 http://127.0.0.1:4173/p/Minimalistic-main/p/Minimalistic-main/assets/img/cover.jpg",
+        "404 http://127.0.0.1:4173/p/Minimalistic-main/p/Minimalistic-main/assets/img/cover.webp"
+      ],
+      "blocker": "Both original Swiper instances initialize; source cover image requests fail. 404 http://127.0.0.1:4173/p/Minimalistic-main/p/Minimalistic-main/p/Minimalistic-main/assets/img/cover.jpg; 404 http://127.0.0.1:4173/p/Minimalistic-main/p/Minimalistic-main/p/Minimalistic-main/assets/img/cover.avif; 404 http://127.0.0.1:4173/p/Minimalistic-main/p/Minimalistic-main/assets/img/cover.avif; 404 http://127.0.0.1:4173/p/Minimalistic-main/p/Minimalistic-main/assets/img/cover.jpg; 404 http://127.0.0.1:4173/p/Minimalistic-main/p/Minimalistic-main/assets/img/cover.webp",
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/layout/slider/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/layout/spollers/spollers.html",
+      "prefix": "src/components/layout/spollers/",
+      "url": "/p/Minimalistic-main/component-spollers.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/layout/spollers/spollers.js"
+      ],
+      "inspection": {
+        "text": "Spoiler title",
+        "images": [],
+        "elements": 6
+      },
+      "interactionEvidence": {
+        "open": true,
+        "contentVisible": true
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/layout/spollers/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/layout/tabs/tabs.html",
+      "prefix": "src/components/layout/tabs/",
+      "url": "/p/Minimalistic-main/component-tabs.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/layout/tabs/tabs.js"
+      ],
+      "inspection": {
+        "text": "Tab #1\nTab #2\nTab #3\nContent of the first tab",
+        "images": [],
+        "elements": 11
+      },
+      "interactionEvidence": {
+        "active": "Tab #2",
+        "secondVisible": true
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/layout/tabs/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/forms/addtocart/addtocart.html",
+      "prefix": "src/components/forms/addtocart/",
+      "url": "/p/Minimalistic-main/component-addtocart.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/forms/addtocart/addtocart.js",
+        "src/components/forms/quantity/quantity.js"
+      ],
+      "inspection": {
+        "text": "0\nAdd",
+        "images": [
+          {
+            "src": "/p/Minimalistic-main/p/Minimalistic-main/assets/img/favicon.ico",
+            "loaded": false
+          }
+        ],
+        "elements": 12
+      },
+      "interactionEvidence": {
+        "quantity": "1"
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/forms/addtocart/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/forms/button/button.html",
+      "prefix": "src/components/forms/button/",
+      "url": "/p/Minimalistic-main/component-button.html",
+      "status": "blocked",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/forms/button/button.js"
+      ],
+      "inspection": {
+        "text": "",
+        "images": [],
+        "elements": 3
+      },
+      "interactionEvidence": {},
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/forms/button/"
+      },
+      "blocker": "Original button is empty, has no .button styling class, and its stylesheet hover rule is empty. No visible original treatment exists to demonstrate."
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/forms/checkbox/checkbox.html",
+      "prefix": "src/components/forms/checkbox/",
+      "url": "/p/Minimalistic-main/component-checkbox.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/forms/checkbox/checkbox.js"
+      ],
+      "inspection": {
+        "text": "Checkbox text",
+        "images": [],
+        "elements": 5
+      },
+      "interactionEvidence": {
+        "checked": true
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/forms/checkbox/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/forms/datepicker/datepicker.html",
+      "prefix": "src/components/forms/datepicker/",
+      "url": "/p/Minimalistic-main/component-datepicker.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/forms/datepicker/datepicker.js"
+      ],
+      "inspection": {
+        "text": "",
+        "images": [],
+        "elements": 72
+      },
+      "errors": [],
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/forms/datepicker/"
+      },
+      "interactionEvidence": {
+        "calendarVisible": true
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/forms/form/form.html",
+      "prefix": "src/components/forms/form/",
+      "url": "/p/Minimalistic-main/component-form.html",
+      "status": "verified-static",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/forms/form/form.js"
+      ],
+      "inspection": {
+        "text": " Send",
+        "images": [],
+        "elements": 5
+      },
+      "interactionEvidence": {},
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/forms/form/"
+      },
+      "contextNote": "Original form renders. Network submission intentionally untested; external PHP action is not a visual effect."
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/forms/input/input.html",
+      "prefix": "src/components/forms/input/",
+      "url": "/p/Minimalistic-main/component-input.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/forms/form/form.js",
+        "src/components/forms/input/input.js",
+        "src/components/forms/input/plugins/autoheight.js",
+        "src/components/forms/input/plugins/mask.js",
+        "src/components/forms/input/plugins/viewpass.js"
+      ],
+      "inspection": {
+        "text": "Viewpass\nSend",
+        "images": [],
+        "elements": 11
+      },
+      "interactionEvidence": {
+        "passwordTypeAfterToggle": "text"
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/forms/input/"
+      },
+      "contextNote": "Original password-toggle and input/plugin markup retained; submission not exercised."
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/forms/quantity/quantity.html",
+      "prefix": "src/components/forms/quantity/",
+      "url": "/p/Minimalistic-main/component-quantity.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/forms/quantity/quantity.js"
+      ],
+      "inspection": {
+        "text": "",
+        "images": [],
+        "elements": 7
+      },
+      "interactionEvidence": {
+        "value": "2"
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/forms/quantity/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/forms/radio/radio.html",
+      "prefix": "src/components/forms/radio/",
+      "url": "/p/Minimalistic-main/component-radio.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/forms/radio/radio.js"
+      ],
+      "inspection": {
+        "text": "Text\nText",
+        "images": [],
+        "elements": 9
+      },
+      "interactionEvidence": {
+        "checked": true
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/forms/radio/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/forms/range/range.html",
+      "prefix": "src/components/forms/range/",
+      "url": "/p/Minimalistic-main/component-range.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/forms/range/range.js"
+      ],
+      "inspection": {
+        "text": "",
+        "images": [],
+        "elements": 9
+      },
+      "interactionEvidence": {
+        "before": "0.00",
+        "after": "109859.15"
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/forms/range/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/forms/rating/rating.html",
+      "prefix": "src/components/forms/rating/",
+      "url": "/p/Minimalistic-main/component-rating.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/forms/rating/rating.js"
+      ],
+      "inspection": {
+        "text": "",
+        "images": [],
+        "elements": 15
+      },
+      "interactionEvidence": {
+        "active": 4
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/forms/rating/"
+      }
+    },
+    {
+      "project": "Minimalistic-main",
+      "file": "src/components/forms/select/select.html",
+      "prefix": "src/components/forms/select/",
+      "url": "/p/Minimalistic-main/component-select.html",
+      "status": "blocked-runtime",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/forms/select/select.js"
+      ],
+      "inspection": {
+        "text": "",
+        "images": [],
+        "elements": 8
+      },
+      "blocker": "Original SelectConstructor calls this.getSelectPlaceholder(), but that method is absent from source. Runtime throws before a title/options UI is constructed.",
+      "errors": [
+        "this.getSelectPlaceholder is not a function"
+      ],
+      "matches": {
+        "project": "Minimalistic-main",
+        "sourcePrefix": "src/components/forms/select/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/effects/cursor/",
+      "prefix": "src/components/effects/cursor/",
+      "status": "blocked",
+      "blocker": "No standalone source HTML fragment or authored consuming markup is available for this module. Primary-page usage, when present, remains separate.",
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/effects/cursor/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/effects/darklite/",
+      "prefix": "src/components/effects/darklite/",
+      "status": "blocked",
+      "blocker": "No standalone source HTML fragment or authored consuming markup is available for this module. Primary-page usage, when present, remains separate.",
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/effects/darklite/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/effects/gsap/gsap.html",
+      "prefix": "src/components/effects/gsap/",
+      "status": "blocked",
+      "blocker": "Original HTML fragment is empty; a visual preview would require inventing consuming markup/content.",
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/effects/gsap/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/effects/marquee/marquee.html",
+      "prefix": "src/components/effects/marquee/",
+      "url": "/p/jagadeeswar-reddy-kannam-main/component-marquee.html",
+      "status": "verified-motion",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/effects/marquee/marquee.js"
+      ],
+      "inspection": {
+        "text": "element one\nelement two\nelement one\nelement two\nelement one\nelement two\nelement one\nelement two\nelement one\nelement two\nelement one\nelement two\nelement one\nelement two\nelement one\n",
+        "images": [],
+        "elements": 24
+      },
+      "interactionEvidence": {
+        "before": {
+          "transform": "matrix(1, 0, 0, 1, -66.6556, 0)",
+          "animation": "marqueeAnimation-2452210"
+        },
+        "after": "matrix(1, 0, 0, 1, -91.6626, 0)",
+        "changed": true,
+        "errors": []
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/effects/marquee/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/effects/mouse/mouse.html",
+      "prefix": "src/components/effects/mouse/",
+      "status": "blocked",
+      "blocker": "Original HTML fragment is empty; a visual preview would require inventing consuming markup/content.",
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/effects/mouse/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/effects/parallax/parallax.html",
+      "prefix": "src/components/effects/parallax/",
+      "url": "/p/jagadeeswar-reddy-kannam-main/component-parallax.html",
+      "status": "verified-render",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/effects/parallax/parallax.js"
+      ],
+      "inspection": {
+        "text": "Content\nContent",
+        "images": [],
+        "elements": 5
+      },
+      "interactionEvidence": {
+        "sourceTransform": [
+          "translate3d(0px, -55.34px, 0px)",
+          "translate3d(0px, -55.34px, 0px)"
+        ]
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/effects/parallax/"
+      },
+      "contextNote": "Original two Content nodes receive parallax transforms. Fragment has no scroll runway; viewport render verified, full travel interaction requires consuming page height."
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/effects/preloader/preloader.html",
+      "prefix": "src/components/effects/preloader/",
+      "status": "blocked",
+      "blocker": "Fragment supplies only preload CSS; no source images or load-progress scene exists to drive a meaningful standalone sequence.",
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/effects/preloader/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/effects/ripple/ripple.html",
+      "prefix": "src/components/effects/ripple/",
+      "url": "/p/jagadeeswar-reddy-kannam-main/component-ripple.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/effects/ripple/ripple.js"
+      ],
+      "inspection": {
+        "text": "Button",
+        "images": [],
+        "elements": 3
+      },
+      "interactionEvidence": {
+        "animation": "button-circle",
+        "cleaned": true
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/effects/ripple/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/effects/screenshot/",
+      "prefix": "src/components/effects/screenshot/",
+      "status": "blocked",
+      "blocker": "No standalone source HTML fragment or authored consuming markup is available for this module. Primary-page usage, when present, remains separate.",
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/effects/screenshot/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/effects/scrollto/",
+      "prefix": "src/components/effects/scrollto/",
+      "status": "verified-main-context",
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/effects/scrollto/"
+      },
+      "url": "/p/jagadeeswar-reddy-kannam-main/",
+      "contextNote": "Actual authored consuming markup is on the complete original page. Standalone fragment is absent; this route intentionally retains its real context."
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/effects/splittype/splittype.html",
+      "prefix": "src/components/effects/splittype/",
+      "url": "/p/jagadeeswar-reddy-kannam-main/component-splittype.html",
+      "status": "verified-static",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/effects/splittype/splittype.js"
+      ],
+      "inspection": {
+        "text": "Lorem ipsum dolor sit amet consectetur, adipisicing elit. At blanditiis, excepturi ut eligendi labore odit quasi? Ipsum\ndistinctio commodi vero velit deserunt sapiente earum aperia",
+        "images": [],
+        "elements": 218
+      },
+      "interactionEvidence": {
+        "words": 30,
+        "chars": 183
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/effects/splittype/"
+      },
+      "contextNote": "Original SplitType creates 30 word and 183 character nodes. Source supplies no follow-on timeline; this is verified DOM splitting rather than claimed text animation."
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/effects/tippy/",
+      "prefix": "src/components/effects/tippy/",
+      "status": "blocked",
+      "blocker": "No standalone source HTML fragment or authored consuming markup is available for this module. Primary-page usage, when present, remains separate.",
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/effects/tippy/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/effects/watcher/",
+      "prefix": "src/components/effects/watcher/",
+      "status": "verified-main-context",
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/effects/watcher/"
+      },
+      "url": "/p/jagadeeswar-reddy-kannam-main/",
+      "contextNote": "Actual authored consuming markup is on the complete original page. Standalone fragment is absent; this route intentionally retains its real context."
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/effects/zoom/zoom.html",
+      "prefix": "src/components/effects/zoom/",
+      "status": "blocked",
+      "blocker": "Original HTML fragment is empty; a visual preview would require inventing consuming markup/content.",
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/effects/zoom/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/layout/beforeafter/beforeafter.html",
+      "prefix": "src/components/layout/beforeafter/",
+      "status": "blocked",
+      "blocker": "Original before/after panels contain no images or dimensions, producing a zero-height drag handle.",
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/layout/beforeafter/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/layout/chart/chart.html",
+      "prefix": "src/components/layout/chart/",
+      "url": "/p/jagadeeswar-reddy-kannam-main/component-chart.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/layout/chart/chart.js"
+      ],
+      "inspection": {
+        "text": "",
+        "images": [],
+        "elements": 3
+      },
+      "interactionEvidence": {
+        "canvas": {
+          "width": 1000,
+          "height": 500,
+          "drawn": true
+        }
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/layout/chart/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/layout/digcounter/digcounter.html",
+      "prefix": "src/components/layout/digcounter/",
+      "url": "/p/jagadeeswar-reddy-kannam-main/component-digcounter.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/effects/watcher/watcher.js",
+        "src/components/layout/digcounter/digcounter.js"
+      ],
+      "inspection": {
+        "text": "674\n224\n359",
+        "images": [],
+        "elements": 6
+      },
+      "interactionEvidence": {
+        "before": [
+          "874",
+          "291",
+          "466"
+        ],
+        "after": [
+          "1500",
+          "500",
+          "800"
+        ]
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/layout/digcounter/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/layout/dynamic/",
+      "prefix": "src/components/layout/dynamic/",
+      "status": "blocked",
+      "blocker": "No standalone source HTML fragment or authored consuming markup is available for this module. Primary-page usage, when present, remains separate.",
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/layout/dynamic/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/layout/fullpage/fullpage.html",
+      "prefix": "src/components/layout/fullpage/",
+      "url": "/p/jagadeeswar-reddy-kannam-main/component-fullpage.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/layout/fullpage/fullpage.js"
+      ],
+      "inspection": {
+        "text": "1\n2",
+        "images": [],
+        "elements": 5
+      },
+      "interactionEvidence": {
+        "before": [
+          "block__section --fullpage-active-section",
+          "block__section --fullpage-next-section"
+        ],
+        "after": [
+          "block__section --fullpage-previous-section",
+          "block__section --fullpage-active-section"
+        ]
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/layout/fullpage/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/layout/gallery/",
+      "prefix": "src/components/layout/gallery/",
+      "status": "blocked",
+      "blocker": "No standalone source HTML fragment or authored consuming markup is available for this module. Primary-page usage, when present, remains separate.",
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/layout/gallery/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/layout/grid/grid.html",
+      "prefix": "src/components/layout/grid/",
+      "url": "/p/jagadeeswar-reddy-kannam-main/component-grid.html",
+      "status": "verified-static",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/layout/grid/grid.js"
+      ],
+      "inspection": {
+        "text": "1\n2\n3",
+        "images": [],
+        "elements": 6
+      },
+      "interactionEvidence": {},
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/layout/grid/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/layout/map/map.html",
+      "prefix": "src/components/layout/map/",
+      "status": "blocked",
+      "blocker": "Google Maps requires an external API key and remote service. Original fragment alone cannot reproduce the map.",
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/layout/map/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/layout/masonry/masonry.html",
+      "prefix": "src/components/layout/masonry/",
+      "url": "/p/jagadeeswar-reddy-kannam-main/component-masonry.html",
+      "status": "blocked-runtime",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/layout/masonry/masonry.js"
+      ],
+      "inspection": {
+        "text": "All\nFilter А\nFilter B\nFilter C\nA\nB\nC",
+        "images": [],
+        "elements": 16
+      },
+      "interactionEvidence": {
+        "styles": []
+      },
+      "errors": [
+        "Cannot read properties of null (reading 'classList')"
+      ],
+      "failedRequests": [],
+      "blocker": "Original filter click reads [data-anim-masonry-filter-link].--active, but no link in source fragment has --active. Its null.classList access throws; initial Isotope layout renders.",
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/layout/masonry/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/layout/menu/menu.html",
+      "prefix": "src/components/layout/menu/",
+      "status": "blocked",
+      "blocker": "Standalone legacy menu fragment lacks data-anim-menu-btn required by the current menu.js controller. Working current navigation is on the original main page.",
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/layout/menu/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/layout/popup/popup.html",
+      "prefix": "src/components/layout/popup/",
+      "status": "blocked",
+      "blocker": "Original popup has an empty content slot and no opener; a meaningful open/close demonstration requires consuming source markup.",
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/layout/popup/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/layout/showmore/showmore.html",
+      "prefix": "src/components/layout/showmore/",
+      "status": "blocked",
+      "blocker": "Original show-more content is empty and its button is hidden; no expandable content exists.",
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/layout/showmore/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/layout/slider/slider.html",
+      "prefix": "src/components/layout/slider/",
+      "url": "/p/jagadeeswar-reddy-kannam-main/component-slider.html",
+      "status": "blocked-assets",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/layout/slider/slider.js"
+      ],
+      "inspection": {
+        "text": "Some title\nSome other title\nTitle number one\nTitle number two\nTitle number three",
+        "images": [
+          {
+            "src": "/p/jagadeeswar-reddy-kannam-main/p/jagadeeswar-reddy-kannam-main/p/jagadeeswar-reddy-kannam-main/assets/img/cover.jpg",
+            "loaded": false
+          },
+          {
+            "src": "/p/jagadeeswar-reddy-kannam-main/p/jagadeeswar-reddy-kannam-main/p/jagadeeswar-reddy-kannam-main/assets/img/cover.avif",
+            "loaded": false
+          },
+          {
+            "src": "/p/jagadeeswar-reddy-kannam-main/p/jagadeeswar-reddy-kannam-main/assets/img/cover.jpg",
+            "loaded": false
+          },
+          {
+            "src": "/p/jagadeeswar-reddy-kannam-main/p/jagadeeswar-reddy-kannam-main/assets/img/cover.avif",
+            "loaded": false
+          },
+          {
+            "src": "/p/jagadeeswar-reddy-kannam-main/p/jagadeeswar-reddy-kannam-main/assets/img/cover.webp",
+            "loaded": false
+          }
+        ],
+        "elements": 21
+      },
+      "interactionEvidence": {
+        "slides": 5,
+        "instances": [
+          true,
+          true
+        ]
+      },
+      "errors": [],
+      "failedRequests": [
+        "404 http://127.0.0.1:4173/p/jagadeeswar-reddy-kannam-main/p/jagadeeswar-reddy-kannam-main/p/jagadeeswar-reddy-kannam-main/assets/img/cover.avif",
+        "404 http://127.0.0.1:4173/p/jagadeeswar-reddy-kannam-main/p/jagadeeswar-reddy-kannam-main/p/jagadeeswar-reddy-kannam-main/assets/img/cover.jpg",
+        "404 http://127.0.0.1:4173/p/jagadeeswar-reddy-kannam-main/p/jagadeeswar-reddy-kannam-main/assets/img/cover.avif",
+        "404 http://127.0.0.1:4173/p/jagadeeswar-reddy-kannam-main/p/jagadeeswar-reddy-kannam-main/assets/img/cover.jpg",
+        "404 http://127.0.0.1:4173/p/jagadeeswar-reddy-kannam-main/p/jagadeeswar-reddy-kannam-main/assets/img/cover.webp"
+      ],
+      "blocker": "Both original Swiper instances initialize; source cover image requests fail. 404 http://127.0.0.1:4173/p/jagadeeswar-reddy-kannam-main/p/jagadeeswar-reddy-kannam-main/p/jagadeeswar-reddy-kannam-main/assets/img/cover.avif; 404 http://127.0.0.1:4173/p/jagadeeswar-reddy-kannam-main/p/jagadeeswar-reddy-kannam-main/p/jagadeeswar-reddy-kannam-main/assets/img/cover.jpg; 404 http://127.0.0.1:4173/p/jagadeeswar-reddy-kannam-main/p/jagadeeswar-reddy-kannam-main/assets/img/cover.avif; 404 http://127.0.0.1:4173/p/jagadeeswar-reddy-kannam-main/p/jagadeeswar-reddy-kannam-main/assets/img/cover.jpg; 404 http://127.0.0.1:4173/p/jagadeeswar-reddy-kannam-main/p/jagadeeswar-reddy-kannam-main/assets/img/cover.webp",
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/layout/slider/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/layout/spollers/spollers.html",
+      "prefix": "src/components/layout/spollers/",
+      "url": "/p/jagadeeswar-reddy-kannam-main/component-spollers.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/layout/spollers/spollers.js"
+      ],
+      "inspection": {
+        "text": "Spoiler title",
+        "images": [],
+        "elements": 6
+      },
+      "interactionEvidence": {
+        "open": true,
+        "contentVisible": true
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/layout/spollers/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/layout/tabs/tabs.html",
+      "prefix": "src/components/layout/tabs/",
+      "url": "/p/jagadeeswar-reddy-kannam-main/component-tabs.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/layout/tabs/tabs.js"
+      ],
+      "inspection": {
+        "text": "Tab #1\nTab #2\nTab #3\nContent of the first tab",
+        "images": [],
+        "elements": 11
+      },
+      "interactionEvidence": {
+        "active": "Tab #2",
+        "secondVisible": true
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/layout/tabs/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/forms/addtocart/addtocart.html",
+      "prefix": "src/components/forms/addtocart/",
+      "url": "/p/jagadeeswar-reddy-kannam-main/component-addtocart.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/forms/addtocart/addtocart.js",
+        "src/components/forms/quantity/quantity.js"
+      ],
+      "inspection": {
+        "text": "0\nAdd",
+        "images": [
+          {
+            "src": "/p/jagadeeswar-reddy-kannam-main/p/jagadeeswar-reddy-kannam-main/assets/img/favicon.ico",
+            "loaded": false
+          }
+        ],
+        "elements": 12
+      },
+      "interactionEvidence": {
+        "quantity": "1"
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/forms/addtocart/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/forms/button/button.html",
+      "prefix": "src/components/forms/button/",
+      "url": "/p/jagadeeswar-reddy-kannam-main/component-button.html",
+      "status": "blocked",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/forms/button/button.js"
+      ],
+      "inspection": {
+        "text": "",
+        "images": [],
+        "elements": 3
+      },
+      "interactionEvidence": {},
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/forms/button/"
+      },
+      "blocker": "Original button is empty, has no .button styling class, and its stylesheet hover rule is empty. No visible original treatment exists to demonstrate."
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/forms/checkbox/checkbox.html",
+      "prefix": "src/components/forms/checkbox/",
+      "url": "/p/jagadeeswar-reddy-kannam-main/component-checkbox.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/forms/checkbox/checkbox.js"
+      ],
+      "inspection": {
+        "text": "Checkbox text",
+        "images": [],
+        "elements": 5
+      },
+      "interactionEvidence": {
+        "checked": true
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/forms/checkbox/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/forms/datepicker/datepicker.html",
+      "prefix": "src/components/forms/datepicker/",
+      "url": "/p/jagadeeswar-reddy-kannam-main/component-datepicker.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/forms/datepicker/datepicker.js"
+      ],
+      "inspection": {
+        "text": "",
+        "images": [],
+        "elements": 72
+      },
+      "errors": [],
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/forms/datepicker/"
+      },
+      "interactionEvidence": {
+        "calendarVisible": true
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/forms/form/form.html",
+      "prefix": "src/components/forms/form/",
+      "url": "/p/jagadeeswar-reddy-kannam-main/component-form.html",
+      "status": "verified-static",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/forms/form/form.js"
+      ],
+      "inspection": {
+        "text": " Send",
+        "images": [],
+        "elements": 5
+      },
+      "interactionEvidence": {},
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/forms/form/"
+      },
+      "contextNote": "Original form renders. Network submission intentionally untested; external PHP action is not a visual effect."
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/forms/input/input.html",
+      "prefix": "src/components/forms/input/",
+      "url": "/p/jagadeeswar-reddy-kannam-main/component-input.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/forms/form/form.js",
+        "src/components/forms/input/input.js",
+        "src/components/forms/input/plugins/autoheight.js",
+        "src/components/forms/input/plugins/mask.js",
+        "src/components/forms/input/plugins/viewpass.js"
+      ],
+      "inspection": {
+        "text": "Viewpass\nSend",
+        "images": [],
+        "elements": 11
+      },
+      "interactionEvidence": {
+        "passwordTypeAfterToggle": "text"
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/forms/input/"
+      },
+      "contextNote": "Original password-toggle and input/plugin markup retained; submission not exercised."
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/forms/quantity/quantity.html",
+      "prefix": "src/components/forms/quantity/",
+      "url": "/p/jagadeeswar-reddy-kannam-main/component-quantity.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/forms/quantity/quantity.js"
+      ],
+      "inspection": {
+        "text": "",
+        "images": [],
+        "elements": 7
+      },
+      "interactionEvidence": {
+        "value": "2"
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/forms/quantity/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/forms/radio/radio.html",
+      "prefix": "src/components/forms/radio/",
+      "url": "/p/jagadeeswar-reddy-kannam-main/component-radio.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/forms/radio/radio.js"
+      ],
+      "inspection": {
+        "text": "Text\nText",
+        "images": [],
+        "elements": 9
+      },
+      "interactionEvidence": {
+        "checked": true
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/forms/radio/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/forms/range/range.html",
+      "prefix": "src/components/forms/range/",
+      "url": "/p/jagadeeswar-reddy-kannam-main/component-range.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/forms/range/range.js"
+      ],
+      "inspection": {
+        "text": "",
+        "images": [],
+        "elements": 9
+      },
+      "interactionEvidence": {
+        "before": "0.00",
+        "after": "109859.15"
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/forms/range/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/forms/rating/rating.html",
+      "prefix": "src/components/forms/rating/",
+      "url": "/p/jagadeeswar-reddy-kannam-main/component-rating.html",
+      "status": "verified-interaction",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/forms/rating/rating.js"
+      ],
+      "inspection": {
+        "text": "",
+        "images": [],
+        "elements": 15
+      },
+      "interactionEvidence": {
+        "active": 4
+      },
+      "errors": [],
+      "failedRequests": [],
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/forms/rating/"
+      }
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "file": "src/components/forms/select/select.html",
+      "prefix": "src/components/forms/select/",
+      "url": "/p/jagadeeswar-reddy-kannam-main/component-select.html",
+      "status": "blocked-runtime",
+      "entries": [
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/forms/select/select.js"
+      ],
+      "inspection": {
+        "text": "",
+        "images": [],
+        "elements": 8
+      },
+      "blocker": "Original SelectConstructor calls this.getSelectPlaceholder(), but that method is absent from source. Runtime throws before a title/options UI is constructed.",
+      "errors": [
+        "this.getSelectPlaceholder is not a function"
+      ],
+      "matches": {
+        "project": "jagadeeswar-reddy-kannam-main",
+        "sourcePrefix": "src/components/forms/select/"
+      }
+    }
+  ],
+  "summary": {
+    "blocked": 32,
+    "verified-motion": 2,
+    "verified-render": 2,
+    "verified-interaction": 28,
+    "verified-main-context": 4,
+    "verified-static": 6,
+    "blocked-runtime": 4,
+    "blocked-assets": 2
+  },
+  "notes": [
+    "Routes preserve original fragment markup, JS, Sass and assets. Missing/empty source scaffolds are not replaced.",
+    "Main routes and catalog were not modified by this optional-route work.",
+    "verified-static means an authored visual/DOM technique rendered; it is not a timed animation claim.",
+    "Each prefix matches module JS, SCSS, HTML and plugin entries for catalog routing."
+  ]
+}

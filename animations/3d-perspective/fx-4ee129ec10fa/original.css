@@ -1,0 +1,12 @@
+/* Original source: GIRL-main/looks.css:168. Retain source context and custom properties. */
+
+
+/* ---------------------------------------------------------------------------
+   ORBIT — a tilted plane the nodes ride; drawn lines live in the plane
+   --------------------------------------------------------------------------*/
+.looks__orbit{
+  position:absolute; left:0; top:0;
+  width:0; height:0;
+  transform-style:preserve-3d;
+  transform:rotateX(calc(14deg + var(--oy,0deg))) rotateY(var(--ox,0deg));
+}

@@ -1,0 +1,11 @@
+/* Original source: GIRL-main/space.css:231. Retain source context and custom properties. */
+
+.space__eyebrow,.space__count{
+  position:absolute;
+  top:calc(30 * var(--au));
+  font-size:calc(11 * var(--au));
+  font-weight:400;
+  letter-spacing:.095em;
+  text-transform:uppercase;
+  color:rgba(255,255,255,.58);
+}

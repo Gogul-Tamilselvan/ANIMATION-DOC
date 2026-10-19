@@ -1,0 +1,3 @@
+/* Original source: radhimaa-main/assets/css/hero.css:264. Retain source context and custom properties. */
+.is-lit .hero__type::before { opacity: 1;
+  transition: opacity 1600ms cubic-bezier(.3, 0, .3, 1); }

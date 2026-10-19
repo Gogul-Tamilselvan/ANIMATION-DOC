@@ -1,0 +1,4 @@
+/* Original source: cinematic-portofilo-main/src/styles/projects.css:197. Retain source context and custom properties. */
+.gallery.is-fallback .gallery__pin {
+  background: #000 url('../../public/projects/plate.jpg') center / cover no-repeat;
+}

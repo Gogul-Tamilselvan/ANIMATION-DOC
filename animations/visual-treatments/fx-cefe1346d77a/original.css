@@ -1,0 +1,6 @@
+/* Original source: Minimalistic-main/src/components/forms/range/range.scss:244. Retain source context and custom properties. */
+
+.noUi-value-vertical {
+	transform: translate(0, -50%);
+	padding-left: 25px;
+}

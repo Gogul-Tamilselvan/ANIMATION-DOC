@@ -1,0 +1,5 @@
+/* Original source: GIRL-main/looks.css:525. Retain source context and custom properties. */
+
+  .lkp.is-in{
+    transform:translate3d(0, calc(300 * var(--ku)), calc(24 * var(--ku))) rotateY(0deg);
+  }

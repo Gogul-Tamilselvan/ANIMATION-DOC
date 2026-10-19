@@ -1,0 +1,6 @@
+/* Original source: -paradise-main/src/components/LoadingState.module.css:10. Retain source context and custom properties. */
+.loader[data-done] {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}

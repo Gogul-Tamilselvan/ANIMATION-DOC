@@ -1,0 +1,14 @@
+/* Original source: GIRL-main/fin.css:45. Retain source context and custom properties. */
+
+
+/* ---------------------------------------------------------------------------
+   BACKGROUND — the supplied atmosphere, almost gone into black
+   --------------------------------------------------------------------------*/
+.fin__atmo{
+  position:absolute;
+  left:-4%; top:-4%; width:108%; height:108%;
+  opacity:calc(var(--e-atmo,0) * .62);
+  transform:translate3d(calc(var(--pxa,0) * 1px), calc(var(--pya,0) * 1px), 0)
+            scale(1.04);
+  z-index:1;
+}

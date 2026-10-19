@@ -1,0 +1,9 @@
+/* Original source: geetha-main/css/rings.css:538. Retain source context and custom properties. */
+.gjr__dots i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  border: 1px solid rgba(169, 133, 60, 0.7);
+  box-sizing: border-box;
+  transition: background 0.35s ease, transform 0.35s ease;
+}

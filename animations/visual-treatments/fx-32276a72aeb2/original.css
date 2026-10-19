@@ -1,0 +1,3 @@
+/* Original source: one-piece--main/css/style.css:474. Retain source context and custom properties. */
+
+.bounty-line li.is-on::before { background: var(--red); border-color: var(--red); transform: scale(1.3); }

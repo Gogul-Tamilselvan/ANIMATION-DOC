@@ -1,0 +1,13 @@
+/* Original source: AVENGERS-DOOMSDAY--main/components/ui/ui.module.css:101. Retain source context and custom properties. */
+.mouse::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 7px;
+  width: 3px;
+  height: 7px;
+  margin-left: -1.5px;
+  border-radius: 2px;
+  background: var(--green);
+  animation: wheel 1.6s ease-in-out infinite;
+}

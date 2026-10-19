@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/about.css:188. Retain source context and custom properties. */
+@keyframes gj-about-drip {
+  from { transform: translateY(-100%); }
+  to   { transform: translateY(240%); }
+}

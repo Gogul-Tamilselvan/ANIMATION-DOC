@@ -1,0 +1,6 @@
+/* Original source: GIRL-main/folio.css:162. Retain source context and custom properties. */
+
+.fp[data-accent="red"][data-placeholder] .fp__wash{
+  background:linear-gradient(152deg,
+    rgba(178,8,17,1) 0%, rgba(122,5,12,1) 52%, rgba(38,2,5,1) 100%);
+}

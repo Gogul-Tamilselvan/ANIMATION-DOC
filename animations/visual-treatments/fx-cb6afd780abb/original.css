@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/bangles.css:108. Retain source context and custom properties. */
+.gjbn__bg7 img {
+  transform: scale(calc(0.975 + 0.025 * min(1, max(0, calc((var(--p, 0) - 0.103) / 0.137)))));
+  transform-origin: 50% 62%;
+}

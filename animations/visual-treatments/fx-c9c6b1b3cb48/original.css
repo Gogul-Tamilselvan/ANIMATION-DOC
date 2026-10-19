@@ -1,0 +1,9 @@
+/* Original source: Bahubali-main/src/app/globals.css:568. Retain source context and custom properties. */
+.sound-toggle__btn > span {
+  width: 2px;
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(127, 193, 255, 0.75);
+  box-shadow: 0 0 6px rgba(127, 193, 255, 0.4);
+  transition: height 0.3s ease;
+}

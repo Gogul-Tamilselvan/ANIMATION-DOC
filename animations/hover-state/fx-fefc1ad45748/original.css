@@ -1,0 +1,14 @@
+/* Original source: -paradise-main/src/components/site/Concept.module.css:375. Retain source context and custom properties. */
+.social a:hover {
+  opacity: 1;
+  transform: translate3d(0, -2px, 0);
+}
+.social a {
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  color: var(--ivory);
+  opacity: 0.8;
+  transition: opacity 0.45s var(--ease-cine), transform 0.45s var(--ease-cine);
+}

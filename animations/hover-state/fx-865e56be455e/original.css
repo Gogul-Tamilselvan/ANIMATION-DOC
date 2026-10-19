@@ -1,0 +1,5 @@
+/* Original source: Software-Developer-main/styles.css:1491. Retain source context and custom properties. */
+.p3.is-expanded .ab-box:not(.is-active) { transform: scale(0.94);
+  opacity: 0.15;
+  filter: blur(2px) grayscale(0.4);
+  pointer-events: none; }

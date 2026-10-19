@@ -1,0 +1,14 @@
+/* Original source: Mahira-main/css/styles.css:1210. Retain source context and custom properties. */
+
+
+.x-card {
+  position: absolute;
+  top: 29.44%; height: 55.58%;
+  border-radius: clamp(8px, 1cqw, 17px);
+  border: 1px solid rgba(206, 170, 100, 0.8);
+  overflow: hidden;
+  container-type: inline-size;
+  box-shadow: 0 2.2cqw 4.5cqw rgba(6, 11, 7, 0.5);
+  transition: border-color 0.6s var(--ease), box-shadow 0.6s var(--ease);
+  will-change: transform;
+}

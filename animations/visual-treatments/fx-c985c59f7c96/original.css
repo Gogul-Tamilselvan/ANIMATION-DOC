@@ -1,0 +1,14 @@
+/* Original source: -paradise-main/src/components/CinematicText.module.css:390. Retain source context and custom properties. */
+.watch::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, rgba(226, 197, 142, 0.14), rgba(226, 197, 142, 0.04));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.9s var(--ease-cine);
+}
+.watch:hover::before {
+  transform: scaleX(1);
+}

@@ -1,0 +1,2 @@
+/* Original source: VISITE-main/app/globals.css:4. Retain source context and custom properties. */
+.chapter-label { position:absolute;right:28px;white-space:nowrap;font-size:9px;background:#100b27b5;padding:6px 9px;opacity:0;transform:translateX(6px);transition:.3s }

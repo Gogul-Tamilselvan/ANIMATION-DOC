@@ -1,0 +1,16 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/components/layout/spollers/spollers.scss:83. Retain source context and custom properties. */
+
+// 	position: relative;
+// 	width: 100%;
+// 	text-align: left;
+// 	&::before,
+// 	&::after {
+// 		content: "";
+// 		position: absolute;
+// 		right: 0;
+// 		top: toRem(12);
+// 		height: toRem(1);
+// 		transition: all 0.3s ease 0s;
+// 		width: toRem(10);
+// 		background-color: #000;
+// 	}

@@ -1,0 +1,6 @@
+/* Original source: Minimalistic-main/src/components/forms/datepicker/datepicker.scss:207. Retain source context and custom properties. */
+
+
+.qs-datepicker .qs-arrow:hover {
+	background: rgba(0, 0, 0, 0.1);
+}

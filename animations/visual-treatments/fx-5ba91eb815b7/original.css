@@ -1,0 +1,10 @@
+/* Original source: Mahira-main/css/styles.css:407. Retain source context and custom properties. */
+
+.mg-col a {
+  position: relative;
+  display: block; padding: 7px 0;
+  font-size: 13.5px; letter-spacing: 0.035em;
+  color: rgba(238, 230, 208, 0.96);
+  transition: color 0.28s var(--ease), transform 0.28s var(--ease);
+  width: fit-content;
+}

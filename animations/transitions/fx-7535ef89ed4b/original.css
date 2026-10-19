@@ -1,0 +1,9 @@
+/* Original source: velora-code-main/app/refresh.css:362. Retain source context and custom properties. */
+@keyframes pulse {
+  70% {
+    box-shadow: 0 0 0 16px #faf1df00;
+  }
+  100% {
+    box-shadow: 0 0 0 0 #faf1df00;
+  }
+}

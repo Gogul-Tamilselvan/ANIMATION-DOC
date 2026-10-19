@@ -1,0 +1,6 @@
+/* Original source: GoT-main/src/styles/stage.css:208. Retain source context and custom properties. */
+
+#skip-intro:hover {
+  color: var(--gold-bright);
+  border-color: rgba(232, 194, 122, 0.8);
+}

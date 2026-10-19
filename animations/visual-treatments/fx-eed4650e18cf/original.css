@@ -1,0 +1,11 @@
+/* Original source: Project1-main/src/app/globals.css:613. Retain source context and custom properties. */
+
+
+  .polaroid-photo > img,
+  .polaroid-photo > video {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    transform: scale(1);
+    transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  }

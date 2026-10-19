@@ -1,0 +1,19 @@
+/* Original source: GoT-main/src/styles/world.css:90. Retain source context and custom properties. */
+
+.world-caption {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  padding: 0 8vw;
+  text-align: center;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(0.82rem, 1.5vw, 1.1rem);
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: rgba(233, 227, 211, 0.88);
+  text-shadow: 0 0 26px rgba(140, 120, 80, 0.4);
+  opacity: 0;
+  will-change: opacity, filter;
+}

@@ -1,0 +1,122 @@
+/* source-references/-Gireesh-Portfolio-master/components/lab/TunnelType.module.css */
+.TunnelType_frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: #fff;
+  overflow: hidden;
+}
+.TunnelType_canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.TunnelType_fallback {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-size: 16vw;
+  letter-spacing: -0.04em;
+  color: var(--ink);
+  user-select: none;
+}
+.TunnelType_srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* source-references/-Gireesh-Portfolio-master/app/globals.css */
+:root {
+  --bg: #ffffff;
+  --ink: #141414;
+  --ink-2: #3c3c42;
+  --ink-3: #8a8a90;
+  --accent: #ff2e0f;
+  --accent-dark: #e02000;
+  --line: #ededef;
+  --ph: #f2f2f3;
+  --shadow: 0 24px 60px -12px rgba(20, 20, 20, 0.1), 0 4px 16px rgba(20, 20, 20, 0.05);
+  --shadow-lg: 0 48px 110px -20px rgba(20, 20, 20, 0.18), 0 8px 28px rgba(20, 20, 20, 0.07);
+  --radius: 22px;
+  --max: 1280px;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 200ms;
+  --dur-base: 400ms;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: auto;
+}
+:root {
+  --nav-offset: 104px;
+}
+section[id],
+[id] {
+  scroll-margin-top: var(--nav-offset);
+}
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+html {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family:
+    var(--font-ui),
+    -apple-system,
+    "Segoe UI",
+    Helvetica,
+    Arial,
+    sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+.finalFrame {
+  position: relative;
+  z-index: 20;
+  background: var(--bg, #fff);
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button {
+  font: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+::selection {
+  background: var(--accent);
+  color: #fff;
+}
+/*# sourceMappingURL=/p/-Gireesh-Portfolio-master/_build/tunnel-.css.map */

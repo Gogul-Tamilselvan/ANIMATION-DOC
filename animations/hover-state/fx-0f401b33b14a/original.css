@@ -1,0 +1,3 @@
+/* Original source: gireesh-main/styles.css:4. Retain source context and custom properties. */
+.button-lime:hover{background:#ebffb9}
+.button-lime{background:var(--lime);color:#161a0b}

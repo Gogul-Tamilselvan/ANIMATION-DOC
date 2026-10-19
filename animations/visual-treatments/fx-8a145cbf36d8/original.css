@@ -1,0 +1,9 @@
+/* Original source: Mahira-main/css/styles.css:116. Retain source context and custom properties. */
+
+.curtain .folds i {
+  flex: 1 1 0; height: 100%;
+  background: linear-gradient(90deg,
+    #1c0509 0%, #3c1119 16%, #5b2029 34%, #713039 48%,
+    #5f2530 62%, #381018 82%, #200709 100%);
+  will-change: transform;
+}

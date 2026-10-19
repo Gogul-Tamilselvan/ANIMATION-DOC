@@ -1,0 +1,2 @@
+/* Original source: durga-main/app/devotion.css:37. Retain source context and custom properties. */
+.rite-diya{--diya:clamp(84px,13vmin,118px);position:absolute;left:50%;top:50%;translate:-50% -60%;animation:rite-diya-in .9s .2s both}

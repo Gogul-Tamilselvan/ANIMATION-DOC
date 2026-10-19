@@ -1,0 +1,12 @@
+/* Original source: geetha-main/css/men-rings.css:436. Retain source context and custom properties. */
+.gjmr__featured-orn::after {
+  content: "";
+  position: absolute;
+  right: -8px;
+  top: -2.5px;
+  width: 5px;
+  height: 5px;
+  border: 1px solid var(--gjmr-gold);
+  transform: rotate(45deg);
+  transition: border-color 0.4s ease;
+}

@@ -1,0 +1,5 @@
+/* Original source: Priya-main/app/globals.css:266. Retain source context and custom properties. */
+
+
+/* ---------- Hero: a wavy red disc instead of the mound ---------- */
+.carousel-mound{top:61%;bottom:auto;width:min(94svh,150vw);height:auto;aspect-ratio:1;transform:translate(-50%,-50%)}

@@ -1,0 +1,2 @@
+/* Original source: hidden-main/styles.css:11. Retain source context and custom properties. */
+dialog[open]{animation:dialog-in .4s var(--ease)}

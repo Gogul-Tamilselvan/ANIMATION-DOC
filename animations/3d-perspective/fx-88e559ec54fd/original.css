@@ -1,0 +1,4 @@
+/* Original source: geetha-main/css/necklace.css:487. Retain source context and custom properties. */
+@keyframes gjn-card-flash {
+  to { transform: translateX(110%); }
+}

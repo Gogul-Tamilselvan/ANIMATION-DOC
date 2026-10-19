@@ -1,0 +1,13 @@
+/* Original source: geetha-main/css/intro.css:142. Retain source context and custom properties. */
+.gji__sweep::before, .gji__sweep::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 18%;
+  left: 0;
+  transform: translateX(-160%) skewX(-16deg);
+  background: linear-gradient(100deg, rgba(255, 226, 150, 0) 10%, rgba(255, 226, 150, 0.55) 50%, rgba(255, 226, 150, 0) 90%);
+  mix-blend-mode: screen;
+  opacity: 0;
+}

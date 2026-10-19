@@ -1,0 +1,4 @@
+/* Original source: siaara-main/css/section2.css:180. Retain source context and custom properties. */
+.na-cta:hover { background: #6B1712;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(64, 12, 8, 0.28); }

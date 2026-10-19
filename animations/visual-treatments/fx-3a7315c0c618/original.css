@@ -1,0 +1,13 @@
+/* Original source: geetha-main/css/rings.css:769. Retain source context and custom properties. */
+.gjr__sheen i {
+  position: absolute;
+  top: -20%;
+  bottom: -20%;
+  left: -70%;
+  width: 55%;
+  transform: translateX(0) skewX(-14deg);
+  background: linear-gradient(90deg,
+    rgba(255, 252, 244, 0) 0%, rgba(255, 252, 244, 0.5) 48%,
+    rgba(255, 255, 252, 0.75) 52%, rgba(255, 252, 244, 0) 100%);
+  mix-blend-mode: soft-light;
+}

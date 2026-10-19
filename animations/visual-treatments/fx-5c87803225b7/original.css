@@ -1,0 +1,17 @@
+/* Original source: Minimalistic-main/src/components/layout/popup/popup.scss:17. Retain source context and custom properties. */
+
+	position: fixed;
+	top: 0;
+	left: 0;
+	bottom: 0;
+	right: 0;
+	padding: 30px 10px;
+	transition: visibility 0.8s ease 0s;
+	visibility: hidden;
+	pointer-events: none;
+	&[data-anim-popup-active] {
+		z-index: 150;
+		visibility: visible;
+		overflow: auto;
+		pointer-events: auto;
+	}

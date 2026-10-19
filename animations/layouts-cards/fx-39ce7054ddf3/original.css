@@ -1,0 +1,11 @@
+/* Original source: GIRL-main/folio.css:281. Retain source context and custom properties. */
+
+.folio__step{
+  position:absolute;
+  right:calc(20 * var(--fu));
+  top:50%;
+  display:grid;
+  gap:calc(18 * var(--fu));
+  transform:translateY(-50%);
+  pointer-events:auto;
+}

@@ -1,0 +1,12 @@
+/* Original source: geetha-main/css/stage.css:306. Retain source context and custom properties. */
+.gj-menu {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: grid;
+  place-items: center;
+  background: rgba(247, 243, 236, 0.97);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.45s cubic-bezier(0.4, 0, 0.2, 1), visibility 0s linear 0.45s;
+}

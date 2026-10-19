@@ -1,0 +1,18 @@
+/* Original source: GIRL-main/story.css:222. Retain source context and custom properties. */
+
+
+/* ---------------------------------------------------------------------------
+   CAPTION + PROGRESS — red number · line · travelling dot
+   --------------------------------------------------------------------------*/
+.story__cap{
+  position:absolute;
+  left:calc(281 * var(--su));
+  right:calc(400 * var(--su));
+  top:calc(712 * var(--su));
+  z-index:6;
+  display:flex; align-items:center; gap:calc(22 * var(--su));
+  font-family:"Archivo",Arial,sans-serif;
+  opacity:0;
+  transition:opacity .55s ease .15s;
+  pointer-events:none;
+}

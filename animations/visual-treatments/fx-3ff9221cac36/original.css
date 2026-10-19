@@ -1,0 +1,16 @@
+/* Original source: geetha-main/css/about.css:434. Retain source context and custom properties. */
+.gj-about__chip {
+  margin-top: clamp(10px, 1.05vw, 18px);
+  width: clamp(24px, 2.1vw, 34px);
+  height: clamp(24px, 2.1vw, 34px);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #fffdf7;
+  border: 1px solid rgba(197, 164, 90, 0.45);
+  box-shadow: 0 4px 10px rgba(150, 110, 50, 0.14);
+  color: var(--ab-gold);
+  font-size: clamp(11px, 0.9vw, 15px);
+  transition: background 0.35s ease, color 0.35s ease;
+}
+.gj-about__chip { width: 30px; height: 30px; margin-top: 14px; font-size: 13px; }

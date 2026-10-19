@@ -1,0 +1,12 @@
+/* Original source: geetha-main/css/about.css:177. Retain source context and custom properties. */
+.gj-about__cue-line::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 45%;
+  background: rgba(253, 249, 240, 0.95);
+  animation: gj-about-drip 2s ease-in-out infinite;
+}
+.gj-about__cue-line::after { animation: none; transform: translateY(60%); }

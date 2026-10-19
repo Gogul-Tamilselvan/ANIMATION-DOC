@@ -1,0 +1,3 @@
+/* Original source: GIRL-main/behind.css:209. Retain source context and custom properties. */
+
+.bsp[data-placeholder][data-grade="eclipse"] img{ filter:grayscale(.5) brightness(.78) contrast(1.15); }

@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/app.css:529. Retain source context and custom properties. */
+@keyframes gj-whatsapp-focus {
+  0% { box-shadow: 0 0 0 0 rgba(207, 164, 67, 0.8), 0 8px 24px rgba(126, 87, 25, 0.28); }
+  100% { box-shadow: 0 0 0 12px rgba(207, 164, 67, 0), 0 8px 24px rgba(126, 87, 25, 0.28); }
+}

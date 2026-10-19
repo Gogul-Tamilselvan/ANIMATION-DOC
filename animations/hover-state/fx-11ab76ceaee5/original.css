@@ -1,0 +1,4 @@
+/* Original source: Aivinci-main/src/sections/Contact.module.css:364. Retain source context and custom properties. */
+.sent[data-status='sent'] {
+  color: var(--white);
+}

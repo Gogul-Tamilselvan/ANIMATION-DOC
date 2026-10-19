@@ -1,0 +1,8 @@
+/* Original source: GIRL-main/folio.css:175. Retain source context and custom properties. */
+
+
+/* the red hairline the reference carries on its accent screens */
+.fp[data-accent="red"] .fp__face{
+  box-shadow:0 0 0 1px rgba(206,1,15,.55),
+             inset 0 1px 0 0 rgba(255,255,255,.06);
+}

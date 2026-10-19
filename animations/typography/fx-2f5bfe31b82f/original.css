@@ -1,0 +1,18 @@
+/* Original source: GoT-main/src/styles/stage.css:192. Retain source context and custom properties. */
+
+
+#skip-intro {
+  position: fixed;
+  right: clamp(20px, 3.5vw, 48px);
+  bottom: clamp(20px, 4vh, 40px);
+  z-index: var(--z-skip);
+  padding: 10px 2px;
+  font-family: var(--font-display);
+  font-size: 0.64rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--parchment-dim);
+  border-bottom: 1px solid rgba(201, 163, 95, 0.35);
+  opacity: 0;
+  transition: color var(--dur-fast) ease, border-color var(--dur-fast) ease;
+}

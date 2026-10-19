@@ -1,0 +1,12 @@
+/* Original source: GIRL-main/looks.css:85. Retain source context and custom properties. */
+
+.looks__title{
+  margin-top:calc(52 * var(--ku));
+  font-stretch:81%;
+  font-weight:620;
+  font-size:calc(56 * var(--ku));
+  line-height:1.06;
+  letter-spacing:.004em;
+  text-transform:uppercase;
+  max-width:calc(370 * var(--ku));
+}

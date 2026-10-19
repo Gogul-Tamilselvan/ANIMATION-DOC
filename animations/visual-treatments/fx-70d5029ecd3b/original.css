@@ -1,0 +1,16 @@
+/* Original source: -paradise-main/src/components/site/Finale.module.css:153. Retain source context and custom properties. */
+.word {
+  display: flex;
+  justify-content: center;
+  font-size: clamp(84px, 14vw, 270px);
+  transform: scaleY(1.16);
+  transform-origin: 50% 0;
+  margin-bottom: 0.14em;
+  -webkit-mask-image: url("/media/logo-wear.png");
+  mask-image: url("/media/logo-wear.png");
+  -webkit-mask-size: 3.6em;
+  mask-size: 3.6em;
+}
+.word {
+    font-size: clamp(64px, 20vw, 110px);
+  }

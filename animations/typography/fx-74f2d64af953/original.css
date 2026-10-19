@@ -1,0 +1,5 @@
+/* Original source: hidden-main/story.css:4. Retain source context and custom properties. */
+
+
+/* Type */
+.display{font-family:var(--display);font-stretch:62.5%;font-weight:300;text-transform:uppercase;letter-spacing:.012em;line-height:.94;color:var(--ink)}

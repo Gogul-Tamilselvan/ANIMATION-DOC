@@ -1,0 +1,5 @@
+/* Original source: Aivinci-main/src/sections/Contact.module.css:307. Retain source context and custom properties. */
+.pill:has(.pillInput:checked) {
+  border-color: var(--white);
+  background: rgba(255, 255, 255, 0.08);
+}

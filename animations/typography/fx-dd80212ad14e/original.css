@@ -1,0 +1,10 @@
+/* Original source: Mahira-main/css/styles.css:755. Retain source context and custom properties. */
+
+.hl-men {
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: clamp(33px, 3.94vw, 136px);
+  letter-spacing: 0.012em;
+  line-height: 1.12;
+  color: #f0ebdd;
+}

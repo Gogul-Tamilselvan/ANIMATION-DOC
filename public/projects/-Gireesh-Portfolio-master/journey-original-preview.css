@@ -1,0 +1,390 @@
+/* animation-library/source-references/-Gireesh-Portfolio-master/app/globals.css */
+:root {
+  --bg: #ffffff;
+  --ink: #141414;
+  --ink-2: #3c3c42;
+  --ink-3: #8a8a90;
+  --accent: #ff2e0f;
+  --accent-dark: #e02000;
+  --line: #ededef;
+  --ph: #f2f2f3;
+  --shadow: 0 24px 60px -12px rgba(20, 20, 20, 0.1), 0 4px 16px rgba(20, 20, 20, 0.05);
+  --shadow-lg: 0 48px 110px -20px rgba(20, 20, 20, 0.18), 0 8px 28px rgba(20, 20, 20, 0.07);
+  --radius: 22px;
+  --max: 1280px;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 200ms;
+  --dur-base: 400ms;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: auto;
+}
+:root {
+  --nav-offset: 104px;
+}
+section[id],
+[id] {
+  scroll-margin-top: var(--nav-offset);
+}
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+html {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family:
+    var(--font-ui),
+    -apple-system,
+    "Segoe UI",
+    Helvetica,
+    Arial,
+    sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+.finalFrame {
+  position: relative;
+  z-index: 20;
+  background: var(--bg, #fff);
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button {
+  font: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+::selection {
+  background: var(--accent);
+  color: #fff;
+}
+
+/* animation-library/source-references/-Gireesh-Portfolio-master/components/sections/Journey/Journey.module.css */
+.Journey_journey {
+  position: relative;
+  background: #fff;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  overflow: hidden;
+}
+.Journey_stage3d {
+  height: 100svh;
+  min-height: 640px;
+}
+.Journey_env {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+.Journey_floor {
+  position: absolute;
+  left: 50%;
+  bottom: -12%;
+  width: 150%;
+  height: 58%;
+  transform: translateX(-50%) perspective(700px) rotateX(64deg);
+  transform-origin: center bottom;
+  background-image:
+    radial-gradient(
+      circle,
+      #e3e3e6 1.3px,
+      transparent 1.3px);
+  background-size: 56px 56px;
+  background-position: center 0;
+  mask-image:
+    linear-gradient(
+      180deg,
+      transparent 0%,
+      #000 55%,
+      #000 100%);
+  -webkit-mask-image:
+    linear-gradient(
+      180deg,
+      transparent 0%,
+      #000 55%,
+      #000 100%);
+  opacity: 0.75;
+}
+.Journey_glow {
+  position: absolute;
+  border-radius: 50%;
+}
+.Journey_glowWarm {
+  width: min(900px, 80vw);
+  height: min(900px, 80vw);
+  left: 50%;
+  top: 46%;
+  transform: translate(-50%, -50%);
+  background:
+    radial-gradient(
+      circle,
+      rgba(255, 46, 15, 0.05) 0%,
+      rgba(255, 46, 15, 0) 62%);
+}
+.Journey_glowCool {
+  width: 540px;
+  height: 540px;
+  left: -140px;
+  bottom: -80px;
+  background:
+    radial-gradient(
+      circle,
+      rgba(20, 20, 20, 0.04) 0%,
+      rgba(20, 20, 20, 0) 66%);
+}
+.Journey_pA,
+.Journey_pB,
+.Journey_pC {
+  position: absolute;
+  border-radius: 50%;
+  background: #dcdcdf;
+}
+.Journey_pA {
+  width: 5px;
+  height: 5px;
+  left: 12%;
+  top: 30%;
+}
+.Journey_pB {
+  width: 4px;
+  height: 4px;
+  right: 10%;
+  top: 24%;
+  background: rgba(255, 46, 15, 0.45);
+}
+.Journey_pC {
+  width: 6px;
+  height: 6px;
+  right: 16%;
+  bottom: 26%;
+}
+.Journey_head {
+  position: relative;
+  z-index: 5;
+  text-align: center;
+  padding-top: 118px;
+}
+.Journey_stage3d .Journey_head {
+  padding-top: 108px;
+}
+.Journey_eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.Journey_eyebrow span {
+  color: var(--accent);
+  letter-spacing: 0.05em;
+}
+.Journey_hint {
+  margin-top: 10px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #c9c9cc;
+}
+.Journey_rail {
+  display: none;
+}
+.Journey_stage3d .Journey_rail {
+  position: absolute;
+  left: 44px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding-left: 18px;
+}
+.Journey_railLine {
+  position: absolute;
+  left: 0;
+  top: 4px;
+  bottom: 4px;
+  width: 2px;
+  background: #efeff1;
+  border-radius: 2px;
+  overflow: hidden;
+}
+.Journey_railFill {
+  width: 100%;
+  height: 100%;
+  background: var(--accent);
+  transform: scaleY(0);
+  transform-origin: top;
+}
+.Journey_railItem {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #c5c5c9;
+  transition: color 0.3s ease;
+  white-space: nowrap;
+}
+.Journey_railItem i {
+  font-style: normal;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+}
+.Journey_railItem span {
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.Journey_railOn {
+  color: var(--ink);
+}
+.Journey_railOn i {
+  color: var(--accent);
+}
+.Journey_corridor {
+  position: relative;
+  z-index: 4;
+}
+.Journey_stage3d .Journey_corridor {
+  position: absolute;
+  inset: 0;
+  perspective: 1000px;
+  perspective-origin: 50% 44%;
+  transform-style: preserve-3d;
+}
+.Journey_plane {
+  position: relative;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 90px 32px;
+  text-align: center;
+}
+.Journey_stage3d .Journey_plane {
+  position: absolute;
+  left: 50%;
+  top: 46%;
+  width: min(760px, 84vw);
+  margin: 0;
+  padding: 0 24px;
+  transform: translate(-50%, -50%);
+  will-change:
+    transform,
+    opacity,
+    filter;
+  backface-visibility: hidden;
+}
+.Journey_chLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 7px 16px;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+.Journey_chLabel span {
+  color: var(--accent);
+  letter-spacing: 0.05em;
+}
+.Journey_chTitle {
+  margin-top: 22px;
+  font-weight: 900;
+  font-size: clamp(30px, 4.5vw, 60px);
+  letter-spacing: -0.03em;
+  line-height: 1.04;
+  color: var(--ink);
+}
+.Journey_serif {
+  font-family:
+    var(--font-serif),
+    Georgia,
+    serif;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+.Journey_red {
+  color: var(--accent);
+}
+.Journey_chBody {
+  margin: 20px auto 0;
+  max-width: 540px;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--ink-2);
+}
+@media (max-width: 820px) {
+  .Journey_stage3d {
+    height: auto;
+    min-height: 0;
+  }
+  .Journey_stage3d .Journey_corridor {
+    position: relative;
+    inset: auto;
+    perspective: none;
+  }
+  .Journey_plane {
+    position: relative !important;
+    left: auto !important;
+    top: auto !important;
+    width: auto !important;
+    transform: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    filter: none !important;
+    padding: 64px 24px;
+    border-bottom: 1px solid #f4f4f5;
+  }
+  .Journey_stage3d .Journey_rail {
+    display: none;
+  }
+  .Journey_plane:last-child {
+    border-bottom: none;
+  }
+  .Journey_head {
+    padding-top: 90px;
+  }
+  .Journey_floor {
+    opacity: 0.45;
+  }
+}
+/*# sourceMappingURL=journey-original-preview.css.map */

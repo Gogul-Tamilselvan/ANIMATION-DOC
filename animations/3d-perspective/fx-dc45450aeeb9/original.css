@@ -1,0 +1,6 @@
+/* Original source: -Gireesh-Portfolio-master/components/ui/Button.module.css:61. Retain source context and custom properties. */
+.labelStack {
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.5s var(--ease-out-expo);
+}

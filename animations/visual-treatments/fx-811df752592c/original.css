@@ -1,0 +1,8 @@
+/* Original source: Mahira-main/css/auth.css:259. Retain source context and custom properties. */
+
+.au-ic {
+  flex: 0 0 auto; width: 46px; height: 100%;
+  display: inline-flex; align-items: center; justify-content: center;
+  color: rgba(59, 48, 37, 0.7);
+  transition: color 0.35s var(--ease);
+}

@@ -1,0 +1,7 @@
+/* Original source: siaara-main/css/section5.css:193. Retain source context and custom properties. */
+.bs-num { font-family: 'Jost', sans-serif;
+  font-weight: 300;
+  font-size: clamp(9px, 1.3vh, 12px);
+  letter-spacing: 0.3em;
+  color: rgba(90, 23, 18, 0.7);
+  transition: color 0.5s cubic-bezier(0.22, 1, 0.36, 1); }

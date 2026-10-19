@@ -1,0 +1,9 @@
+/* Original source: Mahira-main/css/styles.css:1338. Retain source context and custom properties. */
+
+.w-btn {
+  width: 44px; height: 44px; border-radius: 50%;
+  border: 1px solid rgba(222, 209, 176, 0.55);
+  color: var(--cream);
+  display: inline-flex; align-items: center; justify-content: center;
+  transition: border-color 0.4s, color 0.4s, background 0.4s;
+}

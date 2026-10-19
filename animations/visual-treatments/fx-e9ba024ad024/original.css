@@ -1,0 +1,12 @@
+/* Original source: Bahubali-main/src/app/globals.css:763. Retain source context and custom properties. */
+.batmo-haze {
+  position: absolute;
+  inset: -10%;
+  background:
+    radial-gradient(60% 50% at 50% 30%, rgba(40, 90, 180, 0.1), transparent 65%),
+    radial-gradient(40% 30% at 30% 85%, rgba(70, 120, 200, 0.08), transparent 60%);
+  filter: blur(30px);
+  mix-blend-mode: screen;
+  opacity: calc(0.7 * var(--duel-fog));
+  animation: fogDrift 52s ease-in-out infinite alternate-reverse;
+}

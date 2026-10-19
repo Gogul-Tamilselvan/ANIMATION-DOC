@@ -1,0 +1,8 @@
+/* Original source: siaara-main/css/section4.css:225. Retain source context and custom properties. */
+.sc-pill { position: relative;
+  height: var(--card-h);
+  border-radius: 999px;
+  overflow: hidden;
+  background: #C9B295;
+  box-shadow: 0 22px 44px -16px rgba(64, 12, 8, 0);
+  transition: box-shadow 0.65s cubic-bezier(0.22, 1, 0.36, 1); }

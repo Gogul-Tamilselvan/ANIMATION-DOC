@@ -1,0 +1,10 @@
+/* Original source: siaara-main/css/section4.css:296. Retain source context and custom properties. */
+.sc-arrow { display: grid;
+  place-items: center;
+  width: clamp(28px, 4.2vh, 38px);
+  height: clamp(28px, 4.2vh, 38px);
+  margin: 1.6vh auto 0;
+  border-radius: 50%;
+  border: 1px solid rgba(246, 236, 218, 0.75);
+  transition: background 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.5s cubic-bezier(0.22, 1, 0.36, 1); }

@@ -1,0 +1,20 @@
+/* Original source: Aivinci-main/src/sections/ProductSystem.module.css:436. Retain source context and custom properties. */
+.grid {
+    aspect-ratio: auto;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+    gap: 8px;
+    padding: 0 var(--gutter);
+    perspective: 1600px;
+  }
+.grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 20.3% 10.8% 19.1% 19.1% 10.8% 1fr;
+  grid-template-rows: 48.7% 19.1% 32.2%;
+  aspect-ratio: 1672 / 760;
+  gap: 4px;
+  padding: 0 4px;
+  perspective: 2400px;
+  transform-style: preserve-3d;
+}

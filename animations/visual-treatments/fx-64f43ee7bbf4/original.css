@@ -1,0 +1,9 @@
+/* Original source: geetha-main/css/stage.css:125. Retain source context and custom properties. */
+.gj-light--sheen {
+  inset: -10% -30%;
+  z-index: 2;
+  background: linear-gradient(100deg,
+    rgba(255, 250, 236, 0) 30%, rgba(255, 250, 236, 0.32) 46%, rgba(255, 255, 250, 0.42) 50%,
+    rgba(255, 250, 236, 0.32) 54%, rgba(255, 250, 236, 0) 70%);
+  mix-blend-mode: soft-light;
+}

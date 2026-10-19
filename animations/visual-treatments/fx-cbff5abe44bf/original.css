@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/necklace.css:104. Retain source context and custom properties. */
+@keyframes gjn-breathe {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.008) translateY(-0.35%); }
+}

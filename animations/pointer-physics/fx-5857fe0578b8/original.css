@@ -1,0 +1,12 @@
+/* Original source: Mahira-main/css/auth.css:402. Retain source context and custom properties. */
+
+.au-soc {
+  min-height: 50px;
+  display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+  background: rgba(255, 253, 248, 0.8);
+  border: 1px solid rgba(184, 154, 98, 0.42);
+  border-radius: 3px;
+  font-size: 13px; color: var(--au-walnut);
+  cursor: pointer;
+  transition: border-color 0.34s var(--ease), background 0.34s var(--ease), transform 0.28s var(--ease), box-shadow 0.34s var(--ease);
+}

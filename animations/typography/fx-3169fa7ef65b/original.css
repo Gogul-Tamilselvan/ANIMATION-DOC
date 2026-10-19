@@ -1,0 +1,11 @@
+/* Original source: Mahira-main/css/styles.css:1067. Retain source context and custom properties. */
+
+.sh-title {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(30px, 3.4vw, 62px);
+  letter-spacing: 0.04em;
+  line-height: 1.16;
+  text-transform: uppercase;
+  color: var(--cream-hi);
+}

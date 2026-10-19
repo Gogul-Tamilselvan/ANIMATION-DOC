@@ -1,0 +1,626 @@
+{
+  "schemaVersion": 1,
+  "verification": "Source-verified route/props/frame research; browser playback not verified by this subtask.",
+  "mappings": [
+    {
+      "project": "stepai-main",
+      "match": {
+        "filePrefixes": [
+          "dist/live/video.js"
+        ]
+      },
+      "sourcePage": "dist/index.html#channels",
+      "sourceExport": {
+        "file": "dist/live/video.js",
+        "name": "initVideo",
+        "props": {
+          "reduced": "()=>matchMedia('(prefers-reduced-motion:reduce)').matches",
+          "CHANNELS": "import original CHANNELS from dist/data.js",
+          "DEMOS": "import original DEMOS from dist/data.js"
+        }
+      },
+      "route": "/p/stepai-main/video-preview.html",
+      "routeImplemented": true,
+      "helper": "scripts/alternate-steps-preview.mjs",
+      "originalContextRoute": "/p/stepai-main/#channels",
+      "focusSelector": "#channel-video",
+      "requiredDom": [
+        "#channel-video .vid",
+        "#vid-frame .vid-frame",
+        "#vid-stage .vid-stage",
+        "[data-chapter=\"1\"] through [data-chapter=\"5\"]"
+      ],
+      "styles": [
+        "dist/styles.css",
+        "dist/motion.css",
+        "dist/live.css"
+      ],
+      "modules": [
+        "dist/live/video.js",
+        "dist/live/util.js",
+        "dist/data.js"
+      ],
+      "assetRoot": "/p/stepai-main/assets/",
+      "clock": {
+        "durationSeconds": 19,
+        "api": "All element.animate tracks share currentTime; renderer closure handles seek/play/pause; no exported control object.",
+        "chapters": [
+          {
+            "key": "intro",
+            "start": 0,
+            "end": 2
+          },
+          {
+            "key": "WhatsApp",
+            "start": 2,
+            "end": 4.8
+          },
+          {
+            "key": "Instagram",
+            "start": 4.8,
+            "end": 7.6
+          },
+          {
+            "key": "Messenger",
+            "start": 7.6,
+            "end": 10.4
+          },
+          {
+            "key": "Website",
+            "start": 10.4,
+            "end": 13.2
+          },
+          {
+            "key": "Phone calls",
+            "start": 13.2,
+            "end": 16
+          },
+          {
+            "key": "final",
+            "start": 16,
+            "end": 19
+          }
+        ]
+      },
+      "integration": [
+        "Helper extracts exact original balanced #channel-video markup and imports original initVideo/data/util modules; no simplified animation is introduced.",
+        "At rest onScroll focus must exceed.82 to autoplay; original uses hardcoded88px header offset. Standalone layout centers original frame.",
+        "Below700px original tall ratio156 replaces wide ratio56.25; preserve ResizeObserver and media-query setMode rebuild.",
+        "Original channel tabs and radial badges jump directly to chapters. Library runtime may control document.getAnimations() for pause/speed/replay."
+      ],
+      "status": "built-not-browser-verified",
+      "assetFiles": [
+        "assets/brands/whatsapp.png",
+        "assets/brands/instagram-icon.png",
+        "assets/brands/messenger.png",
+        "assets/fonts/manrope.ttf",
+        "assets/fonts/dm-sans.ttf"
+      ]
+    },
+    {
+      "project": "vara-studio-main",
+      "match": {
+        "filePrefixes": [
+          "promo/src/"
+        ]
+      },
+      "sourceEntry": "promo/src/index.ts",
+      "compositionRegistration": "promo/src/Root.tsx RemotionRoot registers Composition id=Promo component=Promo",
+      "sourceExport": {
+        "file": "promo/src/Promo.tsx",
+        "name": "Promo",
+        "props": {}
+      },
+      "proposedRoute": "/p/vara-studio-main/promo-preview.html",
+      "routeImplemented": false,
+      "player": {
+        "compositionWidth": 1920,
+        "compositionHeight": 1080,
+        "fps": 30,
+        "durationInFrames": 900,
+        "controls": true,
+        "loop": true,
+        "autoPlay": true,
+        "initiallyMuted": true
+      },
+      "minimalIntegration": "Bundle original Promo with React createRoot and @remotion/player Player. Pass component={Promo}, durationInFrames900, fps30,compositionWidth1920,compositionHeight1080,controls,loop. Keep original Sequence and SceneStart providers; do not substitute scenes. Original Audio imports @remotion/media and top-level fonts import @remotion/fonts.",
+      "requiredPackages": [
+        "react",
+        "react-dom",
+        "remotion",
+        "@remotion/player",
+        "@remotion/fonts",
+        "@remotion/media"
+      ],
+      "assetBaseRequirement": "Verified in installed remotion/dist/cjs/static-file.js lines48–55: set window.remotion_staticBase=\"/p/vara-studio-main/promo-assets\" before evaluating original source modules; staticFile then prefixes that base. Without it, staticFile returns root-absolute /img/... /fonts/... /audio/... URLs. HTML base alone is insufficient.",
+      "assetRootProposed": "/p/vara-studio-main/promo-assets/",
+      "assetManifest": [
+        {
+          "request": "img/red.webp",
+          "requiredBy": "Remotion Img through lib/looks.ts img()",
+          "originalExpected": "D:\\SKILLS\\gireesh\\vara-studio-main\\promo\\public\\img\\red.webp",
+          "present": false,
+          "websiteExpected": "D:\\SKILLS\\gireesh\\vara-studio-main\\dist\\assets\\red.webp",
+          "provenance": "vara-studio-main/ASSET_PROVENANCE.md"
+        },
+        {
+          "request": "img/blue.webp",
+          "requiredBy": "Remotion Img through lib/looks.ts img()",
+          "originalExpected": "D:\\SKILLS\\gireesh\\vara-studio-main\\promo\\public\\img\\blue.webp",
+          "present": false,
+          "websiteExpected": "D:\\SKILLS\\gireesh\\vara-studio-main\\dist\\assets\\blue.webp",
+          "provenance": "vara-studio-main/ASSET_PROVENANCE.md"
+        },
+        {
+          "request": "img/green.webp",
+          "requiredBy": "Remotion Img through lib/looks.ts img()",
+          "originalExpected": "D:\\SKILLS\\gireesh\\vara-studio-main\\promo\\public\\img\\green.webp",
+          "present": false,
+          "websiteExpected": "D:\\SKILLS\\gireesh\\vara-studio-main\\dist\\assets\\green.webp",
+          "provenance": "vara-studio-main/ASSET_PROVENANCE.md"
+        },
+        {
+          "request": "img/ivory.webp",
+          "requiredBy": "Remotion Img through lib/looks.ts img()",
+          "originalExpected": "D:\\SKILLS\\gireesh\\vara-studio-main\\promo\\public\\img\\ivory.webp",
+          "present": false,
+          "websiteExpected": "D:\\SKILLS\\gireesh\\vara-studio-main\\dist\\assets\\ivory.webp",
+          "provenance": "vara-studio-main/ASSET_PROVENANCE.md"
+        },
+        {
+          "request": "img/pink.webp",
+          "requiredBy": "Remotion Img through lib/looks.ts img()",
+          "originalExpected": "D:\\SKILLS\\gireesh\\vara-studio-main\\promo\\public\\img\\pink.webp",
+          "present": false,
+          "websiteExpected": "D:\\SKILLS\\gireesh\\vara-studio-main\\dist\\assets\\pink.webp",
+          "provenance": "vara-studio-main/ASSET_PROVENANCE.md"
+        },
+        {
+          "request": "img/gold.webp",
+          "requiredBy": "Remotion Img through lib/looks.ts img()",
+          "originalExpected": "D:\\SKILLS\\gireesh\\vara-studio-main\\promo\\public\\img\\gold.webp",
+          "present": false,
+          "websiteExpected": "D:\\SKILLS\\gireesh\\vara-studio-main\\dist\\assets\\gold.webp",
+          "provenance": "vara-studio-main/ASSET_PROVENANCE.md"
+        },
+        {
+          "request": "img/black.webp",
+          "requiredBy": "Remotion Img through lib/looks.ts img()",
+          "originalExpected": "D:\\SKILLS\\gireesh\\vara-studio-main\\promo\\public\\img\\black.webp",
+          "present": false,
+          "websiteExpected": "D:\\SKILLS\\gireesh\\vara-studio-main\\dist\\assets\\black.webp",
+          "provenance": "vara-studio-main/ASSET_PROVENANCE.md"
+        },
+        {
+          "request": "img/lilac.webp",
+          "requiredBy": "Remotion Img through lib/looks.ts img()",
+          "originalExpected": "D:\\SKILLS\\gireesh\\vara-studio-main\\promo\\public\\img\\lilac.webp",
+          "present": false,
+          "websiteExpected": "D:\\SKILLS\\gireesh\\vara-studio-main\\dist\\assets\\lilac.webp",
+          "provenance": "vara-studio-main/ASSET_PROVENANCE.md"
+        },
+        {
+          "request": "img/weave.webp",
+          "requiredBy": "Remotion Img through lib/looks.ts img()",
+          "originalExpected": "D:\\SKILLS\\gireesh\\vara-studio-main\\promo\\public\\img\\weave.webp",
+          "present": false,
+          "websiteExpected": "D:\\SKILLS\\gireesh\\vara-studio-main\\dist\\assets\\weave.webp",
+          "provenance": "vara-studio-main/ASSET_PROVENANCE.md"
+        },
+        {
+          "request": "fonts/editorial.otf",
+          "requiredBy": "lib/fx.tsx loadFont/Grain",
+          "originalExpected": "D:\\SKILLS\\gireesh\\vara-studio-main\\promo\\public\\fonts\\editorial.otf",
+          "present": false
+        },
+        {
+          "request": "fonts/editorial-italic.otf",
+          "requiredBy": "lib/fx.tsx loadFont/Grain",
+          "originalExpected": "D:\\SKILLS\\gireesh\\vara-studio-main\\promo\\public\\fonts\\editorial-italic.otf",
+          "present": false
+        },
+        {
+          "request": "fonts/sans.otf",
+          "requiredBy": "lib/fx.tsx loadFont/Grain",
+          "originalExpected": "D:\\SKILLS\\gireesh\\vara-studio-main\\promo\\public\\fonts\\sans.otf",
+          "present": false
+        },
+        {
+          "request": "noise.png",
+          "requiredBy": "lib/fx.tsx loadFont/Grain",
+          "originalExpected": "D:\\SKILLS\\gireesh\\vara-studio-main\\promo\\public\\noise.png",
+          "present": false
+        },
+        {
+          "request": "audio/soundtrack.wav",
+          "requiredBy": "Promo.tsx Audio",
+          "originalExpected": "D:\\SKILLS\\gireesh\\vara-studio-main\\promo\\public\\audio\\soundtrack.wav",
+          "present": false
+        }
+      ],
+      "sceneMappings": [
+        {
+          "slug": "intro",
+          "source": "vara-studio-main/promo/src/scenes/Opening.tsx",
+          "exportName": "Intro",
+          "props": {},
+          "globalFrameStart": 0,
+          "globalFrameEndExclusive": 112,
+          "localDurationInFrames": 112,
+          "proposedUrl": "/p/vara-studio-main/promo-preview.html?scene=intro",
+          "implemented": false,
+          "minimalIntegration": "Import original Intro and SceneStart. Render <SceneStart.Provider value={0}><Intro/></SceneStart.Provider> inside @remotion/player Player (durationInFrames=112,fps=30,compositionWidth=1920,compositionHeight=1080). Player local frame plus SceneStart restores exact original useGlobalFrame().",
+          "blockers": [
+            "Original public assets omitted; see asset manifest."
+          ]
+        },
+        {
+          "slug": "drop",
+          "source": "vara-studio-main/promo/src/scenes/Opening.tsx",
+          "exportName": "Drop",
+          "props": {},
+          "globalFrameStart": 112,
+          "globalFrameEndExclusive": 224,
+          "localDurationInFrames": 112,
+          "proposedUrl": "/p/vara-studio-main/promo-preview.html?scene=drop",
+          "implemented": false,
+          "minimalIntegration": "Import original Drop and SceneStart. Render <SceneStart.Provider value={112}><Drop/></SceneStart.Provider> inside @remotion/player Player (durationInFrames=112,fps=30,compositionWidth=1920,compositionHeight=1080). Player local frame plus SceneStart restores exact original useGlobalFrame().",
+          "blockers": [
+            "Original public assets omitted; see asset manifest."
+          ]
+        },
+        {
+          "slug": "ribbon",
+          "source": "vara-studio-main/promo/src/scenes/Ribbon.tsx",
+          "exportName": "Ribbon",
+          "props": {},
+          "globalFrameStart": 224,
+          "globalFrameEndExclusive": 336,
+          "localDurationInFrames": 112,
+          "proposedUrl": "/p/vara-studio-main/promo-preview.html?scene=ribbon",
+          "implemented": false,
+          "minimalIntegration": "Import original Ribbon and SceneStart. Render <SceneStart.Provider value={224}><Ribbon/></SceneStart.Provider> inside @remotion/player Player (durationInFrames=112,fps=30,compositionWidth=1920,compositionHeight=1080). Player local frame plus SceneStart restores exact original useGlobalFrame().",
+          "blockers": [
+            "Original public assets omitted; see asset manifest."
+          ]
+        },
+        {
+          "slug": "denim",
+          "source": "vara-studio-main/promo/src/scenes/Edits.tsx",
+          "exportName": "DenimEdit",
+          "props": {},
+          "globalFrameStart": 336,
+          "globalFrameEndExclusive": 448,
+          "localDurationInFrames": 112,
+          "proposedUrl": "/p/vara-studio-main/promo-preview.html?scene=denim",
+          "implemented": false,
+          "minimalIntegration": "Import original DenimEdit and SceneStart. Render <SceneStart.Provider value={336}><DenimEdit/></SceneStart.Provider> inside @remotion/player Player (durationInFrames=112,fps=30,compositionWidth=1920,compositionHeight=1080). Player local frame plus SceneStart restores exact original useGlobalFrame().",
+          "blockers": [
+            "Original public assets omitted; see asset manifest."
+          ]
+        },
+        {
+          "slug": "after-hours",
+          "source": "vara-studio-main/promo/src/scenes/Edits.tsx",
+          "exportName": "AfterHours",
+          "props": {},
+          "globalFrameStart": 448,
+          "globalFrameEndExclusive": 560,
+          "localDurationInFrames": 112,
+          "proposedUrl": "/p/vara-studio-main/promo-preview.html?scene=after-hours",
+          "implemented": false,
+          "minimalIntegration": "Import original AfterHours and SceneStart. Render <SceneStart.Provider value={448}><AfterHours/></SceneStart.Provider> inside @remotion/player Player (durationInFrames=112,fps=30,compositionWidth=1920,compositionHeight=1080). Player local frame plus SceneStart restores exact original useGlobalFrame().",
+          "blockers": [
+            "Original public assets omitted; see asset manifest."
+          ]
+        },
+        {
+          "slug": "colour-menu",
+          "source": "vara-studio-main/promo/src/scenes/Finale.tsx",
+          "exportName": "ColourMenu",
+          "props": {},
+          "globalFrameStart": 560,
+          "globalFrameEndExclusive": 672,
+          "localDurationInFrames": 112,
+          "proposedUrl": "/p/vara-studio-main/promo-preview.html?scene=colour-menu",
+          "implemented": false,
+          "minimalIntegration": "Import original ColourMenu and SceneStart. Render <SceneStart.Provider value={560}><ColourMenu/></SceneStart.Provider> inside @remotion/player Player (durationInFrames=112,fps=30,compositionWidth=1920,compositionHeight=1080). Player local frame plus SceneStart restores exact original useGlobalFrame().",
+          "blockers": [
+            "Original public assets omitted; see asset manifest."
+          ]
+        },
+        {
+          "slug": "main-character",
+          "source": "vara-studio-main/promo/src/scenes/Finale.tsx",
+          "exportName": "MainCharacter",
+          "props": {},
+          "globalFrameStart": 672,
+          "globalFrameEndExclusive": 784,
+          "localDurationInFrames": 112,
+          "proposedUrl": "/p/vara-studio-main/promo-preview.html?scene=main-character",
+          "implemented": false,
+          "minimalIntegration": "Import original MainCharacter and SceneStart. Render <SceneStart.Provider value={672}><MainCharacter/></SceneStart.Provider> inside @remotion/player Player (durationInFrames=112,fps=30,compositionWidth=1920,compositionHeight=1080). Player local frame plus SceneStart restores exact original useGlobalFrame().",
+          "blockers": [
+            "Original public assets omitted; see asset manifest."
+          ]
+        },
+        {
+          "slug": "build",
+          "source": "vara-studio-main/promo/src/scenes/Finale.tsx",
+          "exportName": "Build",
+          "props": {},
+          "globalFrameStart": 784,
+          "globalFrameEndExclusive": 840,
+          "localDurationInFrames": 56,
+          "proposedUrl": "/p/vara-studio-main/promo-preview.html?scene=build",
+          "implemented": false,
+          "minimalIntegration": "Import original Build and SceneStart. Render <SceneStart.Provider value={784}><Build/></SceneStart.Provider> inside @remotion/player Player (durationInFrames=56,fps=30,compositionWidth=1920,compositionHeight=1080). Player local frame plus SceneStart restores exact original useGlobalFrame().",
+          "blockers": [
+            "Original public assets omitted; see asset manifest."
+          ]
+        },
+        {
+          "slug": "end",
+          "source": "vara-studio-main/promo/src/scenes/Finale.tsx",
+          "exportName": "EndCard",
+          "props": {},
+          "globalFrameStart": 840,
+          "globalFrameEndExclusive": 900,
+          "localDurationInFrames": 60,
+          "proposedUrl": "/p/vara-studio-main/promo-preview.html?scene=end",
+          "implemented": false,
+          "minimalIntegration": "Import original EndCard and SceneStart. Render <SceneStart.Provider value={840}><EndCard/></SceneStart.Provider> inside @remotion/player Player (durationInFrames=60,fps=30,compositionWidth=1920,compositionHeight=1080). Player local frame plus SceneStart restores exact original useGlobalFrame().",
+          "blockers": [
+            "Original public assets omitted; see asset manifest."
+          ]
+        },
+        {
+          "slug": "drape-wipe",
+          "source": "vara-studio-main/promo/src/scenes/Edits.tsx",
+          "exportName": "DrapeWipe",
+          "props": {},
+          "globalFrameStart": 410,
+          "globalFrameEndExclusive": 490,
+          "localDurationInFrames": 80,
+          "proposedUrl": "/p/vara-studio-main/promo-preview.html?scene=drape-wipe",
+          "implemented": false,
+          "minimalIntegration": "Import original DrapeWipe and SceneStart. Render <SceneStart.Provider value={410}><DrapeWipe/></SceneStart.Provider> inside @remotion/player Player (durationInFrames=80,fps=30,compositionWidth=1920,compositionHeight=1080). Player local frame plus SceneStart restores exact original useGlobalFrame().",
+          "blockers": [
+            "Direct import pulls fx.tsx @remotion/fonts; provide compatible fonts or isolate imported procedural component without changing it."
+          ]
+        }
+      ],
+      "effectMappings": [
+        {
+          "source": "vara-studio-main/promo/src/lib/fx.tsx",
+          "exportName": "rgbSplit",
+          "props": {
+            "amount": 16,
+            "alpha": 0.85
+          },
+          "minimalIntegration": "Pure text-shadow helper. Use original rgbSplit on a specimen; animate amount using original pulse(frame,[56,70,84,98],9) to reproduce Intro channel-split hits.",
+          "visibleGlobalFrames": "Intro56–105 / Drop112–168",
+          "proposedUrl": "/p/vara-studio-main/promo-preview.html?effect=rgbSplit",
+          "implemented": false,
+          "assets": [
+            "fonts/editorial.otf",
+            "fonts/editorial-italic.otf",
+            "fonts/sans.otf"
+          ],
+          "blockers": [
+            "fx.tsx performs top-level loadFont for all exports; absent fonts must be restored or font loading mapped transparently."
+          ]
+        },
+        {
+          "source": "vara-studio-main/promo/src/lib/fx.tsx",
+          "exportName": "Shake",
+          "props": {
+            "children": "Original scene or specimen"
+          },
+          "minimalIntegration": "Wrap original scene/specimen in Shake. It uses useCurrentFrame, so use a900-frame Player to retain global KICKS/IMPACTS frame positions.",
+          "visibleGlobalFrames": "56–111 /112 /448 /784–839 /840",
+          "proposedUrl": "/p/vara-studio-main/promo-preview.html?effect=Shake",
+          "implemented": false,
+          "assets": [
+            "fonts/editorial.otf",
+            "fonts/editorial-italic.otf",
+            "fonts/sans.otf"
+          ],
+          "blockers": [
+            "fx.tsx performs top-level loadFont for all exports; absent fonts must be restored or font loading mapped transparently."
+          ]
+        },
+        {
+          "source": "vara-studio-main/promo/src/lib/fx.tsx",
+          "exportName": "Flash",
+          "props": {},
+          "minimalIntegration": "900-frame Player; original IMPACTS112,448,840 and smaller hit-list pulses drive screen overlay.",
+          "visibleGlobalFrames": "112 /448 /840",
+          "proposedUrl": "/p/vara-studio-main/promo-preview.html?effect=Flash",
+          "implemented": false,
+          "assets": [
+            "fonts/editorial.otf",
+            "fonts/editorial-italic.otf",
+            "fonts/sans.otf"
+          ],
+          "blockers": [
+            "fx.tsx performs top-level loadFont for all exports; absent fonts must be restored or font loading mapped transparently."
+          ]
+        },
+        {
+          "source": "vara-studio-main/promo/src/lib/fx.tsx",
+          "exportName": "Grain",
+          "props": {},
+          "minimalIntegration": "900-frame Player. Requires original noise.png; deterministic per-frame hash shifts texture.",
+          "visibleGlobalFrames": "0–899",
+          "proposedUrl": "/p/vara-studio-main/promo-preview.html?effect=Grain",
+          "implemented": false,
+          "assets": [
+            "fonts/editorial.otf",
+            "fonts/editorial-italic.otf",
+            "fonts/sans.otf",
+            "noise.png"
+          ],
+          "blockers": [
+            "fx.tsx performs top-level loadFont for all exports; absent fonts must be restored or font loading mapped transparently."
+          ]
+        },
+        {
+          "source": "vara-studio-main/promo/src/lib/fx.tsx",
+          "exportName": "Hud",
+          "props": {},
+          "minimalIntegration": "900-frame Player. Contains original label grid, timecode and progress.",
+          "visibleGlobalFrames": "0–899",
+          "proposedUrl": "/p/vara-studio-main/promo-preview.html?effect=Hud",
+          "implemented": false,
+          "assets": [
+            "fonts/editorial.otf",
+            "fonts/editorial-italic.otf",
+            "fonts/sans.otf"
+          ],
+          "blockers": [
+            "fx.tsx performs top-level loadFont for all exports; absent fonts must be restored or font loading mapped transparently."
+          ]
+        },
+        {
+          "source": "vara-studio-main/promo/src/lib/fx.tsx",
+          "exportName": "Cursor",
+          "props": {
+            "keys": [
+              {
+                "f": 258,
+                "x": 1780,
+                "y": 820
+              },
+              {
+                "f": 266,
+                "x": 1480,
+                "y": 520,
+                "label": "DRAG"
+              },
+              {
+                "f": 296,
+                "x": 600,
+                "y": 520,
+                "label": "DRAG"
+              },
+              {
+                "f": 303,
+                "x": 960,
+                "y": 500,
+                "label": "VIEW"
+              },
+              {
+                "f": 312,
+                "x": 960,
+                "y": 500,
+                "label": "VIEW"
+              }
+            ],
+            "clicks": [
+              308
+            ],
+            "color": "#0c0c0d"
+          },
+          "minimalIntegration": "Preserve original Ribbon cursor keys. Play224–336 with SceneStart.Provider224, or use900-frame Player.",
+          "visibleGlobalFrames": "258–318",
+          "proposedUrl": "/p/vara-studio-main/promo-preview.html?effect=Cursor",
+          "implemented": false,
+          "assets": [
+            "fonts/editorial.otf",
+            "fonts/editorial-italic.otf",
+            "fonts/sans.otf"
+          ],
+          "blockers": [
+            "fx.tsx performs top-level loadFont for all exports; absent fonts must be restored or font loading mapped transparently."
+          ]
+        },
+        {
+          "source": "vara-studio-main/promo/src/lib/fx.tsx",
+          "exportName": "Confetti",
+          "props": {
+            "start": 456,
+            "origin": [
+              960,
+              1180
+            ],
+            "count": 170,
+            "power": 1.15,
+            "seed": 4
+          },
+          "minimalIntegration": "Original AfterHours burst. Use112-frame Player with SceneStart448; paired rain: start448,origin[0,0],count70,raintrue,seed9.",
+          "visibleGlobalFrames": "448–559",
+          "proposedUrl": "/p/vara-studio-main/promo-preview.html?effect=Confetti",
+          "implemented": false,
+          "assets": [
+            "fonts/editorial.otf",
+            "fonts/editorial-italic.otf",
+            "fonts/sans.otf"
+          ],
+          "blockers": [
+            "fx.tsx performs top-level loadFont for all exports; absent fonts must be restored or font loading mapped transparently."
+          ]
+        },
+        {
+          "source": "vara-studio-main/promo/src/lib/fx.tsx",
+          "exportName": "Tape",
+          "props": {
+            "text": "DENIM ✦ TAILORING ✦ STREETWEAR ✦ GOING OUT ✦ ESSENTIALS ✦ ",
+            "speed": 9,
+            "rotate": -4,
+            "top": 918,
+            "bg": "#0c0c0d",
+            "ink": "#f2b705",
+            "start": 676,
+            "from": "left"
+          },
+          "minimalIntegration": "Original MainCharacter tape;112-frame Player with SceneStart672. Second tape speed-7,rotate3,top985,start686,fromright,white background.",
+          "visibleGlobalFrames": "672–783",
+          "proposedUrl": "/p/vara-studio-main/promo-preview.html?effect=Tape",
+          "implemented": false,
+          "assets": [
+            "fonts/editorial.otf",
+            "fonts/editorial-italic.otf",
+            "fonts/sans.otf"
+          ],
+          "blockers": [
+            "fx.tsx performs top-level loadFont for all exports; absent fonts must be restored or font loading mapped transparently."
+          ]
+        }
+      ],
+      "proceduralDrape": {
+        "source": "promo/src/lib/Drape.tsx",
+        "exportName": "DenimDrape",
+        "props": {
+          "top": 180,
+          "bottom": 900,
+          "size": 1.6,
+          "amp": 40,
+          "swing": 0
+        },
+        "minimalIntegration": "Render original DenimDrape in a30fps1920x1080 Player. Canvas geometry uses local useCurrentFrame; document.fonts.ready calls procedural weaveDenim; delayRender/continueRender controls initialization. No photo asset needed. Standalone import avoids fx.tsx top-level font dependencies.",
+        "assetDependencies": "No external image; procedural denim-art.js. Browser font choice affects woven brand label only.",
+        "status": "browser-verified-original-component",
+        "route": "/p/vara-studio-main/drape-preview.html",
+        "routeImplemented": true,
+        "helper": "scripts/build-drape-preview.mjs",
+        "verification": "research/drape-verification.json"
+      },
+      "blockers": [
+        "promo/public intentionally absent: README states code-only source; photographs/fonts/noise/soundtrack not committed.",
+        "vara-studio-main/dist/assets also absent, so photos cannot be copied from its website folder.",
+        "Full original soundtrack may be recreated from promo/scripts/make_soundtrack.py requiring NumPy and SciPy, but original binary absent.",
+        "Grain cannot preserve exact original texture without original noise.png.",
+        "Some matching Latin Modern/Nimbus font filenames exist in varasaree-main/dist/assets; verify equivalence/provenance before restoration.",
+        "At inspection, central node_modules contains @remotion/player but not @remotion/fonts or @remotion/media; complete Promo import requires these packages. Standalone DenimDrape avoids both."
+      ],
+      "status": "asset-blocked-for-full-fidelity",
+      "packageAvailabilityAtInspection": {
+        "remotion": true,
+        "@remotion/player": true,
+        "@remotion/fonts": false,
+        "@remotion/media": false
+      }
+    }
+  ]
+}

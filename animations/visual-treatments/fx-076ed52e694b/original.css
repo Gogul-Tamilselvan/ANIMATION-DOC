@@ -1,0 +1,12 @@
+/* Original source: Aivinci-main/src/components/layout/Header.module.css:363. Retain source context and custom properties. */
+.result {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  text-align: left;
+  transition: background-color 0.2s ease;
+}

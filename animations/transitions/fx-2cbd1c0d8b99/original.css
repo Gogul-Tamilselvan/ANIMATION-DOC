@@ -1,0 +1,9 @@
+/* Original source: Software-Developer-main/styles.css:1947. Retain source context and custom properties. */
+.wk-back { display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #e8281e;
+  color: #fff;
+  transition: transform 0.4s var(--ease-cine), background-color 0.3s var(--ease-soft); }

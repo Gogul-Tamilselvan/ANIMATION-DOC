@@ -1,0 +1,12 @@
+/* Original source: siaara-main/css/commerce.css:1171. Retain source context and custom properties. */
+.swatch { width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 13px 6px 11px;
+  border: 1px solid rgba(90, 23, 18, 0.22);
+  border-radius: 3px;
+  background: rgba(255, 252, 245, 0.55);
+  cursor: pointer;
+  transition: border-color 0.4s, background 0.4s, transform 0.4s; }

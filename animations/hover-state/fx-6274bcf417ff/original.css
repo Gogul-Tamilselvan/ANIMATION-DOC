@@ -1,0 +1,4 @@
+/* Original source: gireesh-main/styles.css:4. Retain source context and custom properties. */
+.button{display:inline-flex;align-items:center;justify-content:center;gap:24px;min-height:54px;padding:14px 24px;border:1px solid transparent;border-radius:6px;font-weight:600;font-size:.94rem;transition:background .2s,transform .2s,color .2s}
+.button:hover{transform:translateY(-2px)}
+.button{max-width:100%}

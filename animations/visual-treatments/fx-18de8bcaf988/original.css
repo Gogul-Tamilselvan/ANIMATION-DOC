@@ -1,0 +1,11 @@
+/* Original source: Project1-main/src/app/globals.css:767. Retain source context and custom properties. */
+
+
+@keyframes sheet-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

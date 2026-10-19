@@ -1,0 +1,4 @@
+/* Original source: cinematic-portofilo-main/src/styles/finale.css:217. Retain source context and custom properties. */
+.fin.is-fallback {
+  background: #000 url('../../public/fin/plate.jpg') center / cover no-repeat;
+}

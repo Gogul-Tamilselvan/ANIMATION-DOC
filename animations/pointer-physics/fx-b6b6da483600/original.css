@@ -1,0 +1,13 @@
+/* Original source: one-piece--main/css/style.css:791. Retain source context and custom properties. */
+
+.foot__again {
+  appearance: none;
+  border: 1px solid var(--ink);
+  border-radius: 99px;
+  background: transparent;
+  padding: 1em 2.6em;
+  font-weight: 600;
+  letter-spacing: .06em;
+  cursor: pointer;
+  transition: background .35s, border-color .35s, color .35s;
+}

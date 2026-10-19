@@ -1,0 +1,7 @@
+/* Original source: Aivinci-main/src/sections/ProductSystem.module.css:418. Retain source context and custom properties. */
+.cue:hover svg {
+  transform: translateX(4px);
+}
+.cue svg {
+  transition: transform 0.5s var(--ease-out);
+}

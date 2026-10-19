@@ -1,0 +1,5 @@
+/* Original source: Software-Developer-main/styles.css:2550. Retain source context and custom properties. */
+@keyframes rb-nudge {
+  0%, 100% { opacity: 0.35; transform: translateY(0); }
+  50%      { opacity: 0.95; transform: translateY(4px); }
+}

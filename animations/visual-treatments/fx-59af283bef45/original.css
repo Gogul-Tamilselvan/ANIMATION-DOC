@@ -1,0 +1,10 @@
+/* Original source: -paradise-main/src/components/WalkSection.module.css:73. Retain source context and custom properties. */
+.storm {
+  position: absolute;
+  inset: -3%;
+  background: url("/media/arch.webp") center 38% / cover no-repeat;
+  opacity: var(--storm);
+  filter: brightness(calc(0.82 + var(--ambient) * 0.6 + var(--impact) * 0.35)) saturate(1.05);
+  transform: translate3d(calc(var(--shx) + var(--mx) * -2.4vw), var(--shy), 0) scale(calc(1.1 - var(--storm) * 0.06));
+  pointer-events: none;
+}

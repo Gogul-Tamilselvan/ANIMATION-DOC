@@ -1,0 +1,12 @@
+/* Original source: Mahira-main/css/styles.css:160. Retain source context and custom properties. */
+
+
+/* warm light blooming through the crack */
+.curtain-glow {
+  position: absolute; left: 50%; top: 50%;
+  width: 18vw; height: 120vh;
+  transform: translate(-50%, -50%) scaleX(0.06);
+  background: radial-gradient(46% 50% at 50% 50%, rgba(255, 226, 166, 0.34) 0%, rgba(255, 210, 130, 0.12) 45%, transparent 75%);
+  opacity: 0;
+  will-change: transform, opacity;
+}

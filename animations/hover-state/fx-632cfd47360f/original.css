@@ -1,0 +1,7 @@
+/* Original source: cinematic-portofilo-main/src/styles/app.css:325. Retain source context and custom properties. */
+.is-artist .chip--artist,
+.is-legend .chip--legend {
+  opacity: 1;
+  transform: translateX(0);
+  transition: transform .78s var(--ease-out), opacity .3s linear;
+}

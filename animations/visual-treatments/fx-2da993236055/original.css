@@ -1,0 +1,6 @@
+/* Original source: cinematic-portofilo-main/src/styles/finale.css:184. Retain source context and custom properties. */
+.fin__bar a {
+  color: rgba(233, 220, 208, 0.7);
+  text-decoration: none;
+  transition: color 0.35s ease, text-shadow 0.35s ease;
+}

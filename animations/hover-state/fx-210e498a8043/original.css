@@ -1,0 +1,6 @@
+/* Original source: geetha-main/css/bangles.css:233. Retain source context and custom properties. */
+.gjbn:has(.gjbn__ph--gold.is-past:not(.is-out)) .gjbn__bangle.is-focus img {
+  filter: drop-shadow(0 14px 22px rgba(150, 108, 44, 0.22))
+          drop-shadow(0 0 18px rgba(214, 170, 80, 0.5))
+          brightness(1.05);
+}

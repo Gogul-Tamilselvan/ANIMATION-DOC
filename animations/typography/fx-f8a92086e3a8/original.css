@@ -1,0 +1,12 @@
+/* Original source: GoT-main/src/styles/hero.css:86. Retain source context and custom properties. */
+
+
+.hero-kicker {
+  font-family: var(--font-display);
+  font-size: clamp(0.66rem, 1vw, 0.8rem);
+  letter-spacing: 0.52em;
+  text-indent: 0.52em;
+  text-transform: uppercase;
+  color: var(--gold);
+  opacity: 0;
+}

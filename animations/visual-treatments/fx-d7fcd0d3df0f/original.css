@@ -1,0 +1,7 @@
+/* Original source: Mahira-main/css/styles.css:415. Retain source context and custom properties. */
+
+.mg-col a::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 4px; height: 1px;
+  background: var(--gold); transform: scaleX(0); transform-origin: left center;
+  transition: transform 0.32s var(--ease-io);
+}

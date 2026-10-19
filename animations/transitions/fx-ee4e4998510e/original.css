@@ -1,0 +1,12 @@
+/* Original source: siaara-main/css/section2.css:261. Retain source context and custom properties. */
+.na-color { margin: 0;
+  font-family: 'Jost', sans-serif;
+  font-weight: 400;
+  font-size: clamp(11px, 1.7vh, 16px);
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--s2-maroon);
+  display: inline-block;
+  position: relative;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+              color 0.55s cubic-bezier(0.22, 1, 0.36, 1); }

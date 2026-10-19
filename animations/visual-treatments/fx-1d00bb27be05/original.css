@@ -1,0 +1,20 @@
+/* Original source: geetha-main/css/about.css:382. Retain source context and custom properties. */
+.gj-about__values li {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: clamp(13px, 1.35vw, 24px) clamp(8px, 0.9vw, 16px) clamp(14px, 1.45vw, 26px);
+  text-align: center;
+  border-radius: 10px;
+  background: linear-gradient(to bottom, #fcf8ef, #f7efe0);
+  border: 1px solid rgba(197, 164, 90, 0.4);
+  box-shadow: 0 10px 26px rgba(150, 110, 50, 0.08);
+  transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+}
+.gj-about__values li:hover {
+  transform: translateY(-4px);
+  border-color: rgba(197, 164, 90, 0.75);
+  box-shadow: 0 16px 32px rgba(150, 110, 50, 0.13);
+}
+.gj-about__values li { padding: 14px 6px 16px; }

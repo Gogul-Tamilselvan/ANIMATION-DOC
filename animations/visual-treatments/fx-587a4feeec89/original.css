@@ -1,0 +1,5 @@
+/* Original source: cinematic-portofilo-main/src/styles/projects.css:98. Retain source context and custom properties. */
+@keyframes gFloat {
+  from { translate: 0 0; rotate: 0.001deg; }
+  to { translate: 0 -7px; rotate: -0.35deg; }
+}

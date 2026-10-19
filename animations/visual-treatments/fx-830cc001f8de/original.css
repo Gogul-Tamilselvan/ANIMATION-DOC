@@ -1,0 +1,6 @@
+/* Original source: AVENGERS-DOOMSDAY--main/components/ui/ui.module.css:113. Retain source context and custom properties. */
+@keyframes wheel {
+  0% { opacity: 0; transform: translateY(0); }
+  40% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(10px); }
+}

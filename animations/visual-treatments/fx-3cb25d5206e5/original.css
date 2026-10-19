@@ -1,0 +1,2 @@
+/* Original source: durga-main/app/devotion.css:23. Retain source context and custom properties. */
+.rite:before{content:'';position:absolute;inset:0;background-image:var(--grain);background-size:240px;opacity:.18;mix-blend-mode:overlay;pointer-events:none}

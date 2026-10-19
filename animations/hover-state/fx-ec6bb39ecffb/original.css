@@ -1,0 +1,4 @@
+/* Original source: velora-code-main/app/refresh.css:356. Retain source context and custom properties. */
+.hotspot:hover .hotspot-dot,
+.hotspot.is-active .hotspot-dot { transform: scale(1.35);
+  background: #fff; }

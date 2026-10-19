@@ -1,0 +1,6 @@
+/* Original source: mamitha-baiju-main/src/index.css:202. Retain source context and custom properties. */
+
+
+.wing-fold-hind {
+  animation-delay: calc(var(--flap, 0.9s) * 0.09);
+}

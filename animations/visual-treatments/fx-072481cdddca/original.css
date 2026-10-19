@@ -1,0 +1,4 @@
+/* Original source: Mahira-main/css/styles.css:1586. Retain source context and custom properties. */
+
+.b-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  transition: transform 1s var(--ease); will-change: transform; }

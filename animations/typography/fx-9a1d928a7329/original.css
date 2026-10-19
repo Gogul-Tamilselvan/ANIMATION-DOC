@@ -1,0 +1,7 @@
+/* Original source: Mahira-main/css/styles.css:398. Retain source context and custom properties. */
+
+.mg-col h4 {
+  font-size: 10px; letter-spacing: 0.3em; text-indent: 0.3em; text-transform: uppercase;
+  font-weight: 500; color: var(--gold);
+  margin-bottom: 12px;
+}

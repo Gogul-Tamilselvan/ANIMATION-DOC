@@ -1,0 +1,6 @@
+/* Original source: gireesh-main/styles.css:128. Retain source context and custom properties. */
+.email-list>a{transition:padding-left .4s var(--ease-out)}
+.email-list>a{position:relative;display:block;padding:17px 32px 17px 0;border-bottom:1px solid #3a3a31;max-width:420px;overflow-wrap:anywhere}
+.email-list>a{max-width:none}
+.email-list>a:hover{padding-left:7px}
+.email-list>a{max-width:100%}

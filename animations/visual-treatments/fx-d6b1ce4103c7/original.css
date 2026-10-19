@@ -1,0 +1,3 @@
+/* Original source: hidden-main/platform.css:263. Retain source context and custom properties. */
+
+.pf-radio:has(input:checked){border-color:var(--ink);box-shadow:0 0 0 1px var(--ink) inset}

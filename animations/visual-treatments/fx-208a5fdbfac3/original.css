@@ -1,0 +1,13 @@
+/* Original source: Bahubali-main/src/app/globals.css:828. Retain source context and custom properties. */
+.lightning-flare {
+  position: absolute;
+  left: -10%;
+  right: -10%;
+  top: 30%;
+  height: 3px;
+  opacity: 0;
+  transform-origin: 50% 50%;
+  background: linear-gradient(90deg, transparent, rgba(200, 225, 255, 0.9), transparent);
+  box-shadow: 0 0 40px 10px rgba(140, 190, 255, 0.6);
+  mix-blend-mode: screen;
+}

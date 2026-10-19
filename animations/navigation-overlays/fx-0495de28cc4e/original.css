@@ -1,0 +1,6 @@
+/* Original source: geetha-main/css/stage.css:318. Retain source context and custom properties. */
+.gj-menu.is-open {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+}

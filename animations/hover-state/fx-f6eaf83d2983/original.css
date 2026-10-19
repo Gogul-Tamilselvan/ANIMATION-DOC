@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/live.css:563. Retain source context and custom properties. */
+.footer-link:hover::before, .footer-link:focus-visible::before { transform: scale(1) }

@@ -1,0 +1,10 @@
+/* Original source: Project1-main/src/app/globals.css:696. Retain source context and custom properties. */
+
+
+  .connect-cta__arrow {
+    display: inline-block;
+    width: 0.5em;
+    height: 0.34em;
+    margin-left: 0.16em;
+    transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  }

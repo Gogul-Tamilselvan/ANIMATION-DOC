@@ -1,0 +1,11 @@
+/* Original source: -paradise-main/src/components/Hero.module.css:162. Retain source context and custom properties. */
+.grain {
+  position: absolute;
+  inset: -50%;
+  z-index: 40;
+  background: url("/media/grain.png") repeat;
+  background-size: 180px;
+  opacity: 0.055;
+  pointer-events: none;
+  animation: grain 0.9s steps(1) infinite;
+}

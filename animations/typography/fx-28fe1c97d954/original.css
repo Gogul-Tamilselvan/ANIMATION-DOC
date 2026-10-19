@@ -1,0 +1,11 @@
+/* Original source: one-piece--main/css/style.css:268. Retain source context and custom properties. */
+
+.scroll-cue {
+  position: absolute; left: 50%; bottom: calc(9vh + 18px); z-index: 4;
+  translate: -50% 0;
+  color: var(--white);
+  font-size: 11px;
+  letter-spacing: .32em; padding-left: .32em;
+  text-transform: uppercase;
+  opacity: 0;
+}

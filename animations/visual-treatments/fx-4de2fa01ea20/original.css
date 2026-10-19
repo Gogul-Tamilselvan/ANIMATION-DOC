@@ -1,0 +1,2 @@
+/* Original source: hidden-main/styles.css:10. Retain source context and custom properties. */
+.destination:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#260b1830 0%,#30061255 45%,#4b0b1b 100%);z-index:-1}

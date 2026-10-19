@@ -1,0 +1,9 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/components/forms/datepicker/datepicker.scss:228. Retain source context and custom properties. */
+
+
+.qs-datepicker .qs-arrow.qs-right::after {
+	left: 50%;
+	transform: translate(-25%, -50%);
+
+	border-left-color: grey;
+}

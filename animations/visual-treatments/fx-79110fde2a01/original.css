@@ -1,0 +1,7 @@
+/* Original source: Mahira-main/css/styles.css:244. Retain source context and custom properties. */
+
+#brandLogo {
+  display: block;
+  height: var(--logo-h); width: auto;
+  transition: height 0.5s var(--ease);
+}

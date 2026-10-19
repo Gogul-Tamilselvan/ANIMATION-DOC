@@ -1,0 +1,7 @@
+/* Original source: Mahira-main/css/styles.css:566. Retain source context and custom properties. */
+
+.mn-title {
+  text-align: center; min-width: 0;
+  font-size: 11px; letter-spacing: 0.3em; text-indent: 0.3em; text-transform: uppercase;
+  color: var(--cream-hi);
+}

@@ -1,0 +1,5 @@
+/* Original source: Minimalistic-main/src/styles/style.scss:304. Retain source context and custom properties. */
+
+		.block:nth-child(2) {
+			transform: translateY(0%);
+		}

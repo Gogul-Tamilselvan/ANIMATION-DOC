@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/live.css:23. Retain source context and custom properties. */
+@keyframes markBounce { 0% { transform: none } 30% { transform: scale(.78) rotate(-10deg) } 62% { transform: scale(1.14) rotate(5deg) } 100% { transform: none } }

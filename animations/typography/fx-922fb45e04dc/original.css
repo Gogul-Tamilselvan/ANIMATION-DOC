@@ -1,0 +1,9 @@
+/* Original source: Mahira-main/css/styles.css:609. Retain source context and custom properties. */
+
+.mn-lead {
+  display: block !important;
+  border: 0 !important; min-height: 0 !important;
+  font-size: 9.5px !important; letter-spacing: 0.34em; text-indent: 0.34em; text-transform: uppercase;
+  color: var(--gold) !important;
+  margin-bottom: 10px; padding: 0 !important;
+}

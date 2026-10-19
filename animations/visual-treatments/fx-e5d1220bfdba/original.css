@@ -1,0 +1,8 @@
+/* Original source: geetha-main/css/bangles.css:81. Retain source context and custom properties. */
+.gjbn__scene > picture {
+  display: block;
+  position: absolute;
+  inset: 0;
+  translate: calc(var(--mx, 0) * 7px) calc(var(--my, 0) * 5px);
+  transition: translate 0.35s ease-out;
+}

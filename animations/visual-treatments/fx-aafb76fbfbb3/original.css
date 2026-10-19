@@ -1,0 +1,10 @@
+/* Original source: Enigma-main/src/app/globals.css:483. Retain source context and custom properties. */
+.marquee-track {
+    display: flex;
+    width: max-content;
+    animation: marquee-drift var(--marquee-duration, 22s) linear infinite;
+  }
+.marquee-track {
+      animation: none;
+      transform: translate3d(-33.3333%, 0, 0);
+    }

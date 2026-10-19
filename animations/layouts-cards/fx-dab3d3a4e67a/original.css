@@ -1,0 +1,5 @@
+/* Original source: hidden-main/platform.css:49. Retain source context and custom properties. */
+
+
+/* Search bar (home and explore) */
+.pf-searchbar{display:grid;grid-template-columns:1.1fr 1fr 1fr auto auto;gap:22px;align-items:end;padding:20px 24px;background:var(--paper-2);border:1px solid var(--line-2);border-radius:18px;box-shadow:var(--shadow);color:var(--ink)}

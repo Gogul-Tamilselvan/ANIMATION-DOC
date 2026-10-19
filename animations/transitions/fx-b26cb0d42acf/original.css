@@ -1,0 +1,2 @@
+/* Original source: thenga-main/app/globals.css:7. Retain source context and custom properties. */
+.product-art img { height:112%;width:auto;position:relative;z-index:2;transition:transform .7s cubic-bezier(.2,.8,.3,1);filter:drop-shadow(15px 23px 12px #1a38121e) }

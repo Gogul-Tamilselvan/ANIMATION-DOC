@@ -1,0 +1,11 @@
+/* Original source: GoT-main/src/styles/jon.css:7. Retain source context and custom properties. */
+
+
+.jon-viewport {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: clip;
+  --jon-cold: 0;
+  --jon-flash: 0;
+}

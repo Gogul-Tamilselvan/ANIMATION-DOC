@@ -1,0 +1,10 @@
+/* Original source: Mahira-main/css/styles.css:192. Retain source context and custom properties. */
+
+/* the logo is pinned to the exact centre of the viewport, never to the
+   space left over between the navigation groups */
+.brand-slot {
+  position: absolute; left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2; line-height: 0;
+  pointer-events: none;
+}

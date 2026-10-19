@@ -1,0 +1,511 @@
+/* ───────────────────────────────────────────────────────────────────────────
+   Typography layer. Everything here is a function of three per-cue custom
+   properties written by the engine (--v, --d, --t) plus stage-level ones
+   (--mx/--my mouse, --ca chromatic aberration from scroll velocity, --lbh
+   letterbox bar height).
+   ─────────────────────────────────────────────────────────────────────────── */
+
+.layer {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  pointer-events: none;
+  color: var(--ivory);
+}
+
+.cue {
+  --v: 0;
+  --d: -1;
+  --t: 0;
+  position: absolute;
+  opacity: var(--v);
+  /* Enters from below, leaves upward; drifts opposite the mouse. */
+  transform: translate3d(
+    calc(var(--mx, 0) * -5px),
+    calc(var(--d) * (var(--v) - 1) * 26px + var(--my, 0) * -3px),
+    0
+  );
+  filter: blur(calc((1 - var(--v)) * 12px));
+  /* Chromatic fringing grows with scroll speed; a dark halo keeps copy
+     legible over bright frames without a visible box. */
+  text-shadow:
+    calc(var(--ca, 0) * 1px) 0 0 rgba(255, 70, 40, 0.5),
+    calc(var(--ca, 0) * -1px) 0 0 rgba(40, 190, 255, 0.42),
+    0 0 42px rgba(0, 0, 0, 0.5);
+  will-change: opacity, transform, filter;
+}
+
+/* Line-by-line stagger inside a cue, driven by the same --v.
+   line visibility = clamp(0, (v·(n+s) − i) / s, 1)   with s = 1.4 */
+.stagger > * {
+  --lv: clamp(0, (var(--v) * (var(--n) + 1.4) - var(--i)) / 1.4, 1);
+  display: block;
+  opacity: var(--lv);
+  transform: translate3d(0, calc((1 - var(--lv)) * 0.5em), 0);
+}
+
+/* ── PHASE 01 — DARKNESS ─────────────────────────────────────────────────── */
+.intro {
+  inset: 0;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 0 var(--gutter);
+}
+.intro p {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: clamp(24px, 3.3vw, 60px);
+  line-height: 1.55;
+  letter-spacing: 0.36em;
+  margin-right: -0.36em;
+  text-transform: uppercase;
+  /* Letters slowly drift apart while the line is on screen. */
+  word-spacing: calc(0.1em + var(--t) * 0.2em);
+}
+.intro em {
+  font-style: italic;
+  text-transform: lowercase;
+  letter-spacing: 0.08em;
+  color: var(--gold-hi);
+}
+
+/* ── PHASE 02 — CHAPTERS ─────────────────────────────────────────────────── */
+.chapter {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.chapter::before {
+  content: "";
+  width: 64px;
+  height: 1px;
+  background: var(--gold);
+  transform: scaleX(var(--v));
+  transform-origin: left;
+}
+.chapter em {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 17px;
+  letter-spacing: 0.05em;
+  color: var(--gold-hi);
+}
+.chapter span {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(20px, 2.1vw, 38px);
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.man {
+  left: var(--gutter);
+  bottom: 22%;
+}
+.world {
+  right: var(--gutter);
+  top: 28%;
+  align-items: flex-end;
+  text-align: right;
+}
+.world::before {
+  transform-origin: right;
+}
+.world span {
+  margin-right: -0.34em;
+}
+.desire {
+  left: 50%;
+  bottom: 19%;
+  align-items: center;
+  text-align: center;
+  translate: -50% 0;
+}
+.desire::before {
+  transform-origin: center;
+}
+.desire span {
+  font-size: clamp(24px, 2.8vw, 50px);
+  margin-right: -0.34em;
+}
+.face {
+  left: var(--gutter);
+  bottom: 18%;
+}
+
+/* ── PHASE 03 — THE TITLE ────────────────────────────────────────────────── */
+.titleCue {
+  inset: 0;
+  display: grid;
+  place-items: center;
+  filter: none; /* letters blur individually */
+}
+.title {
+  margin: 0;
+  font-size: clamp(88px, 15vw, 380px);
+  /* Nudge up so the tagline sits under the optical centre. */
+  translate: 0 -6%;
+}
+
+/* ── The logotype (shared by the title and the end card) ──────────────── */
+.logo {
+  position: relative;
+  display: inline-block;
+  font-family: var(--font-title), "Anton", Impact, sans-serif;
+  font-weight: 400;
+  line-height: 0.9;
+  color: #f1ede6;
+}
+.word {
+  display: flex;
+  /* The key art is taller and narrower than the cut — stretch vertically. */
+  transform: scaleY(1.18);
+  transform-origin: 50% 0;
+  margin-bottom: 0.16em; /* reserve the stretched height in layout */
+  /* Worn-print texture: speckled alpha mask, scaled with the type. */
+  -webkit-mask-image: url("/media/logo-wear.png");
+  mask-image: url("/media/logo-wear.png");
+  -webkit-mask-size: 4.2em;
+  mask-size: 4.2em;
+}
+.word .letter {
+  width: auto;
+  margin: 0 0.012em;
+}
+.the {
+  --tv: clamp(0, var(--v) * 2 - 1, 1);
+  position: absolute;
+  left: 50%;
+  bottom: 100%;
+  margin-bottom: 0.1em;
+  font-size: 0.19em;
+  letter-spacing: 0.14em;
+  line-height: 1;
+  color: #c7282d;
+  opacity: var(--tv);
+  transform: translate3d(-58%, calc((1 - var(--tv)) * 0.4em), 0);
+  text-shadow: 0 0 24px rgba(199, 40, 45, 0.35);
+  -webkit-mask-image: url("/media/logo-wear.png");
+  mask-image: url("/media/logo-wear.png");
+  -webkit-mask-size: 14em;
+  mask-size: 14em;
+}
+
+/* Per-letter reveal, all from --v:
+   letter visibility = clamp(0, (v·(N+s) − i) / s, 1)   N = 8, s = 3
+   Letters also drift apart over the cue's life (--t), centred on --c. */
+.letter {
+  --lv: clamp(0, (var(--v) * 11 - var(--i)) / 3, 1);
+  display: inline-block;
+  text-align: center;
+  opacity: var(--lv);
+  transform: translate3d(calc(var(--c) * var(--t) * 0.045em), calc((1 - var(--lv)) * 0.12em), 0)
+    scale(calc(1.06 - var(--lv) * 0.06));
+  filter: blur(calc((1 - var(--lv)) * 18px));
+}
+
+/* ── PHASE 04 — INFORMATION ──────────────────────────────────────────────── */
+.tagline {
+  left: 50%;
+  top: calc(50% + clamp(62px, 8.8vw, 230px));
+  translate: -50% 0;
+  text-align: center;
+}
+.tagline p {
+  margin: 0;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 300;
+  font-size: clamp(17px, 1.55vw, 28px);
+  line-height: 1.42;
+  letter-spacing: 0.02em;
+  color: var(--ivory);
+  white-space: nowrap;
+}
+
+.credits {
+  left: var(--gutter);
+  right: var(--gutter);
+  bottom: 13%;
+}
+.credits dl {
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: end;
+}
+.credits dl > div:last-child {
+  text-align: right;
+}
+.credits dt {
+  margin-bottom: 10px;
+  font-size: 9.5px;
+  letter-spacing: 0.44em;
+  text-transform: uppercase;
+  color: var(--ivory-dim);
+}
+.credits dd {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(14px, 1.2vw, 20px);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+.status dd {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-family: var(--font-ui);
+  font-size: 10px;
+  letter-spacing: 0.5em;
+  color: var(--gold-hi);
+}
+.status dd::before,
+.status dd::after {
+  content: "";
+  width: 36px;
+  height: 1px;
+  background: var(--gold);
+  opacity: 0.6;
+}
+
+.enter {
+  left: 50%;
+  bottom: 18%;
+  translate: -50% 0;
+  text-align: center;
+}
+.enter p {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: clamp(22px, 2.5vw, 44px);
+  line-height: 1.45;
+  letter-spacing: 0.34em;
+  margin-right: -0.34em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* ── PHASE 05 — FIRE ─────────────────────────────────────────────────────── */
+.dream {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: var(--lbh);
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+.dream p {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(14px, 1.35vw, 22px);
+  letter-spacing: 0.56em;
+  margin-right: -0.56em;
+  text-transform: uppercase;
+  color: var(--ivory);
+}
+
+/* ── END CARD ────────────────────────────────────────────────────────────── */
+.end {
+  inset: 0;
+  filter: none;
+  transform: none;
+}
+.endBlock {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(var(--lbh) + 1.5vh);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform: translate3d(calc(var(--mx, 0) * -6px), calc(var(--my, 0) * -3px), 0);
+}
+.endStatus {
+  --lv: clamp(0, (var(--v) * 1.6 - 0.6), 1);
+  margin: 0 0 clamp(34px, 4.4vw, 80px); /* clears the crimson THE */
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 10px;
+  letter-spacing: 0.56em;
+  margin-right: -0.56em;
+  text-transform: uppercase;
+  color: var(--gold-hi);
+  opacity: var(--lv);
+}
+.endStatus::before,
+.endStatus::after {
+  content: "";
+  width: calc(var(--lv) * 48px);
+  height: 1px;
+  background: var(--gold);
+  opacity: 0.7;
+}
+.endTitle {
+  margin: 0;
+  font-size: clamp(72px, 11.5vw, 300px);
+  line-height: 1;
+}
+
+.actions {
+  --lv: clamp(0, (var(--v) * 1.5 - 0.5), 1);
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: var(--lbh);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(28px, 5vw, 88px);
+  opacity: var(--lv);
+  transform: translate3d(0, calc((1 - var(--lv)) * 12px), 0);
+  font-size: 10.5px;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  text-shadow: none;
+}
+.end[data-live] .actions a {
+  pointer-events: auto;
+}
+
+/* WATCH TRAILER — a viewfinder, not a button. */
+.watch {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 17px 26px 17px 24px;
+  color: var(--white);
+  isolation: isolate;
+}
+.watch::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, rgba(226, 197, 142, 0.14), rgba(226, 197, 142, 0.04));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.9s var(--ease-cine);
+}
+.watch:hover::before {
+  transform: scaleX(1);
+}
+.watch i {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  border: 0 solid var(--gold-hi);
+  transition: transform 0.8s var(--ease-cine);
+}
+.watch .c1 { top: 0; left: 0; border-top-width: 1px; border-left-width: 1px; }
+.watch .c2 { top: 0; right: 0; border-top-width: 1px; border-right-width: 1px; }
+.watch .c3 { bottom: 0; left: 0; border-bottom-width: 1px; border-left-width: 1px; }
+.watch .c4 { bottom: 0; right: 0; border-bottom-width: 1px; border-right-width: 1px; }
+.watch:hover .c1 { transform: translate(-5px, -5px); }
+.watch:hover .c2 { transform: translate(5px, -5px); }
+.watch:hover .c3 { transform: translate(-5px, 5px); }
+.watch:hover .c4 { transform: translate(5px, 5px); }
+.tri {
+  width: 0;
+  height: 0;
+  border-left: 8px solid var(--gold-hi);
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+}
+
+/* ENTER THE WORLD — a line that reaches for the next room. */
+.world2 {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  padding: 17px 0;
+  color: var(--ivory);
+}
+.arrow {
+  position: relative;
+  width: 54px;
+  height: 1px;
+  background: var(--ivory);
+  transition: width 0.9s var(--ease-cine), background 0.6s;
+}
+.arrow::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: -3px;
+  width: 7px;
+  height: 7px;
+  border-top: 1px solid currentColor;
+  border-right: 1px solid currentColor;
+  transform: rotate(45deg);
+}
+.world2:hover .arrow {
+  width: 96px;
+  background: var(--gold-hi);
+  color: var(--gold-hi);
+}
+
+/* ── MOBILE — recomposed, not scaled ────────────────────────────────────── */
+@media (max-width: 767px) {
+  .intro p {
+    font-size: clamp(17px, 5.2vw, 26px);
+    letter-spacing: 0.24em;
+    margin-right: -0.24em;
+    line-height: 1.8;
+    white-space: nowrap;
+  }
+
+  .chapter span {
+    font-size: clamp(19px, 5.6vw, 26px);
+    letter-spacing: 0.28em;
+  }
+  .man { bottom: 26%; }
+  .world { top: 20%; }
+  .desire { bottom: 24%; }
+  .desire span { font-size: clamp(22px, 6.6vw, 30px); }
+  .face { bottom: 24%; }
+
+  .title { font-size: 21vw; }
+  .tagline { top: calc(50% + 15vw); }
+  .tagline p { font-size: clamp(16px, 4.6vw, 20px); }
+
+  .credits { bottom: 17%; }
+  .credits dl {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 26px;
+  }
+  .credits dl > .status {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-self: center;
+  }
+  .credits dd { font-size: 13px; letter-spacing: 0.16em; }
+
+  .enter { bottom: 26%; }
+  .enter p { font-size: clamp(18px, 5.4vw, 24px); letter-spacing: 0.24em; margin-right: -0.24em; }
+
+  .dream p { font-size: 12.5px; letter-spacing: 0.42em; margin-right: -0.42em; }
+
+  .endTitle { font-size: 19vw; }
+  /* Two stacked lines inside the (taller) bottom bar. */
+  .actions {
+    flex-direction: column;
+    gap: 4px;
+    font-size: 9.5px;
+    letter-spacing: 0.34em;
+  }
+  .watch { padding: 13px 20px 13px 18px; gap: 12px; }
+  .world2 { padding: 10px 0; gap: 14px; }
+  .arrow { width: 32px; }
+  .world2:hover .arrow { width: 44px; }
+}

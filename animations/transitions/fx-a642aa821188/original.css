@@ -1,0 +1,4 @@
+/* Original source: siaara-main/css/section3.css:120. Retain source context and custom properties. */
+.or-card { cursor: pointer;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+              opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1); }

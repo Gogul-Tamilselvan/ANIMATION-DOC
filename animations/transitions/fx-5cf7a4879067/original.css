@@ -1,0 +1,2 @@
+/* Original source: thenga-main/app/globals.css:97. Retain source context and custom properties. */
+@keyframes can-rise{from{opacity:0;transform:translateY(40px) scale(.85) rotate(-8deg)}to{opacity:1;transform:none}}

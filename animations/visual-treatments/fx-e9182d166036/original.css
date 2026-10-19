@@ -1,0 +1,7 @@
+/* Original source: Mahira-main/css/auth.css:110. Retain source context and custom properties. */
+
+.au-ed-veil {
+  position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background:
+    linear-gradient(100deg, rgba(8, 16, 10, 0.82) 0%, rgba(8, 16, 10, 0.44) 34%, rgba(8, 16, 10, 0.08) 62%, rgba(8, 16, 10, 0.22) 100%);
+}

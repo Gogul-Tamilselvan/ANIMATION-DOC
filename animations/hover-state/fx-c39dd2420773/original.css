@@ -1,0 +1,9 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Work/Work.module.css:193. Retain source context and custom properties. */
+.siteChip:hover i {
+  color: #fff;
+}
+.siteChip i {
+  font-style: normal;
+  color: var(--accent);
+  transition: color 0.25s ease;
+}

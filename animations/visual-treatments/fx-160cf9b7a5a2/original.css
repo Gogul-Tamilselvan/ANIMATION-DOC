@@ -1,0 +1,9 @@
+/* Original source: GoT-main/src/styles/epilogue.css:83. Retain source context and custom properties. */
+
+
+.epilogue-rule {
+  width: clamp(130px, 20vw, 280px);
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(201, 163, 95, 0.7), transparent);
+  transform: scaleX(0);
+}

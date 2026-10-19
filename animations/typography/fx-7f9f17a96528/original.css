@@ -1,0 +1,31 @@
+/* Original source: Minimalistic-main/src/components/pages/index/index.scss:213. Retain source context and custom properties. */
+
+		// LAYOUT
+		position: relative;
+
+		// TYPOGRAPHY
+		line-height: 1.5;
+
+		// SIZE
+		@include adaptiveValue('font-size', 30, 16);
+		@include adaptiveValue('padding-left', 40, 30);
+
+		&::before {
+			// LAYOUT
+			position: absolute;
+			left: 0;
+			top: 50%;
+
+			// TYPOGRAPHY
+			counter-increment: item;
+			content: counter(item, decimal-leading-zero);
+
+			// VISUAL
+			color: $opWhiteColor;
+
+			// SIZE
+			@include adaptiveValue('font-size', 14, 12);
+
+			// EFFECTS
+			transform: translateY(-50%);
+		}

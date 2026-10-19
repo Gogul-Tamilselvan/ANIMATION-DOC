@@ -1,0 +1,8 @@
+/* Original source: Mahira-main/css/styles.css:1474. Retain source context and custom properties. */
+
+.k-corner span {
+  font-size: clamp(8px, 0.72cqw, 13px);
+  letter-spacing: 0.3em; text-transform: uppercase;
+  color: rgba(226, 214, 184, 0.94);
+  white-space: nowrap;
+}

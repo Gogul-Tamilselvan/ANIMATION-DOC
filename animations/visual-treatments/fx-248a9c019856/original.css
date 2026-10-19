@@ -1,0 +1,4 @@
+/* Original source: durga-main/app/globals.css:8. Retain source context and custom properties. */
+.header{position:fixed;top:0;left:0;right:0;z-index:50;padding:24px 4vw;display:flex;justify-content:space-between;align-items:center;color:#fff;mix-blend-mode:difference;border-bottom:1px solid #ffffff24;pointer-events:none}
+.header{padding:20px 4vw}
+.header{padding:16px 5vw}

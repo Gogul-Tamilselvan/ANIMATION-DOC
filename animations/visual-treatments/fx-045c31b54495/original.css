@@ -1,0 +1,8 @@
+/* Original source: Mahira-main/css/styles.css:1119. Retain source context and custom properties. */
+
+.cta .fill {
+  position: absolute; inset: 0;
+  background: linear-gradient(100deg, #d5b06a, #c9a35f 60%, #bd9351);
+  transform: scaleX(0); transform-origin: left center;
+  transition: transform 0.7s var(--ease-io);
+}

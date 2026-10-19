@@ -1,0 +1,8 @@
+/* Original source: siaara-main/css/section4.css:364. Retain source context and custom properties. */
+#scFill { position: absolute;
+  left: 0;
+  top: -1px;
+  height: 3px;
+  width: calc(100% / 7);
+  background: #5E120E;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1); }

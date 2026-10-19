@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/stage.css:546. Retain source context and custom properties. */
+@keyframes gj-sweep-move {
+  from { transform: translate3d(24%, 0, 0); }
+  to   { transform: translate3d(-24%, 0, 0); }
+}

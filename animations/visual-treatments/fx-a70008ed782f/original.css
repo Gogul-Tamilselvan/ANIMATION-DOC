@@ -1,0 +1,7 @@
+/* Original source: GIRL-main/story.css:209. Retain source context and custom properties. */
+
+.sfp.is-active .sfp__frame{
+  border-color:rgba(206,1,15,.95);
+  box-shadow:0 0 0 1px rgba(206,1,15,.22),
+             0 calc(26 * var(--su)) calc(70 * var(--su)) rgba(0,0,0,.55);
+}

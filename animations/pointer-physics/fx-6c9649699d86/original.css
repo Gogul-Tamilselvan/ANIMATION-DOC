@@ -1,0 +1,12 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/components/forms/datepicker/datepicker.scss:243. Retain source context and custom properties. */
+
+
+// QS Datepicker: month/year clickable title
+.qs-datepicker .qs-month-year {
+	cursor: pointer;
+
+	font-weight: 700;
+
+	border-bottom: 1px solid transparent;
+	transition: border 0.2s;
+}

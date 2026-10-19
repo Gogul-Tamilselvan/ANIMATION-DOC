@@ -1,0 +1,14 @@
+/* Original source: GIRL-main/hero.css:229. Retain source context and custom properties. */
+
+.bts__arrow{
+  display:block;
+  width:calc(14 * var(--u));
+  height:calc(14 * var(--u));
+  margin-top:calc(18 * var(--u));
+  overflow:visible;
+  fill:none;
+  stroke:var(--red);
+  stroke-width:1.6;
+  stroke-linecap:square;
+  transition:transform .5s var(--e-fine);
+}

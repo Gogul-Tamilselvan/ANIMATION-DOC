@@ -1,0 +1,6 @@
+/* Original source: velora-code-main/app/refresh.css:705. Retain source context and custom properties. */
+.modal-moods button { width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px #0000001f;
+  transition: transform 0.3s; }

@@ -1,0 +1,19 @@
+/* Original source: -Gireesh-Portfolio-master/components/layout/Nav.module.css:125. Retain source context and custom properties. */
+.links a:active::before {
+    transform: translate(-50%, -50%) scale(1);
+  }
+.links a::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 100%;
+  /* geometry and timing matched to the Connect social buttons, so the
+     header speaks exactly the same interaction language */
+  width: 240%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--ink);
+  transform: translate(-50%, 0) scale(0);
+  transition: transform 0.5s cubic-bezier(0.33, 1, 0.68, 1);
+  z-index: -1;
+}

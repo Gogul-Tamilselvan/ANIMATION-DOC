@@ -1,0 +1,1 @@
+import fs from 'node:fs';const t=fs.readFileSync('stepai-main/reference/Steps-AI-Standalone.html','utf8');console.log('lines',t.split('\n').length);for(const m of t.matchAll(/<(style|script)\b[^>]*>([\s\S]*?)<\/(?:style|script)>/g)){let x=m[2].replace(/data:[^"'\s)]+/g,'[embedded asset]');console.log(m[1],x.length,x.slice(0,28000));}

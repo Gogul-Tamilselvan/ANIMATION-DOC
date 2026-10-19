@@ -1,0 +1,434 @@
+{
+  "results": [
+    {
+      "project": "-Gireesh-Portfolio-master",
+      "checks": [
+        {
+          "family": "Inter",
+          "loaded": true,
+          "variable": "--font-ui",
+          "value": "\"Inter\""
+        },
+        {
+          "family": "Instrument Serif",
+          "loaded": true,
+          "variable": "--font-serif",
+          "value": "\"Instrument Serif\""
+        },
+        {
+          "family": "Caveat",
+          "loaded": true,
+          "variable": "--font-script",
+          "value": "\"Caveat\""
+        }
+      ],
+      "errors": [],
+      "missing": [],
+      "passed": true
+    },
+    {
+      "project": "-paradise-main",
+      "checks": [
+        {
+          "family": "Cormorant Garamond",
+          "loaded": true,
+          "variable": "--font-display",
+          "value": "\"Cormorant Garamond\""
+        },
+        {
+          "family": "Anton",
+          "loaded": true,
+          "variable": "--font-title",
+          "value": "\"Anton\""
+        },
+        {
+          "family": "Permanent Marker",
+          "loaded": true,
+          "variable": "--font-script",
+          "value": "\"Permanent Marker\""
+        },
+        {
+          "family": "Inter",
+          "loaded": true,
+          "variable": "--font-ui",
+          "value": "\"Inter\""
+        }
+      ],
+      "errors": [],
+      "missing": [],
+      "passed": true
+    },
+    {
+      "project": "AVENGERS-DOOMSDAY--main",
+      "checks": [
+        {
+          "family": "Anton",
+          "loaded": true,
+          "variable": "--font-anton",
+          "value": "\"Anton\""
+        },
+        {
+          "family": "Chakra Petch",
+          "loaded": true,
+          "variable": "--font-chakra",
+          "value": "\"Chakra Petch\""
+        }
+      ],
+      "errors": [],
+      "missing": [],
+      "passed": true
+    },
+    {
+      "project": "Bahubali-main",
+      "checks": [
+        {
+          "family": "Cinzel",
+          "loaded": true,
+          "variable": "--font-cinzel",
+          "value": "\"Cinzel\""
+        },
+        {
+          "family": "Inter",
+          "loaded": true,
+          "variable": "--font-inter",
+          "value": "\"Inter\""
+        }
+      ],
+      "errors": [],
+      "missing": [],
+      "passed": true
+    },
+    {
+      "project": "HABU--main",
+      "checks": [
+        {
+          "family": "Geist",
+          "loaded": true,
+          "variable": "--font-geist-sans",
+          "value": "\"Geist\""
+        }
+      ],
+      "errors": [],
+      "missing": [],
+      "passed": true
+    },
+    {
+      "project": "R-VERIE-A-Waking-Dream-main",
+      "checks": [
+        {
+          "family": "Inter",
+          "loaded": true,
+          "variable": "--font-sans",
+          "value": "\"Inter\""
+        },
+        {
+          "family": "Cormorant Garamond",
+          "loaded": true,
+          "variable": "--font-serif",
+          "value": "\"Cormorant Garamond\""
+        }
+      ],
+      "errors": [],
+      "missing": [],
+      "passed": true
+    },
+    {
+      "project": "a-small-idea-main",
+      "checks": [
+        {
+          "family": "Cormorant Garamond",
+          "loaded": true,
+          "value": null
+        },
+        {
+          "family": "Manrope",
+          "loaded": true,
+          "value": null
+        }
+      ],
+      "errors": [],
+      "missing": [],
+      "passed": true
+    },
+    {
+      "project": "geetha-main",
+      "checks": [
+        {
+          "family": "Cinzel",
+          "loaded": true,
+          "value": null
+        },
+        {
+          "family": "Cormorant Garamond",
+          "loaded": true,
+          "value": null
+        },
+        {
+          "family": "Great Vibes",
+          "loaded": true,
+          "value": null
+        },
+        {
+          "family": "Jost",
+          "loaded": true,
+          "value": null
+        }
+      ],
+      "errors": [],
+      "missing": [],
+      "passed": true
+    },
+    {
+      "project": "Ghost-Rider--main",
+      "checks": [
+        {
+          "family": "Italiana",
+          "loaded": true,
+          "value": null
+        },
+        {
+          "family": "Cinzel",
+          "loaded": true,
+          "value": null
+        },
+        {
+          "family": "Cormorant Garamond",
+          "loaded": true,
+          "value": null
+        },
+        {
+          "family": "Inter",
+          "loaded": true,
+          "value": null
+        }
+      ],
+      "errors": [],
+      "missing": [],
+      "passed": true
+    },
+    {
+      "project": "gireesh-main",
+      "checks": [
+        {
+          "family": "DM Sans",
+          "loaded": true,
+          "value": null
+        },
+        {
+          "family": "Manrope",
+          "loaded": true,
+          "value": null
+        }
+      ],
+      "errors": [],
+      "missing": [],
+      "passed": true
+    },
+    {
+      "project": "hidden-main",
+      "checks": [
+        {
+          "family": "Noto Serif Display",
+          "loaded": true,
+          "value": null
+        },
+        {
+          "family": "Pinyon Script",
+          "loaded": true,
+          "value": null
+        }
+      ],
+      "errors": [],
+      "missing": [],
+      "passed": true
+    },
+    {
+      "project": "jagadeeswar-reddy-kannam-main",
+      "checks": [
+        {
+          "family": "Inter",
+          "loaded": true,
+          "value": null
+        }
+      ],
+      "errors": [],
+      "missing": [],
+      "passed": true
+    },
+    {
+      "project": "Mahira-main",
+      "checks": [
+        {
+          "family": "Playfair Display",
+          "loaded": true,
+          "value": null
+        },
+        {
+          "family": "Cormorant Garamond",
+          "loaded": true,
+          "value": null
+        },
+        {
+          "family": "Montserrat",
+          "loaded": true,
+          "value": null
+        },
+        {
+          "family": "Great Vibes",
+          "loaded": true,
+          "value": null
+        }
+      ],
+      "errors": [],
+      "missing": [],
+      "passed": true
+    },
+    {
+      "project": "mamitha-baiju-main",
+      "checks": [
+        {
+          "family": "Anton",
+          "loaded": true,
+          "value": null
+        },
+        {
+          "family": "Archivo",
+          "loaded": true,
+          "value": null
+        },
+        {
+          "family": "Cormorant Garamond",
+          "loaded": true,
+          "value": null
+        },
+        {
+          "family": "Inter",
+          "loaded": true,
+          "value": null
+        }
+      ],
+      "errors": [],
+      "missing": [],
+      "passed": true
+    },
+    {
+      "project": "Minimalistic-main",
+      "checks": [
+        {
+          "family": "Inter",
+          "loaded": true,
+          "value": null
+        }
+      ],
+      "errors": [],
+      "missing": [],
+      "passed": true
+    },
+    {
+      "project": "one-piece--main",
+      "checks": [
+        {
+          "family": "Big Shoulders Display",
+          "loaded": true,
+          "value": null
+        },
+        {
+          "family": "Shippori Mincho B1",
+          "loaded": true,
+          "value": null
+        },
+        {
+          "family": "Ultra",
+          "loaded": true,
+          "value": null
+        }
+      ],
+      "errors": [],
+      "missing": [],
+      "passed": true
+    },
+    {
+      "project": "Portfolio2-main",
+      "checks": [
+        {
+          "family": "Kanit",
+          "loaded": true,
+          "value": null
+        }
+      ],
+      "errors": [],
+      "missing": [],
+      "passed": true
+    },
+    {
+      "project": "radhimaa-main",
+      "checks": [
+        {
+          "family": "Cormorant Garamond",
+          "loaded": true,
+          "value": null
+        }
+      ],
+      "errors": [],
+      "missing": [],
+      "passed": true
+    },
+    {
+      "project": "siaara-main",
+      "checks": [
+        {
+          "family": "Cormorant",
+          "loaded": true,
+          "value": null
+        },
+        {
+          "family": "Cormorant Garamond",
+          "loaded": true,
+          "value": null
+        },
+        {
+          "family": "Great Vibes",
+          "loaded": true,
+          "value": null
+        },
+        {
+          "family": "Jost",
+          "loaded": true,
+          "value": null
+        },
+        {
+          "family": "Noto Serif Telugu",
+          "loaded": true,
+          "value": null
+        }
+      ],
+      "errors": [],
+      "missing": [],
+      "passed": true
+    },
+    {
+      "project": "Software-Developer-main",
+      "checks": [
+        {
+          "family": "Anton",
+          "loaded": true,
+          "value": null
+        },
+        {
+          "family": "Archivo",
+          "loaded": true,
+          "value": null
+        },
+        {
+          "family": "Inter",
+          "loaded": true,
+          "value": null
+        }
+      ],
+      "errors": [],
+      "missing": [],
+      "passed": true
+    }
+  ],
+  "passed": true
+}

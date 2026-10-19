@@ -1,0 +1,10 @@
+/* Original source: HABU--main/app/globals.css:203. Retain source context and custom properties. */
+
+
+  /* Guarantees copy stays readable when it crosses bright video regions
+     (bubble columns, caustics) without visibly outlining the type. */
+  .text-legible {
+    text-shadow:
+      0 1px 2px rgba(2, 11, 22, 0.55),
+      0 0 28px rgba(2, 11, 22, 0.45);
+  }

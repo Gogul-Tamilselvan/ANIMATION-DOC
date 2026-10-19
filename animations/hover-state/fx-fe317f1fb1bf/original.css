@@ -1,0 +1,10 @@
+/* Original source: -Gireesh-Portfolio-master/app/page.module.css:99. Retain source context and custom properties. */
+a.primary:hover {
+    background: var(--button-primary-hover);
+    border-color: transparent;
+  }
+a.primary {
+  background: var(--text-primary);
+  color: var(--background);
+  gap: 8px;
+}

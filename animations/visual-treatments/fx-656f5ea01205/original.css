@@ -1,0 +1,17 @@
+/* Original source: geetha-main/css/stage.css:61. Retain source context and custom properties. */
+.gj-stage {
+  transform: translate3d(0, calc(var(--cover, 0) * -4%), 0) scale(calc(1 - var(--cover, 0) * 0.04));
+  transform-origin: 50% 35%;
+}
+.gj-stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--gj-ivory);
+  -webkit-user-select: none;
+  user-select: none;
+}
+.gj-stage { transform: none; }

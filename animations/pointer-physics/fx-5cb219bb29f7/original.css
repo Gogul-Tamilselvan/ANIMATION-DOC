@@ -1,0 +1,17 @@
+/* Original source: Minimalistic-main/src/components/forms/datepicker/datepicker.scss:287. Retain source context and custom properties. */
+
+
+// QS Datepicker: single square (day cell)
+.qs-datepicker .qs-square {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+	width: 14.28571%;
+	height: 1.5625em;
+
+	cursor: pointer;
+
+	border-radius: 0.26392em;
+	transition: background 0.1s;
+}

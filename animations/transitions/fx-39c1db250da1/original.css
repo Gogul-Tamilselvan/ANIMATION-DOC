@@ -1,0 +1,7 @@
+/* Original source: siaara-main/css/commerce.css:199. Retain source context and custom properties. */
+.auth-alt a { color: #581115;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(90, 23, 18, 0.45);
+  padding-bottom: 1px;
+  transition: opacity 0.35s; }

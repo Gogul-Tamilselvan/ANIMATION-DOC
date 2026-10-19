@@ -1,0 +1,5 @@
+/* Original source: Project1-main/src/app/globals.css:648. Retain source context and custom properties. */
+
+    .polaroid-place:hover .polaroid-card {
+      transform: rotate(var(--rot, 0deg));
+    }

@@ -1,0 +1,3 @@
+/* Original source: GIRL-main/fin.css:254. Retain source context and custom properties. */
+
+.fin__soc a:hover{ color:#fff; transform:translateX(calc(4 * var(--fu2))); }

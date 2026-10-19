@@ -1,0 +1,3 @@
+/* Original source: velora-main/app/globals.css:2201. Retain source context and custom properties. */
+.header .nav-tools,
+.header.is-scrolled .nav-tools { color: var(--cream); }

@@ -1,0 +1,9 @@
+/* Original source: Bahubali-main/src/app/globals.css:1106. Retain source context and custom properties. */
+@keyframes sweepMove {
+  0% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(360%);
+  }
+}

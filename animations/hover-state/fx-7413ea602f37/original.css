@@ -1,0 +1,4 @@
+/* Original source: gireesh-main/styles.css:127. Retain source context and custom properties. */
+.profile:hover img{filter:brightness(1.1);transform:scale(1.06)}
+.profile img{width:62px;height:62px;border-radius:50%;object-position:60% 38%;border:1px solid #ffffff26}
+.profile img{transition:filter .5s,transform .7s var(--ease-out)}

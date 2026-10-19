@@ -1,0 +1,15 @@
+/* Original source: GIRL-main/folio.css:63. Retain source context and custom properties. */
+
+
+/* the barely-there floor the screens stand on. Almost invisible — it exists
+   only so the panels read as physical objects, per the reference.          */
+.folio__floor{
+  position:absolute;
+  left:0; right:0; bottom:0; height:26%;
+  background:
+    linear-gradient(to bottom, rgba(255,255,255,.020) 0%, rgba(0,0,0,0) 42%),
+    radial-gradient(60% 100% at 40% 0%, rgba(150,10,18,.055) 0%, rgba(0,0,0,0) 70%);
+  z-index:1;
+  pointer-events:none;
+  opacity:var(--enter,0);
+}

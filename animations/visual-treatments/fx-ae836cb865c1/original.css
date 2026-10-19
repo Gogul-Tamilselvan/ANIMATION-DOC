@@ -1,0 +1,3 @@
+/* Original source: Mahira-main/css/styles.css:857. Retain source context and custom properties. */
+
+.slide-content.in .btn-primary { color: var(--ink-on-gold); transition: opacity .9s var(--ease), transform .9s var(--ease), color 0.5s var(--ease) 1.05s; }

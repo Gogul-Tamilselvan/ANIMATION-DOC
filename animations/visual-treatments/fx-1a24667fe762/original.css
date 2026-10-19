@@ -1,0 +1,10 @@
+/* Original source: geetha-main/css/stage.css:177. Retain source context and custom properties. */
+.gj-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(to bottom, rgba(248, 244, 237, 0.8) 0%, rgba(248, 244, 237, 0.6) 55%, rgba(248, 244, 237, 0.24) 82%, rgba(248, 244, 237, 0) 100%);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 62%, rgba(0, 0, 0, 0) 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 62%, rgba(0, 0, 0, 0) 100%);
+}

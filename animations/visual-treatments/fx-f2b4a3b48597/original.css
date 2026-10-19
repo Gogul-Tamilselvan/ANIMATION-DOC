@@ -1,0 +1,2 @@
+/* Original source: gireesh-main/styles.css:148. Retain source context and custom properties. */
+.click-ripple{position:absolute;border-radius:50%;background:#fff4;pointer-events:none;animation:cta-ripple .65s ease-out forwards;z-index:3}

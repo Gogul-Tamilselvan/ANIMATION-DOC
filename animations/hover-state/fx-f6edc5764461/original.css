@@ -1,0 +1,10 @@
+/* Original source: -Gireesh-Portfolio-master/components/ui/Button.module.css:157. Retain source context and custom properties. */
+.btn:hover .fill {
+    transform: translate(-50%, -50%) scale(1);
+  }
+.btn:hover .fill {
+  transform: translate(-50%, -50%) scale(1);
+}
+.btn:active .fill {
+    transform: translate(-50%, -50%) scale(1);
+  }

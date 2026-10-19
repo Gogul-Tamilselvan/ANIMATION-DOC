@@ -1,0 +1,7 @@
+/* Original source: velora-code-main/app/globals.css:642. Retain source context and custom properties. */
+.jasmine-image img { width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 48% center;
+  transform: scale(1.8);
+  transition: transform 1s; }

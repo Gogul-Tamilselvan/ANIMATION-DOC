@@ -1,0 +1,16 @@
+/* Original source: cinematic-portofilo-main/src/styles/chrono.css:214. Retain source context and custom properties. */
+.yr__frame {
+  position: relative;
+  display: block;
+  padding: 7px;
+  border-radius: 10px;
+  background:
+    linear-gradient(160deg, rgba(38, 26, 20, .92), rgba(14, 10, 9, .96));
+  border: 1px solid rgba(255, 150, 80, calc(.14 + .5 * var(--near, 0)));
+  box-shadow:
+    0 18px 46px -18px rgba(0, 0, 0, .9),
+    0 0 calc(6px + 46px * var(--near, 0))
+      rgba(255, 62, 20, calc(.05 + .40 * var(--near, 0))),
+    inset 0 1px 0 rgba(255, 190, 140, .07);
+  transition: border-color .45s ease, box-shadow .45s ease, background .45s ease;
+}

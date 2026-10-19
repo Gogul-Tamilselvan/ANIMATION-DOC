@@ -1,0 +1,13 @@
+/* Original source: siaara-main/css/section4.css:392. Retain source context and custom properties. */
+.sc-ctrl { width: clamp(34px, 4.7vh, 44px);
+  height: clamp(34px, 4.7vh, 44px);
+  border-radius: 50%;
+  border: 1px solid rgba(90, 23, 18, 0.45);
+  background: transparent;
+  color: var(--s2-maroon);
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: background 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.45s cubic-bezier(0.22, 1, 0.36, 1); }

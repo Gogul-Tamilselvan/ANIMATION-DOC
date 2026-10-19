@@ -1,0 +1,11 @@
+/* Original source: Mahira-main/css/styles.css:1266. Retain source context and custom properties. */
+
+/* ============================================================
+   S03 · NEW COLLECTIONS FOR WOMEN — arched campaign panels
+   ============================================================ */
+#women-new {
+  background: linear-gradient(170deg, #1e2817 0%, #223019 55%, #16200f 100%);
+  padding: clamp(80px, 12vh, 150px) 0 clamp(70px, 10vh, 120px);
+  overflow: hidden;
+  isolation: isolate;
+}

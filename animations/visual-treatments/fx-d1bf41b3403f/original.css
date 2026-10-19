@@ -1,0 +1,11 @@
+/* Original source: -paradise-main/src/components/site/Billboard.module.css:33. Retain source context and custom properties. */
+.tower {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  /* Turn about the middle of the footprint. */
+  transform-origin: 50% 60% calc(var(--u) * -0.26);
+  transform: rotateX(var(--tilt)) rotateY(var(--ry));
+  transition: transform var(--rot) var(--ease);
+}

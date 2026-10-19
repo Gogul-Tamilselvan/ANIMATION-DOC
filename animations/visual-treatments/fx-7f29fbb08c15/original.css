@@ -1,0 +1,8 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/components/layout/fullpage/fullpage.scss:40. Retain source context and custom properties. */
+
+
+	// Modifiers
+	.--fullpage-init .slider-mode &,
+	.--fullpage-init .cards-mode & {
+		transition: transform 0.7s cubic-bezier(0.55, 0.085, 0, 0.99) 0s;
+	}

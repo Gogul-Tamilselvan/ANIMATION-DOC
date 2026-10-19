@@ -1,0 +1,13 @@
+/* Original source: GoT-main/src/styles/jon.css:219. Retain source context and custom properties. */
+
+  .jon-moment,
+  .jon-moment.side-left,
+  .jon-moment.side-right {
+    left: 50%;
+    right: auto;
+    top: auto;
+    bottom: 8vh;
+    transform: translateX(-50%);
+    text-align: center;
+    max-width: 86vw;
+  }

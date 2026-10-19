@@ -1,0 +1,10 @@
+/* Original source: Aivinci-main/src/sections/Work.module.css:329. Retain source context and custom properties. */
+.thumb {
+  position: absolute;
+  top: -1px;
+  width: 14%;
+  height: 3px;
+  margin-left: -7%;
+  background: var(--white);
+  transition: left 0.5s var(--ease-out);
+}

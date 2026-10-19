@@ -1,0 +1,13 @@
+/* Original source: AVENGERS-DOOMSDAY--main/components/ui/ui.module.css:174. Retain source context and custom properties. */
+.navLink {
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--silver);
+  position: relative;
+  padding: 0.2rem 0;
+  transition: color 0.3s;
+}
+.navLink:hover {
+  color: var(--white);
+}

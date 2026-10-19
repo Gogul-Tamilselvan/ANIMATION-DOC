@@ -1,0 +1,17 @@
+/* Original source: Aivinci-main/src/styles/base.css:125. Retain source context and custom properties. */
+.skip-link:focus-visible {
+  transform: translateY(0);
+  outline: 2px solid var(--white);
+}
+.skip-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 10000;
+  padding: 10px 14px;
+  background: var(--ink);
+  color: var(--white);
+  border-radius: 6px;
+  transform: translateY(-200%);
+  transition: transform 0.2s var(--ease-out);
+}

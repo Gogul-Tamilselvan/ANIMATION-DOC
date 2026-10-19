@@ -1,0 +1,2 @@
+/* Original source: gireesh-main/styles.css:28. Retain source context and custom properties. */
+.mobile-nav:not([hidden]){animation:menu-enter .35s var(--ease-out)}

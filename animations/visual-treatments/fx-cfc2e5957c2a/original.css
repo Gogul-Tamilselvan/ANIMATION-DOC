@@ -1,0 +1,15 @@
+/* Original source: mamitha-baiju-main/src/index.css:128. Retain source context and custom properties. */
+
+
+@keyframes float-b {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  33% {
+    transform: translate3d(-4px, -5px, 0) rotate(-0.4deg);
+  }
+  66% {
+    transform: translate3d(2px, -9px, 0) rotate(0.3deg);
+  }
+}

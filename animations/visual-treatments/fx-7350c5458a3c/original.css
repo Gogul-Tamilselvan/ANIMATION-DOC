@@ -1,0 +1,9 @@
+/* Original source: GIRL-main/hero.css:516. Retain source context and custom properties. */
+
+
+  /* capped so the title's height tracks the viewport, not just its width */
+  .title{
+    --title-w:min(calc(100% - (2 * var(--gut))), 46vh);
+    left:50%; top:33%;
+    transform:translateX(-50%);
+  }

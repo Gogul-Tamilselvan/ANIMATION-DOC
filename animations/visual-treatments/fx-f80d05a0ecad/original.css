@@ -1,0 +1,16 @@
+/* Original source: Aivinci-main/src/sections/Work.module.css:242. Retain source context and custom properties. */
+.tileMeta {
+  position: absolute;
+  left: 2.4cqw;
+  bottom: 0.75cqw;
+  right: 3.2cqw;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 0.3s ease, transform 0.35s var(--ease-out);
+  pointer-events: none;
+  z-index: 2;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
+}

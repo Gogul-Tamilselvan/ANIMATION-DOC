@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/styles.css:2. Retain source context and custom properties. */
+.round { display:inline-grid;place-items:center;border:1px solid var(--line);border-radius:50%;width:43px;height:43px;transition:background .25s,color .25s,transform .3s }

@@ -1,0 +1,10 @@
+/* Original source: -paradise-main/src/components/site/CubeHero.module.css:59. Retain source context and custom properties. */
+.title {
+  position: relative;
+  align-self: center;
+  margin: 0;
+  font-family: var(--font-title), Impact, sans-serif;
+  font-weight: 400;
+  line-height: 0.86;
+  animation: title-in var(--h-title-dur, 0.95s) var(--ease) var(--h-title-delay, 0.85s) both;
+}

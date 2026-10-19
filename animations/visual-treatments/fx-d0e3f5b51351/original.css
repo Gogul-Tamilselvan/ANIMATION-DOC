@@ -1,0 +1,28 @@
+/* Original source: cinematic-portofilo-main/src/styles/chrono.css:186. Retain source context and custom properties. */
+.yr {
+  position: absolute;
+  appearance: none;
+  border: 0;
+  padding: 0;
+  background: none;
+  cursor: pointer;
+  pointer-events: auto;
+  color: inherit;
+  text-align: left;
+  font: inherit;
+
+  /* The card hangs BELOW its node on the rail, leans with the rail's tangent,
+     and lifts toward the viewer as it becomes the active year. Combining that
+     into one transform keeps it on the compositor. */
+  /* the measured point is the centre of the card's PHOTO, which sits about
+     30% down the finished card, so that is what is anchored */
+  transform:
+    translate(-50%, -30%)
+    translateZ(calc(var(--near, 0) * 46px))
+    translateY(calc((1 - var(--in, 0)) * 26px))
+    rotate(var(--tilt, 0deg))
+    scale(calc(.94 + .06 * var(--near, 0)));
+  opacity: var(--in, 0);
+  will-change: transform, opacity;
+  transition: filter .45s ease;
+}

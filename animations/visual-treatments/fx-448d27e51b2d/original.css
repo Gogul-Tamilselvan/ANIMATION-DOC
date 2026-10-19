@@ -1,0 +1,23 @@
+/* Original source: Aivinci-main/src/sections/Work.module.css:100. Retain source context and custom properties. */
+.rail {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 44.6%;
+  height: 32%;
+  overflow: hidden;
+  cursor: grab;
+  z-index: 3;
+  padding-top: 1.8%;
+  /* horizontal drags belong to the rail; vertical touch pans still scroll the page */
+  touch-action: pan-y;
+  user-select: none;
+  /* a real perspective scene: cards are posed in depth relative to the viewer */
+  perspective: 1400px;
+  perspective-origin: 50% 40%;
+}
+.rail {
+    height: auto;
+    margin-top: clamp(72px, 22vw, 160px);
+    padding: 12px 0 0;
+  }

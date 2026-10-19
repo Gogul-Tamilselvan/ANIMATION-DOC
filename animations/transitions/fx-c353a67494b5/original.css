@@ -1,0 +1,9 @@
+/* Original source: R-VERIE-A-Waking-Dream-main/src/app/globals.css:277. Retain source context and custom properties. */
+*,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }

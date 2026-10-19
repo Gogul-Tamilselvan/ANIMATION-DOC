@@ -1,0 +1,6 @@
+/* Original source: geetha-main/css/stage.css:337. Retain source context and custom properties. */
+.gj-menu li {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.35s ease, transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}

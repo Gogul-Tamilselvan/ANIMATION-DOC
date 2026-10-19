@@ -1,0 +1,3 @@
+/* Original source: cinematic-portofilo-main/src/styles/app.css:204. Retain source context and custom properties. */
+.hdr__nav a.is-active::after,
+.hdr__nav a:hover::after { transform: scale(1); }

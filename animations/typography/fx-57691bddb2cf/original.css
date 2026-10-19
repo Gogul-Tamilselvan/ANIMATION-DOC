@@ -1,0 +1,10 @@
+/* Original source: GIRL-main/hero.css:156. Retain source context and custom properties. */
+
+.hdr__vol{
+  font-family:var(--ff-a);
+  font-weight:700;
+  font-size:calc(17.75 * var(--u));
+  letter-spacing:.058em;
+  text-transform:uppercase;
+  white-space:nowrap;
+}

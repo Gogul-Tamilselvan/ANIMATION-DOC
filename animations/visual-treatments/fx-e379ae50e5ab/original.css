@@ -1,0 +1,8 @@
+/* Original source: Aivinci-main/src/sections/Contact.module.css:52. Retain source context and custom properties. */
+.screenGlow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(55% 60% at 32% 45%, rgba(210, 222, 236, 0.16), rgba(210, 222, 236, 0) 70%);
+  mix-blend-mode: screen;
+  pointer-events: none;
+}

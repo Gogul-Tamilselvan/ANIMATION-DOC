@@ -1,0 +1,2 @@
+/* Original source: durga-main/app/intro.css:3. Retain source context and custom properties. */
+@keyframes intro-ember{0%{transform:translate3d(0,0,0) scale(.4);opacity:0}15%{opacity:.55}80%{opacity:.35}100%{transform:translate3d(var(--drift),-85vh,0) scale(.1);opacity:0}}

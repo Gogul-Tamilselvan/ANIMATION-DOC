@@ -1,0 +1,13 @@
+/* Original source: radhimaa-main/assets/css/hero.css:893. Retain source context and custom properties. */
+.burger { position: relative;
+  display: grid;
+  place-items: center;
+  width: clamp(38px, 3.5vw, 54px);
+  height: clamp(38px, 3.5vw, 54px);
+  padding: 0;
+  border: 1px solid rgba(233, 228, 216, .34);
+  border-radius: 50%;
+  background: rgba(0, 0, 0, .12);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: border-color 450ms ease, background 450ms ease, transform 500ms cubic-bezier(.16, .8, .26, 1); }

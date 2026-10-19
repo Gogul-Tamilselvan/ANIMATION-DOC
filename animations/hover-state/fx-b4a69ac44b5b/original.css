@@ -1,0 +1,3 @@
+/* Original source: geetha-main/css/app.css:547. Retain source context and custom properties. */
+.js .gja [data-section]:not(.is-in) [data-rv],
+.js .gjf:not(.is-in) [data-rv] { opacity: 0; transform: translateY(16px); }

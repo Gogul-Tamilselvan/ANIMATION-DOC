@@ -1,0 +1,8 @@
+/* Original source: Mahira-main/css/styles.css:474. Retain source context and custom properties. */
+
+.sp-close {
+  flex: 0 0 auto; width: 44px; height: 44px;
+  display: inline-flex; align-items: center; justify-content: center;
+  color: rgba(238, 230, 208, 0.89);
+  transition: color 0.3s var(--ease), transform 0.3s var(--ease);
+}

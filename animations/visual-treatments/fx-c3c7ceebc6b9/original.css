@@ -1,0 +1,3 @@
+/* Original source: hidden-main/experience.css:13. Retain source context and custom properties. */
+
+.intro.play .intro-outline{animation:draw 1.3s .3s var(--ease-out) forwards}

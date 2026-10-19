@@ -1,0 +1,8 @@
+/* Original source: Mahira-main/css/styles.css:1918. Retain source context and custom properties. */
+
+.bt-circle {
+  width: 46px; height: 46px; border-radius: 50%;
+  border: 1px solid rgba(201, 163, 95, 0.55);
+  display: inline-flex; align-items: center; justify-content: center;
+  transition: background 0.4s, color 0.4s, transform 0.4s var(--ease);
+}

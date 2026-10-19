@@ -1,0 +1,8 @@
+/* Original source: one-piece--main/css/style.css:738. Retain source context and custom properties. */
+
+.awaken__meter i {
+  position: absolute; inset: 0;
+  background: #ff3347;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+}

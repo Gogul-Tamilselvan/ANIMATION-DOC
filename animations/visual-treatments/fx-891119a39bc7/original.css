@@ -1,0 +1,12 @@
+/* Original source: -paradise-main/src/components/WalkSection.module.css:148. Retain source context and custom properties. */
+.cue {
+  --v: 0;
+  --d: -1;
+  position: absolute;
+  z-index: 6;
+  visibility: hidden;
+  opacity: var(--v);
+  transform: translate3d(0, calc(var(--d) * (var(--v) - 1) * 24px), 0);
+  filter: blur(calc((1 - var(--v)) * 10px));
+  text-shadow: 0 0 40px rgba(0, 0, 0, 0.7);
+}

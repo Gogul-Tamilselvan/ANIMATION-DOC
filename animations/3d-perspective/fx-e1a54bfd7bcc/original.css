@@ -1,0 +1,8 @@
+/* Original source: GIRL-main/looks.css:384. Retain source context and custom properties. */
+
+.lkp__slab{
+  position:absolute; inset:0;
+  transform:translateZ(calc(-4 * var(--ku)));
+  background:#070708;
+  border-radius:calc(15 * var(--ku));
+}

@@ -1,0 +1,3 @@
+/* Original source: gireesh-main/styles.css:118. Retain source context and custom properties. */
+.service-link span{transition:transform .4s var(--ease-out)}
+.service-link:hover span{transform:translate(3px,-3px)}

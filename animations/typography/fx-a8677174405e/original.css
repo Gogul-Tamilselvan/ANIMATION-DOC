@@ -1,0 +1,13 @@
+/* Original source: GIRL-main/fin.css:232. Retain source context and custom properties. */
+
+.fin__soc a{
+  position:relative;
+  font-stretch:100%;
+  font-weight:400;
+  font-size:calc(14 * var(--fu2));
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:rgba(255,255,255,.6);
+  text-decoration:none;
+  transition:color .35s ease, transform .35s ease;
+}

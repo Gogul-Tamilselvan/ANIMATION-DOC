@@ -1,0 +1,11 @@
+/* Original source: GoT-main/src/styles/epilogue.css:129. Retain source context and custom properties. */
+
+
+.epilogue-social {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  color: rgba(168, 159, 140, 0.6);
+  transition: color var(--dur-fast) ease;
+}

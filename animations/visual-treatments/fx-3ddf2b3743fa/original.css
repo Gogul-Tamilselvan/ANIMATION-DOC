@@ -1,0 +1,18 @@
+/* Original source: GIRL-main/looks.css:58. Retain source context and custom properties. */
+
+
+/* ---------------------------------------------------------------------------
+   LEFT RAIL — 04 · title · text · link  (screen-anchored, as the reference)
+   --------------------------------------------------------------------------*/
+.looks__rail{
+  position:absolute;
+  left:calc(105 * var(--ku));
+  top:calc(196 * var(--ku));
+  z-index:6;
+  font-family:"Archivo","Helvetica Neue",Arial,sans-serif;
+  color:#fff;
+  opacity:0;
+  transform:translateY(calc(10 * var(--ku)));
+  transition:opacity .55s cubic-bezier(.22,.61,.36,1),
+             transform .55s cubic-bezier(.22,.61,.36,1);
+}

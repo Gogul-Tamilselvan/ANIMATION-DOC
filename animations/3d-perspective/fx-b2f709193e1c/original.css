@@ -1,0 +1,13 @@
+/* Original source: geetha-main/css/store.css:151. Retain source context and custom properties. */
+.gjv__card--map, .gjv__card--info {
+  --rot: 0deg;
+  will-change: transform;
+  animation: gjvCardFloat 7.5s ease-in-out infinite;
+  transform: translateY(0) rotate(var(--rot));
+}
+.gjv__card--map, .gjv__card--info {
+    animation: none;
+    transform: none;
+    --rot: 0deg;
+  }
+.gjv__card--map, .gjv__card--info { animation: none !important; transform: none !important; }

@@ -1,0 +1,4 @@
+/* Original source: velora-code-main/app/globals.css:380. Retain source context and custom properties. */
+.pill.light:hover { background: var(--cream);
+  color: var(--ink);
+  border-color: var(--cream); }

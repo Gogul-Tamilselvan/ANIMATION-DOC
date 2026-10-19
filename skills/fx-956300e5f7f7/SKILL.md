@@ -1,0 +1,21 @@
+---
+name: fx-956300e5f7f7
+description: "Recreate Cursor — original sequence from Enigma-main using the preserved source implementation. Use when this exact effect is requested."
+---
+
+# Cursor — original sequence
+
+Use the [implementation guide](../../documentation/fx-956300e5f7f7.md) for setup, exact timing, rendering technique, dependencies, customization and verification limits. Read the [complete original source](../../source-references/Enigma-main/src/components/ui/Cursor.tsx) around lines 1–83; the excerpt alone may depend on its surrounding state.
+
+Trigger: Pointer interaction; see the original event handlers. 
+
+- A 9px dot that lags the pointer by a few frames and opens into a ring over anything clickable. That is the entire feature. It exists to make the click targets feel physical, not to become the thing you remember about the site.  Never shown on touch, and never shown under reduced motion — a trailing element is precisely what that setting is asking you to remove.
+- const INTERACTIVE = 'a, button, [role="button"], input, textarea, select, [data-cursor="hover"]'
+
+Keep the original React / requestAnimationFrame / JavaScript implementation and its layering. Preserve source viewport conditions []. Copy companion styles and local assets from the retained source tree. Resolve project aliases and keep React providers, teardown and event ownership. Do not replace the scene with a generic fade, scale or screenshot.
+
+The [reusable context player](../../animations/pointer-physics/fx-956300e5f7f7/implementation.mjs) is the working integration path where isolation would change behavior. Its shared API lives in [original-scene.mjs](../../components/original-scene.mjs). For a standalone component port, inspect imports and extract the dependency closure before claiming independence.
+
+Verify the actual trigger, before/after state, responsive breakpoint and reduced-motion behavior in the target application. The catalog status is scene-level implementation · unverified; a working original context is not proof of a working isolated port.
+
+Check the linked guide for browser adapter and external-resource limitations.

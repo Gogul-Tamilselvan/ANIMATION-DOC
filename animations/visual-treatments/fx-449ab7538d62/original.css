@@ -1,0 +1,10 @@
+/* Original source: Aivinci-main/src/sections/Work.module.css:378. Retain source context and custom properties. */
+.panelInner {
+  position: relative;
+  width: min(1120px, 100%);
+  max-height: calc(100vh - 2 * var(--gutter));
+  overflow: auto;
+  color: var(--white);
+  transform: translateY(14px) scale(0.985);
+  transition: transform 0.55s var(--ease-cine);
+}

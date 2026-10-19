@@ -1,0 +1,9 @@
+/* Original source: cinematic-portofilo-main/src/styles/app.css:450. Retain source context and custom properties. */
+.boot {
+  position: absolute; inset: 0;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  background: #000;
+  transition: opacity .5s ease-out, visibility .5s;
+}

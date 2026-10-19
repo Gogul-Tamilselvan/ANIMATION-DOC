@@ -1,0 +1,12 @@
+/* Original source: cinematic-portofilo-main/src/styles/app.css:433. Retain source context and custom properties. */
+.menu__tag {
+  margin: 26px 0 0;
+  text-align: center;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  color: var(--dim);
+  opacity: 0;
+  transition: opacity .5s ease .3s;
+}

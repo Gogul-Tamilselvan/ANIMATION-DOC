@@ -1,0 +1,8 @@
+/* Original source: one-piece--main/css/style.css:206. Retain source context and custom properties. */
+
+.burn--white {
+  background:
+    radial-gradient(34% 40% at 40% 50%, rgba(255, 255, 255, 1), rgba(255, 255, 255, 0) 72%),
+    radial-gradient(26% 30% at 60% 46%, rgba(255, 236, 170, .9), rgba(255, 236, 170, 0) 72%),
+    radial-gradient(40% 50% at 75% 60%, rgba(255, 255, 255, .85), rgba(255, 255, 255, 0) 70%);
+}

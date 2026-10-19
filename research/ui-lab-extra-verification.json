@@ -1,0 +1,1756 @@
+{
+  "results": [
+    {
+      "project": "thenga-main",
+      "component": "badge",
+      "url": "/p/thenga-main/ui-preview.html?component=badge",
+      "passed": true,
+      "evidence": {
+        "rendered": true,
+        "hoverFocusProperties": {
+          "class": "inline-flex w-fit shrink-0 items-center justify-center gap-1 overflow-hidden rounded-full border border-transparent px-2 py-0.5 text-xs font-medium whitespace-nowrap transition-[color,box-shadow] focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&>svg]:pointer-events-none [&>svg]:size-3 bg-primary text-primary-foreground [a&]:hover:bg-primary/90",
+          "color": "rgb(23, 75, 50)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "color, box-shadow"
+        },
+        "focused": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "thenga-main",
+      "component": "sidebar",
+      "url": "/p/thenga-main/ui-preview.html?component=sidebar",
+      "passed": true,
+      "evidence": {
+        "before": "expanded",
+        "after": "collapsed"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "thenga-main",
+      "component": "combobox",
+      "url": "/p/thenga-main/ui-preview.html?component=combobox",
+      "passed": true,
+      "evidence": {
+        "value": "Beta"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "thenga-main",
+      "component": "select",
+      "url": "/p/thenga-main/ui-preview.html?component=select",
+      "passed": true,
+      "evidence": {
+        "value": "Second option"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "thenga-main",
+      "component": "input",
+      "url": "/p/thenga-main/ui-preview.html?component=input",
+      "passed": true,
+      "evidence": {
+        "value": "Original input test",
+        "focused": true,
+        "outline": "none"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "thenga-main",
+      "component": "input-otp",
+      "url": "/p/thenga-main/ui-preview.html?component=input-otp",
+      "passed": true,
+      "evidence": {
+        "value": "1234",
+        "slots": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "thenga-main",
+      "component": "input-group",
+      "url": "/p/thenga-main/ui-preview.html?component=input-group",
+      "passed": true,
+      "evidence": {
+        "value": "Original input test",
+        "focused": true,
+        "outline": "none"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "thenga-main",
+      "component": "native-select",
+      "url": "/p/thenga-main/ui-preview.html?component=native-select",
+      "passed": true,
+      "evidence": {
+        "value": "two"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "thenga-main",
+      "component": "calendar",
+      "url": "/p/thenga-main/ui-preview.html?component=calendar",
+      "passed": true,
+      "evidence": {
+        "selected": "true",
+        "cells": 35
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "thenga-main",
+      "component": "scroll-area",
+      "url": "/p/thenga-main/ui-preview.html?component=scroll-area",
+      "passed": true,
+      "evidence": {
+        "scrollTop": 300
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "thenga-main",
+      "component": "textarea",
+      "url": "/p/thenga-main/ui-preview.html?component=textarea",
+      "passed": true,
+      "evidence": {
+        "value": "Original input test",
+        "focused": true,
+        "outline": "none"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "thenga-main",
+      "component": "skeleton",
+      "url": "/p/thenga-main/ui-preview.html?component=skeleton",
+      "passed": true,
+      "evidence": {
+        "first": {
+          "animation": "pulse",
+          "transform": "none",
+          "opacity": "0.56759"
+        },
+        "second": {
+          "transform": "none",
+          "opacity": "0.607795"
+        }
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "thenga-main",
+      "component": "spinner",
+      "url": "/p/thenga-main/ui-preview.html?component=spinner",
+      "passed": true,
+      "evidence": {
+        "first": {
+          "animation": "spin",
+          "transform": "matrix(-0.587729, 0.809058, -0.809058, -0.587729, 0, 0)",
+          "opacity": "1"
+        },
+        "second": {
+          "transform": "matrix(0.207602, -0.978213, 0.978213, 0.207602, 0, 0)",
+          "opacity": "1"
+        }
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "thenga-main",
+      "component": "resizable",
+      "url": "/p/thenga-main/ui-preview.html?component=resizable",
+      "passed": true,
+      "evidence": {
+        "before": 249.5,
+        "after": 338.828125
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "thenga-main",
+      "component": "table",
+      "url": "/p/thenga-main/ui-preview.html?component=table",
+      "passed": true,
+      "evidence": {
+        "rendered": 11,
+        "sourceControl": "Static source layout; no invented time animation"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "thenga-main",
+      "component": "breadcrumb",
+      "url": "/p/thenga-main/ui-preview.html?component=breadcrumb",
+      "passed": true,
+      "evidence": {
+        "rendered": true,
+        "hoverFocusProperties": {
+          "class": "transition-colors hover:text-foreground",
+          "color": "rgb(23, 75, 50)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to"
+        },
+        "focused": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "thenga-main",
+      "component": "pagination",
+      "url": "/p/thenga-main/ui-preview.html?component=pagination",
+      "passed": true,
+      "evidence": {
+        "rendered": true,
+        "hoverFocusProperties": {
+          "class": "inline-flex shrink-0 items-center justify-center rounded-md text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4 hover:bg-accent hover:text-accent-foreground dark:hover:bg-accent/50 h-9 py-2 has-[>svg]:px-3 gap-1 px-2.5 sm:pl-2.5",
+          "color": "rgb(23, 75, 50)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "all"
+        },
+        "focused": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "thenga-main",
+      "component": "button-group",
+      "url": "/p/thenga-main/ui-preview.html?component=button-group",
+      "passed": true,
+      "evidence": {
+        "text": "First action\nSecond action\n31"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "thenga-main",
+      "component": "item",
+      "url": "/p/thenga-main/ui-preview.html?component=item",
+      "passed": true,
+      "evidence": {
+        "rendered": true,
+        "hoverFocusProperties": {
+          "class": "group/item flex flex-wrap items-center rounded-md border border-transparent text-sm transition-colors duration-100 outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 [a]:transition-colors [a]:hover:bg-accent/50 bg-transparent gap-4 p-4",
+          "color": "rgb(23, 75, 50)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to"
+        },
+        "focused": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "thenga-main",
+      "component": "field",
+      "url": "/p/thenga-main/ui-preview.html?component=field",
+      "passed": true,
+      "evidence": {
+        "value": "Original input test",
+        "focused": true,
+        "outline": "auto"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "thenga-main",
+      "component": "form",
+      "url": "/p/thenga-main/ui-preview.html?component=form",
+      "passed": true,
+      "evidence": {
+        "output": "Submitted 31"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "thenga-main",
+      "component": "marker",
+      "url": "/p/thenga-main/ui-preview.html?component=marker",
+      "passed": true,
+      "evidence": {
+        "rendered": true,
+        "hoverFocusProperties": {
+          "class": "",
+          "color": "rgb(23, 75, 50)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "all"
+        },
+        "focused": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "thenga-main",
+      "component": "attachment",
+      "url": "/p/thenga-main/ui-preview.html?component=attachment",
+      "passed": true,
+      "evidence": {
+        "before": "done",
+        "after": "error"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "thenga-main",
+      "component": "bubble",
+      "url": "/p/thenga-main/ui-preview.html?component=bubble",
+      "passed": true,
+      "evidence": {
+        "reaction": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-code-main",
+      "component": "badge",
+      "url": "/p/velora-code-main/ui-preview.html?component=badge",
+      "passed": true,
+      "evidence": {
+        "rendered": true,
+        "hoverFocusProperties": {
+          "class": "inline-flex w-fit shrink-0 items-center justify-center gap-1 overflow-hidden rounded-full border border-transparent px-2 py-0.5 text-xs font-medium whitespace-nowrap transition-[color,box-shadow] focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&>svg]:pointer-events-none [&>svg]:size-3 bg-primary text-primary-foreground [a&]:hover:bg-primary/90",
+          "color": "rgb(66, 44, 32)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "color, box-shadow"
+        },
+        "focused": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-code-main",
+      "component": "select",
+      "url": "/p/velora-code-main/ui-preview.html?component=select",
+      "passed": true,
+      "evidence": {
+        "value": "Second option"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-code-main",
+      "component": "combobox",
+      "url": "/p/velora-code-main/ui-preview.html?component=combobox",
+      "passed": true,
+      "evidence": {
+        "value": "Beta"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-code-main",
+      "component": "input",
+      "url": "/p/velora-code-main/ui-preview.html?component=input",
+      "passed": true,
+      "evidence": {
+        "value": "Original input test",
+        "focused": true,
+        "outline": "solid"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-code-main",
+      "component": "sidebar",
+      "url": "/p/velora-code-main/ui-preview.html?component=sidebar",
+      "passed": true,
+      "evidence": {
+        "before": "expanded",
+        "after": "collapsed"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-code-main",
+      "component": "input-otp",
+      "url": "/p/velora-code-main/ui-preview.html?component=input-otp",
+      "passed": true,
+      "evidence": {
+        "value": "1234",
+        "slots": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-code-main",
+      "component": "input-group",
+      "url": "/p/velora-code-main/ui-preview.html?component=input-group",
+      "passed": true,
+      "evidence": {
+        "value": "Original input test",
+        "focused": true,
+        "outline": "solid"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-code-main",
+      "component": "native-select",
+      "url": "/p/velora-code-main/ui-preview.html?component=native-select",
+      "passed": true,
+      "evidence": {
+        "value": "two"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-code-main",
+      "component": "calendar",
+      "url": "/p/velora-code-main/ui-preview.html?component=calendar",
+      "passed": true,
+      "evidence": {
+        "selected": "true",
+        "cells": 35
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-code-main",
+      "component": "scroll-area",
+      "url": "/p/velora-code-main/ui-preview.html?component=scroll-area",
+      "passed": true,
+      "evidence": {
+        "scrollTop": 300
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-code-main",
+      "component": "skeleton",
+      "url": "/p/velora-code-main/ui-preview.html?component=skeleton",
+      "passed": true,
+      "evidence": {
+        "first": {
+          "animation": "pulse",
+          "transform": "none",
+          "opacity": "0.749982"
+        },
+        "second": {
+          "transform": "none",
+          "opacity": "0.519123"
+        }
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-code-main",
+      "component": "spinner",
+      "url": "/p/velora-code-main/ui-preview.html?component=spinner",
+      "passed": true,
+      "evidence": {
+        "first": {
+          "animation": "spin",
+          "transform": "matrix(-0.978334, -0.207031, 0.207031, -0.978334, 0, 0)",
+          "opacity": "1"
+        },
+        "second": {
+          "transform": "matrix(0.865268, -0.501309, 0.501309, 0.865268, 0, 0)",
+          "opacity": "1"
+        }
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-code-main",
+      "component": "textarea",
+      "url": "/p/velora-code-main/ui-preview.html?component=textarea",
+      "passed": true,
+      "evidence": {
+        "value": "Original input test",
+        "focused": true,
+        "outline": "none"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-code-main",
+      "component": "table",
+      "url": "/p/velora-code-main/ui-preview.html?component=table",
+      "passed": true,
+      "evidence": {
+        "rendered": 11,
+        "sourceControl": "Static source layout; no invented time animation"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-code-main",
+      "component": "resizable",
+      "url": "/p/velora-code-main/ui-preview.html?component=resizable",
+      "passed": true,
+      "evidence": {
+        "before": 249.5,
+        "after": 338.828125
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-code-main",
+      "component": "breadcrumb",
+      "url": "/p/velora-code-main/ui-preview.html?component=breadcrumb",
+      "passed": true,
+      "evidence": {
+        "rendered": true,
+        "hoverFocusProperties": {
+          "class": "transition-colors hover:text-foreground",
+          "color": "rgb(66, 44, 32)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to"
+        },
+        "focused": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-code-main",
+      "component": "pagination",
+      "url": "/p/velora-code-main/ui-preview.html?component=pagination",
+      "passed": true,
+      "evidence": {
+        "rendered": true,
+        "hoverFocusProperties": {
+          "class": "inline-flex shrink-0 items-center justify-center rounded-md text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4 hover:bg-accent hover:text-accent-foreground dark:hover:bg-accent/50 h-9 py-2 has-[>svg]:px-3 gap-1 px-2.5 sm:pl-2.5",
+          "color": "rgb(66, 44, 32)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "all"
+        },
+        "focused": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-code-main",
+      "component": "button-group",
+      "url": "/p/velora-code-main/ui-preview.html?component=button-group",
+      "passed": true,
+      "evidence": {
+        "text": "First action\nSecond action\n31"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-code-main",
+      "component": "item",
+      "url": "/p/velora-code-main/ui-preview.html?component=item",
+      "passed": true,
+      "evidence": {
+        "rendered": true,
+        "hoverFocusProperties": {
+          "class": "group/item flex flex-wrap items-center rounded-md border border-transparent text-sm transition-colors duration-100 outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 [a]:transition-colors [a]:hover:bg-accent/50 bg-transparent gap-4 p-4",
+          "color": "rgb(66, 44, 32)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to"
+        },
+        "focused": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-code-main",
+      "component": "field",
+      "url": "/p/velora-code-main/ui-preview.html?component=field",
+      "passed": true,
+      "evidence": {
+        "value": "Original input test",
+        "focused": true,
+        "outline": "solid"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-code-main",
+      "component": "form",
+      "url": "/p/velora-code-main/ui-preview.html?component=form",
+      "passed": true,
+      "evidence": {
+        "output": "Submitted 31"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-code-main",
+      "component": "marker",
+      "url": "/p/velora-code-main/ui-preview.html?component=marker",
+      "passed": true,
+      "evidence": {
+        "rendered": true,
+        "hoverFocusProperties": {
+          "class": "",
+          "color": "rgb(66, 44, 32)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "all"
+        },
+        "focused": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-code-main",
+      "component": "attachment",
+      "url": "/p/velora-code-main/ui-preview.html?component=attachment",
+      "passed": true,
+      "evidence": {
+        "before": "done",
+        "after": "error"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-code-main",
+      "component": "bubble",
+      "url": "/p/velora-code-main/ui-preview.html?component=bubble",
+      "passed": true,
+      "evidence": {
+        "reaction": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-main",
+      "component": "badge",
+      "url": "/p/velora-main/ui-preview.html?component=badge",
+      "passed": true,
+      "evidence": {
+        "rendered": true,
+        "hoverFocusProperties": {
+          "class": "inline-flex w-fit shrink-0 items-center justify-center gap-1 overflow-hidden rounded-full border border-transparent px-2 py-0.5 text-xs font-medium whitespace-nowrap transition-[color,box-shadow] focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&>svg]:pointer-events-none [&>svg]:size-3 bg-primary text-primary-foreground [a&]:hover:bg-primary/90",
+          "color": "rgb(66, 44, 32)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "color, box-shadow"
+        },
+        "focused": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-main",
+      "component": "select",
+      "url": "/p/velora-main/ui-preview.html?component=select",
+      "passed": true,
+      "evidence": {
+        "value": "Second option"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-main",
+      "component": "combobox",
+      "url": "/p/velora-main/ui-preview.html?component=combobox",
+      "passed": true,
+      "evidence": {
+        "value": "Beta"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-main",
+      "component": "input",
+      "url": "/p/velora-main/ui-preview.html?component=input",
+      "passed": true,
+      "evidence": {
+        "value": "Original input test",
+        "focused": true,
+        "outline": "solid"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-main",
+      "component": "sidebar",
+      "url": "/p/velora-main/ui-preview.html?component=sidebar",
+      "passed": true,
+      "evidence": {
+        "before": "expanded",
+        "after": "collapsed"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-main",
+      "component": "input-otp",
+      "url": "/p/velora-main/ui-preview.html?component=input-otp",
+      "passed": true,
+      "evidence": {
+        "value": "1234",
+        "slots": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-main",
+      "component": "input-group",
+      "url": "/p/velora-main/ui-preview.html?component=input-group",
+      "passed": true,
+      "evidence": {
+        "value": "Original input test",
+        "focused": true,
+        "outline": "solid"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-main",
+      "component": "native-select",
+      "url": "/p/velora-main/ui-preview.html?component=native-select",
+      "passed": true,
+      "evidence": {
+        "value": "two"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-main",
+      "component": "calendar",
+      "url": "/p/velora-main/ui-preview.html?component=calendar",
+      "passed": true,
+      "evidence": {
+        "selected": "true",
+        "cells": 35
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-main",
+      "component": "scroll-area",
+      "url": "/p/velora-main/ui-preview.html?component=scroll-area",
+      "passed": true,
+      "evidence": {
+        "scrollTop": 300
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-main",
+      "component": "textarea",
+      "url": "/p/velora-main/ui-preview.html?component=textarea",
+      "passed": true,
+      "evidence": {
+        "value": "Original input test",
+        "focused": true,
+        "outline": "none"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-main",
+      "component": "spinner",
+      "url": "/p/velora-main/ui-preview.html?component=spinner",
+      "passed": true,
+      "evidence": {
+        "first": {
+          "animation": "spin",
+          "transform": "matrix(-0.808389, 0.588649, -0.588649, -0.808389, 0, 0)",
+          "opacity": "1"
+        },
+        "second": {
+          "transform": "matrix(0.978451, -0.206477, 0.206477, 0.978451, 0, 0)",
+          "opacity": "1"
+        }
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-main",
+      "component": "skeleton",
+      "url": "/p/velora-main/ui-preview.html?component=skeleton",
+      "passed": true,
+      "evidence": {
+        "first": {
+          "animation": "pulse",
+          "transform": "none",
+          "opacity": "0.500297"
+        },
+        "second": {
+          "transform": "none",
+          "opacity": "0.804682"
+        }
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-main",
+      "component": "resizable",
+      "url": "/p/velora-main/ui-preview.html?component=resizable",
+      "passed": true,
+      "evidence": {
+        "before": 249.5,
+        "after": 338.828125
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-main",
+      "component": "table",
+      "url": "/p/velora-main/ui-preview.html?component=table",
+      "passed": true,
+      "evidence": {
+        "rendered": 11,
+        "sourceControl": "Static source layout; no invented time animation"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-main",
+      "component": "breadcrumb",
+      "url": "/p/velora-main/ui-preview.html?component=breadcrumb",
+      "passed": true,
+      "evidence": {
+        "rendered": true,
+        "hoverFocusProperties": {
+          "class": "transition-colors hover:text-foreground",
+          "color": "rgb(66, 44, 32)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to"
+        },
+        "focused": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-main",
+      "component": "pagination",
+      "url": "/p/velora-main/ui-preview.html?component=pagination",
+      "passed": true,
+      "evidence": {
+        "rendered": true,
+        "hoverFocusProperties": {
+          "class": "inline-flex shrink-0 items-center justify-center rounded-md text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4 hover:bg-accent hover:text-accent-foreground dark:hover:bg-accent/50 h-9 py-2 has-[>svg]:px-3 gap-1 px-2.5 sm:pl-2.5",
+          "color": "rgb(66, 44, 32)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "all"
+        },
+        "focused": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-main",
+      "component": "button-group",
+      "url": "/p/velora-main/ui-preview.html?component=button-group",
+      "passed": true,
+      "evidence": {
+        "text": "First action\nSecond action\n31"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-main",
+      "component": "item",
+      "url": "/p/velora-main/ui-preview.html?component=item",
+      "passed": true,
+      "evidence": {
+        "rendered": true,
+        "hoverFocusProperties": {
+          "class": "group/item flex flex-wrap items-center rounded-md border border-transparent text-sm transition-colors duration-100 outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 [a]:transition-colors [a]:hover:bg-accent/50 bg-transparent gap-4 p-4",
+          "color": "rgb(66, 44, 32)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to"
+        },
+        "focused": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-main",
+      "component": "field",
+      "url": "/p/velora-main/ui-preview.html?component=field",
+      "passed": true,
+      "evidence": {
+        "value": "Original input test",
+        "focused": true,
+        "outline": "solid"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-main",
+      "component": "form",
+      "url": "/p/velora-main/ui-preview.html?component=form",
+      "passed": true,
+      "evidence": {
+        "output": "Submitted 31"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-main",
+      "component": "marker",
+      "url": "/p/velora-main/ui-preview.html?component=marker",
+      "passed": true,
+      "evidence": {
+        "rendered": true,
+        "hoverFocusProperties": {
+          "class": "",
+          "color": "rgb(66, 44, 32)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "all"
+        },
+        "focused": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-main",
+      "component": "attachment",
+      "url": "/p/velora-main/ui-preview.html?component=attachment",
+      "passed": true,
+      "evidence": {
+        "before": "done",
+        "after": "error"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-main",
+      "component": "bubble",
+      "url": "/p/velora-main/ui-preview.html?component=bubble",
+      "passed": true,
+      "evidence": {
+        "reaction": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "VISITE-main",
+      "component": "badge",
+      "url": "/p/VISITE-main/ui-preview.html?component=badge",
+      "passed": true,
+      "evidence": {
+        "rendered": true,
+        "hoverFocusProperties": {
+          "class": "inline-flex w-fit shrink-0 items-center justify-center gap-1 overflow-hidden rounded-full border border-transparent px-2 py-0.5 text-xs font-medium whitespace-nowrap transition-[color,box-shadow] focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&>svg]:pointer-events-none [&>svg]:size-3 bg-primary text-primary-foreground [a&]:hover:bg-primary/90",
+          "color": "rgb(248, 241, 230)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "color, box-shadow"
+        },
+        "focused": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "VISITE-main",
+      "component": "select",
+      "url": "/p/VISITE-main/ui-preview.html?component=select",
+      "passed": true,
+      "evidence": {
+        "value": "Second option"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "VISITE-main",
+      "component": "combobox",
+      "url": "/p/VISITE-main/ui-preview.html?component=combobox",
+      "passed": true,
+      "evidence": {
+        "value": "Beta"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "VISITE-main",
+      "component": "input-otp",
+      "url": "/p/VISITE-main/ui-preview.html?component=input-otp",
+      "passed": true,
+      "evidence": {
+        "value": "1234",
+        "slots": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "VISITE-main",
+      "component": "input",
+      "url": "/p/VISITE-main/ui-preview.html?component=input",
+      "passed": true,
+      "evidence": {
+        "value": "Original input test",
+        "focused": true,
+        "outline": "solid"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "VISITE-main",
+      "component": "sidebar",
+      "url": "/p/VISITE-main/ui-preview.html?component=sidebar",
+      "passed": true,
+      "evidence": {
+        "before": "expanded",
+        "after": "collapsed"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "VISITE-main",
+      "component": "input-group",
+      "url": "/p/VISITE-main/ui-preview.html?component=input-group",
+      "passed": true,
+      "evidence": {
+        "value": "Original input test",
+        "focused": true,
+        "outline": "solid"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "VISITE-main",
+      "component": "native-select",
+      "url": "/p/VISITE-main/ui-preview.html?component=native-select",
+      "passed": true,
+      "evidence": {
+        "value": "two"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "VISITE-main",
+      "component": "scroll-area",
+      "url": "/p/VISITE-main/ui-preview.html?component=scroll-area",
+      "passed": true,
+      "evidence": {
+        "scrollTop": 300
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "VISITE-main",
+      "component": "calendar",
+      "url": "/p/VISITE-main/ui-preview.html?component=calendar",
+      "passed": true,
+      "evidence": {
+        "selected": "true",
+        "cells": 35
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "VISITE-main",
+      "component": "skeleton",
+      "url": "/p/VISITE-main/ui-preview.html?component=skeleton",
+      "passed": true,
+      "evidence": {
+        "first": {
+          "animation": "pulse",
+          "transform": "none",
+          "opacity": "0.668489"
+        },
+        "second": {
+          "transform": "none",
+          "opacity": "0.500298"
+        }
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "VISITE-main",
+      "component": "textarea",
+      "url": "/p/VISITE-main/ui-preview.html?component=textarea",
+      "passed": true,
+      "evidence": {
+        "value": "Original input test",
+        "focused": true,
+        "outline": "none"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "VISITE-main",
+      "component": "spinner",
+      "url": "/p/VISITE-main/ui-preview.html?component=spinner",
+      "passed": true,
+      "evidence": {
+        "first": {
+          "animation": "spin",
+          "transform": "matrix(-0.587353, 0.809331, -0.809331, -0.587353, 0, 0)",
+          "opacity": "1"
+        },
+        "second": {
+          "transform": "matrix(0.808555, -0.58842, 0.58842, 0.808555, 0, 0)",
+          "opacity": "1"
+        }
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "VISITE-main",
+      "component": "table",
+      "url": "/p/VISITE-main/ui-preview.html?component=table",
+      "passed": true,
+      "evidence": {
+        "rendered": 11,
+        "sourceControl": "Static source layout; no invented time animation"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "VISITE-main",
+      "component": "resizable",
+      "url": "/p/VISITE-main/ui-preview.html?component=resizable",
+      "passed": true,
+      "evidence": {
+        "before": 249.5,
+        "after": 338.828125
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "VISITE-main",
+      "component": "breadcrumb",
+      "url": "/p/VISITE-main/ui-preview.html?component=breadcrumb",
+      "passed": true,
+      "evidence": {
+        "rendered": true,
+        "hoverFocusProperties": {
+          "class": "transition-colors hover:text-foreground",
+          "color": "rgb(248, 241, 230)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to"
+        },
+        "focused": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "VISITE-main",
+      "component": "pagination",
+      "url": "/p/VISITE-main/ui-preview.html?component=pagination",
+      "passed": true,
+      "evidence": {
+        "rendered": true,
+        "hoverFocusProperties": {
+          "class": "inline-flex shrink-0 items-center justify-center rounded-md text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4 hover:bg-accent hover:text-accent-foreground dark:hover:bg-accent/50 h-9 py-2 has-[>svg]:px-3 gap-1 px-2.5 sm:pl-2.5",
+          "color": "rgb(248, 241, 230)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "all"
+        },
+        "focused": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "VISITE-main",
+      "component": "item",
+      "url": "/p/VISITE-main/ui-preview.html?component=item",
+      "passed": true,
+      "evidence": {
+        "rendered": true,
+        "hoverFocusProperties": {
+          "class": "group/item flex flex-wrap items-center rounded-md border border-transparent text-sm transition-colors duration-100 outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 [a]:transition-colors [a]:hover:bg-accent/50 bg-transparent gap-4 p-4",
+          "color": "rgb(248, 241, 230)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to"
+        },
+        "focused": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "VISITE-main",
+      "component": "button-group",
+      "url": "/p/VISITE-main/ui-preview.html?component=button-group",
+      "passed": true,
+      "evidence": {
+        "text": "First action\nSecond action\n31"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "VISITE-main",
+      "component": "field",
+      "url": "/p/VISITE-main/ui-preview.html?component=field",
+      "passed": true,
+      "evidence": {
+        "value": "Original input test",
+        "focused": true,
+        "outline": "solid"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "VISITE-main",
+      "component": "form",
+      "url": "/p/VISITE-main/ui-preview.html?component=form",
+      "passed": true,
+      "evidence": {
+        "output": "Submitted 31"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "VISITE-main",
+      "component": "marker",
+      "url": "/p/VISITE-main/ui-preview.html?component=marker",
+      "passed": true,
+      "evidence": {
+        "rendered": true,
+        "hoverFocusProperties": {
+          "class": "",
+          "color": "rgb(248, 241, 230)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "all"
+        },
+        "focused": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "VISITE-main",
+      "component": "attachment",
+      "url": "/p/VISITE-main/ui-preview.html?component=attachment",
+      "passed": true,
+      "evidence": {
+        "before": "done",
+        "after": "error"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "VISITE-main",
+      "component": "bubble",
+      "url": "/p/VISITE-main/ui-preview.html?component=bubble",
+      "passed": true,
+      "evidence": {
+        "reaction": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "Priya-main",
+      "component": "badge",
+      "url": "/p/Priya-main/ui-preview.html?component=badge",
+      "passed": true,
+      "evidence": {
+        "rendered": true,
+        "hoverFocusProperties": {
+          "class": "inline-flex w-fit shrink-0 items-center justify-center gap-1 overflow-hidden rounded-full border border-transparent px-2 py-0.5 text-xs font-medium whitespace-nowrap transition-[color,box-shadow] focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&>svg]:pointer-events-none [&>svg]:size-3 bg-primary text-primary-foreground [a&]:hover:bg-primary/90",
+          "color": "rgb(60, 41, 35)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "color, box-shadow"
+        },
+        "focused": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "Priya-main",
+      "component": "combobox",
+      "url": "/p/Priya-main/ui-preview.html?component=combobox",
+      "passed": true,
+      "evidence": {
+        "value": "Beta"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "Priya-main",
+      "component": "select",
+      "url": "/p/Priya-main/ui-preview.html?component=select",
+      "passed": true,
+      "evidence": {
+        "value": "Second option"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "Priya-main",
+      "component": "sidebar",
+      "url": "/p/Priya-main/ui-preview.html?component=sidebar",
+      "passed": true,
+      "evidence": {
+        "before": "expanded",
+        "after": "collapsed"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "Priya-main",
+      "component": "input",
+      "url": "/p/Priya-main/ui-preview.html?component=input",
+      "passed": true,
+      "evidence": {
+        "value": "Original input test",
+        "focused": true,
+        "outline": "none"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "Priya-main",
+      "component": "input-otp",
+      "url": "/p/Priya-main/ui-preview.html?component=input-otp",
+      "passed": true,
+      "evidence": {
+        "value": "1234",
+        "slots": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "Priya-main",
+      "component": "input-group",
+      "url": "/p/Priya-main/ui-preview.html?component=input-group",
+      "passed": true,
+      "evidence": {
+        "value": "Original input test",
+        "focused": true,
+        "outline": "none"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "Priya-main",
+      "component": "calendar",
+      "url": "/p/Priya-main/ui-preview.html?component=calendar",
+      "passed": true,
+      "evidence": {
+        "selected": "true",
+        "cells": 35
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "Priya-main",
+      "component": "native-select",
+      "url": "/p/Priya-main/ui-preview.html?component=native-select",
+      "passed": true,
+      "evidence": {
+        "value": "two"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "Priya-main",
+      "component": "scroll-area",
+      "url": "/p/Priya-main/ui-preview.html?component=scroll-area",
+      "passed": true,
+      "evidence": {
+        "scrollTop": 300
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "Priya-main",
+      "component": "resizable",
+      "url": "/p/Priya-main/ui-preview.html?component=resizable",
+      "passed": true,
+      "evidence": {
+        "before": 249.5,
+        "after": 338.828125
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "Priya-main",
+      "component": "skeleton",
+      "url": "/p/Priya-main/ui-preview.html?component=skeleton",
+      "passed": true,
+      "evidence": {
+        "first": {
+          "animation": "pulse",
+          "transform": "none",
+          "opacity": "0.791516"
+        },
+        "second": {
+          "transform": "none",
+          "opacity": "0.507407"
+        }
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "Priya-main",
+      "component": "textarea",
+      "url": "/p/Priya-main/ui-preview.html?component=textarea",
+      "passed": true,
+      "evidence": {
+        "value": "Original input test",
+        "focused": true,
+        "outline": "none"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "Priya-main",
+      "component": "spinner",
+      "url": "/p/Priya-main/ui-preview.html?component=spinner",
+      "passed": true,
+      "evidence": {
+        "first": {
+          "animation": "spin",
+          "transform": "matrix(-0.499585, 0.866265, -0.866265, -0.499585, 0, 0)",
+          "opacity": "1"
+        },
+        "second": {
+          "transform": "matrix(0.742563, -0.669776, 0.669776, 0.742563, 0, 0)",
+          "opacity": "1"
+        }
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "Priya-main",
+      "component": "table",
+      "url": "/p/Priya-main/ui-preview.html?component=table",
+      "passed": true,
+      "evidence": {
+        "rendered": 11,
+        "sourceControl": "Static source layout; no invented time animation"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "Priya-main",
+      "component": "breadcrumb",
+      "url": "/p/Priya-main/ui-preview.html?component=breadcrumb",
+      "passed": true,
+      "evidence": {
+        "rendered": true,
+        "hoverFocusProperties": {
+          "class": "transition-colors hover:text-foreground",
+          "color": "rgb(60, 41, 35)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to"
+        },
+        "focused": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "Priya-main",
+      "component": "button-group",
+      "url": "/p/Priya-main/ui-preview.html?component=button-group",
+      "passed": true,
+      "evidence": {
+        "text": "First action\nSecond action\n31"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "Priya-main",
+      "component": "pagination",
+      "url": "/p/Priya-main/ui-preview.html?component=pagination",
+      "passed": true,
+      "evidence": {
+        "rendered": true,
+        "hoverFocusProperties": {
+          "class": "inline-flex shrink-0 items-center justify-center rounded-md text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4 hover:bg-accent hover:text-accent-foreground dark:hover:bg-accent/50 h-9 py-2 has-[>svg]:px-3 gap-1 px-2.5 sm:pl-2.5",
+          "color": "rgb(60, 41, 35)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "all"
+        },
+        "focused": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "Priya-main",
+      "component": "item",
+      "url": "/p/Priya-main/ui-preview.html?component=item",
+      "passed": true,
+      "evidence": {
+        "rendered": true,
+        "hoverFocusProperties": {
+          "class": "group/item flex flex-wrap items-center rounded-md border border-transparent text-sm transition-colors duration-100 outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 [a]:transition-colors [a]:hover:bg-accent/50 bg-transparent gap-4 p-4",
+          "color": "rgb(60, 41, 35)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to"
+        },
+        "focused": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "Priya-main",
+      "component": "field",
+      "url": "/p/Priya-main/ui-preview.html?component=field",
+      "passed": true,
+      "evidence": {
+        "value": "Original input test",
+        "focused": true,
+        "outline": "auto"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "Priya-main",
+      "component": "marker",
+      "url": "/p/Priya-main/ui-preview.html?component=marker",
+      "passed": true,
+      "evidence": {
+        "rendered": true,
+        "hoverFocusProperties": {
+          "class": "",
+          "color": "rgb(60, 41, 35)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "all"
+        },
+        "focused": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "Priya-main",
+      "component": "form",
+      "url": "/p/Priya-main/ui-preview.html?component=form",
+      "passed": true,
+      "evidence": {
+        "output": "Submitted 31"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "Priya-main",
+      "component": "attachment",
+      "url": "/p/Priya-main/ui-preview.html?component=attachment",
+      "passed": true,
+      "evidence": {
+        "before": "done",
+        "after": "error"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "Priya-main",
+      "component": "bubble",
+      "url": "/p/Priya-main/ui-preview.html?component=bubble",
+      "passed": true,
+      "evidence": {
+        "reaction": true
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "HABU--main",
+      "component": "button",
+      "url": "/p/HABU--main/ui-preview.html?component=button",
+      "passed": true,
+      "evidence": {
+        "output": "Pressed 31"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-main",
+      "component": "message-scroller",
+      "url": "/p/velora-main/ui-preview.html?component=message-scroller",
+      "passed": true,
+      "evidence": {
+        "before": 0,
+        "after": 1348,
+        "buttonState": "false"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "VISITE-main",
+      "component": "message-scroller",
+      "url": "/p/VISITE-main/ui-preview.html?component=message-scroller",
+      "passed": true,
+      "evidence": {
+        "before": 0,
+        "after": 1303,
+        "buttonState": "false"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "thenga-main",
+      "component": "message-scroller",
+      "url": "/p/thenga-main/ui-preview.html?component=message-scroller",
+      "passed": true,
+      "evidence": {
+        "before": 0,
+        "after": 1348,
+        "buttonState": "false"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "velora-code-main",
+      "component": "message-scroller",
+      "url": "/p/velora-code-main/ui-preview.html?component=message-scroller",
+      "passed": true,
+      "evidence": {
+        "before": 0,
+        "after": 1348,
+        "buttonState": "false"
+      },
+      "errors": [],
+      "httpStatus": 200
+    },
+    {
+      "project": "Priya-main",
+      "component": "message-scroller",
+      "url": "/p/Priya-main/ui-preview.html?component=message-scroller",
+      "passed": true,
+      "evidence": {
+        "before": 0,
+        "after": 1348,
+        "buttonState": "false"
+      },
+      "errors": [],
+      "httpStatus": 200
+    }
+  ],
+  "total": 126,
+  "passed": 126,
+  "notes": [
+    "Static controls are verified as source presentation/hover/focus behavior, not invented animations.",
+    "Only new component routes tested; earlier125 route evidence retained."
+  ]
+}

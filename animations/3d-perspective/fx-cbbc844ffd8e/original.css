@@ -1,0 +1,4 @@
+/* Original source: Aivinci-main/src/sections/ProductSystem.module.css:163. Retain source context and custom properties. */
+.section[data-revealed] .card {
+  transition: transform 0.7s var(--ease-cine);
+}

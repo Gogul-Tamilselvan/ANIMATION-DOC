@@ -1,0 +1,11 @@
+/* Original source: GIRL-main/fin.css:110. Retain source context and custom properties. */
+
+
+/* the end-slate line, top left */
+.fin__slate{
+  position:absolute;
+  left:calc(64 * var(--fu2));
+  top:calc(150 * var(--fu2));
+  opacity:var(--e-copy,0);
+  transform:translateY(calc((1 - var(--e-copy,0)) * 14 * var(--fu2)));
+}

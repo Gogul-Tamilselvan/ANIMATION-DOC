@@ -1,0 +1,10 @@
+/* Original source: Enigma-main/src/app/globals.css:180. Retain source context and custom properties. */
+.paper-fibre {
+    inset: -4%;
+    mix-blend-mode: multiply;
+    will-change: transform;
+    animation: fibre-drift 46s var(--ease-breath, cubic-bezier(0.45, 0, 0.55, 1)) infinite;
+  }
+.paper-fibre {
+      animation: none !important;
+    }

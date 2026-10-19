@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/mens.css:312. Retain source context and custom properties. */
+.gjm__featured.is-swapping {
+  opacity: 0;
+  transform: translateY(-50%) translateY(6px);
+}

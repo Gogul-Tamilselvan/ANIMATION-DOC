@@ -1,0 +1,4 @@
+/* Original source: Mahira-main/css/styles.css:1840. Retain source context and custom properties. */
+
+.f-col a::after { content: ""; position: absolute; left: 0; bottom: 4px; height: 1px; width: 100%;
+  background: var(--gold); transform: scaleX(0); transform-origin: left center; transition: transform 0.45s var(--ease-io); }

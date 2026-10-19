@@ -1,0 +1,14 @@
+/* Original source: Aivinci-main/src/sections/Footer.module.css:77. Retain source context and custom properties. */
+.link:hover {
+  color: var(--white);
+}
+.link {
+  display: inline-block;
+  padding: 2px 0;
+  font-size: clamp(15px, 1.1cqw, 17px);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: rgba(255, 255, 255, 0.85);
+  transition: color 0.25s ease;
+  overflow-wrap: anywhere;
+}

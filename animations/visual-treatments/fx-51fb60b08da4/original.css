@@ -1,0 +1,6 @@
+/* Original source: Project1-main/src/app/globals.css:651. Retain source context and custom properties. */
+
+    .polaroid-place:hover .polaroid-photo > img,
+    .polaroid-place:hover .polaroid-photo > video {
+      transform: none;
+    }

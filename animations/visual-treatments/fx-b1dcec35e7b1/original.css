@@ -1,0 +1,7 @@
+/* Original source: geetha-main/css/necklace.css:159. Retain source context and custom properties. */
+@keyframes gjn-sweep-fade {
+  0%   { opacity: 0; }
+  15%  { opacity: 1; }
+  80%  { opacity: 1; }
+  100% { opacity: 0; }
+}

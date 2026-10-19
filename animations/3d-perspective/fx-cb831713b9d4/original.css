@@ -1,0 +1,6 @@
+/* Original source: GIRL-main/looks.css:521. Retain source context and custom properties. */
+
+  .lkp{
+    margin-left:calc(-234.5 * var(--ku));
+    transform:translate3d(calc(40 * var(--ku)), calc(330 * var(--ku)), calc(-80 * var(--ku))) rotateY(-9deg);
+  }

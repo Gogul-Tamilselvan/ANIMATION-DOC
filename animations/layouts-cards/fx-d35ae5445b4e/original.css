@@ -1,0 +1,3 @@
+/* Original source: Priya-main/app/globals.css:331. Retain source context and custom properties. */
+
+.ingredient-detail{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.2,.8,.2,1)}

@@ -1,0 +1,18 @@
+/* Original source: GIRL-main/hero.css:313. Retain source context and custom properties. */
+
+
+/* ---------------------------------------------------------------------------
+   FRAME 04 — THE TITLE
+   The supplied TITTLE.jpg placed undistorted, matched to the reference title's
+   horizontal span (glyphs 195 → 1351) with the glyph baseline at y 722.
+   Adjust --title-w alone to re-scale the whole title.
+   --------------------------------------------------------------------------*/
+.title{
+  --title-w: calc(1174.62 * var(--u));   /* image width (glyph span 1157u)   */
+  position:absolute;
+  left:50%;
+  top:calc(404.5 * var(--u));
+  width:var(--title-w);
+  transform:translateX(-50%) translate3d(var(--px-x,0px),var(--px-y,0px),0);
+  z-index:2;
+}

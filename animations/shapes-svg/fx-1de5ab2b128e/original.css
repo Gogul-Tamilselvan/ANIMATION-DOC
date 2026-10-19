@@ -1,0 +1,5 @@
+/* Original source: hidden-main/experience.css:55. Retain source context and custom properties. */
+
+
+/* Reveals: everything arrives on scroll */
+.reveals-on [data-reveal]{opacity:0;transition:opacity .9s var(--ease-out),translate 1.15s var(--ease-out),scale 1.15s var(--ease-out),filter .9s var(--ease-out),clip-path 1.3s var(--ease-out),transform .6s var(--ease-out);transition-delay:calc(var(--i,0) * 95ms)}

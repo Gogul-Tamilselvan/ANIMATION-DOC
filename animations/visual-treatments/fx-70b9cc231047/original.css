@@ -1,0 +1,11 @@
+/* Original source: GoT-main/src/styles/jon.css:104. Retain source context and custom properties. */
+
+
+/* a soft pool of darkness keeps the words legible over the bright ice */
+.jon-moment::before {
+  content: '';
+  position: absolute;
+  inset: -12%;
+  background: radial-gradient(60% 60% at 50% 50%, rgba(3, 5, 9, 0.62), transparent 78%);
+  z-index: -1;
+}

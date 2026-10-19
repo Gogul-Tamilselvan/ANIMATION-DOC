@@ -1,0 +1,11 @@
+/* Original source: HABU--main/app/globals.css:49. Retain source context and custom properties. */
+
+
+  @keyframes veil-scan {
+    0% {
+      transform: translateX(-110%);
+    }
+    100% {
+      transform: translateX(380%);
+    }
+  }

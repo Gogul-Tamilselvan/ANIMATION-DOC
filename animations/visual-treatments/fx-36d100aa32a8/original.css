@@ -1,0 +1,27 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Gallery/Gallery.module.css:150. Retain source context and custom properties. */
+.tile {
+  /* Keyed to the wall's OWN measured height (set from JS), not to vh — the
+     wall is now a flex child, so vh no longer describes it. 46% guarantees
+     every tile is comfortably whole inside the frame at any viewport. */
+  --tile-h: calc(var(--wall-h, 60vh) * 0.46);
+  position: relative;
+  width: min(100%, calc(var(--tile-h) * var(--ar)));
+  margin: 0 auto;
+  aspect-ratio: var(--ar);
+  border-radius: 14px; /* reference radius */
+  overflow: hidden;
+  background: var(--ph);
+  border: 1px solid var(--line);
+  box-shadow: 0 18px 44px -18px rgba(20, 20, 20, 0.22);
+  transform: translateZ(0);
+  transition: scale 0.5s var(--ease-out-expo), box-shadow 0.45s ease;
+  will-change: transform;
+}
+.tile:hover {
+  scale: 1.045;
+  box-shadow: 0 34px 70px -22px rgba(20, 20, 20, 0.34);
+}
+.tile {
+  }
+.tile {
+  }

@@ -1,0 +1,4 @@
+/* Original source: Software-Developer-main/styles.css:706. Retain source context and custom properties. */
+.is-settled .portrait-veil,
+.is-settled .portrait-sweep,
+.is-settled .eye-flash { animation: none; opacity: 0; will-change: auto; }

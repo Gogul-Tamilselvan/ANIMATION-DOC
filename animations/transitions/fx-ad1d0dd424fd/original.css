@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/styles.css:11. Retain source context and custom properties. */
+.industry-arrow { position:absolute;right:15px;bottom:15px;background:var(--paper);border-radius:50%;height:36px;width:36px;display:grid;place-items:center;transition:transform .35s }

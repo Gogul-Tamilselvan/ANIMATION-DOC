@@ -1,0 +1,3 @@
+/* Original source: Priya-main/app/globals.css:363. Retain source context and custom properties. */
+
+.flavour-controls button{width:30px;height:30px;border-radius:50%;border:1px solid #c9b3a0;display:grid;place-items:center;color:var(--red);transition:border-color .2s}

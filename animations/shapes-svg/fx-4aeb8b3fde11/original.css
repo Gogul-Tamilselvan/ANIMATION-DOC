@@ -1,0 +1,5 @@
+/* Original source: Mahira-main/css/styles.css:1792. Retain source context and custom properties. */
+
+.f-leaves { position: absolute; left: 0; top: 0; width: min(30vw, 360px); opacity: 0.5; pointer-events: none;
+  -webkit-mask-image: radial-gradient(100% 100% at 0% 0%, #000 40%, transparent 78%);
+  mask-image: radial-gradient(100% 100% at 0% 0%, #000 40%, transparent 78%); }

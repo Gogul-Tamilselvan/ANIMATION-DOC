@@ -1,0 +1,13 @@
+/* Original source: velora-code-main/app/refresh.css:262. Retain source context and custom properties. */
+.card-glare { position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    circle at var(--gx, 50%) var(--gy, 50%),
+    #fff6e255,
+    transparent 55%
+  );
+  transition: opacity 0.4s;
+  mix-blend-mode: soft-light; }

@@ -1,0 +1,6 @@
+/* Original source: geetha-main/css/store.css:229. Retain source context and custom properties. */
+@keyframes gjvStoreFloat {
+  0%   { transform: rotateX(25deg) rotateY(-7deg) rotateZ(-1.1deg) translateY(0); }
+  50%  { transform: rotateX(19deg) rotateY(-4deg) rotateZ(1.1deg) translateY(-16px); }
+  100% { transform: rotateX(25deg) rotateY(-7deg) rotateZ(-1.1deg) translateY(0); }
+}

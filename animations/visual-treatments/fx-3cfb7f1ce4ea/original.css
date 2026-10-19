@@ -1,0 +1,13 @@
+/* Original source: Mahira-main/css/styles.css:781. Retain source context and custom properties. */
+
+
+/* staged entrance of content (class-driven so hover styles never fight inline styles) */
+.slide-content .eyebrow,
+.slide-content .headline,
+.slide-content .tagline,
+.slide-content .subcopy,
+.slide-content .cta-row {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
+}

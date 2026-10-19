@@ -1,0 +1,10 @@
+/* Original source: cinematic-portofilo-main/src/styles/app.css:235. Retain source context and custom properties. */
+.is-header .hdr__mark,
+.is-header .hdr__div,
+.is-header .hdr__roles,
+.is-header .hdr__nav li,
+.is-header .hdr__meta {
+  opacity: 1;
+  transform: none;
+  transition: opacity .7s var(--ease-out), transform .8s var(--ease-out);
+}

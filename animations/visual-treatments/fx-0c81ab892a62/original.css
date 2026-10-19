@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/earrings.css:94. Retain source context and custom properties. */
+@keyframes gje-sway {
+  from { rotate: calc(var(--swayr, 1.2deg) * -1); }
+  to   { rotate: var(--swayr, 1.2deg); }
+}

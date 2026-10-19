@@ -1,0 +1,7 @@
+/* Original source: geetha-main/css/rings.css:496. Retain source context and custom properties. */
+.gjr__thumb:hover .gjr__card,
+.gjr__thumb:focus-visible .gjr__card {
+  border-color: rgba(230, 190, 85, 0.95);
+  box-shadow: 0 16px 36px rgba(180, 140, 50, 0.38), 0 0 0 2px rgba(212, 175, 55, 0.5);
+  transform: translateY(-6px);
+}

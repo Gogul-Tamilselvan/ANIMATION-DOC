@@ -1,0 +1,14 @@
+/* Original source: Mahira-main/css/styles.css:1299. Retain source context and custom properties. */
+
+.w-card {
+  position: relative;
+  flex: 1 1 0;
+  max-width: 430px;
+  aspect-ratio: 397 / 551;
+  border-radius: 999px 999px 16px 16px;
+  border: 1px solid rgba(214, 178, 110, 0.65);
+  overflow: hidden;
+  isolation: isolate;
+  transition: border-color 0.5s var(--ease), box-shadow 0.6s var(--ease);
+  box-shadow: 0 26px 60px rgba(10, 18, 12, 0.35);
+}

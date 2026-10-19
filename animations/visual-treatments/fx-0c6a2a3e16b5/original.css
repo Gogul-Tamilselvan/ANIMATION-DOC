@@ -1,0 +1,6 @@
+/* Original source: Minimalistic-main/src/components/layout/spollers/spollers.scss:56. Retain source context and custom properties. */
+
+
+		&::before {
+			transform: translate(-75%, -50%) rotate(40deg);
+		}

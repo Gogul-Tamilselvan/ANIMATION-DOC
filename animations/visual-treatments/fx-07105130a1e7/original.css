@@ -1,0 +1,11 @@
+/* Original source: GIRL-main/space.css:156. Retain source context and custom properties. */
+
+/* depth veil — what makes a far screen sink into the room rather than fade */
+.pan__veil{
+  position:absolute; inset:0;
+  display:block;
+  background:#000;
+  opacity:var(--v,.5);
+  pointer-events:none;
+  transition:opacity .5s cubic-bezier(.22,.61,.36,1);
+}

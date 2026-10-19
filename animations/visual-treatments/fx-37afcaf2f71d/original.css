@@ -1,0 +1,10 @@
+/* Original source: GIRL-main/behind.css:307. Retain source context and custom properties. */
+
+.behind__prog b{
+  font-stretch:100%;
+  font-weight:400;
+  font-size:calc(13.5 * var(--bu));
+  letter-spacing:.12em;
+  color:rgba(255,255,255,.38);
+  transition:color .35s ease;
+}

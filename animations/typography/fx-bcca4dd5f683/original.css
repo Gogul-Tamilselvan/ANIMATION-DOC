@@ -1,0 +1,9 @@
+/* Original source: GIRL-main/hero.css:205. Retain source context and custom properties. */
+
+.bts__eyebrow{
+  font-weight:450;
+  font-size:calc(13.38 * var(--u));
+  letter-spacing:.064em;
+  text-transform:uppercase;
+  color:rgba(255,255,255,.92);
+}

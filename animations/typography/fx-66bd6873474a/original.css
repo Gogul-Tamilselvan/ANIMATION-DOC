@@ -1,0 +1,3 @@
+/* Original source: durga-main/app/live.css:54. Retain source context and custom properties. */
+.editorial-title .char{display:inline-block;transition:transform .55s var(--ease),color .4s}
+.editorial-title .char:hover{transform:translateY(-.09em);color:var(--wine)}

@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/store.css:161. Retain source context and custom properties. */
+@keyframes gjvCardFloat {
+  0%, 100% { transform: translateY(0) rotate(var(--rot)); }
+  50% { transform: translateY(-12px) rotate(var(--rot)); }
+}

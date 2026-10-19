@@ -1,0 +1,4 @@
+/* Original source: -paradise-main/src/components/site/CubeHero.module.css:178. Retain source context and custom properties. */
+@keyframes rise-14 {
+  from { opacity: 0; transform: translate3d(0, 14px, 0); }
+}

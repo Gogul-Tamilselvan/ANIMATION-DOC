@@ -1,0 +1,8 @@
+/* Original source: Mahira-main/css/styles.css:1532. Retain source context and custom properties. */
+
+/* soft pool behind the heading — lifts the type and settles the plate */
+.b-stage::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 26%; z-index: 1;
+  pointer-events: none;
+  background: radial-gradient(58% 100% at 50% 0%, rgba(10, 20, 10, 0.5), transparent 72%);
+}

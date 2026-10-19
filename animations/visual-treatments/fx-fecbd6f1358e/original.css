@@ -1,0 +1,10 @@
+/* Original source: geetha-main/css/mens.css:302. Retain source context and custom properties. */
+.gjm__featured {
+  position: absolute;
+  right: clamp(18px, 5.4vw, 96px);
+  top: 50%;
+  transform: translateY(-50%);
+  width: clamp(260px, 21vw, 350px);
+  z-index: 4;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}

@@ -1,0 +1,11 @@
+/* Original source: GoT-main/src/styles/jon.css:41. Retain source context and custom properties. */
+
+
+/* lightning */
+.jon-flash {
+  background: radial-gradient(90% 75% at 50% -6%,
+    rgba(214, 230, 255, 0.98), rgba(140, 170, 230, 0.32) 45%, transparent 74%);
+  mix-blend-mode: screen;
+  opacity: var(--jon-flash);
+  will-change: opacity;
+}

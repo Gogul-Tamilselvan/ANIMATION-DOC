@@ -1,0 +1,11 @@
+/* Original source: geetha-main/css/men-bracelets.css:213. Retain source context and custom properties. */
+.gjbr__cta-wrap {
+  position: absolute;
+  left: 50%;
+  bottom: clamp(20px, 4svh, 40px);
+  transform: translateX(-50%);
+  margin: 0;
+  z-index: 5;
+  opacity: var(--open);
+  transition: opacity 0.3s ease;
+}

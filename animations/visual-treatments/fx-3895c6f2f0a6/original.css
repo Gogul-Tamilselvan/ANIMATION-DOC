@@ -1,0 +1,6 @@
+/* Original source: geetha-main/css/intro.css:110. Retain source context and custom properties. */
+@keyframes gji-shade {
+  0% { opacity: 1; }
+  62% { opacity: 1; }
+  100% { opacity: 0; }
+}

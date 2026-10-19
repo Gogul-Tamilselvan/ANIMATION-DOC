@@ -1,0 +1,6 @@
+/* Original source: geetha-main/css/bangles.css:89. Retain source context and custom properties. */
+.gjbn__bg7,
+.gjbn__bg8 {
+  translate: calc(var(--mx, 0) * 7px) calc(var(--my, 0) * 5px);
+  transition: translate 0.35s ease-out, opacity 0s;
+}

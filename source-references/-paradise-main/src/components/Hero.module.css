@@ -1,0 +1,203 @@
+/* ───────────────────────────────────────────────────────────────────────────
+   HERO — a tall scroll track with a sticky "screen" inside it.
+   The track's height is the length of the reel: --len screens of scroll.
+   ─────────────────────────────────────────────────────────────────────────── */
+
+/* Autoplay: the reel is one screen — no scroll track needed. */
+.hero {
+  --len: 1;
+  position: relative;
+  height: calc(var(--len) * 100vh);
+  height: calc(var(--len) * 100lvh); /* lvh: stable while mobile bars move */
+  background: var(--black);
+}
+
+.stage {
+  /* Engine-driven properties (defaults = the dark room before load). */
+  --c: 0; /* curtain: 0 = closed slit, 1 = full frame */
+  --slit: 0; /* glow of the closed slit */
+  --lb: 0; /* letterbox 0–1 */
+  --ui: 0; /* chrome visibility */
+  --hint: 0; /* scroll indicator */
+  --leak: 0; /* light leak on cuts */
+  --shade: 0; /* extra darkness behind big type */
+  --mx: 0;
+  --my: 0;
+  --ca: 0;
+  --end: 0;
+  /* Scope bar height: exactly 2.39:1 on wide screens, a fixed cinematic
+     band on tall ones. */
+  --lbh: clamp(8svh, calc((100svh - 100vw / 2.39) / 2), 14svh);
+
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100lvh;
+  overflow: hidden;
+  background: var(--black);
+  isolation: isolate;
+}
+
+/* UI frame = the part of the screen that's actually visible (svh), so
+   bottom-anchored UI never hides under mobile browser chrome. */
+.frame {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 100vh;
+  height: 100svh;
+}
+
+/* ── Video ──────────────────────────────────────────────────────────────── */
+.videoLayer {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  /* The curtain: the film is revealed through a horizontal slit that
+     opens like a cinema door, top and bottom at once. */
+  clip-path: inset(calc((1 - var(--c)) * 50%) 0);
+  opacity: calc(0.35 + var(--c) * 0.65);
+}
+.videoInner {
+  position: absolute;
+  inset: 0;
+  will-change: transform;
+}
+.video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
+  display: block;
+  background: var(--black);
+  /* Crush the lifted blacks of the grade just slightly toward ink. */
+  filter: contrast(1.04) saturate(0.96);
+}
+
+/* The slit before the curtain opens: a filament of warm light. */
+.slit {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  z-index: 2;
+  height: 1px;
+  opacity: var(--slit);
+  pointer-events: none;
+}
+.slit::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent 4%, rgba(226, 197, 142, 0.85) 50%, transparent 96%);
+  box-shadow: 0 0 22px 3px rgba(226, 160, 80, 0.28);
+  animation: breathe 5.5s ease-in-out infinite;
+}
+
+/* ── Atmosphere & light ─────────────────────────────────────────────────── */
+.atmosphere {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+
+.leak {
+  position: absolute;
+  z-index: 4;
+  left: -20vmax;
+  top: -25vmax;
+  width: 90vmax;
+  height: 70vmax;
+  background: radial-gradient(closest-side, rgba(255, 176, 96, 0.55), rgba(255, 120, 40, 0.16) 48%, transparent 72%);
+  mix-blend-mode: screen;
+  opacity: var(--leak);
+  transform: translate3d(calc(var(--mx) * 4vw), calc(var(--my) * 3vh), 0);
+  pointer-events: none;
+}
+
+/* Soft black: vignette + the two ends of the frame, where UI lives. */
+.shade {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  background:
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.55), transparent 24%),
+    linear-gradient(to top, rgba(0, 0, 0, 0.62), transparent 34%),
+    radial-gradient(ellipse 80% 75% at 50% 48%, transparent 50%, rgba(0, 0, 0, 0.6) 100%);
+}
+.shade::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #000;
+  opacity: calc(var(--shade) * 0.42);
+}
+
+/* ── Letterbox ──────────────────────────────────────────────────────────── */
+.bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  z-index: 15;
+  height: var(--lbh);
+  background: var(--black);
+  pointer-events: none;
+  transform: scaleY(var(--lb));
+}
+.barTop {
+  top: 0;
+  transform-origin: top;
+}
+.barBottom {
+  bottom: 0;
+  transform-origin: bottom;
+}
+
+/* ── Grain — on top of everything, like it is on the print ──────────────── */
+.grain {
+  position: absolute;
+  inset: -50%;
+  z-index: 40;
+  background: url("/media/grain.png") repeat;
+  background-size: 180px;
+  opacity: 0.055;
+  pointer-events: none;
+  animation: grain 0.9s steps(1) infinite;
+}
+
+@keyframes grain {
+  0% { transform: translate3d(0, 0, 0); }
+  12% { transform: translate3d(-7%, 4%, 0); }
+  25% { transform: translate3d(5%, -9%, 0); }
+  37% { transform: translate3d(-11%, 2%, 0); }
+  50% { transform: translate3d(9%, 7%, 0); }
+  62% { transform: translate3d(-4%, -6%, 0); }
+  75% { transform: translate3d(12%, -3%, 0); }
+  87% { transform: translate3d(-2%, 10%, 0); }
+}
+
+@keyframes breathe {
+  0%, 100% { opacity: 0.45; transform: scaleX(0.55); }
+  50% { opacity: 1; transform: scaleX(1); }
+}
+
+@media (max-width: 767px) {
+  .hero {
+    --len: 1;
+  }
+  .stage {
+    --lbh: 14svh;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .grain,
+  .slit::before {
+    animation: none;
+  }
+}

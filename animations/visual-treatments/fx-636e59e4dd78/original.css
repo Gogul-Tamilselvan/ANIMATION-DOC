@@ -1,0 +1,11 @@
+/* Original source: GoT-main/src/styles/dany.css:128. Retain source context and custom properties. */
+
+
+.dany-moment-rule {
+  display: block;
+  width: 58px;
+  height: 1px;
+  margin-bottom: 1.3em;
+  background: linear-gradient(to right, rgba(232, 194, 122, 0.9), transparent);
+  transform-origin: left center;
+}

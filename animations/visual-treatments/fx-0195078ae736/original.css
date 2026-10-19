@@ -1,0 +1,3 @@
+/* Original source: hidden-main/story.css:155. Retain source context and custom properties. */
+
+.dusk-list li{opacity:.28;transition:opacity .5s,translate .6s var(--ease-out)}

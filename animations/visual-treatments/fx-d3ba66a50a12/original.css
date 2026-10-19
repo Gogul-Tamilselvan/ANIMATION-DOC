@@ -1,0 +1,10 @@
+/* Original source: Mahira-main/css/styles.css:488. Retain source context and custom properties. */
+
+.sp-list a {
+  display: inline-flex; align-items: center; min-height: 38px;
+  padding: 0 16px;
+  border: 1px solid rgba(201, 163, 95, 0.32);
+  font-size: 12px; letter-spacing: 0.1em;
+  color: rgba(238, 230, 208, 0.96);
+  transition: color 0.3s var(--ease), border-color 0.3s var(--ease), background 0.3s var(--ease);
+}

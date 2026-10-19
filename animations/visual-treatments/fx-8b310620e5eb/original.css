@@ -1,0 +1,10 @@
+/* Original source: GIRL-main/story.css:244. Retain source context and custom properties. */
+
+.story__captxt{
+  font-stretch:100%;
+  font-weight:300;
+  font-size:calc(19 * var(--su));
+  color:rgba(255,255,255,.92);
+  white-space:nowrap;
+  transition:opacity .25s ease;
+}

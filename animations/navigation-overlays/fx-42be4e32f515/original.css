@@ -1,0 +1,6 @@
+/* Original source: Minimalistic-main/src/components/layout/header/header.scss:241. Retain source context and custom properties. */
+
+			background-color: $mainColor;
+			&:first-child {
+				transform: rotate(45deg);
+			}

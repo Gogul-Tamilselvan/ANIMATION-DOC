@@ -1,0 +1,22 @@
+/* Original source: Bahubali-main/src/app/globals.css:1266. Retain source context and custom properties. */
+.finale-godrays {
+  position: absolute;
+  inset: -20% -20% auto -20%;
+  height: 130%;
+  z-index: 6;
+  pointer-events: none;
+  background: repeating-conic-gradient(
+    from 0deg at 50% -8%,
+    rgba(150, 200, 255, 0) 0deg 2deg,
+    rgba(150, 200, 255, 0.09) 2deg 2.8deg,
+    rgba(150, 200, 255, 0) 2.8deg 5deg
+  );
+  filter: blur(14px);
+  mix-blend-mode: screen;
+  transform-origin: 50% 0%;
+  -webkit-mask-image: radial-gradient(120% 90% at 50% 0%, #000, transparent 72%);
+  mask-image: radial-gradient(120% 90% at 50% 0%, #000, transparent 72%);
+  /* Transform-only drift so the orchestrator's JS opacity control is respected
+     (the shared rayDrift keyframe animates opacity, which would override it). */
+  animation: godrayDrift 30s ease-in-out infinite;
+}

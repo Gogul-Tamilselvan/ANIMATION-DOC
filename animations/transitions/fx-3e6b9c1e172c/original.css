@@ -1,0 +1,13 @@
+/* Original source: velora-code-main/app/globals.css:945. Retain source context and custom properties. */
+.journal-circle { position: absolute;
+  bottom: 20px;
+  right: 20px;
+  border: 1px solid #fff8;
+  color: #fff6e7;
+  width: 50px;
+  height: 50px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  backdrop-filter: blur(8px);
+  transition: transform 0.5s; }

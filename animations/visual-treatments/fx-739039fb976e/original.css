@@ -1,0 +1,3 @@
+/* Original source: gireesh-main/styles.css:244. Retain source context and custom properties. */
+.meet-invitation p span{display:inline-block;margin-left:7px;transition:transform .4s var(--ease-out)}
+.meet-invitation:hover p span{transform:translate(3px,-3px)}

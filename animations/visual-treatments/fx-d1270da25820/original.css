@@ -1,0 +1,7 @@
+/* Original source: geetha-main/css/men-bracelets.css:106. Retain source context and custom properties. */
+.gjbr__rock--l {
+  left: calc(-16% - var(--open) * 26%);
+  transform: rotate(calc(var(--open) * -2.5deg)) scale(calc(1 + var(--open) * 0.04));
+  transform-origin: 80% 100%;
+}
+.gjbr__rock--l { left: calc(2% - var(--open) * 14%); }

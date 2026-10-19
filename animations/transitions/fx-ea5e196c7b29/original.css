@@ -1,0 +1,12 @@
+/* Original source: siaara-main/css/hero.css:255. Retain source context and custom properties. */
+.icon-btn { position: relative;
+  width: clamp(18px, 2.55vh, 23px);
+  height: clamp(18px, 2.55vh, 23px);
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--text-cream);
+  cursor: pointer;
+  opacity: 0.85;
+  transition: opacity 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.4s cubic-bezier(0.22, 1, 0.36, 1); }

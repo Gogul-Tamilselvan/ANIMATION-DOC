@@ -1,0 +1,2 @@
+/* Original source: hidden-main/reference-layout.css:2. Retain source context and custom properties. */
+.reference-card:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#0001 0%,transparent 45%,#0008 100%);pointer-events:none}

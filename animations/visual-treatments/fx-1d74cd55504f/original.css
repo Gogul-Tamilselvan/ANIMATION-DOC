@@ -1,0 +1,7 @@
+/* Original source: HABU--main/app/globals.css:279. Retain source context and custom properties. */
+
+  .animate-mouse-wheel,
+  .animate-dive-hint,
+  .animate-veil-scan {
+    animation: none;
+  }

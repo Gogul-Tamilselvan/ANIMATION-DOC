@@ -1,0 +1,22 @@
+/* Original source: Minimalistic-main/src/components/layout/header/header.scss:26. Retain source context and custom properties. */
+
+		display: grid;
+		grid-template-rows: 1fr auto;
+		row-gap: 40px;
+		position: fixed;
+		width: 100%;
+		right: -100%;
+		top: 0;
+		overflow: auto;
+		padding: 150px 15px 30px 40px;
+		@include adaptiveValue('padding-top', 150, 100);
+		@include adaptiveValue('padding-left', 30, 15, 0, $containerWidth, 768.98);
+		height: 100%;
+		background-color: $mainColor;
+		z-index: 998;
+		transition: right 0.6s cubic-bezier(0.76, 0, 0.24, 1);
+
+		@media (min-width: toEm($mobile)) {
+			max-width: 50%;
+			border-left: 0.3px solid $secondaryColor;
+		}

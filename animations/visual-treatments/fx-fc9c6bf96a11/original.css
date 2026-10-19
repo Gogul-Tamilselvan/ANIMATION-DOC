@@ -1,0 +1,11 @@
+/* Original source: Ghost-Rider--main/styles/main.css:627. Retain source context and custom properties. */
+#bec-atmos {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  z-index: 5;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}

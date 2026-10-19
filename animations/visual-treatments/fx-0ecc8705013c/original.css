@@ -1,0 +1,3 @@
+/* Original source: durga-main/app/intro.css:2. Retain source context and custom properties. */
+.intro-hero-rangoli{width:min(90vw,1050px);height:min(90vw,1050px);left:50%;top:49%;translate:-50% -50%;opacity:.2;animation:intro-turn 180s linear infinite}
+.intro-hero-rangoli{width:130vw;height:130vw;top:53%;opacity:.29}

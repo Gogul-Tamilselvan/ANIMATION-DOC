@@ -1,0 +1,81 @@
+// Connecting  functionality
+import { ANIM, isMobile } from '@js/common/functions.js'
+
+// Base styles
+import './cursor.scss'
+
+export function customCursor() {
+	const wrapper = document.querySelector('[data-anim-cursor]')
+	if (wrapper && !isMobile.any()) {
+		const isShadowTrue = document.querySelector('[data-anim-cursor-shadow]')
+		// Create and add the cursor object
+		const cursor = document.createElement('div')
+		cursor.classList.add('anim-cursor')
+		cursor.style.opacity = 0
+		cursor.insertAdjacentHTML(
+			'beforeend',
+			`<span class="anim-cursor__pointer"></span>`
+		)
+		isShadowTrue
+			? cursor.insertAdjacentHTML(
+					'beforeend',
+					`<span class="anim-cursor__shadow"></span>`
+			  )
+			: null
+		wrapper.append(cursor)
+
+		const cursorPointer = document.querySelector('.anim-cursor__pointer')
+		const cursorPointerStyle = {
+			width: cursorPointer.offsetWidth,
+			height: cursorPointer.offsetHeight,
+		}
+		let cursorShadow, cursorShadowStyle
+		if (isShadowTrue) {
+			cursorShadow = document.querySelector('.anim-cursor__shadow')
+			cursorShadowStyle = {
+				width: cursorShadow.offsetWidth,
+				height: cursorShadow.offsetHeight,
+			}
+		}
+		function mouseActions(e) {
+			if (e.type === 'mouseout') {
+				cursor.style.opacity = 0
+			} else if (e.type === 'mousemove') {
+				cursor.style.removeProperty('opacity')
+				if (
+					e.target.closest('button') ||
+					e.target.closest('a') ||
+					e.target.closest('input') ||
+					(window.getComputedStyle(e.target).cursor !== 'none' &&
+						window.getComputedStyle(e.target).cursor !== 'default')
+				) {
+					cursor.classList.add('--hover')
+				} else {
+					cursor.classList.remove('--hover')
+				}
+			} else if (e.type === 'mousedown') {
+				cursor.classList.add('--active')
+			} else if (e.type === 'mouseup') {
+				cursor.classList.remove('--active')
+			}
+			cursorPointer
+				? (cursorPointer.style.transform = `translate3d(${
+						e.clientX - cursorPointerStyle.width / 2
+				  }px, ${e.clientY - cursorPointerStyle.height / 2}px, 0)`)
+				: null
+			cursorShadow
+				? (cursorShadow.style.transform = `translate3d(${
+						e.clientX - cursorShadowStyle.width / 2
+				  }px, ${e.clientY - cursorShadowStyle.height / 2}px, 0)`)
+				: null
+		}
+
+		wrapper.addEventListener('mouseup', mouseActions)
+		wrapper.addEventListener('mousedown', mouseActions)
+		wrapper.addEventListener('mousemove', mouseActions)
+		wrapper.addEventListener('mouseout', mouseActions)
+	}
+}
+document.querySelector('[data-anim-cursor]')
+	? window.addEventListener('load', customCursor)
+	: null

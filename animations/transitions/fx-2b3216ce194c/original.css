@@ -1,0 +1,6 @@
+/* Original source: siaara-main/css/section3.css:196. Retain source context and custom properties. */
+.or-rule { display: block;
+  width: 2.2em;
+  height: 1px;
+  margin: 1.3vh auto 0;
+  transition: width 0.55s cubic-bezier(0.22, 1, 0.36, 1); }

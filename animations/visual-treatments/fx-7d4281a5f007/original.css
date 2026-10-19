@@ -1,0 +1,4 @@
+/* Original source: Mahira-main/css/styles.css:1882. Retain source context and custom properties. */
+
+.f-agree input:checked + span::after { content: ""; position: absolute; left: 4px; top: 1px; width: 4px; height: 8px;
+  border: solid var(--ink-on-gold); border-width: 0 1.5px 1.5px 0; transform: rotate(42deg); }

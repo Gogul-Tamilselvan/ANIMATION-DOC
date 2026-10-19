@@ -1,0 +1,8 @@
+/* Original source: Ghost-Rider--main/styles/main.css:967. Retain source context and custom properties. */
+.gw-card:hover,
+.gw-card:focus-visible {
+  transform: scale(1.028);
+  border-color: rgba(255, 122, 26, 0.5);
+  box-shadow: 0 26px 70px rgba(0, 0, 0, 0.7), 0 0 40px rgba(255, 122, 26, 0.12);
+  outline: none;
+}

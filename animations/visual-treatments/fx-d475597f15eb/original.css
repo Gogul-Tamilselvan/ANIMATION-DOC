@@ -1,0 +1,8 @@
+/* Original source: GoT-main/src/styles/stage.css:182. Retain source context and custom properties. */
+
+@keyframes cue-drop {
+  0% { top: -30%; opacity: 0; }
+  18% { opacity: 1; }
+  72% { top: 100%; opacity: 1; }
+  100% { top: 100%; opacity: 0; }
+}

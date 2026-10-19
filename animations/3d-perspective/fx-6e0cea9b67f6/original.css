@@ -1,0 +1,5 @@
+/* Original source: Ghost-Rider--main/styles/main.css:987. Retain source context and custom properties. */
+#gallery.choosing .gw-card:not(.is-chosen) {
+  opacity: 0.28;
+  filter: saturate(0.55) brightness(0.75);
+}

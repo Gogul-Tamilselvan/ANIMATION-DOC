@@ -1,0 +1,6 @@
+/* Original source: Mahira-main/css/styles.css:2248. Retain source context and custom properties. */
+
+#mobileNav .mn-back:hover,
+#mobileNav .mn-close:hover,
+#mobileNav .mn-back:active,
+#mobileNav .mn-close:active { color: var(--mn-forest); }

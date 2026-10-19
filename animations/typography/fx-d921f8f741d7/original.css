@@ -1,0 +1,7 @@
+/* Original source: Mahira-main/css/auth.css:185. Retain source context and custom properties. */
+
+.au-story-foot span {
+  font-size: clamp(8.5px, 0.6vw, 10.5px);
+  letter-spacing: 0.28em; text-transform: uppercase;
+  color: rgba(226, 216, 190, 0.86);
+}

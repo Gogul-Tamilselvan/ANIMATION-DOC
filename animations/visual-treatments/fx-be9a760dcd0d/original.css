@@ -1,0 +1,7 @@
+/* Original source: GIRL-main/story.css:130. Retain source context and custom properties. */
+
+.story.is-lit .story__scene,
+.story.is-lit .story__wall,
+.story.is-lit .story__rail,
+.story.is-lit .story__cap,
+.story.is-lit .story__paris{ opacity:1; transform:none; }

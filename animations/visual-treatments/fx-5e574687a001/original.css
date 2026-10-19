@@ -1,0 +1,17 @@
+/* Original source: mamitha-baiju-main/src/index.css:113. Retain source context and custom properties. */
+
+
+/* ----------------------------------------------------------------------------
+   Floating motion — each card gets one variant with its own duration + delay.
+   Amplitudes are small on purpose: the cards drift inside their own lane and
+   never travel far enough to reach a neighbour. Floating gallery, not chaos.
+   ------------------------------------------------------------------------- */
+@keyframes float-a {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(3px, -8px, 0) rotate(0.45deg);
+  }
+}

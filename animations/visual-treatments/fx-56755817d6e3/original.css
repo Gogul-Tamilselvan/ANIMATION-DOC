@@ -1,0 +1,9 @@
+/* Original source: geetha-main/css/offer.css:177. Retain source context and custom properties. */
+.gjo__dots i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  border: 1px solid rgba(169, 133, 60, 0.6);
+  box-sizing: border-box;
+  transition: background 0.35s ease, transform 0.35s ease;
+}

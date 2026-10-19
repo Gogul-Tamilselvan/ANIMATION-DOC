@@ -1,0 +1,5 @@
+/* Original source: Mahira-main/css/styles.css:1263. Retain source context and custom properties. */
+
+
+.x-bridge { position: relative; height: clamp(90px, 14vh, 170px); margin-top: -1px;
+  background: linear-gradient(180deg, rgba(34, 30, 18, 0) 0%, rgba(28, 38, 20, 0.72) 45%, #16240f 100%); }

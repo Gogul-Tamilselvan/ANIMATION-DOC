@@ -1,0 +1,7 @@
+/* Original source: GoT-main/src/styles/hero.css:169. Retain source context and custom properties. */
+
+.hero-cta:focus-visible {
+  color: var(--ink-0);
+  border-color: var(--gold-bright);
+  box-shadow: 0 0 42px rgba(201, 163, 95, 0.28);
+}

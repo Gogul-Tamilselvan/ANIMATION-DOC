@@ -1,0 +1,4 @@
+/* Original source: geetha-main/css/men-rings.css:200. Retain source context and custom properties. */
+[data-metal-panel="silver"] .gjmr__panel.is-active .gjmr__hang img {
+  filter: brightness(1.055) drop-shadow(0 20px 34px rgba(91, 97, 103, 0.3));
+}

@@ -1,0 +1,11 @@
+/* Original source: GIRL-main/behind.css:251. Retain source context and custom properties. */
+
+.bsp__name{
+  margin-top:calc(14 * var(--bu));
+  font-stretch:81%;
+  font-weight:620;
+  font-size:calc(52 * var(--bu));
+  line-height:1.04;
+  letter-spacing:.005em;
+  text-transform:uppercase;
+}

@@ -1,0 +1,8 @@
+/* Original source: GoT-main/src/styles/stage.css:114. Retain source context and custom properties. */
+
+@keyframes grain-shift {
+  0% { transform: translate3d(0, 0, 0); }
+  33% { transform: translate3d(24px, -18px, 0); }
+  66% { transform: translate3d(-20px, 14px, 0); }
+  100% { transform: translate3d(0, 0, 0); }
+}

@@ -1,0 +1,14 @@
+/* Original source: Software-Developer-main/styles.css:2240. Retain source context and custom properties. */
+.wk-detail { position: absolute;
+  inset: 0;
+  z-index: 50;
+  visibility: hidden;
+  opacity: 0;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 3svh;
+  background:
+    radial-gradient(62% 24% at 50% 103%, #5c0f08 0%, rgba(30, 4, 2, 0) 70%),
+    #060202;
+  transition: opacity 0.3s var(--ease-soft), visibility 0s linear 0.3s; }

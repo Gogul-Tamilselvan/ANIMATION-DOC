@@ -1,0 +1,5 @@
+/* Original source: GoT-main/src/styles/stage.css:43. Retain source context and custom properties. */
+
+
+/* 2 · lighting (blend over the black stage = additive light) */
+.light { mix-blend-mode: screen; will-change: opacity; }

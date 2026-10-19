@@ -1,0 +1,2 @@
+/* Original source: VISITE-main/app/globals.css:4. Retain source context and custom properties. */
+.text-link:hover:after { transform:scaleX(1);transform-origin:left }

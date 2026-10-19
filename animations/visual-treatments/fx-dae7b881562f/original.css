@@ -1,0 +1,8 @@
+/* Original source: -Gireesh-Portfolio-master/app/work/[slug]/case.module.css:138. Retain source context and custom properties. */
+.siteLink {
+  color: var(--accent);
+  transition: opacity 0.25s ease;
+}
+.siteLink:hover {
+  opacity: 0.7;
+}

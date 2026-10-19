@@ -1,0 +1,4 @@
+/* Original source: -Gireesh-Portfolio-master/components/sections/Connect/Connect.module.css:216. Retain source context and custom properties. */
+.social:hover .roll span {
+  transform: translateY(-100%);
+}

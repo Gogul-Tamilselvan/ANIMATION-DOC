@@ -1,0 +1,13 @@
+/* Original source: geetha-main/css/stage.css:211. Retain source context and custom properties. */
+.gj-nav a {
+  position: relative;
+  color: var(--gj-ink);
+  text-decoration: none;
+  font-size: clamp(11px, 0.82vw, 14px);
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  text-shadow: 0 0 10px rgba(248, 244, 237, 0.9);
+  transition: color 0.3s ease;
+}

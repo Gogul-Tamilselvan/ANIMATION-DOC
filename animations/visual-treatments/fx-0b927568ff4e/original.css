@@ -1,0 +1,8 @@
+/* Original source: -Gireesh-Portfolio-master/app/globals.css:27. Retain source context and custom properties. */
+html {
+  scroll-behavior: auto; /* Lenis owns scrolling */
+}
+html {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}

@@ -1,0 +1,4 @@
+/* Original source: gireesh-main/styles.css:361. Retain source context and custom properties. */
+.dialog-close:hover{background:#ffffff0c;color:#fff}
+.dialog-close{position:absolute;top:12px;right:12px;width:44px;height:44px;border:0;background:transparent;color:#c9c0b7;font-size:1.75rem;cursor:pointer;border-radius:50%;transition:background .2s,color .2s}
+.dialog-close{top:7px;right:7px}

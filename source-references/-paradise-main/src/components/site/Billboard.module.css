@@ -1,0 +1,244 @@
+/* --u = width of the front face. The tower is ~1.56u tall. */
+.scene {
+  --u: 380px;
+  position: relative;
+  width: var(--u);
+  height: calc(var(--u) * 1.56);
+  /* Low, close camera near the front-right corner: both faces recede from
+     it, like the concept (strong two-point perspective, looking up). */
+  perspective: calc(var(--u) * 2.6);
+  perspective-origin: 72% 96%;
+  animation: bb-in var(--h-cube-dur, 2s) var(--ease) var(--h-cube-delay, 0.8s) both;
+}
+
+/* Red light spilling off the screens into the smoke. */
+.glow {
+  position: absolute;
+  inset: -20% -45% -5% -25%;
+  z-index: -1;
+  background:
+    radial-gradient(closest-side at 55% 50%, rgba(215, 30, 30, 0.4), transparent 75%),
+    radial-gradient(closest-side at 90% 30%, rgba(255, 60, 60, 0.18), transparent 70%);
+  pointer-events: none;
+}
+
+.rig {
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transform: rotateX(var(--px, 0deg)) rotateY(var(--py, 0deg));
+  transition: transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tower {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  /* Turn about the middle of the footprint. */
+  transform-origin: 50% 60% calc(var(--u) * -0.26);
+  transform: rotateX(var(--tilt)) rotateY(var(--ry));
+  transition: transform var(--rot) var(--ease);
+}
+
+.box {
+  position: absolute;
+  transform-style: preserve-3d;
+}
+
+.face {
+  position: absolute;
+  overflow: hidden;
+  background: #070707;
+  backface-visibility: hidden;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.07);
+}
+.front {
+  inset: 0;
+}
+.right {
+  top: 0;
+  bottom: 0;
+  left: 100%;
+  transform-origin: left center;
+  transform: rotateY(90deg);
+}
+.left {
+  top: 0;
+  bottom: 0;
+  transform-origin: right center;
+  transform: rotateY(-90deg);
+  background: #080808;
+}
+.back {
+  inset: 0;
+  background: #060606;
+}
+.top {
+  left: 0;
+  right: 0;
+  transform-origin: center bottom;
+  transform: rotateX(90deg);
+  background: linear-gradient(135deg, #161616, #080808);
+}
+.bottom {
+  left: 0;
+  right: 0;
+  top: 100%;
+  transform-origin: center top;
+  transform: rotateX(-90deg);
+  background: #030303;
+}
+
+/* One layer per content set; the active one fades in over the turn, so the
+   tower lands on a new frame (the fade lasts exactly as long as the turn). */
+.layer {
+  position: absolute;
+  inset: 0;
+  transition: opacity var(--rot) ease-in-out;
+}
+
+/* The key image — projection-mapped across the front modules. */
+.key {
+  position: absolute;
+  inset: 0;
+  background-repeat: no-repeat;
+  filter: contrast(1.05) saturate(1.08);
+}
+
+.screen {
+  position: absolute;
+  inset: 0;
+}
+.screen img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  user-select: none;
+}
+.mono img {
+  filter: grayscale(1) contrast(1.25) brightness(0.9);
+}
+.red img {
+  filter: grayscale(1) contrast(1.3) brightness(0.95);
+}
+.red::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #d02424;
+  mix-blend-mode: multiply;
+}
+
+.stack {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  background: #050505;
+}
+.cell {
+  position: relative;
+  flex-basis: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+/* Dark, gritty panel (the unlit part of a module). */
+.grit {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 30% 30%, rgba(255, 255, 255, 0.05), transparent 60%),
+    #0b0a0a;
+}
+
+.black {
+  position: absolute;
+  inset: 0;
+  background: #070707;
+}
+
+/* FREEDOM / HAS / A / PRICE — stacked, spaced, on the protruding box. */
+.words {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5em;
+  background: #080808;
+  font-family: var(--font-ui);
+  font-weight: 500;
+  font-size: calc(var(--u) * 0.036);
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: #f1ede6;
+}
+.words span {
+  margin-right: -0.26em;
+}
+
+/* Red brush words over a screen. */
+.script {
+  position: absolute;
+  right: 16%;
+  bottom: 8%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-family: var(--font-script), cursive;
+  font-size: calc(var(--u) * 0.075);
+  line-height: 0.95;
+  color: #e3262c;
+  transform: rotate(-10deg);
+  text-shadow: 0 0 16px rgba(0, 0, 0, 0.6);
+}
+
+/* LED tiles + scanlines + glass sheen over every screen face. */
+.led {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.3) 0 1px, transparent 1px calc(var(--u) * 0.135)),
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.3) 0 1px, transparent 1px calc(var(--u) * 0.135)),
+    repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.1) 0 1px, transparent 1px 3px),
+    linear-gradient(120deg, rgba(255, 255, 255, 0.1), transparent 35%);
+}
+.shade {
+  position: absolute;
+  inset: 0;
+  background: #000;
+  transition: opacity var(--rot) var(--ease);
+  pointer-events: none;
+}
+
+/* Hold the entrance until the section scrolls into view. */
+:global([data-reveal="scene"]:not([data-in])) .scene {
+  animation-play-state: paused;
+}
+
+@keyframes bb-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 24px, 0) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scene { animation: fade-only 0.8s linear both; }
+  .tower,
+  .shade,
+  .rig,
+  .layer { transition: none; }
+}
+@keyframes fade-only {
+  from { opacity: 0; }
+}

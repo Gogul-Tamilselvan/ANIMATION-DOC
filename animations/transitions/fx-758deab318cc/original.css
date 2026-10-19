@@ -1,0 +1,6 @@
+/* Original source: stepai-main/dist/live.css:109. Retain source context and custom properties. */
+.mega-menu { position: absolute; top: calc(100% + 19px); left: -46px; width: 740px; display: grid; grid-template-columns: 1fr 1fr 230px; gap: 8px;
+  padding: 12px; border-radius: 24px; background: #fff; color: #102d57; text-align: left;
+  box-shadow: 0 40px 70px -24px rgb(12 52 116 / .45), 0 0 0 1px rgb(12 52 116 / .07);
+  opacity: 0; visibility: hidden; transform: translateY(-10px) scale(.98); transform-origin: 90px 0;
+  transition: opacity .2s, transform .4s var(--ease), visibility 0s .4s; }

@@ -1,0 +1,16 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/components/pages/index/index.scss:521. Retain source context and custom properties. */
+
+
+	&__desc {
+		// TYPOGRAPHY
+		font-weight: 300;
+		line-height: 1.5;
+
+		// SIZE
+		@include adaptiveValue('font-size', 20, 15);
+		@include adaptiveValue('max-width', 900, 600);
+		@include adaptiveValue('padding-bottom', 15, 10);
+
+		// EFFECTS
+		transition: color 0.2s ease, transform 0.2s ease;
+	}

@@ -1,0 +1,6 @@
+/* Original source: geetha-main/css/rings.css:87. Retain source context and custom properties. */
+.gjr__group {
+  opacity: calc(0.6 + 0.4 * min(1, var(--p, 0) * 7));
+  transition: opacity 0.9s ease;
+}
+.gjr__group { opacity: 1; transition: none; }

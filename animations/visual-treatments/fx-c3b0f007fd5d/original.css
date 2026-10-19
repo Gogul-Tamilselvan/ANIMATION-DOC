@@ -1,0 +1,10 @@
+/* Original source: -Gireesh-Portfolio-master/components/layout/Nav.module.css:156. Retain source context and custom properties. */
+.burger span {
+  position: absolute;
+  left: 50%;
+  width: 16px;
+  height: 1.5px;
+  border-radius: 2px;
+  background: #fff;
+  transition: transform 0.4s var(--ease-out-expo), opacity 0.25s ease;
+}

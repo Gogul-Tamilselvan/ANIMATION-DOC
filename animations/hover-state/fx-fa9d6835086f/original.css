@@ -1,0 +1,4 @@
+/* Original source: Aivinci-main/src/components/ui/Editorial.module.css:65. Retain source context and custom properties. */
+.cue:hover .cueRing {
+  background: currentColor;
+}

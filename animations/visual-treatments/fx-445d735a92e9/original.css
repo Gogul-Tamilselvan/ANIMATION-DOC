@@ -1,0 +1,3 @@
+/* Original source: hidden-main/platform.css:96. Retain source context and custom properties. */
+
+.hp-tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:scale 1.2s var(--ease-out)}

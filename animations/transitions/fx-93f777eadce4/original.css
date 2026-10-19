@@ -1,0 +1,14 @@
+/* Original source: siaara-main/css/commerce.css:1324. Retain source context and custom properties. */
+.pc-wish { position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 2;
+  width: 34px;
+  height: 34px;
+  padding: 7px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(246, 236, 218, 0.82);
+  color: #581115;
+  cursor: pointer;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1); }

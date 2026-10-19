@@ -1,0 +1,3 @@
+/* Original source: gireesh-main/styles.css:287. Retain source context and custom properties. */
+.capability-list>div:hover{border-top-color:#956349}
+.capability-list>div{padding:21px 0;border-top:1px solid #33302b;transition:border-color .35s}

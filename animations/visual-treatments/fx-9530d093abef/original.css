@@ -1,0 +1,8 @@
+/* Original source: Mahira-main/css/auth.css:362. Retain source context and custom properties. */
+
+.au-cta-fill {
+  position: absolute; inset: 0; z-index: 0;
+  background: linear-gradient(100deg, #C9A970 0%, var(--au-gold) 55%, #A6884F 100%);
+  transform: scaleX(0); transform-origin: left center;
+  transition: transform 0.55s var(--ease-io);
+}

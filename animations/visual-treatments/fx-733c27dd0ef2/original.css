@@ -1,0 +1,6 @@
+/* Original source: Mahira-main/css/auth.css:572. Retain source context and custom properties. */
+        /* one editorial band is enough */
+  .au-ed-copy {
+    left: clamp(20px, 6vw, 30px); right: clamp(20px, 6vw, 30px);
+    top: auto; bottom: clamp(22px, 4vh, 38px); transform: none;
+  }

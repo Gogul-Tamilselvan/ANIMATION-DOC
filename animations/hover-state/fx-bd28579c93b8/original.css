@@ -1,0 +1,10 @@
+/* Original source: Aivinci-main/src/components/ui/Button.module.css:66. Retain source context and custom properties. */
+.ghost:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+.ghost {
+  --btn-bg: rgba(255, 255, 255, 0.06);
+  --btn-fg: var(--white);
+  --btn-bd: var(--night-line);
+  backdrop-filter: blur(10px);
+}

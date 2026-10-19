@@ -1,0 +1,2 @@
+/* Original source: thenga-main/app/globals.css:9. Retain source context and custom properties. */
+.navigation-dialog nav button { display:flex;gap:30px;align-items:center;border:0;border-bottom:1px solid #f6f3e827;background:none;padding:14px 0;width:100%;text-align:left;font-family:var(--font-heading);font-size:clamp(45px,7.6vw,110px);font-weight:800;line-height:1.2;transition:color .3s }

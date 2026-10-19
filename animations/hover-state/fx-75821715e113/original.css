@@ -1,0 +1,8 @@
+/* Original source: cinematic-portofilo-main/src/styles/chrono.css:178. Retain source context and custom properties. */
+.yr-tag.is-active {
+  color: #fff4e4;
+  text-shadow:
+    0 0 5px rgba(255, 170, 90, .45),
+    0 0 18px rgba(255, 70, 20, .5),
+    0 0 42px rgba(255, 40, 10, .3);
+}

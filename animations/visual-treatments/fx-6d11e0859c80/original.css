@@ -1,0 +1,12 @@
+/* Original source: GIRL-main/behind.css:174. Retain source context and custom properties. */
+
+.bsp__frame{
+  position:absolute; inset:0;
+  overflow:hidden;
+  border-radius:calc(10 * var(--bu));
+  background:#0a090a;
+  border:1px solid rgba(255,255,255,.13);
+  transition:border-color .45s ease,
+             transform .5s cubic-bezier(.22,.61,.36,1),
+             box-shadow .45s ease;
+}

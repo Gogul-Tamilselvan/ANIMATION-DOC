@@ -1,0 +1,11 @@
+/* Original source: siaara-main/css/hero.css:80. Retain source context and custom properties. */
+#siteHeader::before { content: '';
+  position: absolute;
+  inset: -1px 0 -3.5vh 0;
+  background: linear-gradient(180deg,
+    rgba(242, 232, 215, 0.94) 0%,
+    rgba(242, 232, 215, 0.78) 55%,
+    rgba(242, 232, 215, 0) 100%);
+  opacity: 0;
+  transition: opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none; }

@@ -1,0 +1,5 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/components/forms/input/input.scss:23. Retain source context and custom properties. */
+
+	&::placeholder {
+		transition: opacity 0.3s;
+	}

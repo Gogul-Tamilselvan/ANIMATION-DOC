@@ -1,0 +1,9 @@
+/* Original source: GoT-main/src/styles/dany.css:34. Retain source context and custom properties. */
+
+.dany-warm::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(34% 26% at 50% 108%, rgba(255, 214, 140, 0.4), transparent 70%);
+  animation: dany-breathe 4.2s ease-in-out infinite;
+}

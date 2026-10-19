@@ -1,0 +1,7 @@
+/* Original source: -paradise-main/src/components/site/Concept.module.css:256. Retain source context and custom properties. */
+.tile .frame img {
+  transition: transform 0.9s var(--ease-cine);
+}
+.tile:hover .frame img {
+  transform: scale(1.02);
+}

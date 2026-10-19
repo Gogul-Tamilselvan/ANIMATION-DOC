@@ -1,0 +1,5 @@
+/* Original source: Enigma-main/src/app/globals.css:706. Retain source context and custom properties. */
+.connect-cta:hover .connect-cta__arrow,
+  .connect-cta:focus-visible .connect-cta__arrow {
+    transform: translate(6px, -6px) rotate(-45deg);
+  }

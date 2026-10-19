@@ -1,0 +1,14 @@
+/* Original source: Aivinci-main/src/sections/Hero.module.css:88. Retain source context and custom properties. */
+.glint {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  -webkit-mask-image: url('/assets/hero/lens-mask.png');
+  mask-image: url('/assets/hero/lens-mask.png');
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  will-change: opacity;
+}

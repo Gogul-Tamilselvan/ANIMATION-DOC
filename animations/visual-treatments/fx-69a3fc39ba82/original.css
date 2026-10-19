@@ -1,0 +1,13 @@
+/* Original source: GoT-main/src/styles/stage.css:54. Retain source context and custom properties. */
+
+#light-fire::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(78% 62% at 50% 104%,
+      rgba(255, 158, 64, 0.62), rgba(198, 84, 22, 0.2) 46%, transparent 74%),
+    radial-gradient(34% 26% at 50% 106%,
+      rgba(255, 214, 140, 0.5), transparent 70%);
+  animation: fire-breathe 4.6s ease-in-out infinite;
+}

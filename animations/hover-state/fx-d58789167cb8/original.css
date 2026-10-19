@@ -1,0 +1,4 @@
+/* Original source: siaara-main/css/hero.css:381. Retain source context and custom properties. */
+.cta:hover { background: #F8ECD6;
+  transform: translateY(-2px);
+  box-shadow: 0 16px 38px rgba(12, 2, 1, 0.45); }

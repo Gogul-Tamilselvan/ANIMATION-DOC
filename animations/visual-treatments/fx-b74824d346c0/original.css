@@ -1,0 +1,18 @@
+/* Original source: GIRL-main/space.css:43. Retain source context and custom properties. */
+
+
+/* ---------------------------------------------------------------------------
+   THE IMPLIED ROOM
+   No walls are drawn. The boundary is pure tonal separation: the deep centre
+   sits a few values above pure black, the edges fall to it. That reads as a
+   large plane behind everything without ever becoming a visible surface.
+   --------------------------------------------------------------------------*/
+.space__wall{
+  position:absolute;
+  left:-12%; top:-12%; width:124%; height:124%;
+  background:
+    radial-gradient(58% 52% at 50% 46%, #0c0c0f 0%, #070708 42%, #000 78%);
+  transform:translate3d(var(--wall-x,0px),var(--wall-y,0px),0) scale(var(--wall-s,1));
+  z-index:0;
+  opacity:var(--enter,0);
+}

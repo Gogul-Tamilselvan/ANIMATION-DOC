@@ -1,0 +1,26 @@
+/* Original source: geetha-main/css/app.css:474. Retain source context and custom properties. */
+.gj-whatsapp:active { transform: translateY(-1px) scale(0.94); }
+.gj-whatsapp {
+  position: fixed;
+  right: clamp(18px, 2.5vw, 36px);
+  bottom: clamp(18px, 2.5vw, 36px);
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  width: clamp(52px, 4vw, 64px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  box-shadow: 0 8px 24px rgba(126, 87, 25, 0.28);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.gj-whatsapp:focus-visible {
+  outline: 3px solid rgba(207, 164, 67, 0.8);
+  outline-offset: 4px;
+  animation: gj-whatsapp-focus 0.8s ease-out;
+}
+.gj-whatsapp {
+    right: 18px;
+    bottom: 18px;
+    width: 52px;
+  }
+.gj-whatsapp:focus-visible { animation: none; }

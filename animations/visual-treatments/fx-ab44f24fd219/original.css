@@ -1,0 +1,13 @@
+/* Original source: Mahira-main/css/auth.css:144. Retain source context and custom properties. */
+
+
+/* ---------- deep forest storytelling (sign up) ---------- */
+.au-story {
+  position: relative; overflow: hidden;
+  display: flex; flex-direction: column; justify-content: center;
+  padding: clamp(30px, 4vh, 64px) clamp(24px, 2.8vw, 54px);
+  background:
+    radial-gradient(120% 62% at 8% 0%, rgba(38, 62, 42, 0.9) 0%, transparent 62%),
+    linear-gradient(168deg, #1B2E20 0%, var(--au-forest) 58%, #0F1C13 100%);
+  color: #F3EDDD;
+}

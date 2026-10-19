@@ -1,0 +1,14 @@
+/* Original source: Mahira-main/css/auth.css:239. Retain source context and custom properties. */
+
+
+/* ---------- fields ---------- */
+.au-field {
+  position: relative;
+  display: flex; align-items: center;
+  min-height: 52px;
+  background: rgba(255, 253, 248, 0.72);
+  border: 1px solid rgba(184, 154, 98, 0.42);
+  border-radius: 3px;
+  transition: border-color 0.35s var(--ease), box-shadow 0.35s var(--ease), background 0.35s var(--ease);
+  margin-top: 12px;
+}

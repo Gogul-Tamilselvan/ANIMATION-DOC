@@ -1,0 +1,4 @@
+/* Original source: -Gireesh-Portfolio-master/components/layout/Nav.module.css:128. Retain source context and custom properties. */
+.links a:active .roll span {
+    transform: translateY(-100%);
+  }

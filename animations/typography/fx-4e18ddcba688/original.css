@@ -1,0 +1,10 @@
+/* Original source: Mahira-main/css/styles.css:1059. Retain source context and custom properties. */
+
+.sh-eyebrow {
+  font-size: clamp(10px, 0.72vw, 14px);
+  letter-spacing: 0.42em; text-indent: 0.42em;
+  text-transform: uppercase;
+  font-weight: 400;
+  color: var(--gold);
+  margin-bottom: 2.4vh;
+}

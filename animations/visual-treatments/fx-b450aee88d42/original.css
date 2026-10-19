@@ -1,0 +1,9 @@
+/* Original source: one-piece--main/css/style.css:152. Retain source context and custom properties. */
+
+.film__grade {
+  position: absolute; inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(120% 95% at 50% 50%, transparent 52%, rgba(18, 0, 4, .62) 100%),
+    linear-gradient(180deg, rgba(18, 0, 4, .5) 0%, transparent 24%, transparent 74%, rgba(18, 0, 4, .55) 100%);
+}

@@ -1,0 +1,8 @@
+/* Original source: Mahira-main/css/styles.css:436. Retain source context and custom properties. */
+
+.mg-promo b {
+  bottom: 22%;
+  font-family: var(--serif); font-weight: 500;
+  font-size: clamp(15px, 1.2vw, 21px); letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--cream-hi);
+}

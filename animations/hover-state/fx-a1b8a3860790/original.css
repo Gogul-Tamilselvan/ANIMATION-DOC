@@ -1,0 +1,3 @@
+/* Original source: gireesh-main/styles.css:18. Retain source context and custom properties. */
+a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:var(--focus)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--lime);outline-offset:6px}

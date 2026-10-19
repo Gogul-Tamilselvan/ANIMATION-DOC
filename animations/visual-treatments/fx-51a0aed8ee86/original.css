@@ -1,0 +1,6 @@
+/* Original source: Aivinci-main/src/components/layout/Header.module.css:298. Retain source context and custom properties. */
+.searchLayer[aria-hidden='false'] {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.35s ease, visibility 0s;
+}

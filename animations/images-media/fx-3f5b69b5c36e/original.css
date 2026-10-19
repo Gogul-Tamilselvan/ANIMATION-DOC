@@ -1,0 +1,4 @@
+/* Original source: -paradise-main/src/styles/site.css:50. Retain source context and custom properties. */
+[data-reveal="image"] img {
+  transition: transform var(--dur-image) var(--ease) var(--delay, 0s);
+}

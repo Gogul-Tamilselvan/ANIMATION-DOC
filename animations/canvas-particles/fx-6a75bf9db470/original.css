@@ -1,0 +1,11 @@
+/* Original source: Bahubali-main/src/app/globals.css:972. Retain source context and custom properties. */
+.patmo-fog {
+  position: absolute;
+  inset: -12%;
+  background:
+    radial-gradient(40% 32% at 22% 88%, rgba(40, 80, 160, 0.12), transparent 62%),
+    radial-gradient(46% 34% at 76% 82%, rgba(30, 60, 140, 0.1), transparent 64%);
+  filter: blur(44px);
+  mix-blend-mode: screen;
+  animation: fogDrift 56s ease-in-out infinite alternate;
+}

@@ -1,0 +1,7 @@
+/* Original source: geetha-main/css/rings.css:679. Retain source context and custom properties. */
+.gjr__view--silver {
+  z-index: 2;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 1.1s ease;
+}

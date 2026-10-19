@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/men-rings.css:360. Retain source context and custom properties. */
+.gjmr__tabs button[data-metal="silver"].is-active {
+  background: linear-gradient(135deg, #d6dadd, var(--gjmr-silver) 60%, var(--gjmr-silver-dark));
+  color: #fffcf4;
+}

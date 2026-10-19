@@ -1,0 +1,21 @@
+/* Original source: GIRL-main/story.css:269. Retain source context and custom properties. */
+
+
+/* ---------------------------------------------------------------------------
+   THE RED PANEL — next destination: PARIS
+   --------------------------------------------------------------------------*/
+.story__paris{
+  position:absolute;
+  right:0; top:0; bottom:0;
+  width:calc(371 * var(--su));
+  z-index:5;
+  overflow:hidden;
+  background:
+    radial-gradient(70% 55% at 86% 62%, rgba(190,16,22,.55) 0%, rgba(70,6,10,.25) 52%, rgba(0,0,0,0) 78%),
+    linear-gradient(115deg, #160304 0%, #2a0508 46%, #3c060b 100%);
+  border-left:1px solid rgba(255,255,255,.08);
+  font-family:"Archivo",Arial,sans-serif;
+  color:#fff;
+  opacity:0;
+  transition:opacity .7s ease .1s;
+}

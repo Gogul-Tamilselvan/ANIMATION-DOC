@@ -1,0 +1,7 @@
+/* Original source: GoT-main/src/styles/stage.css:65. Retain source context and custom properties. */
+
+@keyframes fire-breathe {
+  0%, 100% { opacity: 0.86; transform: scaleY(1); }
+  38% { opacity: 1; transform: scaleY(1.035); }
+  62% { opacity: 0.9; transform: scaleY(0.99); }
+}

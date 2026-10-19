@@ -1,0 +1,9 @@
+/* Original source: Mahira-main/css/auth.css:377. Retain source context and custom properties. */
+
+
+.au-note {
+  margin-top: 10px; text-align: center;
+  font-size: 12.5px; color: rgba(59, 48, 37, 0.92);
+  max-height: 0; opacity: 0; overflow: hidden;
+  transition: max-height 0.3s var(--ease), opacity 0.3s var(--ease);
+}

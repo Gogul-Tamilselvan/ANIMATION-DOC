@@ -1,0 +1,9 @@
+/* Original source: siaara-main/css/section3.css:243. Retain source context and custom properties. */
+.or-circle { width: clamp(28px, 4.3vh, 40px);
+  height: clamp(28px, 4.3vh, 40px);
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  display: grid;
+  place-items: center;
+  transition: background 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.5s cubic-bezier(0.22, 1, 0.36, 1); }

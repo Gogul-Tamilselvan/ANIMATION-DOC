@@ -1,0 +1,4 @@
+/* Original source: velora-code-main/app/refresh.css:398. Retain source context and custom properties. */
+.hotspot:hover .hotspot-label,
+.hotspot.is-active .hotspot-label { opacity: 1;
+  translate: 0 -50%; }

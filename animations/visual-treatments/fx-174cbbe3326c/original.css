@@ -1,0 +1,9 @@
+/* Original source: Mahira-main/css/shop.css:450. Retain source context and custom properties. */
+
+
+.sh-toast {
+  position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); z-index: 200;
+  padding: 13px 22px; background: var(--s-forest); color: var(--s-ivory-hi);
+  font-size: 12.5px; letter-spacing: 0.06em; border-radius: 3px;
+  box-shadow: 0 14px 34px rgba(23, 38, 27, 0.4);
+}

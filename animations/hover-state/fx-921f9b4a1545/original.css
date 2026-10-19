@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/styles.css:2. Retain source context and custom properties. */
+.round:hover { background:var(--ink);color:white;transform:rotate(-8deg) }

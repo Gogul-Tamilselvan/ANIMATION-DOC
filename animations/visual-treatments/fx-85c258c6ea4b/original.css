@@ -1,0 +1,5 @@
+/* Original source: GIRL-main/hero.css:241. Retain source context and custom properties. */
+
+.bts__link:hover .bts__arrow{
+  transform:translate(calc(2.5 * var(--u)),calc(-2.5 * var(--u)));
+}

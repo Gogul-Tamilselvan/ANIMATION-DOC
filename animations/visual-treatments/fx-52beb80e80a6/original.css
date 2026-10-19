@@ -1,0 +1,7 @@
+/* Original source: AVENGERS-DOOMSDAY--main/components/overlays/cinematic.module.css:95. Retain source context and custom properties. */
+.chroma::after {
+  color: #00fff2;
+  transform: translate(3px, 0);
+  opacity: 0.6;
+  animation: chromaB 1.9s steps(2) infinite;
+}

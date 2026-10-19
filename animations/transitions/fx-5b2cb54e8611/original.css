@@ -1,0 +1,8 @@
+/* Original source: siaara-main/css/section5.css:223. Retain source context and custom properties. */
+.bs-arch { position: relative;
+  height: var(--arch-h);
+  border-radius: 999px 999px 0 0;
+  overflow: hidden;
+  background: #C9B295;
+  box-shadow: 0 22px 44px -16px rgba(64, 12, 8, 0);
+  transition: box-shadow 0.65s cubic-bezier(0.22, 1, 0.36, 1); }

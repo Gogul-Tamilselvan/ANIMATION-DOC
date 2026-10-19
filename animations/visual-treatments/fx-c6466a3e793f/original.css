@@ -1,0 +1,9 @@
+/* Original source: geetha-main/css/mens.css:288. Retain source context and custom properties. */
+.gjm__index a {
+  font-size: clamp(10px, 0.78vw, 12.5px);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #8c785f;
+  transition: color 0.25s ease;
+}

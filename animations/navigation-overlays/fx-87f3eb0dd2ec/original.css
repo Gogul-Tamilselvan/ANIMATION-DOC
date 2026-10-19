@@ -1,0 +1,6 @@
+/* Original source: cinematic-portofilo-main/src/styles/app.css:428. Retain source context and custom properties. */
+.is-menu .menu a {
+  opacity: 1;
+  transform: none;
+  transition-delay: calc(.06s + var(--i, 0) * .05s);
+}

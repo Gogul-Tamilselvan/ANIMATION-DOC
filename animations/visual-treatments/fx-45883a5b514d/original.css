@@ -1,0 +1,12 @@
+/* Original source: Mahira-main/css/styles.css:378. Retain source context and custom properties. */
+
+.mega-sheet {
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(15, 27, 18, 0.985) 0%, rgba(11, 21, 14, 0.99) 100%);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-top: 1px solid rgba(201, 163, 95, 0.22);
+  box-shadow: 0 30px 70px rgba(4, 10, 6, 0.5);
+  transform-origin: top center;
+  opacity: 0;
+}

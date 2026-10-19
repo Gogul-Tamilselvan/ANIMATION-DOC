@@ -1,0 +1,20 @@
+[
+  {
+    "project": "Minimalistic-main",
+    "datepicker": true,
+    "range": {
+      "before": "0.00",
+      "after": "109859.15"
+    },
+    "passwordType": "text"
+  },
+  {
+    "project": "jagadeeswar-reddy-kannam-main",
+    "datepicker": true,
+    "range": {
+      "before": "0.00",
+      "after": "109859.15"
+    },
+    "passwordType": "text"
+  }
+]

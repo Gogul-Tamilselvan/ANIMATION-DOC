@@ -1,0 +1,6 @@
+/* Original source: GIRL-main/fin.css:273. Retain source context and custom properties. */
+
+.fin__top i{
+  font-style:normal;
+  transition:transform .4s cubic-bezier(.22,.61,.36,1);
+}

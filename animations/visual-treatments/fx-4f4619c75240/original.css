@@ -1,0 +1,7 @@
+/* Original source: Project1-main/src/app/globals.css:684. Retain source context and custom properties. */
+
+
+  .connect-cta:hover,
+  .connect-cta:focus-visible {
+    transform: translateX(5px);
+  }

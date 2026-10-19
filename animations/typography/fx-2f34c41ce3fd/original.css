@@ -1,0 +1,14 @@
+/* Original source: GIRL-main/behind.css:324. Retain source context and custom properties. */
+
+.behind__hint{
+  position:absolute;
+  right:calc(182 * var(--bu)); bottom:0;
+  text-align:right;
+  font-stretch:81%;
+  font-weight:420;
+  font-size:calc(13 * var(--bu));
+  line-height:1.45;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:rgba(255,255,255,.55);
+}

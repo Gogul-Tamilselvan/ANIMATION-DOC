@@ -1,0 +1,7 @@
+/* Original source: cinematic-portofilo-main/src/styles/app.css:353. Retain source context and custom properties. */
+.is-arrows .arrows i {
+  opacity: .92;
+  transform: none;
+  transition: transform .62s var(--ease-out), opacity .4s linear;
+  transition-delay: calc(var(--i) * .06s);
+}

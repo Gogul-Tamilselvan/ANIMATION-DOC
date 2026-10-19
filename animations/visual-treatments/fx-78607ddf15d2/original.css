@@ -1,0 +1,9 @@
+/* Original source: -paradise-main/src/components/Hero.module.css:88. Retain source context and custom properties. */
+.slit::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent 4%, rgba(226, 197, 142, 0.85) 50%, transparent 96%);
+  box-shadow: 0 0 22px 3px rgba(226, 160, 80, 0.28);
+  animation: breathe 5.5s ease-in-out infinite;
+}

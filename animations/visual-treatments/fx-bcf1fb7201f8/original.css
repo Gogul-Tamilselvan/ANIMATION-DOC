@@ -1,0 +1,3 @@
+/* Original source: Mahira-main/css/shop.css:59. Retain source context and custom properties. */
+
+.sh-nav a[aria-current="true"]::after { transform: scaleX(1); }

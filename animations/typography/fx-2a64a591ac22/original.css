@@ -1,0 +1,8 @@
+/* Original source: Mahira-main/css/auth.css:421. Retain source context and custom properties. */
+
+.au-swap a {
+  color: var(--au-walnut);
+  text-decoration: underline; text-underline-offset: 3px;
+  text-decoration-color: rgba(184, 154, 98, 0.89);
+  transition: color 0.28s var(--ease), text-decoration-color 0.28s var(--ease);
+}

@@ -1,0 +1,16 @@
+/* Original source: Bahubali-main/src/app/globals.css:392. Retain source context and custom properties. */
+.hero-nav__link:hover {
+  color: var(--ivory);
+}
+.hero-nav__link {
+  position: relative;
+  font-family: var(--ff-ui);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: rgba(243, 240, 230, 0.68);
+  text-decoration: none;
+  padding: 0.3em 0;
+  transition: color 0.45s ease;
+}

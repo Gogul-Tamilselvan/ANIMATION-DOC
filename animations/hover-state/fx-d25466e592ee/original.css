@@ -1,0 +1,11 @@
+/* Original source: -Gireesh-Portfolio-master/components/ui/Button.module.css:129. Retain source context and custom properties. */
+.ghost:hover {
+  border-color: var(--ink);
+}
+.ghost {
+  --btn-bg: #fff;
+  --btn-fg: var(--ink);
+  --btn-fill: var(--ink);
+  --btn-fill-fg: #fff;
+  border: 1.5px solid #e4e4e6;
+}

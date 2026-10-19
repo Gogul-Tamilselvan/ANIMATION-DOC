@@ -1,0 +1,5 @@
+/* Original source: cinematic-portofilo-main/src/styles/app.css:124. Retain source context and custom properties. */
+.is-header .hdr__rule polyline {
+  transition: stroke-dashoffset 1.15s var(--ease-out);
+  stroke-dashoffset: 0;
+}

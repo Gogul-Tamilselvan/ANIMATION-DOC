@@ -1,0 +1,10 @@
+/* Original source: Aivinci-main/src/components/ui/Button.module.css:77. Retain source context and custom properties. */
+.text:hover {
+  transform: none;
+}
+.text {
+  --btn-bg: transparent;
+  --btn-fg: currentColor;
+  padding-inline: 0 !important;
+  height: auto !important;
+}

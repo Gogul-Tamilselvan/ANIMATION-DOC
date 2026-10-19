@@ -1,0 +1,3 @@
+/* Original source: GIRL-main/story.css:221. Retain source context and custom properties. */
+
+.story.is-hovering .sfp.is-live:not(:hover){ opacity:calc(var(--o) * .82); }

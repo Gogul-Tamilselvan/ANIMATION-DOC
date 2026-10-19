@@ -1,0 +1,2 @@
+/* Original source: durga-main/app/live.css:132. Retain source context and custom properties. */
+.cursor-ring{width:38px;height:38px;margin:-19px 0 0 -19px;border:1px solid #b89a62;border-radius:50%;transition:width .4s var(--ease),height .4s var(--ease),margin .4s var(--ease),background .35s,border-color .35s,opacity .3s,scale .25s}

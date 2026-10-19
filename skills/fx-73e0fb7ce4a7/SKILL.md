@@ -1,0 +1,20 @@
+---
+name: fx-73e0fb7ce4a7
+description: "Recreate .reveal.is-in interaction from radhimaa-main using the preserved source implementation. Use when this exact effect is requested."
+---
+
+# .reveal.is-in interaction
+
+Use the [implementation guide](../../documentation/fx-73e0fb7ce4a7.md) for setup, exact timing, rendering technique, dependencies, customization and verification limits. Read the [complete original source](../../source-references/radhimaa-main/assets/css/hero.css) around lines 1236–1237; the excerpt alone may depend on its surrounding state.
+
+Trigger: Hover/focus/state change. Target: `.reveal.is-in`.
+
+- .reveal.is-in { transform: none; filter: none; transition: opacity 400ms linear; }
+
+Keep the original CSS implementation and its layering. Preserve source viewport conditions []. Copy companion styles and local assets from the retained source tree. Resolve project aliases and keep React providers, teardown and event ownership. Do not replace the scene with a generic fade, scale or screenshot.
+
+The [reusable context player](../../animations/hover-state/fx-73e0fb7ce4a7/implementation.mjs) is the working integration path where isolation would change behavior. Its shared API lives in [original-scene.mjs](../../components/original-scene.mjs). For a standalone component port, inspect imports and extract the dependency closure before claiming independence.
+
+Verify the actual trigger, before/after state, responsive breakpoint and reduced-motion behavior in the target application. The catalog status is target found · motion unverified; a working original context is not proof of a working isolated port.
+
+Check the linked guide for browser adapter and external-resource limitations.

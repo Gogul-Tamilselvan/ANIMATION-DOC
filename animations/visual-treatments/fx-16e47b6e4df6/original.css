@@ -1,0 +1,4 @@
+/* Original source: Aivinci-main/src/components/ui/Editorial.module.css:61. Retain source context and custom properties. */
+.cueRing svg {
+  transition: transform 0.4s var(--ease-out);
+}

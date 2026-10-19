@@ -1,0 +1,10 @@
+/* Original source: Minimalistic-main/src/components/layout/header/plugins/scroll/scroll.scss:1. Retain source context and custom properties. */
+
+	&.--header-scroll {
+		// position: fixed;
+		position: sticky;
+		top: 0;
+		right: 0;
+		left: 0;
+		z-index: 50;
+	}

@@ -1,0 +1,4 @@
+/* Original source: Aivinci-main/src/components/ui/MediaSlot.module.css:43. Retain source context and custom properties. */
+.preview:hover .poster {
+    transform: scale(1.045);
+  }

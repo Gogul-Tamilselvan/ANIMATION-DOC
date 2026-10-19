@@ -1,0 +1,17 @@
+/* Original source: Mahira-main/css/styles.css:250. Retain source context and custom properties. */
+
+
+/* ---------- primary navigation ---------- */
+.nav-side a {
+  position: relative;
+  display: block;
+  padding: 10px 0;
+  font-size: clamp(10px, 0.76vw, 13px);
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(240, 232, 210, 0.96);
+  white-space: nowrap;
+  opacity: 0; transform: translateY(-10px);
+  transition: color 0.3s var(--ease), opacity 0.7s var(--ease), transform 0.7s var(--ease);
+}

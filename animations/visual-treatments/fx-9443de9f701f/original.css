@@ -1,0 +1,6 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/components/layout/slider/slider.scss:30. Retain source context and custom properties. */
+
+	.swiper-slide,
+	.swiper-wrapper {
+		transform: translate3d(0px, 0, 0);
+	}

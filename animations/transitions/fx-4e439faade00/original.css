@@ -1,0 +1,11 @@
+/* Original source: siaara-main/css/commerce.css:817. Retain source context and custom properties. */
+#searchOverlay { position: fixed;
+  inset: 0;
+  z-index: 70;
+  background: linear-gradient(168deg, #F2E8D8 0%, #EBDCC7 100%);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+              visibility 0s linear 0.4s;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch; }

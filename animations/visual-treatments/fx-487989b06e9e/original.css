@@ -1,0 +1,10 @@
+/* Original source: one-piece--main/css/style.css:407. Retain source context and custom properties. */
+
+.plinth {
+  position: relative;
+  width: 118%;
+  height: min(9vh, 74px);
+  margin-top: min(4.5vh, 36px);
+  background: linear-gradient(180deg, #f7f7f7 0%, #ebebeb 100%);
+  box-shadow: 0 26px 34px -24px rgba(0, 0, 0, .3);
+}

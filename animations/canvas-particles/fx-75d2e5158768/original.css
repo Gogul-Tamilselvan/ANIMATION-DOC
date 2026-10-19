@@ -1,0 +1,12 @@
+/* Original source: Bahubali-main/src/app/globals.css:244. Retain source context and custom properties. */
+.atmo-fog {
+  position: absolute;
+  inset: -12%;
+  background:
+    radial-gradient(38% 30% at 20% 82%, rgba(70, 120, 200, 0.1), transparent 60%),
+    radial-gradient(48% 34% at 76% 72%, rgba(40, 80, 160, 0.1), transparent 62%),
+    radial-gradient(42% 28% at 50% 92%, rgba(90, 150, 230, 0.08), transparent 60%);
+  filter: blur(42px);
+  mix-blend-mode: screen;
+  animation: fogDrift 44s ease-in-out infinite alternate;
+}

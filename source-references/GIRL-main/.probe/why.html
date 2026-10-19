@@ -1,0 +1,35 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body style="margin:0;background:#111;color:#ddd;font:11px monospace"><pre id="o">…</pre>
+<script>
+const f=document.createElement('iframe');
+f.style.cssText='position:fixed;left:0;top:0;border:0;width:1440px;height:900px';
+f.src='/index.html';
+f.onload=()=>setTimeout(()=>{
+  const w=f.contentWindow,d=f.contentDocument,o=[];
+  const s=d.getElementById('story');
+  w.scrollTo(0,s.offsetTop); w.dispatchEvent(new Event('scroll'));
+  setTimeout(()=>{
+    const img=d.querySelector('#story .sfp__frame img');
+    const cs=w.getComputedStyle(img);
+    const r=img.getBoundingClientRect();
+    o.push('src='+img.currentSrc.split('/').slice(-2).join('/'));
+    o.push('complete='+img.complete+' natural='+img.naturalWidth+'x'+img.naturalHeight);
+    o.push('rect='+Math.round(r.x)+','+Math.round(r.y)+' '+Math.round(r.width)+'x'+Math.round(r.height));
+    o.push('opacity='+cs.opacity+' display='+cs.display+' visibility='+cs.visibility);
+    o.push('filter='+cs.filter);
+    o.push('object-fit='+cs.objectFit+' object-position='+cs.objectPosition);
+    o.push('parent overflow='+w.getComputedStyle(img.parentNode).overflow);
+    const sfp=img.closest('.sfp');
+    o.push('sfp data-placeholder='+(sfp.hasAttribute('data-placeholder'))+' grade attr='+sfp.dataset.grade);
+    o.push('sfp opacity='+w.getComputedStyle(sfp).opacity+' --o='+sfp.style.getPropertyValue('--o'));
+    // paint probe: draw the img to a canvas and sample
+    const c=d.createElement('canvas'); c.width=60; c.height=60;
+    const ctx=c.getContext('2d');
+    try{ ctx.drawImage(img,0,0,60,60);
+      const px=ctx.getImageData(30,30,1,1).data;
+      o.push('canvas sample rgb='+px[0]+','+px[1]+','+px[2]);
+    }catch(e){ o.push('canvas: '+e); }
+    document.getElementById('o').textContent=o.join('\n');
+  },1200);
+},800);
+document.body.appendChild(f);
+</script></body></html>

@@ -1,0 +1,868 @@
+[
+  {
+    "project": "-Gireesh-Portfolio-master",
+    "entry": "app/page.tsx",
+    "routes": [
+      {
+        "source": "app/page.tsx",
+        "path": "",
+        "url": "/p/-Gireesh-Portfolio-master/"
+      },
+      {
+        "source": "app/tunnel/page.tsx",
+        "path": "tunnel/",
+        "url": "/p/-Gireesh-Portfolio-master/tunnel/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/-Gireesh-Portfolio-master/",
+    "issues": [
+      "Dynamic route requires parameters: app/work/[slug]/page.tsx",
+      "Next server behavior uses a browser adapter; next/font classes use fallback fonts. Server-only operations are unavailable."
+    ],
+    "adapter": "React browser adapter",
+    "builtAt": "2026-10-15T16:57:11.650Z",
+    "resourceRoot": "source-references/-Gireesh-Portfolio-master"
+  },
+  {
+    "project": "-paradise-main",
+    "entry": "src/app/page.js",
+    "routes": [
+      {
+        "source": "src/app/page.js",
+        "path": "",
+        "url": "/p/-paradise-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/-paradise-main/",
+    "issues": [
+      "Next server behavior uses a browser adapter; next/font classes use fallback fonts. Server-only operations are unavailable."
+    ],
+    "adapter": "React browser adapter",
+    "builtAt": "2026-10-15T16:57:12.913Z",
+    "resourceRoot": "source-references/-paradise-main"
+  },
+  {
+    "project": "a-small-idea-main",
+    "entry": "invitation.html",
+    "routes": [
+      {
+        "source": "docs/index.html",
+        "path": "docs/index.html",
+        "url": "/p/a-small-idea-main/docs/index.html"
+      },
+      {
+        "source": "invitation.html",
+        "path": "invitation.html",
+        "url": "/p/a-small-idea-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/a-small-idea-main/",
+    "issues": [],
+    "adapter": "Original HTML",
+    "builtAt": "2026-10-15T16:57:13.531Z",
+    "resourceRoot": "source-references/a-small-idea-main"
+  },
+  {
+    "project": "Aivinci-main",
+    "entry": "index.html",
+    "routes": [
+      {
+        "source": "index.html",
+        "path": "index.html",
+        "url": "/p/Aivinci-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/Aivinci-main/",
+    "issues": [],
+    "adapter": "Original HTML",
+    "builtAt": "2026-10-15T16:57:13.567Z",
+    "resourceRoot": "source-references/Aivinci-main"
+  },
+  {
+    "project": "AVENGERS-DOOMSDAY--main",
+    "entry": "app/page.tsx",
+    "routes": [
+      {
+        "source": "app/page.tsx",
+        "path": "",
+        "url": "/p/AVENGERS-DOOMSDAY--main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/AVENGERS-DOOMSDAY--main/",
+    "issues": [
+      "Next server behavior uses a browser adapter; next/font classes use fallback fonts. Server-only operations are unavailable."
+    ],
+    "adapter": "React browser adapter",
+    "builtAt": "2026-10-15T16:57:14.178Z",
+    "resourceRoot": "source-references/AVENGERS-DOOMSDAY--main"
+  },
+  {
+    "project": "Bahubali-main",
+    "entry": "src/app/page.tsx",
+    "routes": [
+      {
+        "source": "src/app/page.tsx",
+        "path": "",
+        "url": "/p/Bahubali-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/Bahubali-main/",
+    "issues": [
+      "Next server behavior uses a browser adapter; next/font classes use fallback fonts. Server-only operations are unavailable."
+    ],
+    "adapter": "React browser adapter",
+    "builtAt": "2026-10-15T16:57:25.791Z",
+    "resourceRoot": "source-references/Bahubali-main"
+  },
+  {
+    "project": "cinematic-portofilo-main",
+    "entry": "index.html",
+    "routes": [
+      {
+        "source": "index.html",
+        "path": "index.html",
+        "url": "/p/cinematic-portofilo-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/cinematic-portofilo-main/",
+    "issues": [],
+    "adapter": "Original HTML",
+    "builtAt": "2026-10-15T16:57:26.831Z",
+    "resourceRoot": "source-references/cinematic-portofilo-main"
+  },
+  {
+    "project": "durga-main",
+    "entry": "app/page.tsx",
+    "routes": [
+      {
+        "source": "app/page.tsx",
+        "path": "",
+        "url": "/p/durga-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/durga-main/",
+    "issues": [
+      "Next server behavior uses a browser adapter; next/font classes use fallback fonts. Server-only operations are unavailable."
+    ],
+    "adapter": "React browser adapter",
+    "builtAt": "2026-10-15T16:57:27.158Z",
+    "resourceRoot": "source-references/durga-main"
+  },
+  {
+    "project": "Enigma-main",
+    "entry": "src/app/page.tsx",
+    "routes": [
+      {
+        "source": "src/app/page.tsx",
+        "path": "",
+        "url": "/p/Enigma-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/Enigma-main/",
+    "issues": [
+      "Next server behavior uses a browser adapter; next/font classes use fallback fonts. Server-only operations are unavailable."
+    ],
+    "adapter": "React browser adapter",
+    "builtAt": "2026-10-15T16:57:40.765Z",
+    "resourceRoot": "source-references/Enigma-main"
+  },
+  {
+    "project": "geetha-main",
+    "entry": "index.html",
+    "routes": [
+      {
+        "source": "index.html",
+        "path": "index.html",
+        "url": "/p/geetha-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/geetha-main/",
+    "issues": [],
+    "adapter": "Original HTML",
+    "builtAt": "2026-10-15T16:57:43.775Z",
+    "resourceRoot": "source-references/geetha-main"
+  },
+  {
+    "project": "Ghost-Rider--main",
+    "entry": "index.html",
+    "routes": [
+      {
+        "source": "index.html",
+        "path": "index.html",
+        "url": "/p/Ghost-Rider--main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/Ghost-Rider--main/",
+    "issues": [],
+    "adapter": "Original HTML",
+    "builtAt": "2026-10-15T16:57:43.914Z",
+    "resourceRoot": "source-references/Ghost-Rider--main"
+  },
+  {
+    "project": "gireesh-main",
+    "entry": "index.html",
+    "routes": [
+      {
+        "source": "index.html",
+        "path": "index.html",
+        "url": "/p/gireesh-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/gireesh-main/",
+    "issues": [],
+    "adapter": "Original HTML",
+    "builtAt": "2026-10-15T16:57:44.125Z",
+    "resourceRoot": "source-references/gireesh-main"
+  },
+  {
+    "project": "GIRL-main",
+    "entry": "index.html",
+    "routes": [
+      {
+        "source": ".probe/dec.html",
+        "path": ".probe/dec.html",
+        "url": "/p/GIRL-main/.probe/dec.html"
+      },
+      {
+        "source": ".probe/imgcheck.html",
+        "path": ".probe/imgcheck.html",
+        "url": "/p/GIRL-main/.probe/imgcheck.html"
+      },
+      {
+        "source": ".probe/sec.html",
+        "path": ".probe/sec.html",
+        "url": "/p/GIRL-main/.probe/sec.html"
+      },
+      {
+        "source": ".probe/slow.html",
+        "path": ".probe/slow.html",
+        "url": "/p/GIRL-main/.probe/slow.html"
+      },
+      {
+        "source": ".probe/why.html",
+        "path": ".probe/why.html",
+        "url": "/p/GIRL-main/.probe/why.html"
+      },
+      {
+        "source": "index.html",
+        "path": "index.html",
+        "url": "/p/GIRL-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/GIRL-main/",
+    "issues": [],
+    "adapter": "Original HTML",
+    "builtAt": "2026-10-15T16:57:44.146Z",
+    "resourceRoot": "source-references/GIRL-main"
+  },
+  {
+    "project": "HABU--main",
+    "entry": "app/page.tsx",
+    "routes": [
+      {
+        "source": "app/page.tsx",
+        "path": "",
+        "url": "/p/HABU--main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/HABU--main/",
+    "issues": [
+      "Next server behavior uses a browser adapter; next/font classes use fallback fonts. Server-only operations are unavailable."
+    ],
+    "adapter": "React browser adapter",
+    "builtAt": "2026-10-15T16:57:44.987Z",
+    "resourceRoot": "source-references/HABU--main"
+  },
+  {
+    "project": "hidden-main",
+    "entry": "index.html",
+    "routes": [
+      {
+        "source": "index.html",
+        "path": "index.html",
+        "url": "/p/hidden-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/hidden-main/",
+    "issues": [],
+    "adapter": "Original HTML",
+    "builtAt": "2026-10-15T16:57:46.490Z",
+    "resourceRoot": "source-references/hidden-main"
+  },
+  {
+    "project": "jagadeeswar-reddy-kannam-main",
+    "entry": "src/index.html",
+    "routes": [
+      {
+        "source": "src/index.html",
+        "path": "",
+        "url": "/p/jagadeeswar-reddy-kannam-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/jagadeeswar-reddy-kannam-main/",
+    "issues": [],
+    "adapter": "Original template frontend pipeline",
+    "builtAt": "2026-10-15T16:57:46.800Z",
+    "resourceRoot": "source-references/jagadeeswar-reddy-kannam-main/src",
+    "templateBuild": {
+      "status": "built",
+      "html": "D:\\SKILLS\\gireesh\\animation-library\\public\\projects\\jagadeeswar-reddy-kannam-main\\routes\\index.html",
+      "entries": [
+        "src/components/templates/main/main.js",
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/templates/main/main.scss",
+        "src/components/effects/scrollto/scrollto.js",
+        "src/components/layout/footer/footer.js",
+        "src/components/layout/header/header.js",
+        "src/components/layout/menu/menu.js",
+        "src/components/pages/index/index.js"
+      ],
+      "sourceFiles": [
+        "src/index.html",
+        "src/components/templates/main/main.html",
+        "src/components/layout/head/head.html",
+        "src/components/layout/head/fonts-preload.html",
+        "src/components/layout/header/header.html",
+        "src/components/pages/index/index.html",
+        "src/components/layout/footer/footer.html"
+      ],
+      "route": "/p/jagadeeswar-reddy-kannam-main/",
+      "styles": "template.css",
+      "script": "template.js"
+    }
+  },
+  {
+    "project": "Mahira-main",
+    "entry": "index.html",
+    "routes": [
+      {
+        "source": "cart.html",
+        "path": "cart.html",
+        "url": "/p/Mahira-main/cart.html"
+      },
+      {
+        "source": "category.html",
+        "path": "category.html",
+        "url": "/p/Mahira-main/category.html"
+      },
+      {
+        "source": "checkout.html",
+        "path": "checkout.html",
+        "url": "/p/Mahira-main/checkout.html"
+      },
+      {
+        "source": "email/order-confirmation.html",
+        "path": "email/order-confirmation.html",
+        "url": "/p/Mahira-main/email/order-confirmation.html"
+      },
+      {
+        "source": "email-preview.html",
+        "path": "email-preview.html",
+        "url": "/p/Mahira-main/email-preview.html"
+      },
+      {
+        "source": "explore.html",
+        "path": "explore.html",
+        "url": "/p/Mahira-main/explore.html"
+      },
+      {
+        "source": "index.html",
+        "path": "index.html",
+        "url": "/p/Mahira-main/"
+      },
+      {
+        "source": "login.html",
+        "path": "login.html",
+        "url": "/p/Mahira-main/login.html"
+      },
+      {
+        "source": "order.html",
+        "path": "order.html",
+        "url": "/p/Mahira-main/order.html"
+      },
+      {
+        "source": "product.html",
+        "path": "product.html",
+        "url": "/p/Mahira-main/product.html"
+      },
+      {
+        "source": "shop.html",
+        "path": "shop.html",
+        "url": "/p/Mahira-main/shop.html"
+      },
+      {
+        "source": "signup.html",
+        "path": "signup.html",
+        "url": "/p/Mahira-main/signup.html"
+      },
+      {
+        "source": "track.html",
+        "path": "track.html",
+        "url": "/p/Mahira-main/track.html"
+      }
+    ],
+    "status": "built",
+    "url": "/p/Mahira-main/",
+    "issues": [],
+    "adapter": "Original HTML",
+    "builtAt": "2026-10-15T16:57:48.479Z",
+    "resourceRoot": "source-references/Mahira-main"
+  },
+  {
+    "project": "mamitha-baiju-main",
+    "entry": "index.html",
+    "routes": [
+      {
+        "source": "index.html",
+        "path": "index.html",
+        "url": "/p/mamitha-baiju-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/mamitha-baiju-main/",
+    "issues": [],
+    "adapter": "Original HTML",
+    "builtAt": "2026-10-15T16:57:48.557Z",
+    "resourceRoot": "source-references/mamitha-baiju-main"
+  },
+  {
+    "project": "Minimalistic-main",
+    "entry": "src/index.html",
+    "routes": [
+      {
+        "source": "src/index.html",
+        "path": "",
+        "url": "/p/Minimalistic-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/Minimalistic-main/",
+    "issues": [],
+    "adapter": "Original template frontend pipeline",
+    "builtAt": "2026-10-15T16:57:49.513Z",
+    "resourceRoot": "source-references/Minimalistic-main/src",
+    "templateBuild": {
+      "status": "built",
+      "html": "D:\\SKILLS\\gireesh\\animation-library\\public\\projects\\Minimalistic-main\\routes\\index.html",
+      "entries": [
+        "src/components/templates/main/main.js",
+        "src/js/app.js",
+        "src/styles/libs/reset.css",
+        "src/styles/fonts/fonts.css",
+        "src/styles/fonts/iconfont.css",
+        "src/styles/style.scss",
+        "src/components/templates/main/main.scss",
+        "src/components/effects/scrollto/scrollto.js",
+        "src/components/layout/footer/footer.js",
+        "src/components/layout/header/header.js",
+        "src/components/layout/menu/menu.js",
+        "src/components/pages/index/index.js"
+      ],
+      "sourceFiles": [
+        "src/index.html",
+        "src/components/templates/main/main.html",
+        "src/components/layout/head/head.html",
+        "src/components/layout/head/fonts-preload.html",
+        "src/components/layout/header/header.html",
+        "src/components/pages/index/index.html",
+        "src/components/layout/footer/footer.html"
+      ],
+      "route": "/p/Minimalistic-main/",
+      "styles": "template.css",
+      "script": "template.js"
+    }
+  },
+  {
+    "project": "one-piece--main",
+    "entry": "index.html",
+    "routes": [
+      {
+        "source": "index.html",
+        "path": "index.html",
+        "url": "/p/one-piece--main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/one-piece--main/",
+    "issues": [],
+    "adapter": "Original HTML",
+    "builtAt": "2026-10-15T16:57:50.395Z",
+    "resourceRoot": "source-references/one-piece--main"
+  },
+  {
+    "project": "Portfolio2-main",
+    "entry": "index.html",
+    "routes": [
+      {
+        "source": "index.html",
+        "path": "index.html",
+        "url": "/p/Portfolio2-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/Portfolio2-main/",
+    "issues": [],
+    "adapter": "Original HTML",
+    "builtAt": "2026-10-15T16:57:50.486Z",
+    "resourceRoot": "source-references/Portfolio2-main"
+  },
+  {
+    "project": "Priya-main",
+    "entry": "app/page.tsx",
+    "routes": [
+      {
+        "source": "app/page.tsx",
+        "path": "",
+        "url": "/p/Priya-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/Priya-main/",
+    "issues": [
+      "Next server behavior uses a browser adapter; next/font classes use fallback fonts. Server-only operations are unavailable."
+    ],
+    "adapter": "React browser adapter",
+    "builtAt": "2026-10-15T16:57:51.822Z",
+    "resourceRoot": "source-references/Priya-main"
+  },
+  {
+    "project": "Project1-main",
+    "entry": "src/app/page.tsx",
+    "routes": [
+      {
+        "source": "src/app/page.tsx",
+        "path": "",
+        "url": "/p/Project1-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/Project1-main/",
+    "issues": [
+      "Next server behavior uses a browser adapter; next/font classes use fallback fonts. Server-only operations are unavailable."
+    ],
+    "adapter": "React browser adapter",
+    "builtAt": "2026-10-15T16:57:57.434Z",
+    "resourceRoot": "source-references/Project1-main"
+  },
+  {
+    "project": "R-VERIE-A-Waking-Dream-main",
+    "entry": "src/app/page.tsx",
+    "routes": [
+      {
+        "source": "src/app/page.tsx",
+        "path": "",
+        "url": "/p/R-VERIE-A-Waking-Dream-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/R-VERIE-A-Waking-Dream-main/",
+    "issues": [
+      "Next server behavior uses a browser adapter; next/font classes use fallback fonts. Server-only operations are unavailable."
+    ],
+    "adapter": "React browser adapter",
+    "builtAt": "2026-10-15T16:57:58.187Z",
+    "resourceRoot": "source-references/R-VERIE-A-Waking-Dream-main"
+  },
+  {
+    "project": "radhimaa-main",
+    "entry": "index.html",
+    "routes": [
+      {
+        "source": "index.html",
+        "path": "index.html",
+        "url": "/p/radhimaa-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/radhimaa-main/",
+    "issues": [],
+    "adapter": "Original HTML",
+    "builtAt": "2026-10-15T16:57:59.342Z",
+    "resourceRoot": "source-references/radhimaa-main"
+  },
+  {
+    "project": "siaara-main",
+    "entry": "index.html",
+    "routes": [
+      {
+        "source": "account.html",
+        "path": "account.html",
+        "url": "/p/siaara-main/account.html"
+      },
+      {
+        "source": "best-sellers.html",
+        "path": "best-sellers.html",
+        "url": "/p/siaara-main/best-sellers.html"
+      },
+      {
+        "source": "cart.html",
+        "path": "cart.html",
+        "url": "/p/siaara-main/cart.html"
+      },
+      {
+        "source": "checkout.html",
+        "path": "checkout.html",
+        "url": "/p/siaara-main/checkout.html"
+      },
+      {
+        "source": "collections.html",
+        "path": "collections.html",
+        "url": "/p/siaara-main/collections.html"
+      },
+      {
+        "source": "color.html",
+        "path": "color.html",
+        "url": "/p/siaara-main/color.html"
+      },
+      {
+        "source": "contact.html",
+        "path": "contact.html",
+        "url": "/p/siaara-main/contact.html"
+      },
+      {
+        "source": "index.html",
+        "path": "index.html",
+        "url": "/p/siaara-main/"
+      },
+      {
+        "source": "login.html",
+        "path": "login.html",
+        "url": "/p/siaara-main/login.html"
+      },
+      {
+        "source": "new-arrivals.html",
+        "path": "new-arrivals.html",
+        "url": "/p/siaara-main/new-arrivals.html"
+      },
+      {
+        "source": "order.html",
+        "path": "order.html",
+        "url": "/p/siaara-main/order.html"
+      },
+      {
+        "source": "product.html",
+        "path": "product.html",
+        "url": "/p/siaara-main/product.html"
+      },
+      {
+        "source": "signup.html",
+        "path": "signup.html",
+        "url": "/p/siaara-main/signup.html"
+      },
+      {
+        "source": "wishlist.html",
+        "path": "wishlist.html",
+        "url": "/p/siaara-main/wishlist.html"
+      }
+    ],
+    "status": "built",
+    "url": "/p/siaara-main/",
+    "issues": [],
+    "adapter": "Original HTML",
+    "builtAt": "2026-10-15T16:57:59.386Z",
+    "resourceRoot": "source-references/siaara-main"
+  },
+  {
+    "project": "Software-Developer-main",
+    "entry": "index.html",
+    "routes": [
+      {
+        "source": "index.html",
+        "path": "index.html",
+        "url": "/p/Software-Developer-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/Software-Developer-main/",
+    "issues": [],
+    "adapter": "Original HTML",
+    "builtAt": "2026-10-15T16:58:00.234Z",
+    "resourceRoot": "source-references/Software-Developer-main"
+  },
+  {
+    "project": "stepai-main",
+    "entry": "dist/index.html",
+    "routes": [
+      {
+        "source": "dist/index.html",
+        "path": "index.html",
+        "url": "/p/stepai-main/"
+      },
+      {
+        "source": "dist/live/video.js",
+        "path": "video-preview.html",
+        "url": "/p/stepai-main/video-preview.html"
+      }
+    ],
+    "status": "built",
+    "url": "/p/stepai-main/",
+    "issues": [],
+    "adapter": "Original HTML",
+    "builtAt": "2026-10-15T16:58:00.261Z",
+    "resourceRoot": "source-references/stepai-main/dist"
+  },
+  {
+    "project": "Telangana-tech-main",
+    "entry": "dist/index.html",
+    "routes": [
+      {
+        "source": "dist/index.html",
+        "path": "index.html",
+        "url": "/p/Telangana-tech-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/Telangana-tech-main/",
+    "issues": [],
+    "adapter": "Original HTML",
+    "builtAt": "2026-10-15T16:58:00.428Z",
+    "resourceRoot": "source-references/Telangana-tech-main/dist"
+  },
+  {
+    "project": "thenga-main",
+    "entry": "app/page.tsx",
+    "routes": [
+      {
+        "source": "app/page.tsx",
+        "path": "",
+        "url": "/p/thenga-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/thenga-main/",
+    "issues": [
+      "Next server behavior uses a browser adapter; next/font classes use fallback fonts. Server-only operations are unavailable."
+    ],
+    "adapter": "React browser adapter",
+    "builtAt": "2026-10-15T16:58:00.462Z",
+    "resourceRoot": "source-references/thenga-main"
+  },
+  {
+    "project": "vara-studio-main",
+    "entry": "dist/index.html",
+    "routes": [
+      {
+        "source": "dist/index.html",
+        "path": "index.html",
+        "url": "/p/vara-studio-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/vara-studio-main/",
+    "issues": [],
+    "adapter": "Original HTML",
+    "builtAt": "2026-10-15T16:58:02.302Z",
+    "resourceRoot": "source-references/vara-studio-main/dist"
+  },
+  {
+    "project": "varasaree-main",
+    "entry": "dist/index.html",
+    "routes": [
+      {
+        "source": "dist/index.html",
+        "path": "index.html",
+        "url": "/p/varasaree-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/varasaree-main/",
+    "issues": [],
+    "adapter": "Original HTML",
+    "builtAt": "2026-10-15T16:58:02.577Z",
+    "resourceRoot": "source-references/varasaree-main/dist"
+  },
+  {
+    "project": "velora-code-main",
+    "entry": "app/page.tsx",
+    "routes": [
+      {
+        "source": "app/page.tsx",
+        "path": "",
+        "url": "/p/velora-code-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/velora-code-main/",
+    "issues": [
+      "Next server behavior uses a browser adapter; next/font classes use fallback fonts. Server-only operations are unavailable."
+    ],
+    "adapter": "React browser adapter",
+    "builtAt": "2026-10-15T16:58:02.798Z",
+    "resourceRoot": "source-references/velora-code-main"
+  },
+  {
+    "project": "velora-main",
+    "entry": "app/page.tsx",
+    "routes": [
+      {
+        "source": "app/page.tsx",
+        "path": "",
+        "url": "/p/velora-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/velora-main/",
+    "issues": [
+      "Next server behavior uses a browser adapter; next/font classes use fallback fonts. Server-only operations are unavailable."
+    ],
+    "adapter": "React browser adapter",
+    "builtAt": "2026-10-15T16:58:03.726Z",
+    "resourceRoot": "source-references/velora-main"
+  },
+  {
+    "project": "VISITE-main",
+    "entry": "app/page.tsx",
+    "routes": [
+      {
+        "source": "app/page.tsx",
+        "path": "",
+        "url": "/p/VISITE-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/VISITE-main/",
+    "issues": [
+      "Next server behavior uses a browser adapter; next/font classes use fallback fonts. Server-only operations are unavailable."
+    ],
+    "adapter": "React browser adapter",
+    "builtAt": "2026-10-15T16:58:04.521Z",
+    "resourceRoot": "source-references/VISITE-main"
+  },
+  {
+    "project": "GoT-main",
+    "entry": "index.html",
+    "routes": [
+      {
+        "source": "index.html",
+        "path": "index.html",
+        "url": "/p/GoT-main/"
+      }
+    ],
+    "status": "built",
+    "url": "/p/GoT-main/",
+    "issues": [],
+    "adapter": "Original HTML",
+    "builtAt": "2026-10-15T17:12:04.622Z",
+    "resourceRoot": "source-references/GoT-main"
+  }
+]

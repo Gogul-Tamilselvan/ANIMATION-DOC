@@ -1,0 +1,13 @@
+/* Original source: Mahira-main/css/styles.css:2091. Retain source context and custom properties. */
+
+  /* ---------- shared swipe-row behaviour ---------- */
+  .w-track, .k-panels, .b-cards {
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;   /* never trap vertical scrolling */
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }

@@ -1,0 +1,7 @@
+/* Original source: Minimalistic-main/src/components/forms/range/range.scss:283. Retain source context and custom properties. */
+
+.noUi-horizontal .noUi-origin > .noUi-tooltip {
+	transform: translate(50%, 0);
+	left: auto;
+	bottom: 10px;
+}

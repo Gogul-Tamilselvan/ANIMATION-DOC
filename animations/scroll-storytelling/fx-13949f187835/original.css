@@ -1,0 +1,14 @@
+/* Original source: geetha-main/css/app.css:506. Retain source context and custom properties. */
+.gj-scroll-hint i::after {
+  content: "\2193";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  margin: -8px 0 0 -4px;
+  color: #6a4b0e;
+  font-size: 14px;
+  font-style: normal;
+  line-height: 16px;
+  animation: gj-scroll-hint-pulse 2.2s ease-in-out infinite;
+}
+.gj-scroll-hint i::after { animation: none; }

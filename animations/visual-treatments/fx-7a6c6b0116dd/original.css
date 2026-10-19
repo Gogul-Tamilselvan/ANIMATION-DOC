@@ -1,0 +1,18 @@
+/* Original source: geetha-main/css/rings.css:642. Retain source context and custom properties. */
+.gjr__rail-items {
+    gap: 10px;
+    overflow-x: auto;
+    padding: 10px 4px 20px;
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 14px, #000 calc(100% - 14px), transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0, #000 14px, #000 calc(100% - 14px), transparent 100%);
+    scrollbar-width: none;
+  }
+.gjr__rail-items {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: clamp(8px, 1.4vw, 26px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}

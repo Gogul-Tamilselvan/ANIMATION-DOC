@@ -1,0 +1,20 @@
+---
+name: fx-4f6479f4ea95
+description: "Recreate FadeIn authored instance at AboutSection.tsx:62 from Portfolio2-main using the preserved source implementation. Use when this exact effect is requested."
+---
+
+# FadeIn authored instance at AboutSection.tsx:62
+
+Use the [implementation guide](../../documentation/fx-4f6479f4ea95.md) for setup, exact timing, rendering technique, dependencies, customization and verification limits. Read the [complete original source](../../source-references/Portfolio2-main/src/sections/AboutSection.tsx) around lines 62–62; the excerpt alone may depend on its surrounding state.
+
+Trigger: Shared component trigger. 
+
+- <FadeIn delay={0} y={40}>
+
+Keep the original React implementation and its layering. Preserve source viewport conditions []. Copy companion styles and local assets from the retained source tree. Resolve project aliases and keep React providers, teardown and event ownership. Do not replace the scene with a generic fade, scale or screenshot.
+
+The [reusable context player](../../animations/layouts-cards/fx-4f6479f4ea95/implementation.mjs) is the working integration path where isolation would change behavior. Its shared API lives in [original-scene.mjs](../../components/original-scene.mjs). For a standalone component port, inspect imports and extract the dependency closure before claiming independence.
+
+Verify the actual trigger, before/after state, responsive breakpoint and reduced-motion behavior in the target application. The catalog status is scene-level implementation · unverified; a working original context is not proof of a working isolated port.
+
+Check the linked guide for browser adapter and external-resource limitations.

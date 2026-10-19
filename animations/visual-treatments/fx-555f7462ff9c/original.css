@@ -1,0 +1,9 @@
+/* Original source: Aivinci-main/src/sections/Contact.module.css:289. Retain source context and custom properties. */
+.pillBox {
+  width: 1.1em;
+  height: 1.1em;
+  border-radius: 0.3em;
+  background: var(--white);
+  flex: none;
+  transition: background-color 0.25s ease, box-shadow 0.25s ease;
+}

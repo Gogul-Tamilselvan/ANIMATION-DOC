@@ -1,0 +1,11 @@
+/* Original source: Ghost-Rider--main/styles/main.css:1624. Retain source context and custom properties. */
+#grain {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100dvh;
+  z-index: 70;
+  pointer-events: none;
+  opacity: 0.045;
+  mix-blend-mode: overlay;
+}

@@ -1,0 +1,3 @@
+/* Original source: GIRL-main/fin.css:175. Retain source context and custom properties. */
+
+.fin__call:hover::after{ transform:scaleX(1); }

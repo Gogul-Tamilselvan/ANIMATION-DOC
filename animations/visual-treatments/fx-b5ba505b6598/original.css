@@ -1,0 +1,14 @@
+/* Original source: Aivinci-main/src/components/ui/Handwriting.module.css:25. Retain source context and custom properties. */
+.pen {
+  position: absolute;
+  top: 58%;
+  left: clamp(0%, calc(var(--p) - 4%), 100%);
+  width: 0.14em;
+  height: 0.14em;
+  margin-left: -0.07em;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0;
+  transform: translateY(-50%);
+  transition: opacity 0.2s ease;
+}

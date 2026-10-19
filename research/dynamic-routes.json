@@ -1,0 +1,164 @@
+{
+  "project": "-Gireesh-Portfolio-master",
+  "sourceRoute": "app/work/[slug]/page.tsx",
+  "slugs": [
+    "heeding-marketplace",
+    "lockai",
+    "price-intelligence",
+    "oigetit-hitl",
+    "seo-growth",
+    "avengers-doomsday",
+    "got-cinematic",
+    "baahubali",
+    "ghost-rider",
+    "habu",
+    "vistarail",
+    "reverie",
+    "workflow-automation",
+    "spider-man"
+  ],
+  "routes": [
+    {
+      "source": "app/work/[slug]/page.tsx",
+      "clientSource": "app/work/[slug]/CaseView.tsx",
+      "path": "work/heeding-marketplace/",
+      "url": "/p/-Gireesh-Portfolio-master/work/heeding-marketplace/",
+      "params": {
+        "slug": "heeding-marketplace"
+      }
+    },
+    {
+      "source": "app/work/[slug]/page.tsx",
+      "clientSource": "app/work/[slug]/CaseView.tsx",
+      "path": "work/lockai/",
+      "url": "/p/-Gireesh-Portfolio-master/work/lockai/",
+      "params": {
+        "slug": "lockai"
+      }
+    },
+    {
+      "source": "app/work/[slug]/page.tsx",
+      "clientSource": "app/work/[slug]/CaseView.tsx",
+      "path": "work/price-intelligence/",
+      "url": "/p/-Gireesh-Portfolio-master/work/price-intelligence/",
+      "params": {
+        "slug": "price-intelligence"
+      }
+    },
+    {
+      "source": "app/work/[slug]/page.tsx",
+      "clientSource": "app/work/[slug]/CaseView.tsx",
+      "path": "work/oigetit-hitl/",
+      "url": "/p/-Gireesh-Portfolio-master/work/oigetit-hitl/",
+      "params": {
+        "slug": "oigetit-hitl"
+      }
+    },
+    {
+      "source": "app/work/[slug]/page.tsx",
+      "clientSource": "app/work/[slug]/CaseView.tsx",
+      "path": "work/seo-growth/",
+      "url": "/p/-Gireesh-Portfolio-master/work/seo-growth/",
+      "params": {
+        "slug": "seo-growth"
+      }
+    },
+    {
+      "source": "app/work/[slug]/page.tsx",
+      "clientSource": "app/work/[slug]/CaseView.tsx",
+      "path": "work/avengers-doomsday/",
+      "url": "/p/-Gireesh-Portfolio-master/work/avengers-doomsday/",
+      "params": {
+        "slug": "avengers-doomsday"
+      }
+    },
+    {
+      "source": "app/work/[slug]/page.tsx",
+      "clientSource": "app/work/[slug]/CaseView.tsx",
+      "path": "work/got-cinematic/",
+      "url": "/p/-Gireesh-Portfolio-master/work/got-cinematic/",
+      "params": {
+        "slug": "got-cinematic"
+      }
+    },
+    {
+      "source": "app/work/[slug]/page.tsx",
+      "clientSource": "app/work/[slug]/CaseView.tsx",
+      "path": "work/baahubali/",
+      "url": "/p/-Gireesh-Portfolio-master/work/baahubali/",
+      "params": {
+        "slug": "baahubali"
+      }
+    },
+    {
+      "source": "app/work/[slug]/page.tsx",
+      "clientSource": "app/work/[slug]/CaseView.tsx",
+      "path": "work/ghost-rider/",
+      "url": "/p/-Gireesh-Portfolio-master/work/ghost-rider/",
+      "params": {
+        "slug": "ghost-rider"
+      }
+    },
+    {
+      "source": "app/work/[slug]/page.tsx",
+      "clientSource": "app/work/[slug]/CaseView.tsx",
+      "path": "work/habu/",
+      "url": "/p/-Gireesh-Portfolio-master/work/habu/",
+      "params": {
+        "slug": "habu"
+      }
+    },
+    {
+      "source": "app/work/[slug]/page.tsx",
+      "clientSource": "app/work/[slug]/CaseView.tsx",
+      "path": "work/vistarail/",
+      "url": "/p/-Gireesh-Portfolio-master/work/vistarail/",
+      "params": {
+        "slug": "vistarail"
+      }
+    },
+    {
+      "source": "app/work/[slug]/page.tsx",
+      "clientSource": "app/work/[slug]/CaseView.tsx",
+      "path": "work/reverie/",
+      "url": "/p/-Gireesh-Portfolio-master/work/reverie/",
+      "params": {
+        "slug": "reverie"
+      }
+    },
+    {
+      "source": "app/work/[slug]/page.tsx",
+      "clientSource": "app/work/[slug]/CaseView.tsx",
+      "path": "work/workflow-automation/",
+      "url": "/p/-Gireesh-Portfolio-master/work/workflow-automation/",
+      "params": {
+        "slug": "workflow-automation"
+      }
+    },
+    {
+      "source": "app/work/[slug]/page.tsx",
+      "clientSource": "app/work/[slug]/CaseView.tsx",
+      "path": "work/spider-man/",
+      "url": "/p/-Gireesh-Portfolio-master/work/spider-man/",
+      "params": {
+        "slug": "spider-man"
+      }
+    }
+  ],
+  "status": "compiled-not-browser-verified",
+  "implementation": "Original server page only awaits params, checks PROJECTS and renders CaseView. Adapter performs the same lookup and renders exact CaseView with slug under original Layout (LanguageProvider + SmoothScroll).",
+  "requiredProps": {
+    "CaseView": {
+      "slug": "one of PROJECTS[*].slug"
+    },
+    "CaseStudy": {
+      "params": "Promise.resolve({slug}) (server signature only)"
+    }
+  },
+  "limitations": [
+    "Original metadata generation remains server-only.",
+    "next/font uses same fallback adapter as primary previews.",
+    "All 14 routes share original behavior but differ in real project cover/content.",
+    "Does not edit central build-results.json; caller should append routes to project build result."
+  ]
+}

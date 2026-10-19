@@ -1,0 +1,228 @@
+/* Driven by custom properties written every frame from the footage's clock:
+   --name --pre --fire --title --credits --flash (0–1), --sx/--sy (shake). */
+.finale {
+  --name: 0;
+  --pre: 0;
+  --fire: 0;
+  --title: 0;
+  --credits: 0;
+  --flash: 0;
+  --sx: 0px;
+  --sy: 0px;
+  position: relative;
+  height: 100vh;
+  height: 100svh;
+  min-height: 560px;
+  overflow: hidden;
+  background: #000;
+  isolation: isolate;
+  border-top: 1px solid var(--line);
+}
+
+.shake {
+  position: absolute;
+  inset: -2%;
+  transform: translate3d(var(--sx), var(--sy), 0);
+}
+.video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 40%;
+  filter: contrast(1.05);
+}
+/* The footage sinks into shadow as the fire takes over — deep enough by the
+   end that the clip's own closing title card doesn't compete with ours. */
+.dim {
+  position: absolute;
+  inset: 0;
+  background: #000;
+  opacity: calc(var(--fire) * 0.55 + var(--title) * 0.37);
+}
+.fireCanvas,
+.fx {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.fireCanvas {
+  mix-blend-mode: screen;
+}
+
+.flash {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  background: rgb(255, 205, 150);
+  mix-blend-mode: screen;
+  opacity: var(--flash);
+  pointer-events: none;
+}
+.vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(0, 0, 0, 0.6) 0%, transparent 22%, transparent 70%, rgba(0, 0, 0, 0.55) 100%),
+    radial-gradient(ellipse 85% 80% at 50% 50%, transparent 55%, rgba(0, 0, 0, 0.7) 100%);
+}
+
+/* ── The name ──────────────────────────────────────────────────────────── */
+.name {
+  position: absolute;
+  z-index: 6;
+  left: var(--gutter);
+  bottom: 16%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  opacity: min(1, calc(var(--name) * 1.4));
+  transform: translate3d(0, calc((1 - var(--name)) * 18px), 0);
+  text-shadow: 0 0 40px rgba(0, 0, 0, 0.7);
+  pointer-events: none;
+}
+.kicker {
+  font-size: clamp(10px, 0.85vw, 13px);
+  font-weight: 500;
+  letter-spacing: 0.55em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+.nameWord {
+  display: flex;
+  font-family: var(--font-title), Impact, sans-serif;
+  font-size: clamp(64px, 10vw, 190px);
+  line-height: 0.9;
+  letter-spacing: 0.16em;
+  color: #f1ede6;
+}
+/* Letters rise one after another. */
+.nameWord span {
+  --lv: clamp(0, (var(--name) * 6 - var(--i)) / 2, 1);
+  display: inline-block;
+  opacity: var(--lv);
+  transform: translate3d(0, calc((1 - var(--lv)) * 0.3em), 0);
+  filter: blur(calc((1 - var(--lv)) * 10px));
+}
+
+/* ── The title ─────────────────────────────────────────────────────────── */
+.titleBlock {
+  position: absolute;
+  z-index: 6;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 4vh;
+  pointer-events: none;
+}
+.pre {
+  margin: 0 0 1vh;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(18px, 1.8vw, 30px);
+  letter-spacing: 0.2em;
+  color: var(--ivory);
+  opacity: var(--pre);
+  text-shadow: 0 0 30px rgba(0, 0, 0, 0.8);
+}
+.title {
+  position: relative;
+  margin: 0;
+  font-family: var(--font-title), Impact, sans-serif;
+  font-weight: 400;
+  line-height: 0.86;
+  text-align: center;
+}
+.the {
+  display: block;
+  margin-bottom: 0.3em;
+  font-size: clamp(16px, 1.6vw, 28px);
+  letter-spacing: 0.34em;
+  margin-right: -0.34em;
+  color: #e0262b;
+  opacity: clamp(0, calc(var(--title) * 3 - 0.2), 1);
+  text-shadow: 0 0 22px rgba(255, 60, 30, 0.6);
+}
+.word {
+  display: flex;
+  justify-content: center;
+  font-size: clamp(84px, 14vw, 270px);
+  transform: scaleY(1.16);
+  transform-origin: 50% 0;
+  margin-bottom: 0.14em;
+  -webkit-mask-image: url("/media/logo-wear.png");
+  mask-image: url("/media/logo-wear.png");
+  -webkit-mask-size: 3.6em;
+  mask-size: 3.6em;
+}
+/* Burn-in: each letter arrives blurred and white-hot, cools to the print. */
+.letter {
+  --lv: clamp(0, (var(--title) * (var(--n) + 3) - var(--i)) / 3, 1);
+  display: inline-block;
+  margin: 0 0.01em;
+  opacity: var(--lv);
+  color: #f1ede6;
+  background: linear-gradient(180deg, #f6f1e8 0%, #ece4d6 60%, #d23a2c 84%, #9c1614 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: blur(calc((1 - var(--lv)) * 16px)) brightness(calc(1 + (1 - var(--lv)) * 1.8));
+  transform: translate3d(0, calc((1 - var(--lv)) * 0.08em), 0) scale(calc(1.08 - var(--lv) * 0.08));
+}
+
+.credits {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 3vh 0 0;
+  font-size: clamp(9px, 0.85vw, 12px);
+  letter-spacing: 0.45em;
+  text-transform: uppercase;
+  color: var(--ivory);
+  opacity: var(--credits);
+  transform: translate3d(0, calc((1 - var(--credits)) * 10px), 0);
+  text-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+}
+.credits span {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.credits i {
+  width: 28px;
+  height: 1px;
+  background: var(--red);
+}
+
+@media (max-width: 767px) {
+  .name {
+    left: 50%;
+    bottom: 20%;
+    align-items: center;
+    translate: -50% 0;
+  }
+  .nameWord {
+    font-size: clamp(56px, 20vw, 96px);
+  }
+  .word {
+    font-size: clamp(64px, 20vw, 110px);
+  }
+  .credits,
+  .credits span {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shake {
+    transform: none;
+  }
+}

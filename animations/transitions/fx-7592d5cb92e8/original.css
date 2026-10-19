@@ -1,0 +1,5 @@
+/* Original source: radhimaa-main/assets/css/sunrise.css:299. Retain source context and custom properties. */
+@keyframes sunDrift {
+  from { transform: translate3d(0, 0, 0) scale(.8);              opacity: .12; }
+  to   { transform: translate3d(var(--dx), var(--dy), 0) scale(1.15); opacity: 1; }
+}

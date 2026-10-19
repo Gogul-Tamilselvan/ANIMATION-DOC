@@ -1,0 +1,5 @@
+/* Original source: durga-main/app/globals.css:20. Retain source context and custom properties. */
+.opening-heading{font-size:17.5vw;line-height:.9;letter-spacing:-.045em}
+.opening-heading{font-family:var(--serif);font-size:clamp(78px,8.8vw,155px);line-height:.83;letter-spacing:-.045em}
+.opening-heading{font-size:10vw}
+.opening-heading{font-size:17vw}

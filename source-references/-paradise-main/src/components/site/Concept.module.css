@@ -1,0 +1,486 @@
+/* ───────────────────────────────────────────────────────────────────────────
+   The concept's sections below the hero. Layout only — motion is in
+   styles/site.css (data-reveal).
+   ─────────────────────────────────────────────────────────────────────────── */
+
+.frame {
+  position: relative;
+  overflow: hidden;
+  background: #0d0c0c;
+}
+.frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.mono img {
+  filter: grayscale(1) contrast(1.25) brightness(0.85);
+}
+.sepia img {
+  filter: sepia(0.75) saturate(0.9) contrast(1.1) brightness(0.8);
+}
+
+.redLabel {
+  margin: 0;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+.script {
+  font-family: var(--font-script), cursive;
+  line-height: 0.95;
+}
+
+/* ── 1 · Eye band ───────────────────────────────────────────────────────── */
+.band {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 81fr) minmax(0, 19fr);
+  height: clamp(150px, 16vw, 260px);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: #0a0909;
+}
+.bandMain {
+  position: relative;
+  overflow: hidden;
+}
+.bandEye {
+  position: absolute;
+  inset: 0 22% 0 26%;
+}
+.bandEye img {
+  filter: grayscale(1) contrast(1.35) brightness(1.15);
+}
+.bandEye::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #0a0909 0%, transparent 28%, transparent 55%, #0a0909 100%);
+}
+.bandWord {
+  position: absolute;
+  left: 56%;
+  top: 50%;
+  translate: 0 -50%;
+  margin: 0;
+  padding-bottom: 18px;
+  font-size: clamp(11px, 1.1vw, 17px);
+  letter-spacing: 0.95em;
+  color: #f1ede6;
+  border-bottom: 1px solid rgba(235, 227, 211, 0.35);
+  white-space: nowrap;
+}
+.bandRelease {
+  position: absolute;
+  left: 85%;
+  top: 58%;
+  translate: 0 -50%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  font-size: clamp(9px, 0.8vw, 12px);
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+.bandRelease strong {
+  font-weight: 500;
+  font-size: 1.25em;
+}
+.bandSide {
+  display: grid;
+  place-items: center;
+  border-left: 1px solid var(--line);
+  background:
+    radial-gradient(ellipse at 40% 40%, rgba(255, 255, 255, 0.05), transparent 70%),
+    #0c0b0b;
+}
+.bandScript {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: clamp(18px, 2.2vw, 36px);
+  color: rgba(235, 227, 211, 0.3);
+  transform: rotate(-12deg);
+}
+
+/* ── 2 · Story row ──────────────────────────────────────────────────────── */
+.story {
+  display: grid;
+  grid-template-columns: minmax(0, 45fr) minmax(0, 26fr) minmax(0, 20fr);
+  gap: clamp(20px, 3vw, 44px);
+  align-items: start;
+  padding: clamp(36px, 4vw, 64px) var(--gutter);
+  border-bottom: 1px solid var(--line);
+}
+.teaser {
+  position: relative;
+}
+.teaserFrame {
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--line);
+}
+.caption {
+  margin: 14px 0 0;
+  font-size: 9px;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--ivory-dim);
+}
+
+.storyText {
+  padding-top: 4px;
+}
+.storyTitle {
+  margin: 14px 0 0;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(26px, 2.9vw, 48px);
+  line-height: 1.02;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  color: #f1ede6;
+}
+.storyTitle span {
+  display: block;
+}
+.storyTitle .accent {
+  color: var(--red);
+  font-weight: 600;
+  font-size: 1.08em;
+}
+.storyBody {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55em;
+  margin: 18px 0 26px;
+  font-size: clamp(9px, 0.72vw, 11px);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ivory);
+}
+.outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 18px;
+  border: 1px solid var(--red);
+  font-size: 9px;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--ivory);
+  transition: background-color 0.45s var(--ease-cine);
+}
+.outline:hover {
+  background: rgba(199, 40, 45, 0.12);
+}
+.arrow {
+  position: relative;
+  width: 14px;
+  height: 1px;
+  background: currentColor;
+  transition: transform 0.45s var(--ease-cine);
+}
+.arrow::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: -3px;
+  width: 6px;
+  height: 6px;
+  border-top: 1px solid currentColor;
+  border-right: 1px solid currentColor;
+  transform: rotate(45deg);
+}
+.outline:hover .arrow,
+.tile:hover .arrow {
+  transform: translateX(5px);
+}
+
+.card {
+  aspect-ratio: 3 / 4.3;
+  border: 1px solid rgba(235, 227, 211, 0.25);
+}
+.cardScript {
+  position: absolute;
+  right: 8%;
+  bottom: 10%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-size: clamp(20px, 2.3vw, 38px);
+  color: #d8242a;
+  transform: rotate(-14deg);
+}
+.pager {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 14px;
+  font-size: 9px;
+  letter-spacing: 0.3em;
+  color: var(--ivory-dim);
+}
+.pager::before {
+  content: "";
+  width: 18px;
+  height: 1px;
+  background: var(--ivory-dim);
+}
+
+/* ── 3 · Four tiles ─────────────────────────────────────────────────────── */
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-bottom: 1px solid var(--line);
+}
+.tile {
+  position: relative;
+  display: block;
+  height: clamp(170px, 19vw, 300px);
+  border-right: 1px solid var(--line);
+  color: var(--ivory);
+}
+.tile:last-child {
+  border-right: 0;
+}
+.tile .frame {
+  position: absolute;
+  inset: 0;
+}
+.tile .frame img {
+  transition: transform 0.9s var(--ease-cine);
+}
+.tile:hover .frame img {
+  transform: scale(1.02);
+}
+.tile .frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.45) 0%, transparent 35%, transparent 60%, rgba(0, 0, 0, 0.7) 100%);
+}
+.tileLabel {
+  position: absolute;
+  left: 22px;
+  top: 18px;
+  z-index: 1;
+  font-size: clamp(10px, 0.9vw, 13px);
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+.tileAction {
+  position: absolute;
+  left: 22px;
+  bottom: 20px;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 8.5px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+.tileAction .arrow {
+  width: 18px;
+}
+
+/* ── 4 · "Paradise belongs to the brave" ───────────────────────────────── */
+.cta {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 76fr) minmax(0, 24fr);
+  align-items: center;
+  height: clamp(240px, 26vw, 420px);
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+}
+.ctaImage {
+  position: absolute;
+  inset: 0 24% 0 0;
+}
+.ctaImage img {
+  filter: grayscale(1) contrast(1.3) brightness(0.85);
+  object-position: 50% 35%;
+}
+.ctaImage::before {
+  /* Red wash over the crowd. */
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: #b01a1a;
+  mix-blend-mode: multiply;
+  opacity: 0.7;
+}
+.ctaImage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(90deg, rgba(8, 7, 7, 0.05) 0%, rgba(8, 7, 7, 0.35) 55%, #080707 100%);
+}
+.ctaScript {
+  position: relative;
+  z-index: 2;
+  grid-column: 1;
+  justify-self: center;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  transform: rotate(-12deg);
+  translate: 8% 0;
+}
+.ctaScript span:nth-child(1) {
+  font-size: clamp(44px, 5.4vw, 90px);
+  color: #d8242a;
+}
+.ctaScript span:nth-child(2) {
+  margin-left: 18%;
+  font-size: clamp(22px, 2.6vw, 44px);
+  color: rgba(235, 227, 211, 0.6);
+}
+.ctaScript span:nth-child(3) {
+  margin-left: 32%;
+  font-size: clamp(28px, 3.4vw, 56px);
+  color: #c92a2a;
+}
+.ctaSide {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+.social {
+  display: flex;
+  gap: 26px;
+}
+.social a {
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  color: var(--ivory);
+  opacity: 0.8;
+  transition: opacity 0.45s var(--ease-cine), transform 0.45s var(--ease-cine);
+}
+.social a:hover {
+  opacity: 1;
+  transform: translate3d(0, -2px, 0);
+}
+.social svg {
+  width: 17px;
+  height: 17px;
+}
+
+/* ── 5 · Footer strip ──────────────────────────────────────────────────── */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 26px var(--gutter) 30px;
+}
+.footerMark {
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
+}
+.footerMark strong {
+  font-family: var(--font-title), Impact, sans-serif;
+  font-weight: 400;
+  font-size: 22px;
+  letter-spacing: 0.1em;
+  color: #f1ede6;
+}
+.footerSmall {
+  font-size: 8.5px;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--ivory-dim);
+}
+
+/* ── Tablet ─────────────────────────────────────────────────────────────── */
+@media (max-width: 1199px) {
+  .story {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .storyCard {
+    display: none;
+  }
+  .tiles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .tile:nth-child(2) {
+    border-right: 0;
+  }
+  .tile:nth-child(-n + 2) {
+    border-bottom: 1px solid var(--line);
+  }
+}
+
+/* ── Mobile ─────────────────────────────────────────────────────────────── */
+@media (max-width: 767px) {
+  .band {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+  .bandMain {
+    height: 200px;
+  }
+  .bandEye {
+    inset: 0;
+    opacity: 0.55;
+  }
+  .bandWord {
+    left: 50%;
+    top: 42%;
+    translate: -50% -50%;
+    font-size: 12px;
+    letter-spacing: 0.55em;
+    white-space: nowrap;
+  }
+  .bandRelease {
+    left: 50%;
+    top: auto;
+    bottom: 22px;
+    translate: -50% 0;
+    align-items: center;
+  }
+  .bandSide {
+    padding: 26px 0;
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+  .story {
+    grid-template-columns: 1fr;
+  }
+  .tiles {
+    grid-template-columns: 1fr;
+  }
+  .tile {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .cta {
+    grid-template-columns: 1fr;
+    height: auto;
+    padding: 64px 0 48px;
+    gap: 44px;
+  }
+  .ctaImage {
+    inset: 0;
+  }
+  .ctaScript {
+    translate: 0 0;
+  }
+}

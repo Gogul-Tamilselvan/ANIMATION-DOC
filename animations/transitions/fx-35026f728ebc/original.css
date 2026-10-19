@@ -1,0 +1,14 @@
+/* Original source: velora-main/app/globals.css:564. Retain source context and custom properties. */
+.card-plus { position: absolute;
+  right: 17px;
+  top: 62px;
+  border: 1px solid #fff7;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  opacity: 0;
+  transform: rotate(-45deg);
+  transition: 0.35s;
+  z-index: 3; }

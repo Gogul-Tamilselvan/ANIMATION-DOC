@@ -1,0 +1,2 @@
+/* Original source: varasaree-main/dist/styles.css:2. Retain source context and custom properties. */
+.pill { border:1px solid #bbb7b0;border-radius:30px;padding:9px 15px;font-size:9px;display:flex;gap:25px;background:#fff;transition:background .3s,color .3s }

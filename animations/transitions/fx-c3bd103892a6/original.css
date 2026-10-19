@@ -1,0 +1,2 @@
+/* Original source: varasaree-main/dist/styles.css:2. Retain source context and custom properties. */
+.reveal { opacity:0;transform:translateY(30px);transition:opacity 1s,transform 1.3s var(--ease) }

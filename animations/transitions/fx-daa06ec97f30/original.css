@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/live.css:154. Retain source context and custom properties. */
+.live-chip { display: inline-flex; align-items: center; gap: 8px; height: 38px; padding: 0 14px 0 12px; margin-left: auto; min-width: 0; flex: 0 1 340px; border-radius: 30px; font-size: 11.5px; overflow: hidden; background: rgb(12 52 116 / .05); transition: background .3s }

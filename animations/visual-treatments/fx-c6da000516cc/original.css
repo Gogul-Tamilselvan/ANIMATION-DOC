@@ -1,0 +1,7 @@
+/* Original source: cinematic-portofilo-main/src/styles/projects.css:33. Retain source context and custom properties. */
+.gallery__world {
+  position: absolute;
+  inset: 0;
+  perspective: 1200px;
+  perspective-origin: 50% 42%;
+}

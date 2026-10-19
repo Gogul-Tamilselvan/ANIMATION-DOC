@@ -1,0 +1,9 @@
+/* Original source: Mahira-main/css/shop.css:505. Retain source context and custom properties. */
+
+
+.summary {
+  position: sticky; top: calc(var(--s-hdr) + 18px);
+  padding: clamp(20px, 2.6vw, 28px);
+  background: linear-gradient(180deg, var(--s-ivory-hi), var(--s-ivory));
+  border: 1px solid var(--s-line);
+}

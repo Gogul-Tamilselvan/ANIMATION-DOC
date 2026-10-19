@@ -1,0 +1,8 @@
+/* Original source: GoT-main/src/styles/portal.css:31. Retain source context and custom properties. */
+
+@keyframes cta-ignite {
+  0% { transform: scale(1); box-shadow: 0 0 0 rgba(232, 164, 77, 0); }
+  30% { transform: scale(0.965); }
+  60% { transform: scale(1.03); box-shadow: 0 0 70px rgba(232, 164, 77, 0.55); }
+  100% { transform: scale(1); box-shadow: 0 0 34px rgba(232, 164, 77, 0.3); }
+}

@@ -1,0 +1,11 @@
+/* Original source: Mahira-main/css/styles.css:1860. Retain source context and custom properties. */
+
+.f-field button {
+  position: absolute; right: 5px; top: 50%; transform: translateY(-50%);
+  width: clamp(38px, 2.8vw, 46px); height: clamp(38px, 2.8vw, 46px);
+  border-radius: 50%;
+  background: linear-gradient(120deg, #d5b06a, #bd9351);
+  color: var(--ink-on-gold);
+  display: inline-flex; align-items: center; justify-content: center;
+  transition: transform 0.4s var(--ease), box-shadow 0.4s;
+}

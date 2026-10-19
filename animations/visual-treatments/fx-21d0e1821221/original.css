@@ -1,0 +1,8 @@
+/* Original source: Mahira-main/css/auth.css:74. Retain source context and custom properties. */
+
+.auth-utils .util {
+  width: 40px; height: 40px;
+  display: inline-flex; align-items: center; justify-content: center;
+  color: var(--au-walnut);
+  transition: color 0.3s var(--ease), transform 0.3s var(--ease);
+}

@@ -1,0 +1,17 @@
+/* Original source: -Gireesh-Portfolio-master/app/work/[slug]/case.module.css:9. Retain source context and custom properties. */
+.bar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 44px;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+.bar {
+    padding: 14px 20px;
+  }

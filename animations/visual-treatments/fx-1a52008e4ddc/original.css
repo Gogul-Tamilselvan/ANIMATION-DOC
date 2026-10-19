@@ -1,0 +1,7 @@
+/* Original source: Mahira-main/css/styles.css:208. Retain source context and custom properties. */
+
+.nav-l, .nav-r {
+  position: absolute; top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+}

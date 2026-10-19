@@ -1,0 +1,15 @@
+/* Original source: Bahubali-main/src/app/globals.css:1060. Retain source context and custom properties. */
+.ptitle-fogroll {
+  position: absolute;
+  left: -20%;
+  right: -20%;
+  bottom: -6%;
+  height: 46%;
+  background:
+    radial-gradient(60% 100% at 30% 100%, rgba(60, 110, 190, 0.2), transparent 70%),
+    radial-gradient(52% 100% at 72% 100%, rgba(40, 80, 160, 0.18), transparent 72%);
+  filter: blur(26px);
+  mix-blend-mode: screen;
+  opacity: 0;
+  pointer-events: none;
+}

@@ -1,0 +1,709 @@
+#scene {
+	// LAYOUT
+	position: absolute;
+	z-index: -1;
+
+	// SIZE
+	width: 100%;
+	height: 100%;
+}
+
+// --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+.hero {
+	position: relative;
+	display: grid;
+	align-items: end;
+	min-height: 100dvh;
+
+	&__container {
+		@include adaptiveValue('padding-top', 80, 40);
+		@include adaptiveValue('padding-bottom', 80, 50);
+	}
+}
+
+// --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+.service-summery {
+	// LAYOUT
+	overflow: hidden;
+
+	// TYPOGRAPHY
+	text-align: center;
+
+	// SIZE
+	@include adaptiveValue('padding-top', 100, 40);
+	@include adaptiveValue('padding-bottom', 100, 40);
+
+	&__item {
+		// LAYOUT
+		// (none)
+
+		// TYPOGRAPHY
+		font-weight: 300;
+		line-height: 1.2;
+		letter-spacing: toEm(-2.5, 40);
+
+		// SIZE
+		@include adaptiveValue('font-size', 40, 20);
+
+		&--row {
+			// LAYOUT
+			display: flex;
+			align-items: center;
+			justify-content: center;
+
+			// SIZE
+			gap: 12px;
+		}
+	}
+
+	&__line {
+		// VISUAL
+		background-color: $goldColor;
+
+		// SIZE
+		@include adaptiveValue('width', 80, 30);
+		@include adaptiveValue('height', 4, 2);
+	}
+}
+
+#title-service-2 {
+	// EFFECTS
+	transform: translateX(4rem);
+}
+
+#title-service-3 {
+	// EFFECTS
+	transform: translateX(-12rem);
+}
+
+#title-service-4 {
+	// EFFECTS
+	transform: translateX(12rem);
+}
+
+/* visually hidden helper */
+.visually-hidden {
+	// LAYOUT
+	position: absolute !important;
+	overflow: hidden;
+	white-space: nowrap;
+	clip: rect(0, 0, 0, 0);
+
+	// SIZE
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+
+	// VISUAL
+	border: 0;
+}
+
+// --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+.services {
+	// VISUAL
+	background-color: $mainColor;
+	color: $secondaryColor;
+
+	// SIZE
+	@include adaptiveValue('border-top-right-radius', 30, 18);
+	@include adaptiveValue('border-top-left-radius', 30, 18);
+	@include adaptiveValue('padding-top', 70, 35);
+	@include adaptiveValue('padding-bottom', 70, 40);
+
+	&__stack {
+		// LAYOUT
+		position: relative;
+	}
+}
+
+// ----------------- Sticky Service Cards -----------------
+
+.services__stack {
+	// LAYOUT
+	position: relative;
+}
+
+.service-card {
+	// LAYOUT
+	position: sticky;
+	top: 0;
+
+	// VISUAL
+	background-color: $mainColor;
+	border-top: 2px solid $opWhiteColor;
+
+	// EFFECTS
+	transform: none !important;
+	will-change: auto !important;
+
+	// SIZE
+	@include adaptiveValue('padding-top', 24, 20);
+
+	&:not(:last-child) {
+		// SIZE
+		@include adaptiveValue('padding-bottom', 48, 35);
+	}
+
+	&__inner {
+		// LAYOUT
+		display: flex;
+		align-items: flex-start;
+		justify-content: space-between;
+
+		// SIZE
+		max-width: 800px;
+		gap: 16px;
+	}
+
+	&__content {
+		// LAYOUT
+		display: flex;
+		flex-direction: column;
+
+		// SIZE
+		width: 100%;
+		gap: 15px;
+
+		// TYPOGRAPHY
+		font-weight: 300;
+	}
+
+	&__title {
+		// TYPOGRAPHY
+		font-weight: 400;
+
+		// SIZE
+		@include adaptiveValue('font-size', 40, 23);
+	}
+
+	&__desc {
+		// VISUAL
+		color: $secondaryColor;
+		opacity: 0.6;
+
+		// TYPOGRAPHY
+		line-height: 1.3;
+		letter-spacing: 0.06em;
+
+		// SIZE
+		@include adaptiveValue('font-size', 18, 16);
+	}
+
+}
+
+.list {
+	// LAYOUT
+	display: grid;
+	counter-reset: item;
+
+	// SIZE
+	gap: 12px;
+
+	// VISUAL
+	color: $secondaryColor;
+	opacity: 0.8;
+
+	// TYPOGRAPHY
+	list-style-type: none;
+
+	li {
+		// LAYOUT
+		position: relative;
+
+		// TYPOGRAPHY
+		line-height: 1.5;
+
+		// SIZE
+		@include adaptiveValue('font-size', 30, 16);
+		@include adaptiveValue('padding-left', 40, 30);
+
+		&::before {
+			// LAYOUT
+			position: absolute;
+			left: 0;
+			top: 50%;
+
+			// TYPOGRAPHY
+			counter-increment: item;
+			content: counter(item, decimal-leading-zero);
+
+			// VISUAL
+			color: $opWhiteColor;
+
+			// SIZE
+			@include adaptiveValue('font-size', 14, 12);
+
+			// EFFECTS
+			transform: translateY(-50%);
+		}
+
+		&:not(:last-child) {
+			// VISUAL
+			border-bottom: 1.5px solid $opWhiteColor;
+		}
+	}
+}
+
+// --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+.about {
+	// VISUAL
+	background-color: $mainColor;
+
+	// SIZE
+	@include adaptiveValue('border-bottom-right-radius', 30, 18);
+	@include adaptiveValue('border-bottom-left-radius', 30, 18);
+	@include adaptiveValue('padding-top', 70, 30);
+	@include adaptiveValue('padding-bottom', 70, 30);
+
+	&__content {
+		// LAYOUT
+		display: grid;
+		align-items: center;
+
+		// SIZE
+		row-gap: 25px;
+		@include adaptiveValue('column-gap', 50, 20, 0, 1920, 767.98);
+
+		@media (min-width: toEm($mobile)) {
+			// LAYOUT
+			grid-template-columns: auto minmax(350px, 1fr);
+		}
+	}
+
+	&__image {
+		// LAYOUT
+		object-fit: cover;
+
+		// SIZE
+		width: 100%;
+		height: 100%;
+		aspect-ratio: 512 / 640;
+		@include adaptiveValue('border-radius', 24, 18);
+
+		@media (min-width: toEm($mobile)) {
+			// SIZE
+			max-width: 512px;
+		}
+	}
+
+	&__text {
+		// SIZE
+		width: 100%;
+		@include adaptiveValue('font-size', 30, 16);
+
+		// VISUAL
+		color: $secondaryColor;
+		opacity: 0.7;
+
+		// TYPOGRAPHY
+		font-weight: 300;
+		letter-spacing: 0.04em;
+		line-height: 1.4;
+
+		&:not(:last-child) {
+			// SIZE
+			@include adaptiveValue('margin-bottom', 30, 20);
+		}
+	}
+
+	&__list {
+		// LAYOUT
+		display: grid;
+
+		// SIZE
+		gap: 10px;
+	}
+
+	&__item {
+		// LAYOUT
+		display: flex;
+		align-items: flex-start;
+
+		// SIZE
+		gap: 12px;
+		@include adaptiveValue('font-size', 25, 14);
+
+		// VISUAL
+		color: $secondaryColor;
+
+		// TYPOGRAPHY
+		line-height: 1.5;
+	}
+
+	&__icon {
+		// LAYOUT
+		flex: 0 0 auto;
+
+		// VISUAL
+		color: $secondaryColor;
+		opacity: 0.8;
+	}
+}
+
+// --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+.works {
+	// SIZE
+	@include adaptiveValue('padding-top', 70, 35);
+	@include adaptiveValue('padding-bottom', 70, 40);
+
+	&__item {
+		// LAYOUT
+		position: relative;
+
+		&::before {
+			// LAYOUT
+			content: '';
+			position: absolute;
+			left: 0;
+			right: 0;
+			bottom: 0;
+			z-index: 0;
+
+			// SIZE
+			height: 0;
+			width: 1000%;
+
+			// VISUAL
+			background-color: $mainColor;
+
+			// EFFECTS
+			transform: translateX(-50%);
+			transition: height 0.2s ease;
+		}
+
+		> * {
+			// LAYOUT
+			position: relative;
+			z-index: 1;
+		}
+
+		// Defined once so the tap and hover paths cannot drift apart.
+		@mixin work-card-active {
+			.work-card__title-row {
+				// EFFECTS
+				transform: translateX(10px);
+			}
+
+			.work-card__title {
+				// VISUAL
+				color: $secondaryColor;
+			}
+
+			.work-card__desc {
+				// VISUAL
+				color: $secondaryColor;
+
+				// EFFECTS
+				transform: translateX(10px);
+			}
+
+			.work-card__meta-item {
+				// VISUAL
+				color: $secondaryColor;
+
+				// EFFECTS
+				transform: translateX(10px);
+			}
+
+			.work-card__arrow {
+				// VISUAL
+				color: $secondaryColor;
+
+				// EFFECTS
+				transform: translateX(-10px);
+			}
+
+			&::before {
+				// SIZE
+				height: 100%;
+			}
+		}
+
+		// Touch equivalent of the hover state, applied on tap.
+		&.--tapped {
+			@include work-card-active;
+		}
+
+		// Stays media-gated so it cannot stick after a tap on touch.
+		@media (any-hover: hover) {
+			&:hover {
+				@include work-card-active;
+			}
+		}
+	}
+}
+
+.work-card {
+	&__link {
+		// LAYOUT
+		display: grid;
+
+		// SIZE
+		@include adaptiveValue('padding-top', 15, 10);
+		@include adaptiveValue('padding-bottom', 15, 10);
+	}
+
+	&__content {
+		// LAYOUT
+		display: grid;
+	}
+
+	&__top {
+		// LAYOUT
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		position: relative;
+
+		// SIZE
+		@include adaptiveValue('column-gap', 30, 10);
+		@include adaptiveValue('padding-bottom', 15, 10);
+
+		&::before {
+			// LAYOUT
+			content: '';
+			position: absolute;
+			left: -30px;
+			bottom: 0;
+
+			// SIZE
+			width: 1000%;
+			height: 1.3px;
+
+			// VISUAL
+			background-color: $mainColor;
+		}
+
+		&:not(:last-child) {
+			// SIZE
+			margin-bottom: 10px;
+		}
+	}
+
+	&__title-row {
+		// LAYOUT
+		overflow: hidden;
+
+		// EFFECTS
+		transition: transform 0.4s ease;
+	}
+
+	&__title {
+		// TYPOGRAPHY
+		line-height: 1.3;
+
+		// SIZE
+		@include adaptiveValue('font-size', 40, 18);
+
+		// EFFECTS
+		transition: color 0.2s ease;
+	}
+
+	&__arrow {
+		// LAYOUT
+		display: grid;
+		place-items: center;
+
+		// EFFECTS
+		transition: color 0.2s ease, transform 0.2s ease;
+
+		svg {
+			// SIZE
+			@include adaptiveValue('width', 30, 20);
+			@include adaptiveValue('height', 30, 20);
+		}
+	}
+
+	&__desc {
+		// TYPOGRAPHY
+		font-weight: 300;
+		line-height: 1.5;
+
+		// SIZE
+		@include adaptiveValue('font-size', 20, 15);
+		@include adaptiveValue('max-width', 900, 600);
+		@include adaptiveValue('padding-bottom', 15, 10);
+
+		// EFFECTS
+		transition: color 0.2s ease, transform 0.2s ease;
+	}
+
+	&__meta {
+		// LAYOUT
+		display: flex;
+		align-items: center;
+		flex-wrap: wrap;
+
+		// SIZE
+		@include adaptiveValue('column-gap', 15, 10);
+		@include adaptiveValue('row-gap', 10, 5);
+	}
+
+	&__meta-item {
+		// TYPOGRAPHY
+		font-weight: 300;
+		line-height: 1.3;
+		text-transform: uppercase;
+
+		// SIZE
+		@include adaptiveValue('font-size', 18, 14);
+
+		// EFFECTS
+		transition: color 0.2s ease, transform 0.2s ease;
+	}
+}
+
+// --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+.contact-summary {
+	// LAYOUT
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: space-between;
+
+	// SIZE
+	min-height: 100vh;
+	gap: 48px;
+
+	&__marquee {
+		// SIZE
+		width: 100%;
+
+		// LAYOUT
+		align-self: stretch;
+	}
+
+	&__quote {
+		// TYPOGRAPHY
+		text-align: center;
+		font-weight: 300;
+	}
+
+	&__quote-text {
+		// TYPOGRAPHY
+		line-height: 1.1;
+
+		// SIZE
+		@include adaptiveValue('font-size', 64, 20);
+	}
+
+	&__quote-strong {
+		// TYPOGRAPHY
+		font-weight: 700;
+	}
+
+	&__quote-italic {
+		// TYPOGRAPHY
+		font-style: italic;
+	}
+
+	&__quote-accent {
+		// VISUAL
+		color: $goldColor;
+	}
+}
+
+.marquee {
+	// LAYOUT
+	overflow: hidden;
+
+	// SIZE
+	width: 100%;
+	padding: 16px 0;
+
+	// TYPOGRAPHY
+	text-transform: uppercase;
+
+	&--dark {
+		// VISUAL
+		background-color: $mainColor;
+		color: $secondaryColor;
+
+		.arrow {
+			// VISUAL
+			color: $secondaryColor;
+		}
+	}
+
+	&--light {
+		// VISUAL
+		background-color: transparent;
+		color: $mainColor;
+	}
+
+	&--bordered {
+		// VISUAL
+		border-top: 1px solid $mainColor;
+		border-bottom: 1px solid $mainColor;
+	}
+
+	&__inner {
+		// LAYOUT
+		display: flex;
+
+		// SIZE
+		@include adaptiveValue('column-gap', 30, 15);
+
+		// EFFECTS
+		will-change: transform;
+		transform: translate3d(0, 0, 0);
+	}
+
+	&__part {
+		// LAYOUT
+		display: flex;
+		align-items: center;
+		flex-shrink: 0;
+
+		// SIZE
+		@include adaptiveValue('font-size', 40, 20);
+		@include adaptiveValue('column-gap', 30, 15);
+
+		// TYPOGRAPHY
+		font-weight: 300;
+		letter-spacing: 0.08em;
+	}
+}
+
+.arrow {
+	// LAYOUT
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+	// SIZE
+	@include adaptiveValue('width', 50, 30);
+	@include adaptiveValue('height', 60, 40);
+
+	// EFFECTS
+	transform: rotate(90deg);
+	transition: transform 1s cubic-bezier(0.075, 0.82, 0.165, 1);
+
+	&.active {
+		// EFFECTS
+		transform: rotate(-90deg);
+	}
+
+	&__icon {
+		// LAYOUT
+		display: block;
+
+		// SIZE
+		width: 100%;
+		height: 100%;
+
+		&--rev {
+			// EFFECTS
+			rotate: 180deg;
+		}
+	}
+}
+
+

@@ -1,0 +1,4 @@
+/* Original source: siaara-main/css/section2.css:174. Retain source context and custom properties. */
+.na-cta svg { width: 1.7em;
+  flex: none;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1); }

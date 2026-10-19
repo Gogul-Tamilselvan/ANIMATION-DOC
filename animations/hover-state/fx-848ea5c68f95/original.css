@@ -1,0 +1,7 @@
+/* Original source: -paradise-main/src/components/CinematicText.module.css:452. Retain source context and custom properties. */
+.world2:hover .arrow {
+  width: 96px;
+  background: var(--gold-hi);
+  color: var(--gold-hi);
+}
+.world2:hover .arrow { width: 44px; }

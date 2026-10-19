@@ -1,0 +1,5 @@
+/* Original source: Enigma-main/src/app/globals.css:720. Retain source context and custom properties. */
+.connect-cta:hover .connect-cta__rule,
+  .connect-cta:focus-visible .connect-cta__rule {
+    transform: scaleX(1);
+  }

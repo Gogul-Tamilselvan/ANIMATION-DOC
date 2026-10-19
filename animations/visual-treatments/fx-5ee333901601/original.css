@@ -1,0 +1,11 @@
+/* Original source: -paradise-main/src/components/site/Concept.module.css:312. Retain source context and custom properties. */
+.ctaImage::before {
+  /* Red wash over the crowd. */
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: #b01a1a;
+  mix-blend-mode: multiply;
+  opacity: 0.7;
+}

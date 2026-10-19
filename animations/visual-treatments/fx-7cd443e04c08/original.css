@@ -1,0 +1,11 @@
+/* Original source: geetha-main/css/men-rings.css:424. Retain source context and custom properties. */
+.gjmr__featured-name {
+  margin: 0 0 0.9vw;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 600;
+  font-size: clamp(24px, 2.2vw, 38px);
+  line-height: 1.1;
+  color: #6d5124;
+  transition: color 0.4s ease;
+}
+.gjmr__featured-name { font-size: 26px; }

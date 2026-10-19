@@ -1,0 +1,9 @@
+/* Original source: Minimalistic-main/src/components/layout/header/header.scss:127. Retain source context and custom properties. */
+
+			opacity: 1;
+			transform: none;
+			transition: none;
+
+			[data-anim-menu-open] &:nth-child(n) {
+				transition-delay: 0s;
+			}

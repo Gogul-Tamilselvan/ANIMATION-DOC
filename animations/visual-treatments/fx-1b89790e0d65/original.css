@@ -1,0 +1,8 @@
+/* Original source: GIRL-main/looks.css:483. Retain source context and custom properties. */
+
+.looks__dots b::after{
+  content:"";
+  width:calc(20 * var(--ku)); height:1px;
+  background:rgba(255,255,255,.22);
+  transition:background .4s ease, width .4s ease;
+}

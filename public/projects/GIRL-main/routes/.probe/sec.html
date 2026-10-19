@@ -1,0 +1,16 @@
+<!DOCTYPE html><html><head><base href="/p/GIRL-main/.probe/"><script src="/preview-runtime.js"></script><meta charset="utf-8"><style>html,body{margin:0;background:#000;overflow:hidden}iframe{border:0;width:1536px;height:1024px;display:block}</style></head><body>
+<iframe id="f" src="/p/GIRL-main/index.html"></iframe>
+<script>
+const Q = location.search;
+const SEC = (Q.match(/sec=(\w+)/)||[0,'hero'])[1];
+const T = +(Q.match(/t=([\d.]+)/)||[0,0])[1];
+document.getElementById('f').onload = () => {
+  const w = document.getElementById('f').contentWindow, d = w.document;
+  setTimeout(() => {
+    const s = d.getElementById(SEC);
+    const run = Math.max(1, s.offsetHeight - w.innerHeight);
+    w.scrollTo(0, s.offsetTop + run * T);
+    setTimeout(() => { w.dispatchEvent(new Event('scroll')); }, 80);
+  }, 900);
+};
+</script></body></html>

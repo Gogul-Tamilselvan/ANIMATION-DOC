@@ -1,0 +1,7 @@
+/* Original source: one-piece--main/css/style.css:502. Retain source context and custom properties. */
+
+
+.opener__film {
+  z-index: 2;
+  clip-path: inset(var(--arch-top) calc(50% - var(--arch-w) / 2) var(--arch-bottom) calc(50% - var(--arch-w) / 2) round calc(var(--arch-w) / 2) calc(var(--arch-w) / 2) 0 0);
+}

@@ -1,0 +1,12 @@
+/* Original source: mamitha-baiju-main/src/index.css:257. Retain source context and custom properties. */
+
+  .float-a,
+  .float-b,
+  .float-c,
+  .float-d,
+  .wing-fold,
+  .wing-photo,
+  .wave-bar,
+  .scroll-dot {
+    animation: none !important;
+  }

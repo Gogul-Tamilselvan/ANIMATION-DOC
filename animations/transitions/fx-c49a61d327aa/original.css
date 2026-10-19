@@ -1,0 +1,2 @@
+/* Original source: VISITE-main/app/globals.css:7. Retain source context and custom properties. */
+@keyframes bird-drift{from{transform:translate3d(-7px,8px,0)}to{transform:translate3d(15px,-7px,0)}}

@@ -1,0 +1,14 @@
+/* Original source: one-piece--main/css/style.css:217. Retain source context and custom properties. */
+
+.prologue__intro {
+  position: absolute; inset: 4vh 0 0; z-index: 4;
+  width: min(640px, 84vw); height: fit-content;
+  margin: auto;
+  text-align: center;
+  color: var(--white);
+  font-weight: 500;
+  font-size: clamp(17px, 1.3vw, 23px);
+  line-height: 1.95;
+  text-shadow: 0 2px 34px rgba(18, 0, 4, .75);
+  visibility: hidden;
+}

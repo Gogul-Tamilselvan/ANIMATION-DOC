@@ -1,0 +1,12 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/components/forms/rating/rating.scss:47. Retain source context and custom properties. */
+
+				content: "";
+				position: absolute;
+				right: 0;
+				top: 0;
+				height: 100%;
+				width: $starGap;
+				transform: translateX(100%);
+				[data-rating="set"] & {
+					cursor: pointer;
+				}

@@ -1,0 +1,354 @@
+{
+  "entries": [
+    {
+      "project": "R-VERIE-A-Waking-Dream-main",
+      "name": "Magnetic",
+      "source": "src/components/motion/Magnetic.tsx",
+      "exportName": "Magnetic",
+      "copiedModule": "components/extracted/R-VERIE-A-Waking-Dream-main/src/components/motion/Magnetic.tsx",
+      "props": {
+        "strength": 0.35
+      },
+      "trigger": "mouse",
+      "previewUrl": "/extracted/index.html?index=0",
+      "status": "browser-verified-original-primitive",
+      "cssDependencies": "Utility CSS only: relative,flex,flex-wrap,inline-flex,inline-block,overflow-hidden,align-bottom,will-change-transform,whitespace-nowrap,mr-[0.28em],mt-[0.1em]. Include Tailwind or equivalent supplied preview rules.",
+      "setup": "Install react,framer-motion,clsx,tailwind-merge; copy whole extracted project src closure. Import named/default export as documented. No original assets required.",
+      "verificationReference": "research/extracted-primitives-verification.json",
+      "propContractSource": "type MagneticProps = {\n  children: ReactNode;\n  /** How strongly the element follows the cursor (0–1). */\n  strength?: number;\n  className?: string;\n}",
+      "dependencies": [
+        "react",
+        "framer-motion"
+      ],
+      "usageExample": "import {Magnetic} from './components/extracted/R-VERIE-A-Waking-Dream-main/src/components/motion/Magnetic.tsx';\n<Magnetic {...{\"strength\": 0.35}}>Your content</Magnetic>",
+      "customization": "Use the documented original props; change source motion tokens in the copied local lib/motion.ts only if deliberately creating a variant. No original animation logic is replaced.",
+      "accessibility": "Original behavior retained: Magnetic and Parallax inspect prefers-reduced-motion. Other extracted primitives lack an explicit reduced-motion switch; application integrators should wrap or configure them to match their accessibility policy.",
+      "cleanup": "Unmount/remount exercised in browser with subsequent scroll/pointer input and no page errors; Framer Motion owns internal spring, scroll and in-view subscriptions.",
+      "attribution": "Original R-VERIE-A-Waking-Dream-main/src/components/motion/Magnetic.tsx; retain source comments and project licensing/attribution. No new license is asserted."
+    },
+    {
+      "project": "R-VERIE-A-Waking-Dream-main",
+      "name": "Parallax",
+      "source": "src/components/motion/Parallax.tsx",
+      "exportName": "Parallax",
+      "copiedModule": "components/extracted/R-VERIE-A-Waking-Dream-main/src/components/motion/Parallax.tsx",
+      "props": {
+        "speed": 100
+      },
+      "trigger": "scroll",
+      "previewUrl": "/extracted/index.html?index=1",
+      "status": "browser-verified-original-primitive",
+      "cssDependencies": "Utility CSS only: relative,flex,flex-wrap,inline-flex,inline-block,overflow-hidden,align-bottom,will-change-transform,whitespace-nowrap,mr-[0.28em],mt-[0.1em]. Include Tailwind or equivalent supplied preview rules.",
+      "setup": "Install react,framer-motion,clsx,tailwind-merge; copy whole extracted project src closure. Import named/default export as documented. No original assets required.",
+      "verificationReference": "research/extracted-primitives-verification.json",
+      "propContractSource": "type ParallaxProps = {\n  children: ReactNode;\n  /**\n   * Travel distance in pixels across the scroll range. Positive moves the\n   * element up as you scroll down (classic parallax); negative reverses it.\n   */\n  speed?: number;\n  className?: string;\n}",
+      "dependencies": [
+        "react",
+        "framer-motion",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "usageExample": "import {Parallax} from './components/extracted/R-VERIE-A-Waking-Dream-main/src/components/motion/Parallax.tsx';\n<Parallax {...{\"speed\": 100}}>Your content</Parallax>",
+      "customization": "Use the documented original props; change source motion tokens in the copied local lib/motion.ts only if deliberately creating a variant. No original animation logic is replaced.",
+      "accessibility": "Original behavior retained: Magnetic and Parallax inspect prefers-reduced-motion. Other extracted primitives lack an explicit reduced-motion switch; application integrators should wrap or configure them to match their accessibility policy.",
+      "cleanup": "Unmount/remount exercised in browser with subsequent scroll/pointer input and no page errors; Framer Motion owns internal spring, scroll and in-view subscriptions.",
+      "attribution": "Original R-VERIE-A-Waking-Dream-main/src/components/motion/Parallax.tsx; retain source comments and project licensing/attribution. No new license is asserted."
+    },
+    {
+      "project": "R-VERIE-A-Waking-Dream-main",
+      "name": "Reveal",
+      "source": "src/components/motion/Reveal.tsx",
+      "exportName": "Reveal",
+      "copiedModule": "components/extracted/R-VERIE-A-Waking-Dream-main/src/components/motion/Reveal.tsx",
+      "props": {
+        "preset": "fade-up",
+        "repeat": true,
+        "duration": 0.7
+      },
+      "trigger": "viewport",
+      "previewUrl": "/extracted/index.html?index=2",
+      "status": "browser-verified-original-primitive",
+      "cssDependencies": "Utility CSS only: relative,flex,flex-wrap,inline-flex,inline-block,overflow-hidden,align-bottom,will-change-transform,whitespace-nowrap,mr-[0.28em],mt-[0.1em]. Include Tailwind or equivalent supplied preview rules.",
+      "setup": "Install react,framer-motion,clsx,tailwind-merge; copy whole extracted project src closure. Import named/default export as documented. No original assets required.",
+      "verificationReference": "research/extracted-primitives-verification.json",
+      "propContractSource": "type RevealProps = {\n  children: ReactNode;\n  as?: ElementType;\n  preset?: Preset;\n  /** Delay in seconds before the reveal begins. */\n  delay?: number;\n  /** Override the default 0.7s duration. */\n  duration?: number;\n  /** Fraction of the element that must be visible to trigger (0–1). */\n  amount?: number;\n  /** Re-run the animation every time it enters the viewport. */\n  repeat?: boolean;\n  className?: string;\n}",
+      "dependencies": [
+        "react",
+        "framer-motion"
+      ],
+      "usageExample": "import {Reveal} from './components/extracted/R-VERIE-A-Waking-Dream-main/src/components/motion/Reveal.tsx';\n<Reveal {...{\"preset\": \"fade-up\", \"repeat\": true, \"duration\": 0.7}}>Your content</Reveal>",
+      "customization": "Use the documented original props; change source motion tokens in the copied local lib/motion.ts only if deliberately creating a variant. No original animation logic is replaced.",
+      "accessibility": "Original behavior retained: Magnetic and Parallax inspect prefers-reduced-motion. Other extracted primitives lack an explicit reduced-motion switch; application integrators should wrap or configure them to match their accessibility policy.",
+      "cleanup": "Unmount/remount exercised in browser with subsequent scroll/pointer input and no page errors; Framer Motion owns internal spring, scroll and in-view subscriptions.",
+      "attribution": "Original R-VERIE-A-Waking-Dream-main/src/components/motion/Reveal.tsx; retain source comments and project licensing/attribution. No new license is asserted."
+    },
+    {
+      "project": "R-VERIE-A-Waking-Dream-main",
+      "name": "TextReveal",
+      "source": "src/components/motion/TextReveal.tsx",
+      "exportName": "TextReveal",
+      "copiedModule": "components/extracted/R-VERIE-A-Waking-Dream-main/src/components/motion/TextReveal.tsx",
+      "props": {
+        "text": "Original masked words in motion",
+        "split": "word",
+        "repeat": true
+      },
+      "trigger": "viewport",
+      "previewUrl": "/extracted/index.html?index=3",
+      "status": "browser-verified-original-primitive",
+      "cssDependencies": "Utility CSS only: relative,flex,flex-wrap,inline-flex,inline-block,overflow-hidden,align-bottom,will-change-transform,whitespace-nowrap,mr-[0.28em],mt-[0.1em]. Include Tailwind or equivalent supplied preview rules.",
+      "setup": "Install react,framer-motion,clsx,tailwind-merge; copy whole extracted project src closure. Import named/default export as documented. No original assets required.",
+      "verificationReference": "research/extracted-primitives-verification.json",
+      "propContractSource": "type TextRevealProps = {\n  text: string;\n  as?: ElementType;\n  /** Split by word (default) or by character for finer control. */\n  split?: \"word\" | \"char\";\n  delay?: number;\n  stagger?: number;\n  amount?: number;\n  repeat?: boolean;\n  className?: string;\n}",
+      "dependencies": [
+        "react",
+        "framer-motion"
+      ],
+      "usageExample": "import {TextReveal} from './components/extracted/R-VERIE-A-Waking-Dream-main/src/components/motion/TextReveal.tsx';\n<TextReveal {...{\"text\": \"Original masked words in motion\", \"split\": \"word\", \"repeat\": true}} />",
+      "customization": "Use the documented original props; change source motion tokens in the copied local lib/motion.ts only if deliberately creating a variant. No original animation logic is replaced.",
+      "accessibility": "Original behavior retained: Magnetic and Parallax inspect prefers-reduced-motion. Other extracted primitives lack an explicit reduced-motion switch; application integrators should wrap or configure them to match their accessibility policy.",
+      "cleanup": "Unmount/remount exercised in browser with subsequent scroll/pointer input and no page errors; Framer Motion owns internal spring, scroll and in-view subscriptions.",
+      "attribution": "Original R-VERIE-A-Waking-Dream-main/src/components/motion/TextReveal.tsx; retain source comments and project licensing/attribution. No new license is asserted."
+    },
+    {
+      "project": "R-VERIE-A-Waking-Dream-main",
+      "name": "ScrollRevealText",
+      "source": "src/components/motion/ScrollRevealText.tsx",
+      "exportName": "ScrollRevealText",
+      "copiedModule": "components/extracted/R-VERIE-A-Waking-Dream-main/src/components/motion/ScrollRevealText.tsx",
+      "props": {
+        "text": "Every original word brightens as the page moves through its viewport range."
+      },
+      "trigger": "scroll",
+      "previewUrl": "/extracted/index.html?index=4",
+      "status": "browser-verified-original-primitive",
+      "cssDependencies": "Utility CSS only: relative,flex,flex-wrap,inline-flex,inline-block,overflow-hidden,align-bottom,will-change-transform,whitespace-nowrap,mr-[0.28em],mt-[0.1em]. Include Tailwind or equivalent supplied preview rules.",
+      "setup": "Install react,framer-motion,clsx,tailwind-merge; copy whole extracted project src closure. Import named/default export as documented. No original assets required.",
+      "verificationReference": "research/extracted-primitives-verification.json",
+      "propContractSource": "text: string; className?: string",
+      "dependencies": [
+        "react",
+        "framer-motion",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "usageExample": "import {ScrollRevealText} from './components/extracted/R-VERIE-A-Waking-Dream-main/src/components/motion/ScrollRevealText.tsx';\n<ScrollRevealText {...{\"text\": \"Every original word brightens as the page moves through its viewport range.\"}} />",
+      "customization": "Use the documented original props; change source motion tokens in the copied local lib/motion.ts only if deliberately creating a variant. No original animation logic is replaced.",
+      "accessibility": "Original behavior retained: Magnetic and Parallax inspect prefers-reduced-motion. Other extracted primitives lack an explicit reduced-motion switch; application integrators should wrap or configure them to match their accessibility policy.",
+      "cleanup": "Unmount/remount exercised in browser with subsequent scroll/pointer input and no page errors; Framer Motion owns internal spring, scroll and in-view subscriptions.",
+      "attribution": "Original R-VERIE-A-Waking-Dream-main/src/components/motion/ScrollRevealText.tsx; retain source comments and project licensing/attribution. No new license is asserted."
+    },
+    {
+      "project": "R-VERIE-A-Waking-Dream-main",
+      "name": "Stagger",
+      "source": "src/components/motion/Stagger.tsx",
+      "exportName": "Stagger",
+      "copiedModule": "components/extracted/R-VERIE-A-Waking-Dream-main/src/components/motion/Stagger.tsx",
+      "props": {
+        "stagger": 0.12,
+        "repeat": true
+      },
+      "trigger": "viewport",
+      "previewUrl": "/extracted/index.html?index=5",
+      "status": "browser-verified-original-primitive",
+      "cssDependencies": "Utility CSS only: relative,flex,flex-wrap,inline-flex,inline-block,overflow-hidden,align-bottom,will-change-transform,whitespace-nowrap,mr-[0.28em],mt-[0.1em]. Include Tailwind or equivalent supplied preview rules.",
+      "setup": "Install react,framer-motion,clsx,tailwind-merge; copy whole extracted project src closure. Import named/default export as documented. No original assets required.",
+      "verificationReference": "research/extracted-primitives-verification.json",
+      "propContractSource": "type StaggerProps = {\n  children: ReactNode;\n  as?: ElementType;\n  /** Seconds between each child's entrance. */\n  stagger?: number;\n  /** Delay before the first child animates. */\n  delayChildren?: number;\n  amount?: number;\n  repeat?: boolean;\n  className?: string;\n}",
+      "dependencies": [
+        "react",
+        "framer-motion"
+      ],
+      "usageExample": "import {Stagger} from './components/extracted/R-VERIE-A-Waking-Dream-main/src/components/motion/Stagger.tsx';\n<Stagger {...{\"stagger\": 0.12, \"repeat\": true}}>Your content</Stagger>",
+      "customization": "Use the documented original props; change source motion tokens in the copied local lib/motion.ts only if deliberately creating a variant. No original animation logic is replaced.",
+      "accessibility": "Original behavior retained: Magnetic and Parallax inspect prefers-reduced-motion. Other extracted primitives lack an explicit reduced-motion switch; application integrators should wrap or configure them to match their accessibility policy.",
+      "additionalExports": [
+        {
+          "name": "StaggerItem",
+          "requiredUsage": "Use as direct animated children inside Stagger. Props: children,as,variants,className. Default variants=fadeInUp."
+        }
+      ],
+      "cleanup": "Unmount/remount exercised in browser with subsequent scroll/pointer input and no page errors; Framer Motion owns internal spring, scroll and in-view subscriptions.",
+      "attribution": "Original R-VERIE-A-Waking-Dream-main/src/components/motion/Stagger.tsx; retain source comments and project licensing/attribution. No new license is asserted."
+    },
+    {
+      "project": "Portfolio2-main",
+      "name": "Magnet",
+      "source": "src/components/Magnet.tsx",
+      "exportName": "default",
+      "copiedModule": "components/extracted/Portfolio2-main/src/components/Magnet.tsx",
+      "props": {
+        "padding": 100,
+        "strength": 2
+      },
+      "trigger": "mouse",
+      "previewUrl": "/extracted/index.html?index=6",
+      "status": "browser-verified-original-primitive",
+      "cssDependencies": "Utility CSS only: relative,flex,flex-wrap,inline-flex,inline-block,overflow-hidden,align-bottom,will-change-transform,whitespace-nowrap,mr-[0.28em],mt-[0.1em]. Include Tailwind or equivalent supplied preview rules.",
+      "setup": "Install react,framer-motion,clsx,tailwind-merge; copy whole extracted project src closure. Import named/default export as documented. No original assets required.",
+      "verificationReference": "research/extracted-primitives-verification.json",
+      "propContractSource": "interface MagnetProps {\n  children: ReactNode;\n  padding?: number;\n  strength?: number;\n  activeTransition?: string;\n  inactiveTransition?: string;\n  className?: string;\n  style?: CSSProperties;\n}",
+      "dependencies": [
+        "react"
+      ],
+      "usageExample": "import Magnet from './components/extracted/Portfolio2-main/src/components/Magnet.tsx';\n<Magnet {...{\"padding\": 100, \"strength\": 2}}>Your content</Magnet>",
+      "customization": "Use the documented original props; change source motion tokens in the copied local lib/motion.ts only if deliberately creating a variant. No original animation logic is replaced.",
+      "accessibility": "Original behavior retained: Magnetic and Parallax inspect prefers-reduced-motion. Other extracted primitives lack an explicit reduced-motion switch; application integrators should wrap or configure them to match their accessibility policy.",
+      "cleanup": "Window mousemove listener removed in effect cleanup; verified removal on unmount.",
+      "attribution": "Original Portfolio2-main/src/components/Magnet.tsx; retain source comments and project licensing/attribution. No new license is asserted."
+    },
+    {
+      "project": "Portfolio2-main",
+      "name": "FadeIn",
+      "source": "src/components/FadeIn.tsx",
+      "exportName": "default",
+      "copiedModule": "components/extracted/Portfolio2-main/src/components/FadeIn.tsx",
+      "props": {
+        "delay": 0.1,
+        "duration": 0.7,
+        "y": 30
+      },
+      "trigger": "viewport",
+      "previewUrl": "/extracted/index.html?index=7",
+      "status": "browser-verified-original-primitive",
+      "cssDependencies": "Utility CSS only: relative,flex,flex-wrap,inline-flex,inline-block,overflow-hidden,align-bottom,will-change-transform,whitespace-nowrap,mr-[0.28em],mt-[0.1em]. Include Tailwind or equivalent supplied preview rules.",
+      "setup": "Install react,framer-motion,clsx,tailwind-merge; copy whole extracted project src closure. Import named/default export as documented. No original assets required.",
+      "verificationReference": "research/extracted-primitives-verification.json",
+      "propContractSource": "interface FadeInProps {\n  children: ReactNode;\n  delay?: number;\n  duration?: number;\n  x?: number;\n  y?: number;\n  as?: ElementType;\n  className?: string;\n  style?: CSSProperties;\n}",
+      "dependencies": [
+        "react",
+        "framer-motion"
+      ],
+      "usageExample": "import FadeIn from './components/extracted/Portfolio2-main/src/components/FadeIn.tsx';\n<FadeIn {...{\"delay\": 0.1, \"duration\": 0.7, \"y\": 30}}>Your content</FadeIn>",
+      "customization": "Use the documented original props; change source motion tokens in the copied local lib/motion.ts only if deliberately creating a variant. No original animation logic is replaced.",
+      "accessibility": "Original behavior retained: Magnetic and Parallax inspect prefers-reduced-motion. Other extracted primitives lack an explicit reduced-motion switch; application integrators should wrap or configure them to match their accessibility policy.",
+      "cleanup": "Unmount/remount exercised in browser with subsequent scroll/pointer input and no page errors; Framer Motion owns internal spring, scroll and in-view subscriptions.",
+      "attribution": "Original Portfolio2-main/src/components/FadeIn.tsx; retain source comments and project licensing/attribution. No new license is asserted."
+    },
+    {
+      "project": "Portfolio2-main",
+      "name": "AnimatedText",
+      "source": "src/components/AnimatedText.tsx",
+      "exportName": "default",
+      "copiedModule": "components/extracted/Portfolio2-main/src/components/AnimatedText.tsx",
+      "props": {
+        "text": "Original characters illuminate progressively while you scroll down the page."
+      },
+      "trigger": "scroll",
+      "previewUrl": "/extracted/index.html?index=8",
+      "status": "browser-verified-original-primitive",
+      "cssDependencies": "Utility CSS only: relative,flex,flex-wrap,inline-flex,inline-block,overflow-hidden,align-bottom,will-change-transform,whitespace-nowrap,mr-[0.28em],mt-[0.1em]. Include Tailwind or equivalent supplied preview rules.",
+      "setup": "Install react,framer-motion,clsx,tailwind-merge; copy whole extracted project src closure. Import named/default export as documented. No original assets required.",
+      "verificationReference": "research/extracted-primitives-verification.json",
+      "propContractSource": "interface AnimatedTextProps {\n  text: string;\n  className?: string;\n  style?: CSSProperties;\n}",
+      "dependencies": [
+        "react",
+        "framer-motion"
+      ],
+      "usageExample": "import AnimatedText from './components/extracted/Portfolio2-main/src/components/AnimatedText.tsx';\n<AnimatedText {...{\"text\": \"Original characters illuminate progressively while you scroll down the page.\"}} />",
+      "customization": "Use the documented original props; change source motion tokens in the copied local lib/motion.ts only if deliberately creating a variant. No original animation logic is replaced.",
+      "accessibility": "Original behavior retained: Magnetic and Parallax inspect prefers-reduced-motion. Other extracted primitives lack an explicit reduced-motion switch; application integrators should wrap or configure them to match their accessibility policy.",
+      "cleanup": "Unmount/remount exercised in browser with subsequent scroll/pointer input and no page errors; Framer Motion owns internal spring, scroll and in-view subscriptions.",
+      "attribution": "Original Portfolio2-main/src/components/AnimatedText.tsx; retain source comments and project licensing/attribution. No new license is asserted."
+    }
+  ],
+  "dependencyClosure": [
+    {
+      "source": "R-VERIE-A-Waking-Dream-main/src/hooks/useMediaQuery.ts",
+      "copied": "components/extracted/R-VERIE-A-Waking-Dream-main/src/hooks/useMediaQuery.ts",
+      "sourceSha256": "694df6515430b00347c11f7986d9da4244f30dcd1c92d2f85cd5699996c16f7c",
+      "copiedSha256": "694df6515430b00347c11f7986d9da4244f30dcd1c92d2f85cd5699996c16f7c",
+      "onlyAliasImportsAdjusted": false
+    },
+    {
+      "source": "R-VERIE-A-Waking-Dream-main/src/hooks/usePrefersReducedMotion.ts",
+      "copied": "components/extracted/R-VERIE-A-Waking-Dream-main/src/hooks/usePrefersReducedMotion.ts",
+      "sourceSha256": "d61914c5c348d347aedecd06528869791a59715271d85848b650cb2805bd6404",
+      "copiedSha256": "d61914c5c348d347aedecd06528869791a59715271d85848b650cb2805bd6404",
+      "onlyAliasImportsAdjusted": false
+    },
+    {
+      "source": "R-VERIE-A-Waking-Dream-main/src/components/motion/Magnetic.tsx",
+      "copied": "components/extracted/R-VERIE-A-Waking-Dream-main/src/components/motion/Magnetic.tsx",
+      "sourceSha256": "30cfac49ed90a4453a776e3ff655b93662857142a002a969baa7bdacf467aeb1",
+      "copiedSha256": "e5ff2d195536e116667463b18dee3c6a86dacf50d59dc386cebc9de172642b1f",
+      "onlyAliasImportsAdjusted": true
+    },
+    {
+      "source": "R-VERIE-A-Waking-Dream-main/src/lib/utils.ts",
+      "copied": "components/extracted/R-VERIE-A-Waking-Dream-main/src/lib/utils.ts",
+      "sourceSha256": "547ca4fb285a1833569bf3cf38c61c27a92996dc480ff06f4fd98de00b40c9df",
+      "copiedSha256": "547ca4fb285a1833569bf3cf38c61c27a92996dc480ff06f4fd98de00b40c9df",
+      "onlyAliasImportsAdjusted": false
+    },
+    {
+      "source": "R-VERIE-A-Waking-Dream-main/src/components/motion/Parallax.tsx",
+      "copied": "components/extracted/R-VERIE-A-Waking-Dream-main/src/components/motion/Parallax.tsx",
+      "sourceSha256": "c5c2bcb3e3ab3aa955603ad945bfd2a69f4193420a71f93c6c09261d7c5da299",
+      "copiedSha256": "15df46d6d1185d278e9bf24300a2529f48b3e9b695de1a06006cd858060c83cb",
+      "onlyAliasImportsAdjusted": true
+    },
+    {
+      "source": "R-VERIE-A-Waking-Dream-main/src/lib/motion.ts",
+      "copied": "components/extracted/R-VERIE-A-Waking-Dream-main/src/lib/motion.ts",
+      "sourceSha256": "61bbe7eb07bcef492fa53a13fbf891ae961260d422a4c1c760497d0321ca78cc",
+      "copiedSha256": "61bbe7eb07bcef492fa53a13fbf891ae961260d422a4c1c760497d0321ca78cc",
+      "onlyAliasImportsAdjusted": false
+    },
+    {
+      "source": "R-VERIE-A-Waking-Dream-main/src/components/motion/Reveal.tsx",
+      "copied": "components/extracted/R-VERIE-A-Waking-Dream-main/src/components/motion/Reveal.tsx",
+      "sourceSha256": "2228c79a205f580331d9dd707295f91bd84bd53c83812828365f1e9875080b83",
+      "copiedSha256": "cb70670f15cf5d0542236d5bf38149159cb197ce57aca0b20ed6513af6ed55b9",
+      "onlyAliasImportsAdjusted": true
+    },
+    {
+      "source": "R-VERIE-A-Waking-Dream-main/src/components/motion/TextReveal.tsx",
+      "copied": "components/extracted/R-VERIE-A-Waking-Dream-main/src/components/motion/TextReveal.tsx",
+      "sourceSha256": "ee623094680f5e642e31caa51c2a2bcd60ed05337d0711dbb80ce5e53530fb76",
+      "copiedSha256": "949dee7e1ab4e77b2deca6e567633bdbcfa995f70831ff6fd392c1e8a22a5d66",
+      "onlyAliasImportsAdjusted": true
+    },
+    {
+      "source": "R-VERIE-A-Waking-Dream-main/src/components/motion/ScrollRevealText.tsx",
+      "copied": "components/extracted/R-VERIE-A-Waking-Dream-main/src/components/motion/ScrollRevealText.tsx",
+      "sourceSha256": "07bc7fecf1cc9dd6628381dc2de384562e549e9ac8643e0882ab18938134abf7",
+      "copiedSha256": "a504fe02048f20b0741f446d63a4020f6ba9fb5233152fe166b7807f50c84bc8",
+      "onlyAliasImportsAdjusted": true
+    },
+    {
+      "source": "R-VERIE-A-Waking-Dream-main/src/components/motion/Stagger.tsx",
+      "copied": "components/extracted/R-VERIE-A-Waking-Dream-main/src/components/motion/Stagger.tsx",
+      "sourceSha256": "b891f8ee55ba9691a5faf21725a9147c462285cdf5b43781eca74164ef7c0d16",
+      "copiedSha256": "853bb1e76567f75f7df2ba215bb6af3d864ead35b3a6119cb8083beb2018b19b",
+      "onlyAliasImportsAdjusted": true
+    },
+    {
+      "source": "Portfolio2-main/src/components/Magnet.tsx",
+      "copied": "components/extracted/Portfolio2-main/src/components/Magnet.tsx",
+      "sourceSha256": "6534509ad3881fadedbe25ce7b77df3d0289abc4517d51622dcd8e210cdefff6",
+      "copiedSha256": "6534509ad3881fadedbe25ce7b77df3d0289abc4517d51622dcd8e210cdefff6",
+      "onlyAliasImportsAdjusted": false
+    },
+    {
+      "source": "Portfolio2-main/src/components/FadeIn.tsx",
+      "copied": "components/extracted/Portfolio2-main/src/components/FadeIn.tsx",
+      "sourceSha256": "8b2c8e675ecd081676e05ee56932da593fce655e39e930292db4ac9a718dfcbe",
+      "copiedSha256": "8b2c8e675ecd081676e05ee56932da593fce655e39e930292db4ac9a718dfcbe",
+      "onlyAliasImportsAdjusted": false
+    },
+    {
+      "source": "Portfolio2-main/src/components/AnimatedText.tsx",
+      "copied": "components/extracted/Portfolio2-main/src/components/AnimatedText.tsx",
+      "sourceSha256": "bc81050360170c9cb94855c3f95d3ac3577eda35395390b5dbb1723b4b3349eb",
+      "copiedSha256": "bc81050360170c9cb94855c3f95d3ac3577eda35395390b5dbb1723b4b3349eb",
+      "onlyAliasImportsAdjusted": false
+    }
+  ],
+  "notes": [
+    "Source modules retain original behavior and comments; only @/ aliases become relative imports.",
+    "StaggerItem is an additional named export packaged with Stagger.",
+    "Reverie Magnetic/Parallax honor the original reduced-motion hook. Other primitives retain source limitations rather than inventing support.",
+    "Neutral specimen content is not a recreation of complex source scenes."
+  ]
+}

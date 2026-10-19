@@ -1,0 +1,12 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/styles/style.scss:254. Retain source context and custom properties. */
+
+
+	// The incoming copy is stacked out of flow directly over the outgoing one,
+	// so the element's height never changes and nothing reflows. It is fully
+	// opaque so the label settles as an exact copy of what left.
+	.block:nth-child(2) {
+		position: absolute;
+		top: 0;
+		left: 0;
+		transform: translateY(100%);
+	}

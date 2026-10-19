@@ -1,0 +1,9 @@
+/* Original source: GoT-main/src/styles/jon.css:199. Retain source context and custom properties. */
+
+
+.jon-finale-rule {
+  width: clamp(120px, 18vw, 240px);
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(201, 163, 95, 0.7), transparent);
+  transform: scaleX(0);
+}

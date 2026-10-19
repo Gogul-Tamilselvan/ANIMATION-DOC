@@ -1,0 +1,32 @@
+/* Original source: Mahira-main/css/styles.css:275. Retain source context and custom properties. */
+.nav-side a:nth-child(1) { transition-delay: 0.02s; }
+.nav-side a:nth-child(2) { transition-delay: 0.07s; }
+.nav-side a:nth-child(3) { transition-delay: 0.12s; }
+.nav-side a:nth-child(4) { transition-delay: 0.17s; }
+.nav-side a:nth-child(5) { transition-delay: 0.22s; }
+.nav-side a:nth-child(6) { transition-delay: 0.27s; }
+
+/* ---------- utilities ---------- */
+.nav-utils { display: flex; align-items: center; gap: var(--util-gap); }
+.util-wrap { position: relative; }
+.util {
+  position: relative;
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 44px; height: 44px;         /* comfortable touch target */
+  color: rgba(240, 232, 210, 0.96);
+  opacity: 0; transform: translateY(-10px);
+  transition: color 0.3s var(--ease), opacity 0.7s var(--ease), transform 0.7s var(--ease);
+}
+body.is-ready .util { opacity: 1; transform: none; }
+.util svg {
+  width: 21px; height: 21px;
+  fill: none; stroke: currentColor; stroke-width: 1.35;
+  stroke-linecap: round; stroke-linejoin: round;
+  transition: transform 0.35s var(--ease);
+}
+.util:hover { color: var(--gold-light); }
+.util:hover svg { transform: translateY(-2px); }
+.util-wrap:nth-of-type(1) .util { transition-delay: 0.34s; }
+.util-wrap:nth-of-type(2) .util { transition-delay: 0.39s; }
+.util-wrap:nth-of-type(3) .util { transition-delay: 0.44s; }
+#searchBtn { transition-delay: 0.3s; }

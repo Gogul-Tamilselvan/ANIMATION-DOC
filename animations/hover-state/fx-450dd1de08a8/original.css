@@ -1,0 +1,4 @@
+/* Original source: Aivinci-main/src/components/ui/Editorial.module.css:74. Retain source context and custom properties. */
+.cueLight:hover .cueRing svg {
+  color: var(--ink);
+}

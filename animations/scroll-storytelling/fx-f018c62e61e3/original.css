@@ -1,0 +1,2 @@
+/* Original source: hidden-main/styles.css:6. Retain source context and custom properties. */
+.hero-stage{position:sticky;top:0;height:100svh;min-height:660px;overflow:hidden;background:var(--red);color:var(--cream)}

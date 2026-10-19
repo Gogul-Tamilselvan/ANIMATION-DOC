@@ -1,0 +1,18 @@
+/* Original source: Aivinci-main/src/sections/ProductSystem.module.css:167. Retain source context and custom properties. */
+.card:hover {
+  transform: translateZ(10px);
+}
+.card {
+  --tone: #fff;
+  position: relative;
+  border-radius: 6px;
+  transform-style: preserve-3d;
+  transform: translateZ(0);
+  text-align: left;
+  color: var(--ink);
+  isolation: isolate;
+  will-change: transform, opacity;
+}
+.card:hover {
+    transform: none;
+  }

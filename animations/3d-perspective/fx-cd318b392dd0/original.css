@@ -1,0 +1,12 @@
+/* Original source: GIRL-main/looks.css:271. Retain source context and custom properties. */
+
+
+/* ---------------------------------------------------------------------------
+   MEDALLION — a physical disc: rim layers behind, clipped face in front
+   --------------------------------------------------------------------------*/
+.looks__med{
+  position:absolute; left:0; top:0;
+  width:0; height:0;
+  transform-style:preserve-3d;
+  transform:rotateY(calc(6deg + var(--sway,0deg))) rotateX(3.5deg);
+}

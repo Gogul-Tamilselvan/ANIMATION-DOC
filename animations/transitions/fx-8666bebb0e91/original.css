@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/live.css:312. Retain source context and custom properties. */
+@keyframes convoIn { from { opacity: 0; transform: translateX(-24px); background: rgb(44 156 250 / .22) } 60% { background: rgb(44 156 250 / .12) } to { opacity: 1; transform: none; background: transparent } }

@@ -1,0 +1,3 @@
+/* Original source: geetha-main/css/rings.css:506. Retain source context and custom properties. */
+.gjr__thumb.is-active .gjr__thumb-disc { transform: scale(1.18); }
+.gjr__thumb.is-active:hover .gjr__thumb-disc { transform: scale(1.18); }

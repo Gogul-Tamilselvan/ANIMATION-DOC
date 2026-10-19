@@ -1,0 +1,3 @@
+/* Original source: durga-main/app/globals.css:8. Retain source context and custom properties. */
+.desktop-nav a:after{content:'';height:1px;position:absolute;bottom:2px;left:0;right:100%;background:currentColor;transition:right .4s var(--ease)}
+.desktop-nav a:hover:after{right:0}

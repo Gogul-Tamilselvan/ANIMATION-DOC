@@ -1,0 +1,6 @@
+/* Original source: cinematic-portofilo-main/src/styles/projects.css:85. Retain source context and custom properties. */
+.g-card:hover .g-card__in,
+.g-card:focus-visible .g-card__in {
+  transform: translateZ(30px) scale(1.022);
+  filter: brightness(1.12) drop-shadow(0 10px 34px var(--tint, rgba(255, 140, 60, 0.4)));
+}

@@ -1,0 +1,5 @@
+/* Original source: gireesh-main/styles.css:220. Retain source context and custom properties. */
+.project-visual:hover>img{transform:none}
+.project-visual>img{position:absolute;inset:0;width:100%;height:100%;z-index:-2;transition:transform .7s ease}
+.project-visual:hover>img{transform:scale(1.035)}
+.project-visual>img{transition:transform 1.1s var(--ease-out)}

@@ -1,0 +1,4 @@
+/* Original source: Software-Developer-main/styles.css:2257. Retain source context and custom properties. */
+.wk-detail.is-open { visibility: visible;
+  opacity: 1;
+  transition: opacity 0.3s var(--ease-soft); }

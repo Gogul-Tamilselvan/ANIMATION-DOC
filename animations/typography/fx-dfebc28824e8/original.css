@@ -1,0 +1,18 @@
+/* Original source: Mahira-main/css/styles.css:943. Retain source context and custom properties. */
+
+
+/* ============================================================
+   SKIP
+   ============================================================ */
+#skipIntro {
+  position: absolute;
+  right: 4vw; bottom: 4.4vh;
+  z-index: 110;
+  font-size: 10px; letter-spacing: 0.42em; text-indent: 0.42em;
+  text-transform: uppercase;
+  color: rgba(238, 228, 205, 0.69);
+  padding: 8px 2px;
+  border-bottom: 1px solid rgba(238, 228, 205, 0.28);
+  opacity: 0; visibility: hidden;
+  transition: opacity 0.8s var(--ease), color 0.4s, border-color 0.4s, visibility 0.8s;
+}

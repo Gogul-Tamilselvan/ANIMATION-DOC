@@ -1,0 +1,10 @@
+/* Original source: Mahira-main/css/styles.css:1698. Retain source context and custom properties. */
+
+
+/* ============================================================
+   S06 · CRAFTSMANSHIP SEAL
+   ============================================================ */
+#craft {
+  background: linear-gradient(180deg, #21351f 0%, var(--g-craft) 100%);
+  padding: clamp(48px, 8vh, 90px) 6vw;
+}

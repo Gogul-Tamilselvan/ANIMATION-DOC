@@ -1,0 +1,16 @@
+/* Original source: HABU--main/app/globals.css:211. Retain source context and custom properties. */
+
+
+  .skip-link {
+    position: fixed;
+    top: -100%;
+    left: 1rem;
+    z-index: 100;
+    padding: 0.5rem 1.25rem;
+    border-radius: 9999px;
+    background: #4fc3ff;
+    color: #04121e;
+    font-size: 13px;
+    font-weight: 600;
+    transition: top 200ms ease;
+  }

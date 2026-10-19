@@ -1,0 +1,8 @@
+/* Original source: Mahira-main/css/styles.css:1389. Retain source context and custom properties. */
+
+.k-eyebrow {
+  font-size: clamp(8px, 0.84cqw, 15px);
+  letter-spacing: 0.46em; text-indent: 0.46em;
+  text-transform: uppercase;
+  color: #cbb684;
+}

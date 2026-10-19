@@ -1,0 +1,2 @@
+/* Original source: vara-studio-main/dist/styles.css:110. Retain source context and custom properties. */
+.loupe { position:absolute;left:0;top:0;width:230px;height:230px;margin:-115px 0 0 -115px;border-radius:50%;pointer-events:none;background:#611d26 url(assets/weave.webp) no-repeat;box-shadow:0 0 0 1px rgba(255,255,255,.55),0 25px 70px rgba(0,0,0,.4);opacity:0;scale:.3;transition:opacity .35s,scale .6s var(--ease) }

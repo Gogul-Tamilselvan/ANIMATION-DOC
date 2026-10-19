@@ -1,0 +1,5 @@
+/* Original source: Priya-main/app/globals.css:128. Retain source context and custom properties. */
+
+@keyframes arrow-in{from{opacity:0;translate:0 -8px}
+to{opacity:.55;translate:0 0}
+}

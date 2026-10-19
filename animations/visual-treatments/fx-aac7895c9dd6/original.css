@@ -1,0 +1,6 @@
+/* Original source: Project1-main/src/app/globals.css:491. Retain source context and custom properties. */
+
+    .marquee-track {
+      animation: none;
+      transform: translate3d(-33.3333%, 0, 0);
+    }

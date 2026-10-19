@@ -1,0 +1,22 @@
+/* Original source: cinematic-portofilo-main/src/styles/chrono.css:157. Retain source context and custom properties. */
+.yr-tag {
+  position: absolute;
+  appearance: none;
+  border: 0;
+  padding: 0;
+  background: none;
+  cursor: default;
+  transform: translate(-16%, -128%) scale(calc(.88 + .12 * var(--near, 0)));
+  transform-origin: 0 100%;
+  font-family: var(--ui);
+  font-weight: 600;
+  letter-spacing: .035em;
+  line-height: 1;
+  color: color-mix(in srgb, #eccfa4 calc(58% + 42% * var(--near, 0)), #c99055);
+  opacity: calc(var(--in, 0) * (.72 + .28 * var(--near, 0)));
+  text-shadow:
+    0 0 5px rgba(255, 150, 60, calc(.22 + .18 * var(--near, 0))),
+    0 0 16px rgba(255, 70, 20, calc(.12 + .26 * var(--near, 0)));
+  transition: color .5s ease, text-shadow .5s ease;
+  will-change: transform, opacity;
+}

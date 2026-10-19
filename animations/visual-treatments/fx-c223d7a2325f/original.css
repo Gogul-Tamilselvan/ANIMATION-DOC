@@ -1,0 +1,12 @@
+/* Original source: Mahira-main/css/styles.css:2272. Retain source context and custom properties. */
+
+/* the reference marks its closing rule with a small gold lozenge */
+#mobileNav .mn-foot::before {
+  content: "";
+  position: absolute;
+  left: 50%; top: 0;
+  width: 7px; height: 7px;
+  transform: translate(-50%, -50%) rotate(45deg);
+  background: var(--mn-gold);
+  box-shadow: 0 0 0 4px var(--mn-ivory);
+}

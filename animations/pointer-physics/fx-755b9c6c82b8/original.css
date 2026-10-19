@@ -1,0 +1,30 @@
+/* Original source: Project1-main/src/app/globals.css:656. Retain source context and custom properties. */
+
+
+  /* =========================================================================
+     THE LAST PAGE
+     The heading IS the button. There is no rectangle around it, no fill, no
+     hover box — the typography is the interface, so everything that happens on
+     hover happens to the type itself: it steps 5px right, a red rule draws
+     underneath it, and the arrow turns from → to ↗.
+
+     All three are transform and colour only, and the rule grows on scaleX
+     rather than width, so nothing here touches layout.
+     ========================================================================= */
+  .connect-cta {
+    /* Block, shrink-to-fit: the arrow has to flow with the text so it still
+       sits after the last word when the heading wraps, and the red rule has to
+       span the type rather than the column. An inline-flex row gave the word a
+       full-width box the moment it wrapped and stranded the arrow at the far
+       right of the page. */
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    background: none;
+    border: 0;
+    padding: 0;
+    color: var(--color-ink);
+    cursor: pointer;
+    text-align: left;
+    transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  }

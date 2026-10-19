@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/live.css:22. Retain source context and custom properties. */
+@keyframes markDraw { from { stroke-dashoffset: 100 } to { stroke-dashoffset: 0 } }

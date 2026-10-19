@@ -1,0 +1,9 @@
+/* Original source: Mahira-main/css/styles.css:1416. Retain source context and custom properties. */
+
+.k-quote {
+  font-family: var(--serif-i); font-style: italic;
+  font-size: clamp(14px, 1.72cqw, 31px);
+  line-height: 1.42;
+  color: #f2ecdc;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.5);
+}

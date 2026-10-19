@@ -1,0 +1,8 @@
+/* Original source: GoT-main/src/styles/stage.css:70. Retain source context and custom properties. */
+
+
+#flash {
+  background: radial-gradient(85% 70% at 50% -4%,
+    rgba(198, 216, 255, 0.95), rgba(120, 150, 220, 0.3) 46%, transparent 74%);
+  opacity: var(--flash);
+}

@@ -1,0 +1,8 @@
+/* Original source: Mahira-main/css/styles.css:595. Retain source context and custom properties. */
+
+.mn-panel .mn-l1 {
+  font-family: var(--serif);
+  font-size: clamp(20px, 5.2vw, 26px);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}

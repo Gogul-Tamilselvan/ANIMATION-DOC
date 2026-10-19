@@ -1,0 +1,11 @@
+/* Original source: Mahira-main/css/styles.css:183. Retain source context and custom properties. */
+
+
+#header {
+  position: absolute; top: 0; left: 0; right: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  column-gap: clamp(16px, 2vw, 40px);
+  height: var(--hdr-h);
+  padding: 0 var(--hdr-x);
+  transition: height 0.5s var(--ease), background 0.5s var(--ease), box-shadow 0.5s var(--ease);
+}

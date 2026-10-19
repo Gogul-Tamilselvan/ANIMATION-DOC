@@ -1,0 +1,31 @@
+# Netlify configuration — deploys the static export of this Next.js app.
+# Netlify runs `npm run build`, which (with output: "export" in next.config.ts)
+# produces the fully static site in `out/`, and serves it from its CDN.
+
+[build]
+  command = "npm run build"
+  publish = "out"
+
+[build.environment]
+  # Next.js 16 needs a modern Node runtime.
+  NODE_VERSION = "20"
+  # This is a fully static export (output: "export") — skip Netlify's Next.js
+  # runtime plugin entirely and just serve the static `out/` folder. Without
+  # this, the plugin can try to run Next as SSR and serve nothing (404s).
+  NETLIFY_NEXT_PLUGIN_SKIP = "true"
+
+# Long-cache the immutable hashed assets and the frame sequences.
+[[headers]]
+  for = "/_next/static/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/frames/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/media/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

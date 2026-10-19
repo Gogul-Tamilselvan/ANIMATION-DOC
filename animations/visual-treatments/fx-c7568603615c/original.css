@@ -1,0 +1,4 @@
+/* Original source: Aivinci-main/src/sections/Work.module.css:165. Retain source context and custom properties. */
+.section[data-revealed] .tileBody {
+  transition: transform 0.35s var(--ease-out);
+}

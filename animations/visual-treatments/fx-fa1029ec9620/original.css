@@ -1,0 +1,6 @@
+/* Original source: Minimalistic-main/src/components/layout/popup/popup.scss:33. Retain source context and custom properties. */
+
+[data-anim-popup-active] [data-anim-popup-body] {
+	visibility: visible;
+	transform: scale(1);
+}

@@ -1,0 +1,9 @@
+/* Original source: siaara-main/css/section5.css:286. Retain source context and custom properties. */
+.bs-plus { display: grid;
+  place-items: center;
+  width: clamp(26px, 3.9vh, 36px);
+  height: clamp(26px, 3.9vh, 36px);
+  border-radius: 50%;
+  border: 1px solid rgba(246, 236, 218, 0.75);
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+              background 0.55s cubic-bezier(0.22, 1, 0.36, 1); }

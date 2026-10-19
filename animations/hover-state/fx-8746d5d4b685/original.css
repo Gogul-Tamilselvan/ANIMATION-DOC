@@ -1,0 +1,11 @@
+/* Original source: cinematic-portofilo-main/src/styles/app.css:288. Retain source context and custom properties. */
+.is-welcome .welcome {
+  opacity: 1;
+  filter: blur(0);
+  transform: translate(-50%, -50%);
+  /* fast, confident entrance that overshoots a touch, then settles */
+  transition:
+    transform .82s cubic-bezier(.14, .86, .22, 1.06),
+    opacity .34s ease-out,
+    filter .5s var(--ease-out);
+}

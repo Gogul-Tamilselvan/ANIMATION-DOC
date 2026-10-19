@@ -1,0 +1,4 @@
+/* Original source: siaara-main/css/commerce.css:152. Retain source context and custom properties. */
+.commerce .cf-row input:focus { outline: none;
+  border-color: rgba(90, 23, 18, 0.75);
+  background: #FFFDF7; }

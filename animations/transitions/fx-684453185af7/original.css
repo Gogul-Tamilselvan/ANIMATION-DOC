@@ -1,0 +1,9 @@
+/* Original source: siaara-main/css/section3.css:137. Retain source context and custom properties. */
+.or-frame::after { content: '';
+  position: absolute;
+  inset: 9px;
+  border: 1px solid rgba(238, 219, 186, 0.85);
+  opacity: 0;
+  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+  z-index: 3; }

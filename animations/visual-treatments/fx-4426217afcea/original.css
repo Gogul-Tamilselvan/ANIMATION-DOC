@@ -1,0 +1,7 @@
+/* Original source: Mahira-main/css/styles.css:66. Retain source context and custom properties. */
+
+.cin-floor {
+  position: absolute; left: 0; right: 0; top: 54%; height: 26%;
+  background: radial-gradient(58% 62% at 50% 12%, rgba(214, 165, 84, 0.10) 0%, rgba(214, 165, 84, 0.03) 45%, transparent 72%);
+  opacity: 0;
+}

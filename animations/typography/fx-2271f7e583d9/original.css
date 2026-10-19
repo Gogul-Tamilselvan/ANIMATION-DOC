@@ -1,0 +1,7 @@
+/* Original source: HABU--main/app/globals.css:194. Retain source context and custom properties. */
+
+  .nav-link:hover,
+  .nav-link:focus-visible {
+    color: #ffffff;
+    text-shadow: 0 0 14px rgba(79, 195, 255, 0.5);
+  }

@@ -1,0 +1,7 @@
+/* Original source: Mahira-main/css/shop.css:84. Retain source context and custom properties. */
+
+.sh-utils .util {
+  position: relative; width: 42px; height: 42px;
+  display: inline-flex; align-items: center; justify-content: center;
+  color: var(--s-walnut); transition: color 0.3s var(--ease);
+}

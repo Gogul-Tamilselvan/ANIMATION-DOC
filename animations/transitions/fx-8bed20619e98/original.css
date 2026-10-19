@@ -1,0 +1,20 @@
+/* Original source: Software-Developer-main/styles.css:2210. Retain source context and custom properties. */
+.wk-return { display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 5svh;
+  padding: 13px 26px;
+  border-radius: 99px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: transparent;
+  color: #fff;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  pointer-events: auto;
+  transition:
+    border-color 0.35s var(--ease-soft),
+    background-color 0.35s var(--ease-soft),
+    box-shadow 0.35s var(--ease-soft); }

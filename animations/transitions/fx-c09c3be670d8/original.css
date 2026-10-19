@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/live.css:432. Retain source context and custom properties. */
+.li-bars i::after { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: var(--w, 0%); border-radius: inherit; background: var(--web); transition: width .9s var(--ease) }

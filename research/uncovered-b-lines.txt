@@ -1,0 +1,382 @@
+GIRL-main/behind.css:148   transform-style:preserve-3d;
+GIRL-main/behind.css:165   transform-style:preserve-3d;
+GIRL-main/behind.js:227     new IntersectionObserver(onScroll, { threshold: [0, .25, .5, .75, 1] })
+GIRL-main/behind.js:225   addEventListener('scroll', onScroll, { passive: true });
+GIRL-main/behind.js:247   addEventListener('wheel', cancelAuto, { passive: true });
+GIRL-main/behind.js:248   addEventListener('touchmove', cancelAuto, { passive: true });
+GIRL-main/behind.js:253   if (ctl[0]) ctl[0].addEventListener('click', function(){ step(-1); });
+GIRL-main/behind.js:254   if (ctl[2]) ctl[2].addEventListener('click', function(){ step(1); });
+GIRL-main/behind.js:257   section.addEventListener('click', function (e) {
+GIRL-main/behind.js:270   section.addEventListener('pointerdown', function (e) {
+GIRL-main/behind.js:277   section.addEventListener('pointermove', function (e) {
+GIRL-main/behind.js:296   section.addEventListener('pointerup', endDrag);
+GIRL-main/behind.js:297   section.addEventListener('pointercancel', endDrag);
+GIRL-main/behind.js:298   section.addEventListener('pointerleave', function () {
+GIRL-main/behind.js:303   section.addEventListener('pointerover', function (e) {
+GIRL-main/behind.js:306   section.addEventListener('pointerout', function (e) {
+GIRL-main/behind.js:316   addEventListener('resize', function () {
+GIRL-main/fin.css:314   .fin__nav a::after{ transform-origin:left center; }
+GIRL-main/fin.js:144     new IntersectionObserver(onScroll, { threshold: [0, .25, .5, .75, 1] })
+GIRL-main/fin.js:142   addEventListener('scroll', onScroll, { passive: true });
+GIRL-main/fin.js:148   section.addEventListener('pointermove', function (e) {
+GIRL-main/fin.js:157   section.addEventListener('pointerleave', function () {
+GIRL-main/fin.js:163     navBox.addEventListener('pointerover', function (e) {
+GIRL-main/fin.js:166     navBox.addEventListener('pointerout', function (e) {
+GIRL-main/fin.js:202   if (call) call.addEventListener('click', function (e) {
+GIRL-main/fin.js:209   if (top) top.addEventListener('click', function (e) {
+GIRL-main/fin.js:214     a.addEventListener('click', function (e) {
+GIRL-main/folio.css:94   transform-style:preserve-3d;
+GIRL-main/folio.js:347   section.addEventListener('pointermove', function (e) {
+GIRL-main/folio.js:354   section.addEventListener('pointerleave', function(){ tgtX = tgtY = 0; start(); }, { passive:true });
+GIRL-main/folio.js:356   section.addEventListener('pointerover', function (e) {
+GIRL-main/folio.js:359   section.addEventListener('pointerout', function (e) {
+GIRL-main/folio.js:365   section.addEventListener('pointerdown', function (e) {
+GIRL-main/folio.js:372   section.addEventListener('pointermove', function (e) {
+GIRL-main/folio.js:385   section.addEventListener('pointerup', endDrag);
+GIRL-main/folio.js:386   section.addEventListener('pointercancel', endDrag);
+GIRL-main/folio.js:388   section.addEventListener('click', function (e) {
+GIRL-main/folio.js:398   if (stepEls[0]) stepEls[0].addEventListener('click', function(){ push(STEP_JUMP); });
+GIRL-main/folio.js:399   if (stepEls[1]) stepEls[1].addEventListener('click', function(){ push(-STEP_JUMP); });
+GIRL-main/hero.css:298   transform-origin:top center;
+GIRL-main/hero.css:386   transform-origin:top center;
+GIRL-main/hero.css:424   transform-origin:right center;
+GIRL-main/hero.css:453 [data-state="intro"]   .hero{ background:#000; }
+GIRL-main/hero.css:456 [data-state="intro"]   [data-in]{ will-change:transform,opacity; }
+GIRL-main/hero.css:459 [data-state="preload"] [data-in="bg"]{ opacity:0; }
+GIRL-main/hero.css:460 [data-state="preload"] [data-in="girl"]{ opacity:0; }
+GIRL-main/hero.css:461 [data-state="preload"] [data-in="title"]{ opacity:0; }
+GIRL-main/looks.css:20    depth live on the leaves, so preserve-3d never collapses.
+GIRL-main/looks.css:167   transform-style:preserve-3d;
+GIRL-main/looks.js:123     go.addEventListener('click', function (e) {
+GIRL-main/space.js:7    camera. Depth — not rotation — carries the perspective: a panel's nearest
+GIRL-main/space.js:486     var io = new IntersectionObserver(function () { onScroll(); },
+GIRL-main/space.js:299     el.addEventListener('pointermove', function (e) {
+GIRL-main/space.js:305     el.addEventListener('pointerleave', function () { self.mx = self.my = 0; }, { passive: true });
+GIRL-main/space.js:307     el.addEventListener('pointerover', function (e) {
+GIRL-main/space.js:310     el.addEventListener('pointerout', function (e) {
+GIRL-main/space.js:315     el.addEventListener('pointerdown', function (e) {
+GIRL-main/space.js:323     el.addEventListener('pointermove', function (e) {
+GIRL-main/space.js:340     el.addEventListener('pointerup', endDrag);
+GIRL-main/space.js:341     el.addEventListener('pointercancel', endDrag);
+GIRL-main/space.js:400   archive.el.addEventListener('click', function (e) {
+GIRL-main/space.js:426     a.addEventListener('click', function (e) {
+GIRL-main/space.js:435       a.addEventListener('click', function (e) {
+GIRL-main/space.js:464   addEventListener('scroll', onScroll, { passive: true });
+GIRL-main/space.js:467   addEventListener('resize', function () {
+GIRL-main/story.css:215 .sfp.is-active .sfp__tag{ color:var(--red); }
+GIRL-main/story.css:143   transform-style:preserve-3d;
+GIRL-main/story.css:159   transform-style:preserve-3d;
+GIRL-main/story.js:221     new IntersectionObserver(onScroll, { threshold: [0, .25, .5, .75, 1] })
+GIRL-main/story.js:219   addEventListener('scroll', onScroll, { passive: true });
+GoT-main/src/cinematic/timeline.js:55     tl.fromTo(el, { opacity: 0, letterSpacing: '0.6em', filter: 'blur(7px)' },
+GoT-main/src/cinematic/timeline.js:56       { opacity: 1, letterSpacing: '0.42em', filter: 'blur(0px)', duration: inEnd - inStart, ease: 'sine.out' }, inStart)
+GoT-main/src/cinematic/timeline.js:57     at(el, { opacity: 0, filter: 'blur(6px)' }, outStart, outEnd, 'sine.in')
+GoT-main/src/core/scroll.js:11 gsap.registerPlugin(ScrollTrigger)
+GoT-main/src/core/scroll.js:39   ScrollTrigger.config({ ignoreMobileResize: true })
+GoT-main/src/core/scroll.js:51   return ScrollTrigger.create({
+GoT-main/src/core/scroll.js:24   window.addEventListener('scroll', () => { lastScrollAt = performance.now() }, { passive: true })
+GoT-main/src/dany/dany.js:98     ScrollTrigger.create({
+GoT-main/src/dany/dany.js:95     const poll = setInterval(() => {
+GoT-main/src/ending/ending.js:78     gsap.set(veil, { opacity: 0.45 })
+GoT-main/src/ending/ending.js:79     gsap.set(title, { opacity: 1, y: 0 })
+GoT-main/src/ending/ending.js:80     gsap.set(backLink, { opacity: 0.75, pointerEvents: 'auto' })
+GoT-main/src/ending/ending.js:39   backLink.addEventListener('click', (e) => {
+GoT-main/src/epilogue/epilogue.js:64       ScrollTrigger.create({
+GoT-main/src/fx/atmosphere.js:153   window.addEventListener('resize', resize)
+GoT-main/src/fx/fire.js:185   window.addEventListener('resize', resize)
+GoT-main/src/fx/snow.js:135   window.addEventListener('resize', resize)
+GoT-main/src/hero/hero.js:32     a.addEventListener('click', (e) => {
+GoT-main/src/hero/hero.js:51   cta.addEventListener('click', (e) => {
+GoT-main/src/jon/jon.js:103     ScrollTrigger.create({
+GoT-main/src/jon/jon.js:100     const poll = setInterval(() => {
+GoT-main/src/main.js:127   ScrollTrigger.update()
+GoT-main/src/scrub/scrubber.js:133   addEventListener('touchstart', unlock, { once: true, passive: true })
+GoT-main/src/scrub/scrubber.js:134   addEventListener('pointerdown', unlock, { once: true })
+GoT-main/src/scrub/scrubber.js:354   window.addEventListener('resize', resize)
+GoT-main/src/styles/base.css:16 .lenis.lenis-smooth { scroll-behavior: auto !important; }
+GoT-main/src/styles/base.css:76   body::after { transition-duration: 0.3s; }
+GoT-main/src/styles/portal.css:11 #portal.is-active {
+GoT-main/src/world/world.js:65     ScrollTrigger.create({
+GoT-main/src/world/world.js:61     const poll = setInterval(() => {
+HABU--main/app/globals.css:240   scroll-behavior: auto !important;
+HABU--main/app/globals.css:286     scroll-behavior: auto;
+HABU--main/components/providers/experience-provider.tsx:62     const onLenisScroll = () => ScrollTrigger.update();
+HABU--main/components/sections/hero/hero-video.tsx:35         window.addEventListener("pointerdown", resume, { once: true });
+HABU--main/lib/gsap.ts:6   gsap.registerPlugin(useGSAP, ScrollTrigger);
+hidden-main/app.js:12   $('[data-close]', dialog)?.addEventListener('click', () => dialog.close());
+hidden-main/app.js:13   dialog.addEventListener('click', event => {
+hidden-main/app.js:24 document.addEventListener('click', event => {
+hidden-main/experience.css:9 .intro-door{position:absolute;inset:0;width:100%;height:100%;transform-origin:50% 50%;will-change:transform}
+hidden-main/experience.css:151   .reveals-on [data-reveal]{transition-duration:.6s,.7s,.7s,.6s,.8s,.4s;transition-delay:calc(var(--i,0) * 50ms)}
+hidden-main/experience.css:151   .reveals-on [data-reveal]{transition-duration:.6s,.7s,.7s,.6s,.8s,.4s;transition-delay:calc(var(--i,0) * 50ms)}
+hidden-main/experience.css:152   [data-lines] .ln-i{transition-duration:.8s;transition-delay:calc(var(--l) * 60ms)}
+hidden-main/experience.css:152   [data-lines] .ln-i{transition-duration:.8s;transition-delay:calc(var(--l) * 60ms)}
+hidden-main/experience.css:118 .footer-statement.is-in .charminar path{stroke-dashoffset:0}
+hidden-main/experience.css:137   .charminar path{stroke-dashoffset:0}
+hidden-main/experience.js:160     revealObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+hidden-main/experience.js:168     new MutationObserver(() => tagReveals(root)).observe(root, { childList: true, subtree: true });
+hidden-main/experience.js:174   new IntersectionObserver(([entry], observer) => {
+hidden-main/experience.js:258   const watch = new IntersectionObserver(entries => entries.forEach(entry => {
+hidden-main/experience.js:295   setInterval(render, 30000);
+hidden-main/experience.js:199   document.addEventListener('pointerover', handle, { passive: true });
+hidden-main/experience.js:200   document.addEventListener('pointerdown', handle, { passive: true });
+hidden-main/platform.css:157 .pf-map-row.active .pf-map-view{display:inline-block}
+hidden-main/platform.js:621     timer = setInterval(() => { cooldown -= 1; const resend = $('[data-resend]', root); if (resend) { resend.disabled = cooldown > 0; resend.textContent = cooldown > 0 ? `Resend OTP in ${cooldown}s` : 'Resend OTP'; } if (cooldown <= 0) clearInterval(timer); }, 1000);
+hidden-main/platform.js:864   document.addEventListener('click', event => {
+hidden-main/platform.js:900   menu?.addEventListener('click', () => { const open = menu.getAttribute('aria-expanded') !== 'true'; menu.setAttribute('aria-expanded', String(open)); $('#site-header').classList.toggle('nav-open', open); });
+hidden-main/platform.js:901   $('.hs-nav')?.addEventListener('click', event => { if (event.target.closest('a')) { menu?.setAttribute('aria-expanded', 'false'); $('#site-header').classList.remove('nav-open'); } });
+hidden-main/scenes.js:344   const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+hidden-main/scenes.js:338   addEventListener('resize', () => {
+hidden-main/scenes.js:352   document.addEventListener('click', event => {
+hidden-main/story.css:3 html{scroll-behavior:auto}
+hidden-main/story.css:51 .hs-hero-media{position:absolute;inset:0;background:#2a1712;transform-origin:50% 40%}
+hidden-main/story.css:75 .grow-frame img{width:100%;height:100%;object-fit:cover;transform-origin:50% 50%}
+hidden-main/story.css:123 .clouds-aerial img{width:100%;height:100%;object-fit:cover;transform-origin:50% 60%}
+hidden-main/story.css:178 .swing-card{width:min(64vw,1000px);aspect-ratio:16/10;margin:0 0 0 auto;overflow:hidden;transform-origin:100% 100%;will-change:transform}
+hidden-main/story.css:256 .static-story #city-line{stroke-dashoffset:0}
+hidden-main/styles.css:15 @media(max-height:700px) and (min-width:701px){.hero-stage{min-height:560px}.header-inner{height:85px}.hero-heading{top:110px}.opening-label{margin-bottom:10px}.hero-heading h1{font-size:71px}.hero-description{margin-top:14px}.hero-photo{top:calc((1 - var(--hero-progress))*55%);height:calc(35% + var(--hero-progress)*65%)}.moments-sticky{padding-top:25px;min-height:600px}.moments-heading h2{font-size:50px}.moments-heading{margin-bottom:20px}.moment-card figure{min-height:220px;height:37vh}}
+Mahira-main/css/styles.css:39 html { scroll-behavior: smooth; }
+Mahira-main/css/styles.css:275 .nav-side a:nth-child(1) { transition-delay: 0.02s; }
+Mahira-main/css/styles.css:276 .nav-side a:nth-child(2) { transition-delay: 0.07s; }
+Mahira-main/css/styles.css:277 .nav-side a:nth-child(3) { transition-delay: 0.12s; }
+Mahira-main/css/styles.css:278 .nav-side a:nth-child(4) { transition-delay: 0.17s; }
+Mahira-main/css/styles.css:279 .nav-side a:nth-child(5) { transition-delay: 0.22s; }
+Mahira-main/css/styles.css:280 .nav-side a:nth-child(6) { transition-delay: 0.27s; }
+Mahira-main/css/styles.css:302 .util-wrap:nth-of-type(1) .util { transition-delay: 0.34s; }
+Mahira-main/css/styles.css:303 .util-wrap:nth-of-type(2) .util { transition-delay: 0.39s; }
+Mahira-main/css/styles.css:304 .util-wrap:nth-of-type(3) .util { transition-delay: 0.44s; }
+Mahira-main/css/styles.css:305 #searchBtn { transition-delay: 0.3s; }
+Mahira-main/css/styles.css:314   transform-origin: 50% 50%;
+Mahira-main/css/styles.css:743   transform-origin: left center;
+Mahira-main/css/styles.css:800 .slide-content.in .eyebrow  { transition-delay: 0.05s; }
+Mahira-main/css/styles.css:801 .slide-content.in .headline { transition-delay: 0.22s; }
+Mahira-main/css/styles.css:803 .slide-content.in .subcopy  { transition-delay: 0.42s; }
+Mahira-main/css/styles.css:889   transform-origin: top center;
+Mahira-main/css/styles.css:697 .slide.is-active { visibility: visible; }
+Mahira-main/email/order-confirmation.html:21   .ms-link:hover { color: #17261B !important; }
+Mahira-main/email/order-confirmation.html:22   .ms-btn:hover { background: #26402C !important; }
+Mahira-main/email-preview.html:23     display:inline-flex; align-items:center; transition:background .3s, color .3s; }
+Mahira-main/email-preview.html:24   button:hover, a.btn:hover { background:var(--gold); color:#241A0C; }
+Mahira-main/email-preview.html:198   document.getElementById('useReal').addEventListener('click', function () {
+Mahira-main/email-preview.html:201   document.getElementById('useSample').addEventListener('click', function () {
+Mahira-main/email-preview.html:204   document.getElementById('copy').addEventListener('click', function () {
+Mahira-main/index.html:525     #header .nav-side a,#header .util,#header .menu-btn,.hero-rail,.hero-desc{opacity:1!important;transform:none!important}
+Mahira-main/js/auth.js:17     gsap.registerPlugin(CustomEase);
+Mahira-main/js/auth.js:24   if (window.gsap && window.ScrollTrigger) gsap.registerPlugin(ScrollTrigger);
+Mahira-main/js/auth.js:353     gsap.set('#header', { yPercent: -100, opacity: 0 });
+Mahira-main/js/auth.js:354     gsap.set('#brandLogo', { opacity: 0, scale: 0.94, transformOrigin: '50% 50%' });
+Mahira-main/js/auth.js:355     gsap.set('.auth-nav a, .auth-utils > *', { y: -8, opacity: 0 });
+Mahira-main/js/auth.js:356     gsap.set('.au-ed', { clipPath: 'inset(100% 0% 0% 0%)' });
+Mahira-main/js/auth.js:357     gsap.set('.au-ed-img img', { scale: 1.12, yPercent: 4 });
+Mahira-main/js/auth.js:358     gsap.set('.au-story', { clipPath: 'inset(0% 100% 0% 0%)' });
+Mahira-main/js/auth.js:359     gsap.set('.au-ed-copy .au-eyebrow, .au-ed-copy .au-eyerule, .au-ed-head, .au-ed-sub', { y: 26, opacity: 0 });
+Mahira-main/js/auth.js:360     gsap.set('.au-story-copy .au-eyebrow, .au-story-copy .au-eyerule, .au-story-head, .au-story-sub', { y: 26, opacity: 0 });
+Mahira-main/js/auth.js:361     gsap.set('.au-story-foot', { opacity: 0 });
+Mahira-main/js/auth.js:362     gsap.set('.au-card', { y: 26, opacity: 0 });
+Mahira-main/js/auth.js:363     gsap.set('.au-logo, .au-head, .au-sub, .au-field, .au-row, .au-check-terms, .au-cta, .au-or, .au-social, .au-swap, .au-orna, .au-tag', { y: 18, opacity: 0 });
+Mahira-main/js/auth.js:364     gsap.set('.au-rail', { opacity: 0, y: 14 });
+Mahira-main/js/auth.js:365     gsap.set('.au-panel', { '--au-orn': 0 });
+Mahira-main/js/auth.js:366     gsap.set('.au-story', { '--au-orn': 0 });
+Mahira-main/js/auth.js:133         node.addEventListener('click', function () { pushPanel(r[2], r[0]); });
+Mahira-main/js/auth.js:137         node.addEventListener('click', closeNav);
+Mahira-main/js/auth.js:148       b.addEventListener('click', function () { pushPanel(key + ':' + g.title, g.title); });
+Mahira-main/js/auth.js:161       a.addEventListener('click', closeNav);
+Mahira-main/js/auth.js:230   if (menuBtn) menuBtn.addEventListener('click', openNav);
+Mahira-main/js/auth.js:231   if (mnClose) mnClose.addEventListener('click', closeNav);
+Mahira-main/js/auth.js:232   if (mnBack) mnBack.addEventListener('click', popPanel);
+Mahira-main/js/auth.js:233   document.addEventListener('keydown', function (e) {
+Mahira-main/js/auth.js:236   window.addEventListener('resize', function () {
+Mahira-main/js/auth.js:256     btn.addEventListener('click', function () {
+Mahira-main/js/auth.js:339     b.addEventListener('click', function () {
+Mahira-main/js/main.js:17     gsap.registerPlugin(CustomEase);
+Mahira-main/js/main.js:263     gsap.set(brandSvg, { opacity: 0 });
+Mahira-main/js/main.js:264     gsap.set(['#lgMStroke', '#lgMHot', '#lgMahCream'], { opacity: 0 });
+Mahira-main/js/main.js:265     gsap.set('#lgRing', { attr: { 'stroke-dashoffset': 0 } });
+Mahira-main/js/main.js:266     gsap.set(['.lg-dia', '.lg-orn'], { scale: 1, opacity: 1 });
+Mahira-main/js/main.js:267     gsap.set('.lg-mah', { y: 0, opacity: 1 });
+Mahira-main/js/main.js:268     gsap.set('.lg-sel', { opacity: 1 });
+Mahira-main/js/main.js:269     gsap.set(['.lg-line-0', '.lg-line-1'], { scaleX: 1 });
+Mahira-main/js/main.js:270     gsap.set(slides[0], { xPercent: 0 });
+Mahira-main/js/main.js:271     gsap.set(imgs[0], { scale: 1.06, xPercent: 0 });
+Mahira-main/js/main.js:275     gsap.set(brand, { clearProps: 'transform' });
+Mahira-main/js/main.js:285     gsap.set(brand, { x: dx, y: dy, scale: scale, transformOrigin: '50% 50%' });
+Mahira-main/js/main.js:480       gsap.set(cur, { xPercent: 0 });
+Mahira-main/js/main.js:481       gsap.set(imgs[c], { xPercent: 0, scale: 1.0 });
+Mahira-main/js/main.js:482       gsap.set(veils[c], { opacity: 0 });
+Mahira-main/js/main.js:519         gsap.delayedCall(0.35, function () { goTo(n); });
+Mahira-main/js/main.js:1135     gsap.registerPlugin(ScrollTrigger);
+Mahira-main/js/main.js:1141       gsap.set(kids, { y: 30, opacity: 0 });
+Mahira-main/js/main.js:1147       gsap.set(rails, { opacity: 0, y: 20 });
+Mahira-main/js/main.js:534   new IntersectionObserver(function (en) {
+Mahira-main/js/main.js:1007   var io = new IntersectionObserver(function (entries) {
+Mahira-main/js/main.js:493     b.addEventListener('click', function () { goTo(parseInt(b.getAttribute('data-slide'), 10)); });
+Mahira-main/js/main.js:499     heroSec.addEventListener('touchstart', function (e) {
+Mahira-main/js/main.js:504     heroSec.addEventListener('touchend', function (e) {
+Mahira-main/js/main.js:515     a.addEventListener('click', function () {
+Mahira-main/js/main.js:721       a.addEventListener('click', function () { closeSearch(); });
+Mahira-main/js/main.js:750   searchBtn.addEventListener('click', function () { searchOpen ? closeSearch() : openSearch(); });
+Mahira-main/js/main.js:751   $('#searchClose').addEventListener('click', closeSearch);
+Mahira-main/js/main.js:754   searchInput.addEventListener('keydown', function (e) {
+Mahira-main/js/main.js:780     btn.addEventListener('click', function (e) {
+Mahira-main/js/main.js:789     pop.addEventListener('click', function (e) { e.stopPropagation(); });
+Mahira-main/js/main.js:791   document.addEventListener('click', function () { closePops(); });
+Mahira-main/js/main.js:792   $('#acctPop').addEventListener('click', function (e) {
+Mahira-main/js/main.js:880         node.addEventListener('click', function () { pushPanel(it.panel, 1); });
+Mahira-main/js/main.js:884         node.addEventListener('click', function () { closeNav(); });
+Mahira-main/js/main.js:955   menuBtn.addEventListener('click', function () {
+Mahira-main/js/main.js:958   mnClose.addEventListener('click', closeNav);
+Mahira-main/js/main.js:959   mnBack.addEventListener('click', popPanel);
+Mahira-main/js/main.js:960   $('.mn-foot .mn-acct').addEventListener('click', closeNav);
+Mahira-main/js/main.js:963   document.addEventListener('keydown', function (e) {
+Mahira-main/js/main.js:987   window.addEventListener('resize', function () {
+Mahira-main/js/main.js:1092   if (backTop) backTop.addEventListener('click', function () {
+Mahira-main/js/main.js:1115     $('.w-prev').addEventListener('click', function () { show(idx - 1); });
+Mahira-main/js/main.js:1116     $('.w-next').addEventListener('click', function () { show(idx + 1); });
+Mahira-main/js/main.js:1118     track.addEventListener('scroll', function () {
+Mahira-main/js/main.js:265     gsap.set('#lgRing', { attr: { 'stroke-dashoffset': 0 } });
+Mahira-main/js/shop.js:19     gsap.registerPlugin(CustomEase);
+Mahira-main/js/shop.js:26   if (window.gsap && window.ScrollTrigger) gsap.registerPlugin(ScrollTrigger);
+Mahira-main/js/shop.js:205       if (r[2]) { n = mk('button', 'mn-item mn-l0', esc(r[0]) + CHEV); n.addEventListener('click', function () { push(r[2], r[0]); }); }
+Mahira-main/js/shop.js:206       else { n = mk('a', 'mn-item mn-l0', esc(r[0])); n.href = r[1]; n.addEventListener('click', closeNav); }
+Mahira-main/js/shop.js:215     a.href = 'category.html?c=' + key; a.addEventListener('click', closeNav);
+Mahira-main/js/shop.js:221         n.addEventListener('click', closeNav);
+Mahira-main/js/shop.js:269   if (menuBtn) menuBtn.addEventListener('click', openNav);
+Mahira-main/js/shop.js:270   if (mnClose) mnClose.addEventListener('click', closeNav);
+Mahira-main/js/shop.js:271   if (mnBack) mnBack.addEventListener('click', pop);
+Mahira-main/js/shop.js:272   document.addEventListener('keydown', function (e) {
+Mahira-main/js/shop.js:477       if (reset) reset.addEventListener('click', clearAll);
+Mahira-main/js/shop.js:494     $('#fColor').addEventListener('click', function (e) {
+Mahira-main/js/shop.js:503     $('#shClear').addEventListener('click', clearAll);
+Mahira-main/js/shop.js:506     if (fBtn) fBtn.addEventListener('click', function () {
+Mahira-main/js/shop.js:512     if (fDone) fDone.addEventListener('click', function () {
+Mahira-main/js/shop.js:610     wb.addEventListener('click', function () { Wish.toggle(pr.id); paintWish(); });
+Mahira-main/js/shop.js:611     $('#pShare').addEventListener('click', function () {
+Mahira-main/js/shop.js:667     $('#adClose').addEventListener('click', closeAdded);
+Mahira-main/js/shop.js:668     $('#adContinue').addEventListener('click', closeAdded);
+Mahira-main/js/shop.js:669     $('#addedSheet').addEventListener('click', function (e) { if (e.target === $('#addedSheet')) closeAdded(); });
+Mahira-main/js/shop.js:670     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeAdded(); });
+Mahira-main/js/shop.js:781     $('#addrList').addEventListener('click', function (e) {
+Mahira-main/js/shop.js:807     $('#addrAdd').addEventListener('click', function () { openAddrForm(null); });
+Mahira-main/js/shop.js:808     $('#afCancel').addEventListener('click', function () { form.classList.remove('is-open'); });
+Mahira-main/js/shop.js:820     $('#toPayment').addEventListener('click', function () {
+Mahira-main/js/shop.js:830     $('#place').addEventListener('click', function () {
+mamitha-baiju-main/src/components/ButterflyStream.tsx:125   const drift = useMotionValue(0)
+mamitha-baiju-main/src/components/Hero.tsx:33   const { scrollYProgress } = useScroll({
+mamitha-baiju-main/src/config/screenLayout.ts:40   perspective: 1300,
+mamitha-baiju-main/src/lib/heroMotion.tsx:112     window.addEventListener('resize', onResize)
+Minimalistic-main/src/components/effects/cursor/cursor.scss:14 		transition: all 0.05s linear 0s;
+Minimalistic-main/src/components/effects/darklite/darklite.js:51 		themeButton.addEventListener('click', function (e) {
+Minimalistic-main/src/components/effects/darklite/darklite.js:56 		resetButton.addEventListener('click', function (e) {
+Minimalistic-main/src/components/effects/mouse/mouse.js:90 				wrapper.addEventListener('mousemove', function (e) {
+Minimalistic-main/src/components/effects/preloader/preloader.js:45 			const intervalId = setInterval(() => {
+Minimalistic-main/src/components/effects/ripple/ripple.js:8 	document.addEventListener('click', function (e) {
+Minimalistic-main/src/components/effects/screenshot/screenshot.js:5 	button.addEventListener('click', function () {
+Minimalistic-main/src/components/effects/scrollto/scrollto.js:13 	document.addEventListener('click', pageNavigationAction)
+Minimalistic-main/src/components/effects/tippy/tippy.scss:15 	transition-property: transform, visibility, opacity;
+Minimalistic-main/src/components/effects/tippy/tippy.scss:25 	transform-origin: center top;
+Minimalistic-main/src/components/effects/tippy/tippy.scss:35 	transform-origin: center bottom;
+Minimalistic-main/src/components/effects/tippy/tippy.scss:44 	transform-origin: center left;
+Minimalistic-main/src/components/effects/tippy/tippy.scss:53 	transform-origin: center right;
+Minimalistic-main/src/components/effects/tippy/tippy.scss:56 	transition-timing-function: cubic-bezier(0.54, 1.5, 0.38, 1.11);
+Minimalistic-main/src/components/effects/tippy/tippy.scss:1 .tippy-box[data-animation="fade"][data-state="hidden"] {
+Minimalistic-main/src/components/effects/tippy/tippy.scss:55 .tippy-box[data-inertia][data-state="visible"] {
+Minimalistic-main/src/components/effects/watcher/watcher.js:131 		this.observer = new IntersectionObserver((entries, observer) => {
+Minimalistic-main/src/components/effects/zoom/zoom.js:9 	document.addEventListener('mouseover', inAction)
+Minimalistic-main/src/components/effects/zoom/zoom.js:10 	document.addEventListener('mouseout', inAction)
+Minimalistic-main/src/components/effects/zoom/zoom.js:11 	document.addEventListener('mousemove', inAction)
+Minimalistic-main/src/components/forms/addtocart/addtocart.js:7 	document.addEventListener('click', addToCartAction)
+Minimalistic-main/src/components/forms/input/plugins/viewpass.js:3 	document.addEventListener('click', function (e) {
+Minimalistic-main/src/components/forms/quantity/quantity.js:7 	document.addEventListener('click', quantityActions)
+Minimalistic-main/src/components/forms/quantity/quantity.scss:26 			&:hover {
+Minimalistic-main/src/components/forms/range/range.scss:46 	transform-origin: 0 0;
+Minimalistic-main/src/components/forms/range/range.scss:45 	-webkit-transform-style: preserve-3d;
+Minimalistic-main/src/components/forms/rating/rating.js:17 			document.addEventListener('click', formRatingAction)
+Minimalistic-main/src/components/forms/rating/rating.scss:19 				&:hover {
+Minimalistic-main/src/components/forms/rating/rating.scss:62 				&:hover {
+Minimalistic-main/src/components/forms/select/select.js:93 		document.addEventListener('click', this.selectsActions.bind(this))
+Minimalistic-main/src/components/forms/select/select.js:94 		document.addEventListener('keydown', this.selectsActions.bind(this))
+Minimalistic-main/src/components/layout/beforeafter/beforeafter.js:41 		beforeAfter.addEventListener('mouseover', function (e) {
+Minimalistic-main/src/components/layout/beforeafter/beforeafter.js:55 		beforeAfter.addEventListener('mouseleave', function () {
+Minimalistic-main/src/components/layout/beforeafter/beforeafter.js:74 				? beforeAfterArrow.addEventListener('touchstart', beforeAfterDrag)
+Minimalistic-main/src/components/layout/beforeafter/beforeafter.js:75 				: beforeAfterArrow.addEventListener('mousedown', beforeAfterDrag)
+Minimalistic-main/src/components/layout/beforeafter/beforeafter.js:85 				document.addEventListener('touchmove', beforeAfterArrowMove)
+Minimalistic-main/src/components/layout/beforeafter/beforeafter.js:86 				document.addEventListener(
+Minimalistic-main/src/components/layout/beforeafter/beforeafter.js:94 				document.addEventListener('mousemove', beforeAfterArrowMove)
+Minimalistic-main/src/components/layout/beforeafter/beforeafter.js:95 				document.addEventListener(
+Minimalistic-main/src/components/layout/beforeafter/beforeafter.js:104 			document.addEventListener(
+Minimalistic-main/src/components/layout/footer/footer.scss:63 		transition: opacity 0.3s;
+Minimalistic-main/src/components/layout/footer/footer.scss:94 		transition: opacity 0.3s;
+Minimalistic-main/src/components/layout/fullpage/fullpage.scss:95 		transition:
+Minimalistic-main/src/components/layout/header/header.scss:123 				transition-delay: #{0.15 + 0.05 * $i}s;
+Minimalistic-main/src/components/layout/header/header.scss:213 	transition: opacity 0.4s, scale 0.4s, background-color 0.7s;
+Minimalistic-main/src/components/layout/header/header.scss:237 		transition: opacity 0.5s, scale 0.5s, background-color 0.7s;
+Minimalistic-main/src/components/layout/header/plugins/scroll/scroll.js:17 	document.addEventListener('scroll', function (e) {
+Minimalistic-main/src/components/layout/masonry/masonry.js:35 				? isotopeItems.arrange({ filter: `` })
+Minimalistic-main/src/components/layout/masonry/masonry.js:37 						filter: `[data-anim-masonry-filter="${filterValue}"]`,
+Minimalistic-main/src/components/layout/masonry/masonry.js:12 	document.addEventListener('click', documentActions)
+Minimalistic-main/src/components/layout/menu/menu.js:34 	btn.addEventListener('click', e => {
+Minimalistic-main/src/components/layout/menu/menu.js:40 	document.addEventListener('click', e => {
+Minimalistic-main/src/components/layout/menu/menu.js:48 	document.addEventListener('keydown', e => {
+Minimalistic-main/src/components/layout/popup/popup.js:130 		document.addEventListener(
+Minimalistic-main/src/components/layout/popup/popup.js:179 		document.addEventListener(
+Minimalistic-main/src/components/layout/showmore/showmore.js:30 		document.addEventListener('click', showMoreActions)
+Minimalistic-main/src/components/layout/showmore/showmore.js:31 		window.addEventListener('resize', showMoreActions)
+Minimalistic-main/src/components/layout/slider/slider.scss:27 		// transition-property: transform;
+Minimalistic-main/src/components/layout/spollers/spollers.js:19 		document.addEventListener('click', setSpollerAction)
+Minimalistic-main/src/components/layout/tabs/tabs.js:30 			tabsBlock.addEventListener('click', setTabsAction)
+Minimalistic-main/src/components/pages/index/index.js:10 gsap.registerPlugin(ScrollTrigger, SplitText)
+Minimalistic-main/src/components/pages/index/index.js:11 ScrollTrigger.config({ ignoreMobileResize: true })
+Minimalistic-main/src/components/pages/index/index.js:22 	// ScrollTrigger.getAll().forEach(st => st.kill(true))
+Minimalistic-main/src/components/pages/index/index.js:1234 	ScrollTrigger.refresh()
+Minimalistic-main/src/components/pages/index/index.js:859 		cancelAnimationFrame(rafId)
+Minimalistic-main/src/components/pages/index/index.js:1107 		cancelAnimationFrame(rafId)
+Minimalistic-main/src/components/pages/index/index.js:1122 	const menuObserver = new MutationObserver(() => {
+Minimalistic-main/src/components/pages/index/index.js:1188 document.addEventListener(
+Minimalistic-main/src/components/pages/index/index.js:678 	const renderer = new THREE.WebGLRenderer({
+Minimalistic-main/src/components/pages/index/index.js:908 	const renderer = new THREE.WebGLRenderer({
+Minimalistic-main/src/js/common/bounce.js:22 	document.addEventListener('click', e => {
+Minimalistic-main/src/projectpage/projectpage.html:59 			.projectpage__list a:hover {
+Minimalistic-main/src/styles/includes/extends.scss:59 	transition: all 0.3s ease 0s;
+Minimalistic-main/src/styles/includes/extends.scss:60 	filter: grayscale(1);
+one-piece--main/css/style.css:191 .letterbox i:first-child { top: 0; transform-origin: 50% 0; }
+one-piece--main/css/style.css:508 .opener__title {
+one-piece--main/css/style.css:524 .opener__en {
+one-piece--main/css/style.css:852 .is-static .opener__kanji, .is-static .opener__en, .is-static .epilogue__mark { opacity: 1; }
+one-piece--main/js/main.js:7   gsap.registerPlugin(ScrollTrigger, SplitText);
+one-piece--main/js/main.js:196     mm = gsap.matchMedia();
+one-piece--main/js/main.js:217       ScrollTrigger.refresh();   // re-measure once everything exists, so each pin uses its final length
+one-piece--main/js/main.js:416       return { half, x: i ? -half / 2 : 0, sign: i ? 1 : -1, set: gsap.quickSetter(track, 'x', 'px') };
+one-piece--main/js/main.js:432     ScrollTrigger.create({
+one-piece--main/js/main.js:632       ScrollTrigger.create({
+one-piece--main/js/main.js:643     gsap.set(hud, { opacity: 1 });
+one-piece--main/js/main.js:647       ScrollTrigger.create({
+one-piece--main/js/main.js:664       ScrollTrigger.refresh();
+one-piece--main/js/main.js:672     gsap.set('.prologue__film', { clipPath: 'none' });
+one-piece--main/js/main.js:100   const playWatch = new IntersectionObserver(entries => {
+one-piece--main/js/main.js:48   $('.foot__again').addEventListener('click', scrollToTop);
+one-piece--main/js/main.js:49   $('.hud__mark').addEventListener('click', e => { e.preventDefault(); scrollToTop(); });
+one-piece--main/js/main.js:657   window.addEventListener('resize', () => {
+Portfolio2-main/src/components/AnimatedText.tsx:36   const { scrollYProgress } = useScroll({
+Portfolio2-main/src/index.css:12   scroll-behavior: smooth;
+Portfolio2-main/src/sections/FooterSection.tsx:24         onClick={scrollToTop}
+Portfolio2-main/src/sections/ProjectsSection.tsx:160   const { scrollYProgress } = useScroll({
+Priya-main/app/globals.css:11 html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:#b9a496 var(--cream)}
+Priya-main/app/globals.css:316 .spin-scene[data-panels=on] .panel-right{transition-delay:.12s,.12s,0s}
+Priya-main/app/product-turn.tsx:31    resize=new ResizeObserver(size);resize.observe(element);size();setReady(true);
+Priya-main/components/ui/carousel.tsx:122         onKeyDownCapture={handleKeyDown}
+Priya-main/components/ui/carousel.tsx:195       onClick={scrollPrev}
+Priya-main/components/ui/carousel.tsx:225       onClick={scrollNext}
+Priya-main/components/ui/input-group.tsx:71       onClick={(e) => {
+Priya-main/components/ui/sidebar.tsx:108     window.addEventListener("keydown", handleKeyDown)
+Priya-main/components/ui/sidebar.tsx:270       onClick={(event) => {
+Priya-main/components/ui/sidebar.tsx:291       onClick={toggleSidebar}
+Project1-main/src/app/globals.css:107     scroll-behavior: smooth;
+Project1-main/src/app/globals.css:252       scroll-behavior: auto;
+Project1-main/src/app/globals.css:281     scroll-behavior: auto !important;
+Project1-main/src/components/footer/ConnectCTA.tsx:72       onClick={() => {
+Project1-main/src/components/intro/VideoArtFrame.tsx:92     const io = new IntersectionObserver(([entry]) => setActive(entry.isIntersecting), {
+Project1-main/src/components/intro/VideoArtFrame.tsx:118       window.addEventListener('pointerdown', retry, { once: true })
+Project1-main/src/components/intro/VideoArtFrame.tsx:119       window.addEventListener('keydown', retry, { once: true })
+Project1-main/src/components/intro/VideoArtFrame.tsx:49  * `mix-blend-mode: multiply`. Blending only reaches the nearest isolated
+Project1-main/src/components/ui/StickerCutout.tsx:74       <div className="h-full w-full" style={{ filter: `url(#${id})` }}>
+Project1-main/src/components/ui/StickerCutout.tsx:47     const ro = new ResizeObserver(([entry]) => {

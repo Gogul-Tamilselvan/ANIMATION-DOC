@@ -1,0 +1,14 @@
+/* Original source: Mahira-main/css/styles.css:1846. Retain source context and custom properties. */
+
+.f-field input {
+  flex: 1;
+  height: clamp(46px, 3.4vw, 56px);
+  padding: 0 62px 0 22px;
+  border-radius: 999px;
+  border: 1px solid rgba(201, 163, 95, 0.55);
+  background: rgba(10, 17, 11, 0.35);
+  color: var(--cream-hi);
+  font-family: var(--sans); font-size: 13.5px; letter-spacing: 0.03em;
+  outline: none;
+  transition: border-color 0.4s, background 0.4s;
+}

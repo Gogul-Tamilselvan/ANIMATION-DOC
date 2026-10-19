@@ -1,0 +1,6 @@
+/* Original source: Mahira-main/css/auth.css:392. Retain source context and custom properties. */
+
+.au-or::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(184, 154, 98, 0.55) 18%, rgba(184, 154, 98, 0.55) 82%, transparent);
+}

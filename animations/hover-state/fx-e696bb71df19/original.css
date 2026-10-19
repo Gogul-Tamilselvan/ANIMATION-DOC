@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/mens.css:125. Retain source context and custom properties. */
+.gjm__panel:hover .gjm__hang img,
+.gjm__panel:focus-visible .gjm__hang img {
+  filter: drop-shadow(0 26px 32px rgba(40, 30, 15, 0.32));
+}

@@ -1,0 +1,4 @@
+/* Original source: GIRL-main/looks.css:289. Retain source context and custom properties. */
+
+.med__rim--3{ transform:translateZ(calc(-15 * var(--ku))); background:#070607;
+              box-shadow:0 calc(26 * var(--ku)) calc(60 * var(--ku)) rgba(0,0,0,.75); }

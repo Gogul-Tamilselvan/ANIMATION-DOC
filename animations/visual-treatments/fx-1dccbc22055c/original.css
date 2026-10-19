@@ -1,0 +1,8 @@
+/* Original source: mamitha-baiju-main/src/index.css:100. Retain source context and custom properties. */
+
+
+.floating-card:hover .lift {
+  box-shadow:
+    0 4px 10px rgba(31, 33, 38, 0.05),
+    0 34px 60px -24px rgba(31, 33, 38, 0.32);
+}

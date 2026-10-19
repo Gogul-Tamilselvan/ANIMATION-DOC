@@ -1,0 +1,17 @@
+/* Original source: AVENGERS-DOOMSDAY--main/components/ui/ui.module.css:131. Retain source context and custom properties. */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 12;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: clamp(0.9rem, 2vw, 1.5rem) clamp(1.1rem, 4vw, 3rem);
+  font-family: var(--font-ui);
+  will-change: opacity, transform;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0));
+  backdrop-filter: blur(2px);
+}

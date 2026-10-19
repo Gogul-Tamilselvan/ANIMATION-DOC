@@ -1,0 +1,12 @@
+/* Original source: one-piece--main/css/style.css:129. Retain source context and custom properties. */
+
+.hud__pillbox {
+  overflow: hidden;
+  border: 1px solid currentColor;
+  border-radius: 99px;
+  padding: 4px 13px 3px;
+  font-size: 10px;
+  line-height: 1.4;
+  letter-spacing: .26em; padding-right: calc(13px - .26em);
+  text-transform: uppercase;
+}

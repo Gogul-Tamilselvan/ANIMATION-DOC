@@ -1,0 +1,3 @@
+/* Original source: durga-main/app/live.css:71. Retain source context and custom properties. */
+.emotion-card:after,.collection-photo:after,.gallery-item button:after{content:'';position:absolute;inset:0;background:var(--sheen);opacity:0;transition:opacity .45s;pointer-events:none;mix-blend-mode:soft-light}
+.emotion-card:hover:after,.collection-photo:hover:after,.gallery-item button:hover:after{opacity:1}

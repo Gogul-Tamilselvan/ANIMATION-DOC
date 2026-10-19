@@ -1,0 +1,11 @@
+/* Original source: Mahira-main/css/styles.css:1186. Retain source context and custom properties. */
+
+.x-eyebrow {
+  display: flex; align-items: center; justify-content: center;
+  gap: 1.55cqw;
+  font-size: clamp(9px, 1.08cqw, 19px);
+  letter-spacing: 0.44em; text-indent: 0.44em;
+  text-transform: uppercase;
+  font-weight: 400;
+  color: #dcd0ae;
+}

@@ -1,0 +1,12 @@
+/* Original source: one-piece--main/css/style.css:657. Retain source context and custom properties. */
+
+/* the title inverts whatever passes beneath it: black on paper, negative over pictures */
+.voyage__intro {
+  position: absolute; inset: 0; z-index: 2;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 0 var(--gutter);
+  text-align: center;
+  color: #fff;
+  mix-blend-mode: difference;
+  pointer-events: none;
+}

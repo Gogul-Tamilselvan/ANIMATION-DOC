@@ -1,0 +1,5 @@
+/* Original source: -paradise-main/src/components/Hero.module.css:184. Retain source context and custom properties. */
+@keyframes breathe {
+  0%, 100% { opacity: 0.45; transform: scaleX(0.55); }
+  50% { opacity: 1; transform: scaleX(1); }
+}

@@ -1,0 +1,6 @@
+/* Original source: jagadeeswar-reddy-kannam-main/src/components/effects/cursor/cursor.scss:62. Retain source context and custom properties. */
+
+		.anim-cursor__pointer::after {
+			transition: all 0.05s ease 0s;
+			transform: scale(1);
+		}

@@ -1,0 +1,19 @@
+/* Original source: -paradise-main/src/components/CinematicText.module.css:178. Retain source context and custom properties. */
+.the {
+  --tv: clamp(0, var(--v) * 2 - 1, 1);
+  position: absolute;
+  left: 50%;
+  bottom: 100%;
+  margin-bottom: 0.1em;
+  font-size: 0.19em;
+  letter-spacing: 0.14em;
+  line-height: 1;
+  color: #c7282d;
+  opacity: var(--tv);
+  transform: translate3d(-58%, calc((1 - var(--tv)) * 0.4em), 0);
+  text-shadow: 0 0 24px rgba(199, 40, 45, 0.35);
+  -webkit-mask-image: url("/media/logo-wear.png");
+  mask-image: url("/media/logo-wear.png");
+  -webkit-mask-size: 14em;
+  mask-size: 14em;
+}

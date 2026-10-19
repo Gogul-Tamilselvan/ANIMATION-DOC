@@ -1,0 +1,9 @@
+/* Original source: Mahira-main/css/shop.css:278. Retain source context and custom properties. */
+
+
+/* ---------- product card ---------- */
+.pc {
+  position: relative; display: block;
+  border: 1px solid var(--s-line-s); background: var(--s-ivory-hi);
+  transition: border-color 0.4s var(--ease), box-shadow 0.4s var(--ease);
+}

@@ -1,0 +1,3 @@
+/* Original source: geetha-main/css/men-rings.css:144. Retain source context and custom properties. */
+.gjmr__panel:hover .gjmr__hang,
+.gjmr__panel:focus-visible .gjmr__hang { transform: translateY(-8px); }

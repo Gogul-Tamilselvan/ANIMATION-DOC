@@ -1,0 +1,10 @@
+/* Original source: Minimalistic-main/src/components/layout/header/header.scss:111. Retain source context and custom properties. */
+
+		opacity: 0;
+		transform: translateY(24px);
+		transition: opacity 0.45s ease, transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+
+		[data-anim-menu-open] & {
+			opacity: 1;
+			transform: translateY(0);
+		}

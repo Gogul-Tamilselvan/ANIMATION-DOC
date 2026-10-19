@@ -1,0 +1,3 @@
+/* Original source: hidden-main/experience.css:24. Retain source context and custom properties. */
+
+.intro.play .intro-title{animation:introIn 1.2s .35s var(--ease-out) forwards}

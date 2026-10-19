@@ -1,0 +1,9 @@
+/* Original source: GIRL-main/hero.css:167. Retain source context and custom properties. */
+
+.link::after{
+  content:""; position:absolute;
+  left:0; right:0; bottom:calc(-6 * var(--u));
+  height:1px; background:currentColor;
+  transform:scaleX(0); transform-origin:left center;
+  transition:transform .5s var(--e-fine);
+}

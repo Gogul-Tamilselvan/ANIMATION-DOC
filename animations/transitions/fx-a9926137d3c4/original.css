@@ -1,0 +1,2 @@
+/* Original source: stepai-main/dist/motion.css:5. Retain source context and custom properties. */
+.motion-ready:not(.reduce-motion) .inbox-shell,.motion-ready:not(.reduce-motion) .workflow-card,.motion-ready:not(.reduce-motion) .closing-card { transform:translate3d(0,var(--panel-y,0px),0) scale(var(--panel-scale,1));transition-property:opacity;will-change:transform }

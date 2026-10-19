@@ -1,0 +1,23 @@
+/* Original source: Aivinci-main/src/components/layout/Header.module.css:137. Retain source context and custom properties. */
+.link:hover {
+  opacity: 1;
+}
+.link {
+  position: relative;
+  z-index: 1;
+  padding: 0 22px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  font-size: 14.5px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  border-radius: var(--radius-pill);
+  color: var(--hdr-fg);
+  transition: color 0.35s ease, opacity 0.25s ease;
+  opacity: 0.85;
+}
+.link {
+    padding: 0 15px;
+    font-size: 13.5px;
+  }

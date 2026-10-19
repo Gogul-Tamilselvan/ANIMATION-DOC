@@ -1,0 +1,7 @@
+/* Original source: GoT-main/src/styles/jon.css:52. Retain source context and custom properties. */
+
+
+.jon-vignette {
+  background: radial-gradient(118% 96% at 50% 50%,
+    transparent 50%, rgba(2, 3, 6, 0.92) 100%);
+}

@@ -1,0 +1,4 @@
+/* Original source: geetha-main/css/men-rings.css:204. Retain source context and custom properties. */
+[data-metal-panel="silver"] .gjmr__panel--hero .gjmr__panel-label::after {
+  background: linear-gradient(to right, rgba(91, 97, 103, 0), rgba(91, 97, 103, 0.85), rgba(91, 97, 103, 0));
+}

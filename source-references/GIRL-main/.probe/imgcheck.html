@@ -1,0 +1,24 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body style="margin:0;background:#111;color:#ddd;font:12px monospace"><pre id="o">…</pre>
+<script>
+const f=document.createElement('iframe');
+f.style.cssText='position:fixed;left:0;top:0;border:0;width:1440px;height:900px';
+f.src='/index.html';
+f.onload=()=>setTimeout(()=>{
+  const w=f.contentWindow,d=f.contentDocument,o=[];
+  const count=(sel)=>{
+    const imgs=[...d.querySelectorAll(sel+' img')];
+    const ok=imgs.filter(i=>i.naturalWidth>0).length;
+    const fell=imgs.filter(i=>i.dataset.fell).length;
+    return ok+'/'+imgs.length+(fell?' ('+fell+' fell back)':'');
+  };
+  o.push('archive imgs loaded: '+count('#archive'));
+  o.push('folio   imgs loaded: '+count('#folio'));
+  o.push('looks   imgs loaded: '+count('#looks'));
+  o.push('behind  imgs loaded: '+count('#behind'));
+  o.push('story   imgs loaded: '+count('#story'));
+  const bad=performance.getEntriesByType('resource').filter(r=>r.responseStatus>=400).map(r=>r.name.split('/').slice(-2).join('/'));
+  o.push('404s: '+(bad.length?bad.join(', '):'none'));
+  document.getElementById('o').textContent=o.join('\n');
+},2500);
+document.body.appendChild(f);
+</script></body></html>

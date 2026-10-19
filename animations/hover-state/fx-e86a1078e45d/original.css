@@ -1,0 +1,32 @@
+/* Original source: Aivinci-main/src/components/ui/Button.module.css:31. Retain source context and custom properties. */
+.btn:active {
+  transform: translateY(0) scale(0.985);
+}
+.btn {
+  --btn-bg: var(--ink);
+  --btn-fg: var(--white);
+  --btn-bd: transparent;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: var(--radius-pill);
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  border: 1px solid var(--btn-bd);
+  font-family: var(--font-sans);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  transition:
+    transform 0.35s var(--ease-out),
+    background-color 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.35s var(--ease-out);
+  will-change: transform;
+}
+.btn:hover {
+  transform: translateY(-1px);
+}

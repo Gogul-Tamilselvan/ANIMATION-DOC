@@ -1,0 +1,4 @@
+/* Original source: velora-code-main/app/globals.css:228. Retain source context and custom properties. */
+.header nav a:hover:after,
+.header nav button:hover:after { transform: scaleX(1);
+  transform-origin: left; }

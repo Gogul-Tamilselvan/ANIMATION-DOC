@@ -1,0 +1,5 @@
+/* Original source: geetha-main/css/stage.css:677. Retain source context and custom properties. */
+@keyframes gj-drip {
+  from { transform: translateY(-100%); }
+  to   { transform: translateY(200%); }
+}

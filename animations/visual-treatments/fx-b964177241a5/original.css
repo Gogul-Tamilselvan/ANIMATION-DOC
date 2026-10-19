@@ -1,0 +1,18 @@
+/* Original source: Bahubali-main/src/app/globals.css:174. Retain source context and custom properties. */
+.atmo-rays {
+  position: absolute;
+  inset: -25% -20% auto -20%;
+  height: 135%;
+  background: repeating-conic-gradient(
+    from 0deg at 50% -8%,
+    rgba(120, 193, 255, 0) 0deg 2.1deg,
+    rgba(120, 193, 255, 0.06) 2.1deg 2.9deg,
+    rgba(120, 193, 255, 0) 2.9deg 5deg
+  );
+  filter: blur(16px);
+  mix-blend-mode: screen;
+  transform-origin: 50% 0%;
+  -webkit-mask-image: radial-gradient(120% 92% at 50% 0%, #000 0%, rgba(0, 0, 0, 0.45) 42%, transparent 74%);
+  mask-image: radial-gradient(120% 92% at 50% 0%, #000 0%, rgba(0, 0, 0, 0.45) 42%, transparent 74%);
+  animation: rayDrift 28s ease-in-out infinite;
+}

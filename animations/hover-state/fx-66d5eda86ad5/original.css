@@ -1,0 +1,16 @@
+/* Original source: AVENGERS-DOOMSDAY--main/components/ui/footer.module.css:107. Retain source context and custom properties. */
+.links a:hover,
+.social a:hover {
+  color: #00ff9c;
+  transform: translateX(4px);
+}
+.links a,
+.social a {
+  font-family: var(--font-ui);
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  color: rgba(224, 244, 236, 0.72);
+  text-decoration: none;
+  width: fit-content;
+  transition: color 0.25s ease, transform 0.25s ease;
+}

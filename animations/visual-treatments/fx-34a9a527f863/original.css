@@ -1,0 +1,15 @@
+/* Original source: Bahubali-main/src/app/globals.css:141. Retain source context and custom properties. */
+.hero-grade {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  mix-blend-mode: multiply;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(12, 30, 66, 0.32) 0%,
+      rgba(8, 16, 34, 0.1) 44%,
+      rgba(4, 8, 20, 0.52) 100%
+    ),
+    radial-gradient(120% 82% at 50% 28%, rgba(30, 80, 160, 0.12), transparent 62%);
+}

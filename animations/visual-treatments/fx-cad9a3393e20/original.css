@@ -1,0 +1,12 @@
+/* Original source: Aivinci-main/src/sections/Work.module.css:621. Retain source context and custom properties. */
+.env {
+    bottom: auto;
+    height: clamp(460px, 130vw, 640px);
+    -webkit-mask-image: linear-gradient(180deg, #000 70%, transparent 100%);
+    mask-image: linear-gradient(180deg, #000 70%, transparent 100%);
+  }
+.env {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}

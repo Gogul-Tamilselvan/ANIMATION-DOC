@@ -1,0 +1,8 @@
+/* Original source: Mahira-main/css/shop.css:555. Retain source context and custom properties. */
+
+.af input {
+  width: 100%; min-height: 50px; padding: 0 14px;
+  background: rgba(255, 253, 248, 0.8); border: 1px solid var(--s-line); border-radius: 3px;
+  font-family: var(--sans); font-size: 14px; color: var(--s-walnut); outline: none;
+  transition: border-color 0.32s var(--ease), box-shadow 0.32s var(--ease);
+}

@@ -1,0 +1,11 @@
+/* Original source: geetha-main/css/store.css:240. Retain source context and custom properties. */
+.gjv__map {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  box-shadow: 0 22px 44px rgba(90, 65, 20, 0.16), 0 4px 14px rgba(90, 65, 20, 0.08);
+  transition: box-shadow 0.5s ease, border-color 0.5s ease;
+}
+.gjv__map { aspect-ratio: 16 / 10; }

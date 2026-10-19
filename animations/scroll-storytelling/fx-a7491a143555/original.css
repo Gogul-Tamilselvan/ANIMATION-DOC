@@ -1,0 +1,3 @@
+/* Original source: hidden-main/platform.css:226. Retain source context and custom properties. */
+
+.pf-book-card{position:sticky;top:150px;display:grid;gap:16px;padding:26px;border-radius:20px;background:var(--paper-2);border:1px solid var(--line-2);box-shadow:var(--shadow)}

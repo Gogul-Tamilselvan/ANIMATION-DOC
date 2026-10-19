@@ -1,0 +1,20 @@
+/* Original source: siaara-main/css/hero.css:353. Retain source context and custom properties. */
+.cta { display: inline-flex;
+  align-items: center;
+  gap: 1.4em;
+  margin-top: 3.6vh;
+  height: clamp(42px, 5.55vh, 53px);
+  padding: 0 1.9em;
+  border-radius: 999px;
+  background: #F2E4CA;
+  color: #4A1208;
+  text-decoration: none;
+  font-family: 'Jost', sans-serif;
+  font-weight: 400;
+  font-size: clamp(10px, 1.45vh, 14px);
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  box-shadow: 0 10px 30px rgba(12, 2, 1, 0.35);
+  transition: background 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.5s cubic-bezier(0.22, 1, 0.36, 1); }

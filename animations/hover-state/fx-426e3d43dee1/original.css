@@ -1,0 +1,6 @@
+/* Original source: geetha-main/css/rings.css:550. Retain source context and custom properties. */
+.js .gjr [data-at]:not(.gjr__callout) {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.7s ease, transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+}

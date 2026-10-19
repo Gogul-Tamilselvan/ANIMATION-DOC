@@ -1,0 +1,15 @@
+/* Original source: geetha-main/css/app.css:105. Retain source context and custom properties. */
+.gja__lux {
+  position: absolute;
+  left: 81.5%;
+  top: 5%;
+  margin: 0;
+  text-align: center;
+  font-size: 1.9cqw;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  line-height: 2.2;
+  color: #7a6a4e;
+  transition: opacity 1s ease 1s;
+}

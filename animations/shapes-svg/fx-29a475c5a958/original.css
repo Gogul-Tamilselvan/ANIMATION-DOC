@@ -1,0 +1,4 @@
+/* Original source: Mahira-main/css/styles.css:1350. Retain source context and custom properties. */
+
+.w-floor img { width: 100%; height: clamp(90px, 16vh, 180px); object-fit: cover; object-position: 50% 30%; display: block;
+  -webkit-mask-image: linear-gradient(transparent, #000 34%); mask-image: linear-gradient(transparent, #000 34%); }
